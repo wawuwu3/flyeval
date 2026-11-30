@@ -1,0 +1,263 @@
+{
+  "case_id": "DB50-012",
+  "domain": "农业作业",
+  "scenario": "果园精准喷洒",
+  "task": {
+    "airframe": "6:1",
+    "allup_weight_kg": 18.0,
+    "target_hover_min": 18.0,
+    "altitude_m": 400.0
+  },
+  "substitution": {
+    "propeller_model": "T-MOTOR G30X10.5CF",
+    "battery_type": "lipo",
+    "battery_cells": 6,
+    "battery_capacity_mah": 31000
+  },
+  "flyeval_design": {
+    "uid": "7caf1321f49d95431fb9d7b47279501d",
+    "full_match": true,
+    "endurance_ratio": 0.98872547129172,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 lite KV150",
+      "kv": 150,
+      "voltage_s": 6,
+      "max_current_a": 29.7,
+      "single_max_thrust_kg": 5.77,
+      "max_thrust_efficiency_g_w": 17.01,
+      "powertrain_unit_mass_kg": 0.373,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "T-MOTOR G30X10.5CF",
+      "diameter_inch": 30
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 6S-22.2V-20C-31000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 22.2,
+      "capacity_mah": 31000,
+      "selected_c": 20,
+      "required_c": 6.5,
+      "energy_wh": 688.2,
+      "estimated_mass_kg": 3.78
+    },
+    "aircraft": {
+      "frame_mm": 1900,
+      "total_weight_kg": 18,
+      "hover_time_min": 17.8,
+      "payload_margin_kg": 9,
+      "max_forward_speed_m_s": 7.4
+    },
+    "performance": {
+      "hover_total_current_a": 88.83,
+      "hover_current_per_motor_a": 14.71,
+      "thrust_weight_ratio": 1.85,
+      "hover_efficiency_g_w": 9.38
+    },
+    "combo": "T-MOTOR|U8 lite KV150|6|T-MOTOR G30X10.5CF|31000|lipo"
+  },
+  "flyeval_forward": {
+    "request": {
+      "action": "calculate",
+      "frame": "HEXA",
+      "weight_mode": 0,
+      "weight": 18.0,
+      "frame_size_mm": 1900,
+      "aero_shape": "2",
+      "aero_custom": 2.4,
+      "altitude": 400.0,
+      "temperature": 25,
+      "aux_current": 0.6,
+      "battery_capacity": 31000,
+      "battery_type": "lipo",
+      "battery_weight": "",
+      "brand": "T-MOTOR",
+      "model": "U8 lite KV150",
+      "voltage": 6,
+      "prop": "T-MOTOR G30X10.5CF"
+    },
+    "response": {
+      "success": true,
+      "result": {
+        "hover_time_min": 17.6,
+        "motor_brand": "T-MOTOR",
+        "motor_model": "U8 lite KV150",
+        "prop_model": "T-MOTOR G30X10.5CF",
+        "esc": "T-MOTOR AIR 40A",
+        "weight_mode_label": "整机重量（含全部部件）",
+        "implicit_frame_mass_kg": null,
+        "total_weight_kg": 18,
+        "hover_current_total_a": 89.94,
+        "hover_current_single_a": 14.89,
+        "battery_voltage_v": 22.2,
+        "battery_calc_voltage_v": 21.6,
+        "voltage_ratio": 0.9,
+        "battery_type": "lipo",
+        "battery_type_label": "普通 LiPo",
+        "battery_capacity_mah": 31000,
+        "battery_cells": 6,
+        "usable_ratio_pct": 85,
+        "thrust_ratio": 1.83,
+        "current_usage_pct": 50.1,
+        "hover_throttle_pct": 85.6,
+        "hover_eff_gw": 9.27,
+        "estimated_battery_mass_kg": 3.78,
+        "battery_mass_kg": 3.78,
+        "battery_mass_source": "按能量密度估算",
+        "battery_energy_density_whkg": 182,
+        "power_combo_mass_kg": 2.35,
+        "power_combo_factor": 1.05,
+        "power_mass_kg": 6.13,
+        "basic_info": {
+          "hover_time_min": 17.58,
+          "hover_time_bar_pct": 45.6,
+          "remaining_load_kg": 0,
+          "remaining_load_bar_pct": 0,
+          "max_altitude_km": 1.21,
+          "max_altitude_bar_pct": 28.8,
+          "range_km": 6.89,
+          "range_bar_pct": 58,
+          "max_speed_ms": 7.2,
+          "max_speed_bar_pct": 42
+        },
+        "hover_perf": {
+          "time_min": 17.58,
+          "throttle_pct": 85.6,
+          "motor_current_a": 14.89,
+          "motor_rpm": 2800.2,
+          "motor_power_w": 231.6,
+          "battery_voltage_v": 21.3,
+          "battery_current_a": 89.9,
+          "efficiency_pct": 72.6
+        },
+        "max_perf": {
+          "time_min": 7.8,
+          "lift_n": 323.2,
+          "motor_current_a": 33.5,
+          "motor_rpm": 3789.1,
+          "motor_power_w": 632.6,
+          "battery_voltage_v": 24.4,
+          "battery_current_a": 201.4,
+          "efficiency_pct": 77.1
+        },
+        "overall_perf": {
+          "normal_time_min": 17,
+          "total_weight_kg": 18,
+          "remaining_load_kg": 0,
+          "max_altitude_km": 1.21,
+          "max_tilt_deg": 20.3,
+          "max_speed_ms": 7.2,
+          "forward_throttle_pct": 90,
+          "forward_available_thrust_kg": 19.19,
+          "forward_motor_current_a": 16.73,
+          "forward_battery_voltage_v": 21.22,
+          "forward_curve_source": "formula",
+          "range_km": 6.89,
+          "wind_level": 3
+        },
+        "math_model": {
+          "mass_kg": 18,
+          "g": 9.81,
+          "jxx": "1.974e+0",
+          "jyy": "1.974e+0",
+          "jzz": "2.890e+0",
+          "d_m": 0.95,
+          "ct": "3.422e-4",
+          "cm": "9.184e-6",
+          "cr": 330.66,
+          "wb": 10.2,
+          "jm": "7.32e-3",
+          "tm": 0.0038,
+          "cd": "1.145e+0",
+          "cmd": "1.568e-1"
+        },
+        "model_detail": {
+          "frame_mm": 1900,
+          "frame_mm_est": 1680,
+          "frame_mm_source": "input",
+          "aero_coef": 2.4,
+          "aero_shape_label": "一般",
+          "aero_shape_source": "preset",
+          "prop_weight_kg_est": 0.179,
+          "motor_weight_kg_est": 0.1601,
+          "esc_weight_kg_est": 0.0338,
+          "motor_radius_m_est": 0.028,
+          "motor_resistance_ohm_est": 0.04302,
+          "battery_pack_resistance_ohm_est": 0.00373,
+          "uavprop_points_matched": 0
+        },
+        "safety_warnings": [
+          "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+        ],
+        "notices": [
+          "未填写电池重量，系统按普通 LiPo 约 182Wh/kg 估算电池重量。",
+          "partial_curve_estimated"
+        ],
+        "warnings": [
+          "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。",
+          "未填写电池重量，系统按普通 LiPo 约 182Wh/kg 估算电池重量。",
+          "partial_curve_estimated"
+        ]
+      }
+    },
+    "elapsed_sec": 0.14
+  },
+  "flyeval_metrics": {
+    "evaluated": true,
+    "hover_time_min": 17.6,
+    "normal_time_min": 17,
+    "hover_current_a": 89.94,
+    "hover_throttle_pct": 85.6,
+    "thrust_ratio": 1.83,
+    "remaining_load_kg": 0,
+    "curve_points": 0,
+    "warnings": [
+      "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+    ],
+    "hover_target_met": false,
+    "strict_predicted_pass": false
+  },
+  "llm_original_design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "P60 KV170",
+    "propeller_model": "T-Motor 24×7.2 CF",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 20000,
+    "esc_model": "Hobbywing XRotor Pro 80A 12S（具体版本需核对）",
+    "frame_mm": 1200,
+    "predicted_hover_min": 18.5,
+    "reasoning_brief": "六旋翼18kg起飞时每轴约3kg。按P60 KV170配24英寸桨、12S LiPo，悬停效率按约8–9 g/W估计，总悬停功率约2.0–2.2kW；12S 20Ah LiPo按80%可用容量约0.71kWh，理论悬停约19–21min，考虑400m海拔空气密度下降约4%及线路/电调损耗，预测约18.5min。1200mm轴距可容纳24英寸桨并保留植保机架间隙；80A级12S电调覆盖悬停与瞬时余量。",
+    "uncertainties": [
+      "电机KV与24×7.2桨的实际拉力/效率未实测，悬停时间与油门为估计值。",
+      "电池可用容量、放电倍率、老化与低温会显著影响实际悬停时间。",
+      "电调具体型号版本及持续/峰值电流能力需按实物规格书核对。",
+      "机架结构重量、任务设备功耗、喷施负载变化和散热条件未细化；18kg总重已按包含电池与任务设备处理。",
+      "400m海拔影响按约3–4%功率修正估算，未做风洞或飞行验证。"
+    ]
+  },
+  "llm_motor_kept": {
+    "brand": "T-Motor",
+    "model": "P60 KV170"
+  },
+  "llm_esc_kept": "Hobbywing XRotor Pro 80A 12S（具体版本需核对）",
+  "llm_frame_mm_kept": 1200,
+  "llm_match_status": "swapped_prop_not_tested_with_motor",
+  "llm_swapped_forward": null,
+  "llm_swapped_metrics": null
+}

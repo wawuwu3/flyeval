@@ -1,0 +1,131 @@
+{
+  "group": "T06",
+  "model": "gpt-5.6-luna",
+  "response": {
+    "success": true,
+    "model_requested": "gpt-5.6-luna",
+    "model_returned": "gpt-5.6-luna",
+    "response_id": "resp_07a2eb3274cb2356016b0927927d6887d29a118c3ba98f21f9",
+    "usage": {
+      "input_tokens": 143153,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 959,
+      "output_tokens_details": {
+        "reasoning_tokens": 695
+      },
+      "total_tokens": 144112,
+      "attribution": {
+        "items": {
+          "msg_07a2eb3274cb2356016b0927927da487d299f962755cc4653d": {
+            "input_tokens": 137849,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 137849,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_07a2eb3274cb2356016b0927927da487d2b38c1694da1c96ba": {
+            "input_tokens": 463,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 463,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_07a2eb3274cb2356016b09279ff5bc87d2a1012dd70e043ce9": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 264,
+            "content": [
+              {
+                "input_tokens": 0,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 264
+              }
+            ]
+          },
+          "rs_07a2eb3274cb2356016b09279c8eb087d2bbd72425af15245c": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 516
+          },
+          "rs_07a2eb3274cb2356016b09279fcc4c87d282c41d455a7014e6": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 179
+          }
+        },
+        "request_fields": {
+          "instructions": {
+            "input_tokens": 4839,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      }
+    },
+    "content": "{\"candidate_id\":149,\"battery_capacity_mah\":4000,\"frame_mm\":650,\"battery_type\":\"lipo\",\"reason\":\"按六旋翼、载荷口径计算：载荷6.3kg，动力系统约1.32kg，6S 4000mAh LiPo约0.49kg，机架按整机重量16%估算，整机约9.65kg。400m海拔按推力95%修正后，悬停单电机推力约1.69kg，悬停油门约79.4%，满足不超过80%；拟合电流约10.7A，约为22.7A最大电流的47%，满足不超过80%；最大修正总推力约12.77kg，推重比约1.32，满足至少1.2。悬停功耗含0.6A辅助电流约244W，18分钟所需有效能量约73Wh，按LiPo可用容量85%估算，4000mAh可满足目标。选择15英寸桨和约650mm轴距以兼顾六旋翼布局与agility偏好。\"}",
+    "finish_reason": "completed",
+    "elapsed_sec": 20.502
+  },
+  "choice": {
+    "candidate_id": 149,
+    "battery_capacity_mah": 4000.0,
+    "frame_mm": 650.0,
+    "battery_type": "lipo",
+    "reason": "按六旋翼、载荷口径计算：载荷6.3kg，动力系统约1.32kg，6S 4000mAh LiPo约0.49kg，机架按整机重量16%估算，整机约9.65kg。400m海拔按推力95%修正后，悬停单电机推力约1.69kg，悬停油门约79.4%，满足不超过80%；拟合电流约10.7A，约为22.7A最大电流的47%，满足不超过80%；最大修正总推力约12.77kg，推重比约1.32，满足至少1.2。悬停功耗含0.6A辅助电流约244W，18分钟所需有效能量约73Wh，按LiPo可用容量85%估算，4000mAh可满足目标。选择15英寸桨和约650mm轴距以兼顾六旋翼布局与agility偏好。"
+  },
+  "validation": {
+    "hover": 2.34,
+    "throttle": 98.1,
+    "current_usage": 86.4,
+    "thrust_ratio": 1.33,
+    "all_up": 9.73,
+    "budget_ok": true,
+    "warnings": [
+      "单电机悬停电流超过最大电流的 80%，电流余量偏低。",
+      "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+    ],
+    "pass_strict": false,
+    "input": {
+      "action": "calculate",
+      "frame": "HEXA",
+      "brand": "EMAX",
+      "model": "MT4114-340KV",
+      "voltage": "6",
+      "prop": "Carbon 15x5.5",
+      "battery_type": "lipo",
+      "battery_capacity": 4000.0,
+      "frame_size_mm": 650.0,
+      "weight_mode": 1,
+      "weight": 6.3,
+      "altitude": 400.0,
+      "temperature": 22.6,
+      "aux_current": 0.6
+    }
+  }
+}

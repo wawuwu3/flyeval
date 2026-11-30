@@ -1,0 +1,75 @@
+{
+  "case_id": "DB50-016",
+  "prompt": "请为“校园小件配送”设计一架四旋翼无人机，用途为货运运输。包含电池和任务设备的整机起飞总重为6.0kg，目标悬停时间为22分钟，起飞地海拔50米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "selector_key": "4:1,0,6.0,22,50,6,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "candidate": {
+    "uid": "b739a81fa1278939cd86bd2b6d1a9194",
+    "full_match": true,
+    "endurance_ratio": 0.99503760533653,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 KV135",
+      "kv": 135,
+      "voltage_s": 6,
+      "max_current_a": 30,
+      "single_max_thrust_kg": 3.63,
+      "max_thrust_efficiency_g_w": 18.72,
+      "powertrain_unit_mass_kg": 0.32,
+      "unit_price_cny": 1650,
+      "set_price_cny": 6600,
+      "price_known": true,
+      "sale_status": "available",
+      "price_source_name": "淘宝-拉普达模型",
+      "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+      "price_kind": "observed",
+      "display_unit_price_cny": 1650,
+      "display_set_price_cny": 6600,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "T-MOTOR 29X9.5CF",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 6S-22.2V-20C-9500mAh",
+      "cells": 6,
+      "nominal_voltage_v": 22.2,
+      "capacity_mah": 9500,
+      "selected_c": 20,
+      "required_c": 6.6,
+      "energy_wh": 210.9,
+      "estimated_mass_kg": 1.16
+    },
+    "aircraft": {
+      "frame_mm": 1300,
+      "total_weight_kg": 6,
+      "hover_time_min": 21.9,
+      "payload_margin_kg": 2.5,
+      "max_forward_speed_m_s": 9
+    },
+    "performance": {
+      "hover_total_current_a": 22.13,
+      "hover_current_per_motor_a": 5.38,
+      "thrust_weight_ratio": 2.32,
+      "hover_efficiency_g_w": 12.55
+    },
+    "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 29X9.5CF|9500|lipo"
+  },
+  "engine_sha256": "1e034bfda4bc53cf9a97451dff93e38a0316fa942c7d716fba8f534e1110d444",
+  "forward": {
+    "success": true,
+    "hover_time_min": 21.9,
+    "thrust_ratio": 2.32,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 9500
+  },
+  "elapsed_sec": 3.17
+}

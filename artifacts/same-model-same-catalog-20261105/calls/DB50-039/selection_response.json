@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "http_status": 200,
+  "transport_error_code": 0,
+  "error": null,
+  "model_requested": "deepseek-v4-flash",
+  "model_returned": "deepseek-flash",
+  "response_id": "73b11af8-39b9-4318-ad0d-0426a8ec9dba",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "prompt_tokens": 176552,
+    "completion_tokens": 6896,
+    "total_tokens": 183448,
+    "prompt_tokens_details": {
+      "cached_tokens": 176000
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6336
+    },
+    "prompt_cache_hit_tokens": 176000,
+    "prompt_cache_miss_tokens": 552
+  },
+  "finish_reason": "stop",
+  "elapsed_sec": 43.3,
+  "content": "{\"candidate_id\":\"C2145\",\"battery_type\":\"liion\",\"battery_capacity_mah\":11350,\"frame_mm\":1100,\"reason\":\"选择C2145：T-MOTOR U8 PRO KV135电机 + T-MOTOR 26X8.5CF桨 + 6S电压 + T-MOTOR FLAME 25A电调。四旋翼总重5.5kg时悬停每桨推力约1.375kg；按该行曲线I=0.798198*T^2+1.60298*T-0.054921估算，每桨约3.66A，含0.6A机载辅助后总电流约15.23A，6S Li-ion标称21.6V下悬停功率约329W。38min需可用能量约208Wh，按Li-ion可用容量比例0.85、能量密度230Wh/kg，估算额定容量约11.35Ah、电池重量约1.07kg。动力装机质量约4*0.317*1.05=1.331kg，机架按16%总重预留0.88kg，电池约1.07kg，剩余约2.22kg可分配给任务设备、飞控和线材，整机不超5.5kg。最大总推力约4*2.72=10.88kg，推重比约1.98；悬停单桨电流约为最大电流20A的18%，电流余量充足。26in桨四旋翼最小轮距约933mm，取1100mm轮距留桨尖间隙和结构余量。海拔200m密度下降约2.4%，该配置仍有推力与电流余量，悬停38min为目标估计，优先满足续航、安全余量和推重比。\",\"uncertainties\":\"任务设备具体重量未给出，2.22kg为按5.5kg总重反推的剩余重量，包含设备、飞控、线材等；若设备更重需下调电池容量或换更高推力动力组，若设备更轻可下调容量或配重，避免超过5.5kg。悬停电流由数据库曲线在参考条件下估算，实际受海拔200m、电池压降、温度、气动系数2.4、线损和Li-ion成组内阻影响，功率和38min续航可能有约5-10%偏差。1100mm为按26in桨间隙估算的轮距，需按实际机架结构、桨尖间隙和刚度复核。电池容量、重量和可用容量比为工程估算，不代表现有商品SKU。\"}",
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "73b11af8-39b9-4318-ad0d-0426a8ec9dba",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 176552,
+        "completion_tokens": 6896,
+        "total_tokens": 183448,
+        "prompt_tokens_details": {
+          "cached_tokens": 176000
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6336
+        },
+        "prompt_cache_hit_tokens": 176000,
+        "prompt_cache_miss_tokens": 552
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 43.3,
+      "content": "{\"candidate_id\":\"C2145\",\"battery_type\":\"liion\",\"battery_capacity_mah\":11350,\"frame_mm\":1100,\"reason\":\"选择C2145：T-MOTOR U8 PRO KV135电机 + T-MOTOR 26X8.5CF桨 + 6S电压 + T-MOTOR FLAME 25A电调。四旋翼总重5.5kg时悬停每桨推力约1.375kg；按该行曲线I=0.798198*T^2+1.60298*T-0.054921估算，每桨约3.66A，含0.6A机载辅助后总电流约15.23A，6S Li-ion标称21.6V下悬停功率约329W。38min需可用能量约208Wh，按Li-ion可用容量比例0.85、能量密度230Wh/kg，估算额定容量约11.35Ah、电池重量约1.07kg。动力装机质量约4*0.317*1.05=1.331kg，机架按16%总重预留0.88kg，电池约1.07kg，剩余约2.22kg可分配给任务设备、飞控和线材，整机不超5.5kg。最大总推力约4*2.72=10.88kg，推重比约1.98；悬停单桨电流约为最大电流20A的18%，电流余量充足。26in桨四旋翼最小轮距约933mm，取1100mm轮距留桨尖间隙和结构余量。海拔200m密度下降约2.4%，该配置仍有推力与电流余量，悬停38min为目标估计，优先满足续航、安全余量和推重比。\",\"uncertainties\":\"任务设备具体重量未给出，2.22kg为按5.5kg总重反推的剩余重量，包含设备、飞控、线材等；若设备更重需下调电池容量或换更高推力动力组，若设备更轻可下调容量或配重，避免超过5.5kg。悬停电流由数据库曲线在参考条件下估算，实际受海拔200m、电池压降、温度、气动系数2.4、线损和Li-ion成组内阻影响，功率和38min续航可能有约5-10%偏差。1100mm为按26in桨间隙估算的轮距，需按实际机架结构、桨尖间隙和刚度复核。电池容量、重量和可用容量比为工程估算，不代表现有商品SKU。\"}"
+    }
+  ]
+}

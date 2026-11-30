@@ -1,0 +1,490 @@
+[
+  {
+    "case_id": "T16_explicit",
+    "group_id": "T16",
+    "variant": "explicit",
+    "arm": "rule",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 3.15,
+      "mass_basis": "payload",
+      "endurance_min": 35.0,
+      "endurance_basis": "hover",
+      "altitude_m": 120.0,
+      "battery": "liion"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b739a81fa1278939cd86bd2b6d1a9194",
+      "full_match": true,
+      "endurance_ratio": 1.2542425413825,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 KV135",
+        "kv": 135,
+        "voltage_s": 6,
+        "max_current_a": 30,
+        "single_max_thrust_kg": 3.61,
+        "max_thrust_efficiency_g_w": 18.72,
+        "powertrain_unit_mass_kg": 0.32,
+        "unit_price_cny": 1650,
+        "set_price_cny": 9900,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-拉普达模型",
+        "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1650,
+        "display_set_price_cny": 9900,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 29X9.5CF",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "liion",
+        "label": "Li-ion 6S-21.6V-10C-33000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 21.6,
+        "capacity_mah": 33000,
+        "selected_c": 10,
+        "required_c": 2.9,
+        "energy_wh": 712.8,
+        "estimated_mass_kg": 3.1
+      },
+      "aircraft": {
+        "frame_mm": 1800,
+        "estimated_price_cny": 71189.01,
+        "price_breakdown": {
+          "motor_set_cny": 9900,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 26414.7,
+          "battery_cny": 1628.73,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+        },
+        "total_weight_kg": 9.89,
+        "hover_time_min": 43.9,
+        "payload_margin_kg": 3.2,
+        "max_forward_speed_m_s": 7.3
+      },
+      "performance": {
+        "hover_total_current_a": 38.34,
+        "hover_current_per_motor_a": 6.29,
+        "thrust_weight_ratio": 2.1,
+        "hover_efficiency_g_w": 11.95
+      },
+      "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 29X9.5CF|33000|liion"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 44.1,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "eb7384d5e029f31edda7d66b227b2383270617c94e07684d49491074b86f905a",
+      "elapsed_sec": 0.15556260000448674,
+      "message": null,
+      "thrust_ratio": 2.11,
+      "current_usage_pct": 20.9
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 44.1,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "eb7384d5e029f31edda7d66b227b2383270617c94e07684d49491074b86f905a",
+      "elapsed_sec": 0.15556260000448674,
+      "message": null,
+      "thrust_ratio": 2.11,
+      "current_usage_pct": 20.9
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "bd40118e04809ae0d24b4dbf6d638a34c8ca8b8a2c1b7aa1d853310398b12151",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.163166399986949
+  },
+  {
+    "case_id": "T16_explicit",
+    "group_id": "T16",
+    "variant": "explicit",
+    "arm": "llm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 3.15,
+      "mass_basis": "payload",
+      "endurance_min": 35,
+      "endurance_basis": "hover",
+      "altitude_m": 120,
+      "battery": "liion"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b739a81fa1278939cd86bd2b6d1a9194",
+      "full_match": true,
+      "endurance_ratio": 1.2542425413825,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 KV135",
+        "kv": 135,
+        "voltage_s": 6,
+        "max_current_a": 30,
+        "single_max_thrust_kg": 3.61,
+        "max_thrust_efficiency_g_w": 18.72,
+        "powertrain_unit_mass_kg": 0.32,
+        "unit_price_cny": 1650,
+        "set_price_cny": 9900,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-拉普达模型",
+        "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1650,
+        "display_set_price_cny": 9900,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 29X9.5CF",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "liion",
+        "label": "Li-ion 6S-21.6V-10C-33000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 21.6,
+        "capacity_mah": 33000,
+        "selected_c": 10,
+        "required_c": 2.9,
+        "energy_wh": 712.8,
+        "estimated_mass_kg": 3.1
+      },
+      "aircraft": {
+        "frame_mm": 1800,
+        "estimated_price_cny": 71189.01,
+        "price_breakdown": {
+          "motor_set_cny": 9900,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 26414.7,
+          "battery_cny": 1628.73,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+        },
+        "total_weight_kg": 9.89,
+        "hover_time_min": 43.9,
+        "payload_margin_kg": 3.2,
+        "max_forward_speed_m_s": 7.3
+      },
+      "performance": {
+        "hover_total_current_a": 38.34,
+        "hover_current_per_motor_a": 6.29,
+        "thrust_weight_ratio": 2.1,
+        "hover_efficiency_g_w": 11.95
+      },
+      "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 29X9.5CF|33000|liion"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 44.1,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "eb7384d5e029f31edda7d66b227b2383270617c94e07684d49491074b86f905a",
+      "elapsed_sec": 0.15556260000448674,
+      "message": null,
+      "thrust_ratio": 2.11,
+      "current_usage_pct": 20.9
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 44.1,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "8d6813fbb9e962223a822bd29be9cc74875df9cb7a439a0c8bf22e4e95f608b5",
+      "elapsed_sec": 0.1419880999601446,
+      "message": null,
+      "thrust_ratio": 2.11,
+      "current_usage_pct": 20.9
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "bd40118e04809ae0d24b4dbf6d638a34c8ca8b8a2c1b7aa1d853310398b12151",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.163166399986949
+  },
+  {
+    "case_id": "T16_explicit",
+    "group_id": "T16",
+    "variant": "explicit",
+    "arm": "rule_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 3.15,
+      "mass_basis": "payload",
+      "endurance_min": 35.0,
+      "endurance_basis": "hover",
+      "altitude_m": 120.0,
+      "battery": "liion"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b739a81fa1278939cd86bd2b6d1a9194",
+      "full_match": true,
+      "endurance_ratio": 1.2542425413825,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 KV135",
+        "kv": 135,
+        "voltage_s": 6,
+        "max_current_a": 30,
+        "single_max_thrust_kg": 3.61,
+        "max_thrust_efficiency_g_w": 18.72,
+        "powertrain_unit_mass_kg": 0.32,
+        "unit_price_cny": 1650,
+        "set_price_cny": 9900,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-拉普达模型",
+        "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1650,
+        "display_set_price_cny": 9900,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 29X9.5CF",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "liion",
+        "label": "Li-ion 6S-21.6V-10C-33000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 21.6,
+        "capacity_mah": 33000,
+        "selected_c": 10,
+        "required_c": 2.9,
+        "energy_wh": 712.8,
+        "estimated_mass_kg": 3.1
+      },
+      "aircraft": {
+        "frame_mm": 1800,
+        "estimated_price_cny": 71189.01,
+        "price_breakdown": {
+          "motor_set_cny": 9900,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 26414.7,
+          "battery_cny": 1628.73,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+        },
+        "total_weight_kg": 9.89,
+        "hover_time_min": 43.9,
+        "payload_margin_kg": 3.2,
+        "max_forward_speed_m_s": 7.3
+      },
+      "performance": {
+        "hover_total_current_a": 38.34,
+        "hover_current_per_motor_a": 6.29,
+        "thrust_weight_ratio": 2.1,
+        "hover_efficiency_g_w": 11.95
+      },
+      "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 29X9.5CF|33000|liion"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 44.1,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "eb7384d5e029f31edda7d66b227b2383270617c94e07684d49491074b86f905a",
+      "elapsed_sec": 0.15556260000448674,
+      "message": null,
+      "thrust_ratio": 2.11,
+      "current_usage_pct": 20.9
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 44.1,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "eb7384d5e029f31edda7d66b227b2383270617c94e07684d49491074b86f905a",
+      "elapsed_sec": 0.15556260000448674,
+      "message": null,
+      "thrust_ratio": 2.11,
+      "current_usage_pct": 20.9
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "bd40118e04809ae0d24b4dbf6d638a34c8ca8b8a2c1b7aa1d853310398b12151",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.163166399986949
+  },
+  {
+    "case_id": "T16_explicit",
+    "group_id": "T16",
+    "variant": "explicit",
+    "arm": "llm_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 3.15,
+      "mass_basis": "payload",
+      "endurance_min": 35,
+      "endurance_basis": "hover",
+      "altitude_m": 120,
+      "battery": "liion"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b739a81fa1278939cd86bd2b6d1a9194",
+      "full_match": true,
+      "endurance_ratio": 1.2542425413825,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 KV135",
+        "kv": 135,
+        "voltage_s": 6,
+        "max_current_a": 30,
+        "single_max_thrust_kg": 3.61,
+        "max_thrust_efficiency_g_w": 18.72,
+        "powertrain_unit_mass_kg": 0.32,
+        "unit_price_cny": 1650,
+        "set_price_cny": 9900,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-拉普达模型",
+        "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1650,
+        "display_set_price_cny": 9900,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 29X9.5CF",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "liion",
+        "label": "Li-ion 6S-21.6V-10C-33000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 21.6,
+        "capacity_mah": 33000,
+        "selected_c": 10,
+        "required_c": 2.9,
+        "energy_wh": 712.8,
+        "estimated_mass_kg": 3.1
+      },
+      "aircraft": {
+        "frame_mm": 1800,
+        "estimated_price_cny": 71189.01,
+        "price_breakdown": {
+          "motor_set_cny": 9900,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 26414.7,
+          "battery_cny": 1628.73,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+        },
+        "total_weight_kg": 9.89,
+        "hover_time_min": 43.9,
+        "payload_margin_kg": 3.2,
+        "max_forward_speed_m_s": 7.3
+      },
+      "performance": {
+        "hover_total_current_a": 38.34,
+        "hover_current_per_motor_a": 6.29,
+        "thrust_weight_ratio": 2.1,
+        "hover_efficiency_g_w": 11.95
+      },
+      "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 29X9.5CF|33000|liion"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 44.1,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "eb7384d5e029f31edda7d66b227b2383270617c94e07684d49491074b86f905a",
+      "elapsed_sec": 0.15556260000448674,
+      "message": null,
+      "thrust_ratio": 2.11,
+      "current_usage_pct": 20.9
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 44.1,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "8d6813fbb9e962223a822bd29be9cc74875df9cb7a439a0c8bf22e4e95f608b5",
+      "elapsed_sec": 0.1419880999601446,
+      "message": null,
+      "thrust_ratio": 2.11,
+      "current_usage_pct": 20.9
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "bd40118e04809ae0d24b4dbf6d638a34c8ca8b8a2c1b7aa1d853310398b12151",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.163166399986949
+  }
+]

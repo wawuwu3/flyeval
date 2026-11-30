@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-029",
+  "prompt": "请为“考古遗址正射摄影”设计一架四旋翼无人机，用途为航拍摄影。包含电池和任务设备的整机起飞总重为4.0kg，目标悬停时间为30分钟，起飞地海拔500米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN4014 KV330\",\"propeller_model\":\"T-Motor P16x5.4\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":10000,\"esc_model\":\"Hobbywing XRotor 40A\",\"frame_mm\":700,\"predicted_hover_min\":30,\"reasoning_brief\":\"按4.0kg整机、四旋翼悬停约需每桨1kg拉力，选用6S低KV大直径桨配置：T-Motor MN4014 KV330配16x5.4桨，700mm开放碳纤机架，40A电调留有余量。6S 10Ah三元Li-ion约222Wh，若悬停功率约350-420W，理论悬停约32-38min，扣除电压跌落、可用容量和摄影设备功耗后估计约28-32min，取30min为目标估计值。500m海拔对拉力影响较小。\",\"uncertainties\":\"电机/桨推力与效率数据未实测；实际悬停时间受整机4.0kg是否含云台相机、电池内阻与截止电压、电调效率、桨效和风阻影响；30min为估计值，若实测功率偏高需提高电池容量或减重；Li-ion高倍率放电压降和低温容量衰减未验证。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN4014 KV330",
+    "propeller_model": "T-Motor P16x5.4",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 10000,
+    "esc_model": "Hobbywing XRotor 40A",
+    "frame_mm": 700,
+    "predicted_hover_min": 30,
+    "reasoning_brief": "按4.0kg整机、四旋翼悬停约需每桨1kg拉力，选用6S低KV大直径桨配置：T-Motor MN4014 KV330配16x5.4桨，700mm开放碳纤机架，40A电调留有余量。6S 10Ah三元Li-ion约222Wh，若悬停功率约350-420W，理论悬停约32-38min，扣除电压跌落、可用容量和摄影设备功耗后估计约28-32min，取30min为目标估计值。500m海拔对拉力影响较小。",
+    "uncertainties": "电机/桨推力与效率数据未实测；实际悬停时间受整机4.0kg是否含云台相机、电池内阻与截止电压、电调效率、桨效和风阻影响；30min为估计值，若实测功率偏高需提高电池容量或减重；Li-ion高倍率放电压降和低温容量衰减未验证。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 17.41
+}

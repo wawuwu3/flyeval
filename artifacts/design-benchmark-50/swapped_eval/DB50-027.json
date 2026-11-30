@@ -1,0 +1,254 @@
+{
+  "case_id": "DB50-027",
+  "domain": "测绘勘探",
+  "scenario": "矿区三维建模",
+  "task": {
+    "airframe": "6:1",
+    "allup_weight_kg": 16.0,
+    "target_hover_min": 32.0,
+    "altitude_m": 1700.0
+  },
+  "substitution": {
+    "propeller_model": "G29X9.5",
+    "battery_type": "liion",
+    "battery_cells": 13,
+    "battery_capacity_mah": 31000
+  },
+  "flyeval_design": {
+    "uid": "d4863dd6d1726947c4fb83b910919555",
+    "full_match": true,
+    "endurance_ratio": 0.9928072061964,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 lite L KV95",
+      "kv": 95,
+      "voltage_s": 13,
+      "max_current_a": 38,
+      "single_max_thrust_kg": 7.54,
+      "max_thrust_efficiency_g_w": 13.89,
+      "powertrain_unit_mass_kg": 0.28,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "G29X9.5",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 13S-46.8V-10.7C-31000mAh",
+      "cells": 13,
+      "nominal_voltage_v": 46.8,
+      "capacity_mah": 31000,
+      "selected_c": 10.7,
+      "required_c": 6.2,
+      "energy_wh": 1450.8,
+      "estimated_mass_kg": 6.31
+    },
+    "aircraft": {
+      "frame_mm": 1800,
+      "total_weight_kg": 16,
+      "hover_time_min": 31.8,
+      "payload_margin_kg": 5.4,
+      "max_forward_speed_m_s": 12.5
+    },
+    "performance": {
+      "hover_total_current_a": 49.76,
+      "hover_current_per_motor_a": 8.19,
+      "thrust_weight_ratio": 2.71,
+      "hover_efficiency_g_w": 6.87
+    },
+    "combo": "T-MOTOR|U8 lite L KV95|13|G29X9.5|31000|liion"
+  },
+  "flyeval_forward": {
+    "request": {
+      "action": "calculate",
+      "frame": "HEXA",
+      "weight_mode": 0,
+      "weight": 16.0,
+      "frame_size_mm": 1800,
+      "aero_shape": "2",
+      "aero_custom": 2.4,
+      "altitude": 1700.0,
+      "temperature": 25,
+      "aux_current": 0.6,
+      "battery_capacity": 31000,
+      "battery_type": "liion",
+      "battery_weight": "",
+      "brand": "T-MOTOR",
+      "model": "U8 lite L KV95",
+      "voltage": 13,
+      "prop": "G29X9.5"
+    },
+    "response": {
+      "success": true,
+      "result": {
+        "hover_time_min": 30.2,
+        "motor_brand": "T-MOTOR",
+        "motor_model": "U8 lite L KV95",
+        "prop_model": "G29X9.5",
+        "esc": "T-MOTOR AIR 40A",
+        "weight_mode_label": "整机重量（含全部部件）",
+        "implicit_frame_mass_kg": null,
+        "total_weight_kg": 16,
+        "hover_current_total_a": 52.29,
+        "hover_current_single_a": 8.62,
+        "battery_voltage_v": 46.8,
+        "battery_calc_voltage_v": 46.8,
+        "voltage_ratio": 0.9,
+        "battery_type": "liion",
+        "battery_type_label": "Li-ion（三元锂）",
+        "battery_capacity_mah": 31000,
+        "battery_cells": 13,
+        "usable_ratio_pct": 85,
+        "thrust_ratio": 2.64,
+        "current_usage_pct": 22.7,
+        "hover_throttle_pct": 69.4,
+        "hover_eff_gw": 6.54,
+        "estimated_battery_mass_kg": 6.31,
+        "battery_mass_kg": 6.31,
+        "battery_mass_source": "按能量密度估算",
+        "battery_energy_density_whkg": 230,
+        "power_combo_mass_kg": 1.76,
+        "power_combo_factor": 1.05,
+        "power_mass_kg": 8.07,
+        "basic_info": {
+          "hover_time_min": 30.23,
+          "hover_time_bar_pct": 59,
+          "remaining_load_kg": 4.91,
+          "remaining_load_bar_pct": 83.1,
+          "max_altitude_km": 5.83,
+          "max_altitude_bar_pct": 66,
+          "range_km": 13.85,
+          "range_bar_pct": 73.5,
+          "max_speed_ms": 12.4,
+          "max_speed_bar_pct": 55.3
+        },
+        "hover_perf": {
+          "time_min": 30.23,
+          "throttle_pct": 69.4,
+          "motor_current_a": 8.62,
+          "motor_rpm": 3002.9,
+          "motor_power_w": 290.3,
+          "battery_voltage_v": 45.3,
+          "battery_current_a": 52.3,
+          "efficiency_pct": 73.5
+        },
+        "max_perf": {
+          "time_min": 8.2,
+          "lift_n": 413.5,
+          "motor_current_a": 32.2,
+          "motor_rpm": 4874.9,
+          "motor_power_w": 1317.9,
+          "battery_voltage_v": 49.1,
+          "battery_current_a": 193.7,
+          "efficiency_pct": 83.1
+        },
+        "overall_perf": {
+          "normal_time_min": 25.7,
+          "total_weight_kg": 16,
+          "remaining_load_kg": 4.91,
+          "max_altitude_km": 5.83,
+          "max_tilt_deg": 46.7,
+          "max_speed_ms": 12.4,
+          "forward_throttle_pct": 90,
+          "forward_available_thrust_kg": 23.32,
+          "forward_motor_current_a": 15.89,
+          "forward_battery_voltage_v": 44.1,
+          "forward_curve_source": "formula",
+          "range_km": 13.85,
+          "wind_level": 4
+        },
+        "math_model": {
+          "mass_kg": 16,
+          "g": 9.81,
+          "jxx": "1.308e+0",
+          "jyy": "1.308e+0",
+          "jzz": "1.924e+0",
+          "d_m": 0.9,
+          "ct": "2.644e-4",
+          "cm": "9.335e-6",
+          "cr": 425.41,
+          "wb": 19.11,
+          "jm": "5.13e-3",
+          "tm": 0.0024,
+          "cd": "8.773e-1",
+          "cmd": "1.202e-1"
+        },
+        "model_detail": {
+          "frame_mm": 1800,
+          "frame_mm_est": 1630,
+          "frame_mm_source": "input",
+          "aero_coef": 2.4,
+          "aero_shape_label": "一般",
+          "aero_shape_source": "preset",
+          "prop_weight_kg_est": 0.1344,
+          "motor_weight_kg_est": 0.0803,
+          "esc_weight_kg_est": 0.0653,
+          "motor_radius_m_est": 0.0227,
+          "motor_resistance_ohm_est": 0.09695,
+          "battery_pack_resistance_ohm_est": 0.02818,
+          "uavprop_points_matched": 0
+        },
+        "safety_warnings": [],
+        "notices": [
+          "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+          "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+          "partial_curve_estimated"
+        ],
+        "warnings": [
+          "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+          "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+          "partial_curve_estimated"
+        ]
+      }
+    },
+    "elapsed_sec": 0.17
+  },
+  "flyeval_metrics": {
+    "evaluated": true,
+    "hover_time_min": 30.2,
+    "normal_time_min": 25.7,
+    "hover_current_a": 52.29,
+    "hover_throttle_pct": 69.4,
+    "thrust_ratio": 2.64,
+    "remaining_load_kg": 4.91,
+    "curve_points": 0,
+    "warnings": [],
+    "hover_target_met": false,
+    "strict_predicted_pass": false
+  },
+  "llm_original_design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN701S KV100",
+    "propeller_model": "T-Motor P24x7.2",
+    "voltage_s": 12,
+    "battery_type": "liion",
+    "battery_capacity_mah": 30000,
+    "esc_model": "Hobbywing XRotor Pro 80A 12S",
+    "frame_mm": 1200,
+    "predicted_hover_min": 32.0,
+    "reasoning_brief": "16kg六旋翼悬停时每轴约2.67kg拉力；选用12S、100KV大桨电机配24x7.2碳桨，在1700m海拔仍有足够拉力余量。30Ah 12S三元Li-ion约1.33kWh，按可用85%和约2.0-2.1kW悬停功率估算，悬停约32分钟。1200mm开放机架可容纳24英寸桨并留出设备空间，80A 12S电调覆盖单轴电流余量。",
+    "uncertainties": "悬停时间32分钟为估算，实际受电机/桨效率、电池可用容量与压降、1700m海拔密度与温度、整机气动阻力、任务设备功耗及飞行策略影响，预计偏差±3-5分钟；MN701S KV100与P24x7.2的匹配、ESC持续电流余量和30Ah三元Li-ion包实际重量/能量密度未通过外部数据库核验；机架尺寸和结构刚度需按实机振动与载荷复核。"
+  },
+  "llm_motor_kept": {
+    "brand": "T-Motor",
+    "model": "MN701S KV100"
+  },
+  "llm_esc_kept": "Hobbywing XRotor Pro 80A 12S",
+  "llm_frame_mm_kept": 1200,
+  "llm_match_status": "motor_not_in_local_catalog",
+  "llm_swapped_forward": null,
+  "llm_swapped_metrics": null
+}

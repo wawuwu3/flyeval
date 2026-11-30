@@ -1,0 +1,558 @@
+[
+  {
+    "case_id": "T03_explicit",
+    "group_id": "T03",
+    "variant": "explicit",
+    "arm": "rule",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b73788c10805f6d6592246a6d2b8903b",
+      "full_match": true,
+      "endurance_ratio": 1.0342378244463,
+      "motor": {
+        "brand": "DJI",
+        "model": "E1200-4216 KV310",
+        "kv": 310,
+        "voltage_s": 6,
+        "max_current_a": 27,
+        "single_max_thrust_kg": 3.88,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.28,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 399.17,
+        "display_set_price_cny": 1596.68,
+        "prediction": {
+          "unit_price_cny": 399.17,
+          "set_price_cny": 1596.68,
+          "reference_lower_cny": 267.81,
+          "reference_upper_cny": 594.72,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E1200-40A"
+      },
+      "propeller": {
+        "model": "DJI 17x6",
+        "diameter_inch": 17
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-11000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.7,
+        "energy_wh": 244.2,
+        "estimated_mass_kg": 1.34
+      },
+      "aircraft": {
+        "frame_mm": 750,
+        "estimated_price_cny": 6456.73,
+        "price_breakdown": {
+          "motor_set_cny": 1596.68,
+          "esc_set_cny": 976,
+          "propeller_set_cny": 388.84,
+          "battery_cny": 951.65,
+          "size_factor": 1.65,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 5.5,
+        "hover_time_min": 25.9,
+        "payload_margin_kg": 2.1,
+        "max_forward_speed_m_s": 18.1
+      },
+      "performance": {
+        "hover_total_current_a": 21.7,
+        "hover_current_per_motor_a": 5.27,
+        "thrust_weight_ratio": 2.82,
+        "hover_efficiency_g_w": 11.74
+      },
+      "combo": "DJI|E1200-4216 KV310|6|DJI 17x6|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "45229f5fa6557cf502fe0639ac6e2228c9b1fc1cd34874b0b8f52d0269abc141",
+      "elapsed_sec": 0.16016180004226044,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "45229f5fa6557cf502fe0639ac6e2228c9b1fc1cd34874b0b8f52d0269abc141",
+      "elapsed_sec": 0.16016180004226044,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "0067208bfbcc72e9b72a7c35b058a93bdbe818f6488cd2233726bd1bb1a9d5e6",
+    "engine_error": null,
+    "engine_elapsed_sec": 5.847048300027382
+  },
+  {
+    "case_id": "T03_explicit",
+    "group_id": "T03",
+    "variant": "explicit",
+    "arm": "llm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 300,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b73788c10805f6d6592246a6d2b8903b",
+      "full_match": true,
+      "endurance_ratio": 1.0342378244463,
+      "motor": {
+        "brand": "DJI",
+        "model": "E1200-4216 KV310",
+        "kv": 310,
+        "voltage_s": 6,
+        "max_current_a": 27,
+        "single_max_thrust_kg": 3.88,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.28,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 399.17,
+        "display_set_price_cny": 1596.68,
+        "prediction": {
+          "unit_price_cny": 399.17,
+          "set_price_cny": 1596.68,
+          "reference_lower_cny": 267.81,
+          "reference_upper_cny": 594.72,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E1200-40A"
+      },
+      "propeller": {
+        "model": "DJI 17x6",
+        "diameter_inch": 17
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-11000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.7,
+        "energy_wh": 244.2,
+        "estimated_mass_kg": 1.34
+      },
+      "aircraft": {
+        "frame_mm": 750,
+        "estimated_price_cny": 6456.73,
+        "price_breakdown": {
+          "motor_set_cny": 1596.68,
+          "esc_set_cny": 976,
+          "propeller_set_cny": 388.84,
+          "battery_cny": 951.65,
+          "size_factor": 1.65,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 5.5,
+        "hover_time_min": 25.9,
+        "payload_margin_kg": 2.1,
+        "max_forward_speed_m_s": 18.1
+      },
+      "performance": {
+        "hover_total_current_a": 21.7,
+        "hover_current_per_motor_a": 5.27,
+        "thrust_weight_ratio": 2.82,
+        "hover_efficiency_g_w": 11.74
+      },
+      "combo": "DJI|E1200-4216 KV310|6|DJI 17x6|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "45229f5fa6557cf502fe0639ac6e2228c9b1fc1cd34874b0b8f52d0269abc141",
+      "elapsed_sec": 0.16016180004226044,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "9694315dcc045d19192a4de32c36d7d37a430b8889867a55d6bfdf20b0ca3fd4",
+      "elapsed_sec": 0.14997630001744255,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "0067208bfbcc72e9b72a7c35b058a93bdbe818f6488cd2233726bd1bb1a9d5e6",
+    "engine_error": null,
+    "engine_elapsed_sec": 5.847048300027382
+  },
+  {
+    "case_id": "T03_explicit",
+    "group_id": "T03",
+    "variant": "explicit",
+    "arm": "rule_confirm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b73788c10805f6d6592246a6d2b8903b",
+      "full_match": true,
+      "endurance_ratio": 1.0342378244463,
+      "motor": {
+        "brand": "DJI",
+        "model": "E1200-4216 KV310",
+        "kv": 310,
+        "voltage_s": 6,
+        "max_current_a": 27,
+        "single_max_thrust_kg": 3.88,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.28,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 399.17,
+        "display_set_price_cny": 1596.68,
+        "prediction": {
+          "unit_price_cny": 399.17,
+          "set_price_cny": 1596.68,
+          "reference_lower_cny": 267.81,
+          "reference_upper_cny": 594.72,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E1200-40A"
+      },
+      "propeller": {
+        "model": "DJI 17x6",
+        "diameter_inch": 17
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-11000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.7,
+        "energy_wh": 244.2,
+        "estimated_mass_kg": 1.34
+      },
+      "aircraft": {
+        "frame_mm": 750,
+        "estimated_price_cny": 6456.73,
+        "price_breakdown": {
+          "motor_set_cny": 1596.68,
+          "esc_set_cny": 976,
+          "propeller_set_cny": 388.84,
+          "battery_cny": 951.65,
+          "size_factor": 1.65,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 5.5,
+        "hover_time_min": 25.9,
+        "payload_margin_kg": 2.1,
+        "max_forward_speed_m_s": 18.1
+      },
+      "performance": {
+        "hover_total_current_a": 21.7,
+        "hover_current_per_motor_a": 5.27,
+        "thrust_weight_ratio": 2.82,
+        "hover_efficiency_g_w": 11.74
+      },
+      "combo": "DJI|E1200-4216 KV310|6|DJI 17x6|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "45229f5fa6557cf502fe0639ac6e2228c9b1fc1cd34874b0b8f52d0269abc141",
+      "elapsed_sec": 0.16016180004226044,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "45229f5fa6557cf502fe0639ac6e2228c9b1fc1cd34874b0b8f52d0269abc141",
+      "elapsed_sec": 0.16016180004226044,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "0067208bfbcc72e9b72a7c35b058a93bdbe818f6488cd2233726bd1bb1a9d5e6",
+    "engine_error": null,
+    "engine_elapsed_sec": 5.847048300027382
+  },
+  {
+    "case_id": "T03_explicit",
+    "group_id": "T03",
+    "variant": "explicit",
+    "arm": "llm_confirm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 300,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b73788c10805f6d6592246a6d2b8903b",
+      "full_match": true,
+      "endurance_ratio": 1.0342378244463,
+      "motor": {
+        "brand": "DJI",
+        "model": "E1200-4216 KV310",
+        "kv": 310,
+        "voltage_s": 6,
+        "max_current_a": 27,
+        "single_max_thrust_kg": 3.88,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.28,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 399.17,
+        "display_set_price_cny": 1596.68,
+        "prediction": {
+          "unit_price_cny": 399.17,
+          "set_price_cny": 1596.68,
+          "reference_lower_cny": 267.81,
+          "reference_upper_cny": 594.72,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E1200-40A"
+      },
+      "propeller": {
+        "model": "DJI 17x6",
+        "diameter_inch": 17
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-11000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.7,
+        "energy_wh": 244.2,
+        "estimated_mass_kg": 1.34
+      },
+      "aircraft": {
+        "frame_mm": 750,
+        "estimated_price_cny": 6456.73,
+        "price_breakdown": {
+          "motor_set_cny": 1596.68,
+          "esc_set_cny": 976,
+          "propeller_set_cny": 388.84,
+          "battery_cny": 951.65,
+          "size_factor": 1.65,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 5.5,
+        "hover_time_min": 25.9,
+        "payload_margin_kg": 2.1,
+        "max_forward_speed_m_s": 18.1
+      },
+      "performance": {
+        "hover_total_current_a": 21.7,
+        "hover_current_per_motor_a": 5.27,
+        "thrust_weight_ratio": 2.82,
+        "hover_efficiency_g_w": 11.74
+      },
+      "combo": "DJI|E1200-4216 KV310|6|DJI 17x6|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "45229f5fa6557cf502fe0639ac6e2228c9b1fc1cd34874b0b8f52d0269abc141",
+      "elapsed_sec": 0.16016180004226044,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "9694315dcc045d19192a4de32c36d7d37a430b8889867a55d6bfdf20b0ca3fd4",
+      "elapsed_sec": 0.14997630001744255,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "0067208bfbcc72e9b72a7c35b058a93bdbe818f6488cd2233726bd1bb1a9d5e6",
+    "engine_error": null,
+    "engine_elapsed_sec": 5.847048300027382
+  }
+]

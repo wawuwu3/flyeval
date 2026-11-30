@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "default_profile": "general",
+  "weight_keys": [
+    "endurance",
+    "payload",
+    "efficiency",
+    "current_margin",
+    "thrust_margin",
+    "lightweight",
+    "voltage_conservative",
+    "speed"
+  ],
+  "weight_limits": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "design_purpose_map": {
+    "0": "hover",
+    "1": "payload",
+    "2": "stunt",
+    "3": "aerial_photo",
+    "4": "high_speed",
+    "5": "plant_protection",
+    "6": "cargo",
+    "7": "inspection",
+    "8": "reconnaissance"
+  },
+  "ui_slider_map": {
+    "endurance": {
+      "label": "Endurance",
+      "targets": {
+        "endurance": 1.0
+      }
+    },
+    "payload": {
+      "label": "Payload",
+      "targets": {
+        "payload": 1.0
+      }
+    },
+    "efficiency": {
+      "label": "Efficiency",
+      "targets": {
+        "efficiency": 1.0
+      }
+    },
+    "safety": {
+      "label": "Safety",
+      "targets": {
+        "current_margin": 0.6,
+        "thrust_margin": 0.4
+      }
+    },
+    "lightweight": {
+      "label": "Lightweight",
+      "targets": {
+        "lightweight": 1.0
+      }
+    }
+  },
+  "preference_sources": [
+    "profile",
+    "user",
+    "ai",
+    "smart_suggest",
+    "rule_ai_stub"
+  ],
+  "hard_constraints": {
+    "current_usage_max": 0.8,
+    "thrust_ratio_min": 1.2,
+    "thrust_ratio_max_soft": 2.5,
+    "battery_usage": 0.8
+  },
+  "candidate_limits": {
+    "sql_candidate_target_min": 50,
+    "sql_candidate_target_max": 300,
+    "visible_top_k": 8
+  },
+  "diversity_limits": {
+    "same_brand_max": 3,
+    "same_motor_family_max": 2,
+    "same_voltage_band_max": 3
+  }
+}

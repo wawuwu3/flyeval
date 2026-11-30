@@ -1,0 +1,63 @@
+{
+  "group": "T06",
+  "model": "deepseek-v4-flash",
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "0b02b59f-a095-4985-a611-ff120674d44a",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 141073,
+      "completion_tokens": 17882,
+      "total_tokens": 158955,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 17734
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 140817
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 89.417,
+    "content": "{\"candidate_id\":330,\"battery_capacity_mah\":19000,\"frame_mm\":3000,\"battery_type\":\"lipo\",\"reason\":\"按负载6.3kg、六轴、机架约占总重16%及该动力质量迭代，整机约53.2kg；25S LiPo约19.0Ah可满足18min悬停。400m修正后悬停油门约29%，单电机悬停电流约9.1A、远低于278A的80%，最大推重比约11.7，满足硬约束。按58英寸桨估算六轴轴距约3m；agility偏好下选此高推重比方案。\"}"
+  },
+  "choice": {
+    "candidate_id": 330,
+    "battery_capacity_mah": 19000.0,
+    "frame_mm": 3000.0,
+    "battery_type": "lipo",
+    "reason": "按负载6.3kg、六轴、机架约占总重16%及该动力质量迭代，整机约53.2kg；25S LiPo约19.0Ah可满足18min悬停。400m修正后悬停油门约29%，单电机悬停电流约9.1A、远低于278A的80%，最大推重比约11.7，满足硬约束。按58英寸桨估算六轴轴距约3m；agility偏好下选此高推重比方案。"
+  },
+  "validation": {
+    "hover": 13.96,
+    "throttle": 31.7,
+    "current_usage": 4.1,
+    "thrust_ratio": 11.65,
+    "all_up": 54.84,
+    "budget_ok": true,
+    "warnings": [],
+    "pass_strict": false,
+    "input": {
+      "action": "calculate",
+      "frame": "HEXA",
+      "brand": "HobbyWing",
+      "model": "M13842 HighProt KV38",
+      "voltage": "25",
+      "prop": "58X24",
+      "battery_type": "lipo",
+      "battery_capacity": 19000.0,
+      "frame_size_mm": 3000.0,
+      "weight_mode": 1,
+      "weight": 6.3,
+      "altitude": 400.0,
+      "temperature": 22.6,
+      "aux_current": 0.6
+    }
+  }
+}

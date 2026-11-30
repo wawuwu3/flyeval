@@ -1,0 +1,27 @@
+{
+  "case_id": "DB50-043",
+  "prompt": "请为“光伏电站热斑巡检”设计一架四旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为4.5kg，目标悬停时间为38分钟，起飞地海拔100米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"type\":\"json_object\",\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN4014 KV330\",\"propeller_model\":\"T-Motor P16x5.4（CW/CCW 成对）\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":18000,\"esc_model\":\"Hobbywing XRotor 40A\",\"frame_mm\":700,\"predicted_hover_min\":38,\"reasoning_brief\":\"四旋翼总重4.5 kg时，悬停每轴约1.125 kg。选用6S低KV的MN4014配16英寸桨，以降低悬停功率；按普通开放机架和一般气动外形，悬停功率估计约480-520 W。6S 18 Ah三元Li-ion约400 Wh，按80%可用容量约320 Wh，对应约37-40 min。40A电调可覆盖悬停及温和爬升电流，700 mm轴距可容纳16英寸桨并保留间隙。\",\"uncertainties\":\"电机/桨实测效率、电池实际可用容量与内阻、悬停功率和整机气动效率均未通过外部数据库或试飞验证；predicted_hover_min为估计值，实际可能在34-41 min；若电池放电深度低于80%或悬停功率高于520 W，将达不到38 min。\"}",
+  "design": {
+    "type": "json_object",
+    "motor_brand": "T-Motor",
+    "motor_model": "MN4014 KV330",
+    "propeller_model": "T-Motor P16x5.4（CW/CCW 成对）",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 18000,
+    "esc_model": "Hobbywing XRotor 40A",
+    "frame_mm": 700,
+    "predicted_hover_min": 38,
+    "reasoning_brief": "四旋翼总重4.5 kg时，悬停每轴约1.125 kg。选用6S低KV的MN4014配16英寸桨，以降低悬停功率；按普通开放机架和一般气动外形，悬停功率估计约480-520 W。6S 18 Ah三元Li-ion约400 Wh，按80%可用容量约320 Wh，对应约37-40 min。40A电调可覆盖悬停及温和爬升电流，700 mm轴距可容纳16英寸桨并保留间隙。",
+    "uncertainties": "电机/桨实测效率、电池实际可用容量与内阻、悬停功率和整机气动效率均未通过外部数据库或试飞验证；predicted_hover_min为估计值，实际可能在34-41 min；若电池放电深度低于80%或悬停功率高于520 W，将达不到38 min。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 33.47
+}

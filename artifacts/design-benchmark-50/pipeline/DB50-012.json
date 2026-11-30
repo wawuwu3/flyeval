@@ -1,0 +1,102 @@
+{
+  "case_id": "DB50-012",
+  "prompt": "请为“果园精准喷洒”设计一架六旋翼无人机，用途为植保作业。包含电池和任务设备的整机起飞总重为18.0kg，目标悬停时间为18分钟，起飞地海拔400米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "6:1",
+    "weight_sign": 0,
+    "total_weight": 18,
+    "hover_time": 18,
+    "altitude": 400,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 5,
+    "battery_type": "lipo",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "medium",
+      "payload": "priority",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "low",
+      "cost_effectiveness": "off"
+    },
+    "reasoning_brief": "按六旋翼果园精准植保作业，以用户给定18kg起飞总重、18min悬停、400m起飞海拔和普通LiPo/开放机架作为选型输入，未给任务航程与离地高度故置空。"
+  },
+  "candidate": {
+    "uid": "7caf1321f49d95431fb9d7b47279501d",
+    "full_match": true,
+    "endurance_ratio": 0.98872547129172,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 lite KV150",
+      "kv": 150,
+      "voltage_s": 6,
+      "max_current_a": 29.7,
+      "single_max_thrust_kg": 5.77,
+      "max_thrust_efficiency_g_w": 17.01,
+      "powertrain_unit_mass_kg": 0.373,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "T-MOTOR G30X10.5CF",
+      "diameter_inch": 30
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 6S-22.2V-20C-31000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 22.2,
+      "capacity_mah": 31000,
+      "selected_c": 20,
+      "required_c": 6.5,
+      "energy_wh": 688.2,
+      "estimated_mass_kg": 3.78
+    },
+    "aircraft": {
+      "frame_mm": 1900,
+      "total_weight_kg": 18,
+      "hover_time_min": 17.8,
+      "payload_margin_kg": 9,
+      "max_forward_speed_m_s": 7.4
+    },
+    "performance": {
+      "hover_total_current_a": 88.83,
+      "hover_current_per_motor_a": 14.71,
+      "thrust_weight_ratio": 1.85,
+      "hover_efficiency_g_w": 9.38
+    },
+    "combo": "T-MOTOR|U8 lite KV150|6|T-MOTOR G30X10.5CF|31000|lipo"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "6:1,0,18,18,400,5,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 17.6,
+    "thrust_ratio": 1.83,
+    "safety_warnings": [
+      "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+    ],
+    "curve_points": 0,
+    "battery_capacity_mah": 31000
+  },
+  "elapsed_sec": 53.28
+}

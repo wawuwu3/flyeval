@@ -1,0 +1,32 @@
+{
+  "case_id": "DB50-005",
+  "prompt": "请为“建筑立面精细摄影”设计一架四旋翼无人机，用途为航拍摄影。包含电池和任务设备的整机起飞总重为3.5kg，目标悬停时间为30分钟，起飞地海拔350米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN3508 KV380\",\"propeller_model\":\"T-Motor MS1503 15x5.0\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":10000,\"esc_model\":\"T-Motor Air 40A\",\"frame_mm\":650,\"predicted_hover_min\":29,\"reasoning_brief\":\"按3.5kg四旋翼、350m海拔、普通开放机架估算：6S Li-ion NMC 10Ah约222Wh，可用约90%即约200Wh；15英寸桨配合MN3508 KV380在悬停约400-430W电功率时，预计悬停约28-30min。650mm轴距可容纳15英寸桨并保留基本桨尖间隙；40A电调覆盖悬停及一般爬升余量。该结果为工程估算，未用实测拉力台数据验证。\",\"uncertainties\":[\"悬停功率与效率为估计值，受电机/桨实际效率、ESC损耗和机架气动影响较大\",\"Li-ion NMC电池实际可用容量、电压平台、内阻和低温/大电流压降未验证\",\"3.5kg起飞总重下30min目标处于临界，若悬停功率超过约400W则可能低于29min\",\"350m海拔空气密度下降会使悬停功率略增，未计入强风、爬升和摄影设备云台功耗\",\"电机型号KV值与桨型号需以实际采购批次和拉力测试数据复核\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN3508 KV380",
+    "propeller_model": "T-Motor MS1503 15x5.0",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 10000,
+    "esc_model": "T-Motor Air 40A",
+    "frame_mm": 650,
+    "predicted_hover_min": 29,
+    "reasoning_brief": "按3.5kg四旋翼、350m海拔、普通开放机架估算：6S Li-ion NMC 10Ah约222Wh，可用约90%即约200Wh；15英寸桨配合MN3508 KV380在悬停约400-430W电功率时，预计悬停约28-30min。650mm轴距可容纳15英寸桨并保留基本桨尖间隙；40A电调覆盖悬停及一般爬升余量。该结果为工程估算，未用实测拉力台数据验证。",
+    "uncertainties": [
+      "悬停功率与效率为估计值，受电机/桨实际效率、ESC损耗和机架气动影响较大",
+      "Li-ion NMC电池实际可用容量、电压平台、内阻和低温/大电流压降未验证",
+      "3.5kg起飞总重下30min目标处于临界，若悬停功率超过约400W则可能低于29min",
+      "350m海拔空气密度下降会使悬停功率略增，未计入强风、爬升和摄影设备云台功耗",
+      "电机型号KV值与桨型号需以实际采购批次和拉力测试数据复核"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 17.17
+}

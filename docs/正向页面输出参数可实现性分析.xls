@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<style>
+body { font-family: "Microsoft YaHei", Arial, sans-serif; font-size: 12px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #777; padding: 6px 8px; vertical-align: top; mso-number-format:"\@"; }
+th { background: #d9eaf7; font-weight: bold; text-align: center; }
+.section { background: #f6e3c2; font-weight: bold; }
+.ok { background: #dff0d8; }
+.estimate { background: #fff2cc; }
+.weak { background: #fce4d6; }
+.no { background: #f4cccc; }
+.note { background: #eeeeee; }
+</style>
+</head>
+<body>
+<h2>正向页面输出参数在“仅逆向库 + UAVProp-10K + 当前续航评估电池算法”条件下的可实现性分析</h2>
+<p>前提：没有电池内阻、倍率、完整放电曲线等详细电池数据；仅使用当前续航评估页的电池算法：按电池类型给出单芯计算电压、标称电压和能量密度。当前页面电池模型为普通 LiPo 4.0V/3.7V/140Whkg，LiHV 4.2V/3.8V/145Whkg，三元锂 3.7V/3.6V/220Whkg，LFP 3.25V/3.2V/110Whkg。</p>
+<p>数据覆盖：UAVProp-10K 中拉力(g) 10303/10303，转速 9169/10303，扭矩(N*m) 5389/10303，油门点 4440/10303，电流(A) 10301/10303，功率(W) 10039/10303。</p>
+<table>
+<tr>
+<th>序号</th>
+<th>分类</th>
+<th>正向页面参数</th>
+<th>结论</th>
+<th>推荐输出策略</th>
+<th>计算或估算方法</th>
+<th>数据覆盖影响</th>
+<th>正向方法与逆向限制</th>
+</tr>
+
+<tr><td>1</td><td class="section">基本信息</td><td>悬停时间</td><td class="ok">可以较可靠计算</td><td>显示为核心结果</td><td>逆向方法：由总重、构型、共轴效率得到单桨悬停拉力；用 remodel 的 tKgiAp2/tKgiAp1/tKgiAp0 或 UAVProp 拉力-电流插值得到单电机电流；总电流 = 单电机电流 * 电机数 + 附件电流；悬停时间 = 容量Ah * 可用比例 / 总电流 * 60。</td><td>电流列 10301/10303，拉力列 10303/10303；若用 CSV 插值覆盖很好。若只用 remodel，也有电流拟合系数。</td><td>正向算法会进一步考虑电池内阻压降；当前电池算法没有内阻，所以电压随电流下降的影响被忽略。</td></tr>
+<tr><td>2</td><td class="section">基本信息</td><td>剩余负载</td><td class="estimate">可以合理估算</td><td>显示为估算值</td><td>逆向方法：用最大总推力、悬停油门上限、电流上限共同得到最大推荐总重；剩余负载 = 最大推荐总重 - 当前总重，或按重量类型换算为负载余量。</td><td>最大推力来自 remodel MaxThrustKg 或 CSV 最大拉力；拉力覆盖 10303/10303。电流约束来自 MaxCurrent 或 CSV 最大电流，覆盖很好。</td><td>缺少电池倍率和内阻，不能判断电池是否能长期输出最大电流；因此剩余负载偏乐观。</td></tr>
+<tr><td>3</td><td class="section">基本信息</td><td>最大起飞海拔</td><td class="estimate">可以合理估算</td><td>显示为估算值</td><td>逆向方法：按空气密度随海拔变化修正最大推力，求 80% 或 90% 油门仍能满足总重的海拔。</td><td>依赖最大推力，拉力覆盖 10303/10303。若用 remodel MaxThrustKg 可覆盖所有 remodel 组合。</td><td>没有电池压降模型，高海拔大油门电流下电压下降无法严肃校核。</td></tr>
+<tr><td>4</td><td class="section">基本信息</td><td>单程飞行距离</td><td class="weak">只能粗估</td><td>建议标注“粗略估算”</td><td>逆向方法只能沿用正向页面气动外形、机架轴距、最大倾角和电流曲线，扫描前飞倾角得到速度和耗电，再取最大距离。</td><td>静态台架数据没有前飞工况；功率列 10039/10303 可辅助估算，但不能代表前飞效率。</td><td>正向本身也是经验气动模型；逆向缺少完整电池压降和前飞桨效，所以结果只能作趋势参考。</td></tr>
+<tr><td>5</td><td class="section">基本信息</td><td>最大前飞速度</td><td class="weak">只能粗估</td><td>建议标注“粗略估算”</td><td>用最大推力余量、最大倾角、机架轴距和气动外形阻力模型求阻力平衡速度。</td><td>最大推力可靠；但没有前飞气动测试。转速 9169/10303 可辅助修正，但仍是静态数据。</td><td>缺少前飞桨效率、机身真实阻力面积；无法严肃等同真实最大平飞速度。</td></tr>
+
+<tr><td>6</td><td class="section">悬停性能</td><td>悬停时间</td><td class="ok">可以较可靠计算</td><td>显示为核心结果</td><td>同基本信息悬停时间。</td><td>电流覆盖 10301/10303；拉力覆盖 10303/10303。</td><td>无电池内阻时忽略大电流压降，长续航估计尚可，大电流工况偏乐观。</td></tr>
+<tr><td>7</td><td class="section">悬停性能</td><td>油门百分比</td><td class="estimate">部分可计算，部分估算</td><td>优先显示插值值，缺数据时显示估算</td><td>若 CSV 有油门点，则按悬停拉力对油门点插值；否则用 sqrt(悬停拉力/最大拉力) 估算，或使用当前 EnduranceEval 的电压-转速模型估算。</td><td>油门点只有 4440/10303，覆盖不足。缺油门点时只能估算。</td><td>正向算法用电机、电调、电池电压模型推油门百分比；逆向缺电池内阻和部分油门点，精度有限。</td></tr>
+<tr><td>8</td><td class="section">悬停性能</td><td>电调电流</td><td class="ok">可以较可靠计算</td><td>显示为核心结果</td><td>单路电流来自 CSV 拉力-电流插值或 remodel 二次拟合；输出单电机/单电调电流。</td><td>电流列 10301/10303，覆盖很好。</td><td>正向输出的“电调电流”本质也是单臂等效电流；逆向静态测试更贴近电机-桨组合，但未必包含真实电调型号差异。</td></tr>
+<tr><td>9</td><td class="section">悬停性能</td><td>电机转速</td><td class="estimate">多数可计算，缺失时估算</td><td>显示为“转速/估算转速”</td><td>若 CSV 有转速，按悬停拉力插值；否则用 MaxSpeed * sqrt(悬停拉力/最大拉力) 估算。</td><td>转速覆盖 9169/10303，约 11% 缺失。</td><td>正向算法用解析桨模型和电机模型求转速；逆向缺转速行时只能近似。</td></tr>
+<tr><td>10</td><td class="section">悬停性能</td><td>电机输出功率</td><td class="estimate">部分可计算，部分只能估算</td><td>有扭矩时显示机械功率，否则显示估算功率</td><td>优先用机械功率 P = 扭矩 * 转速角速度；缺扭矩时用 CSV 功率(W)作为输入电功率，或按电功率乘经验效率估机械功率。</td><td>扭矩覆盖 5389/10303，功率覆盖 10039/10303。机械功率直接计算覆盖约一半。</td><td>正向算法通过力矩模型算机械输出功率；逆向若无扭矩，不能严肃得到机械功率。</td></tr>
+<tr><td>11</td><td class="section">悬停性能</td><td>电池输出电压</td><td class="weak">不能严肃计算，只能显示模型电压</td><td>显示“估算计算电压/标称电压”，不要叫真实输出电压</td><td>当前电池算法只能用电池类型给单芯计算电压和标称电压：总电压 = 串数 * 单芯电压。没有内阻则不能计算 V = Voc - I*R。</td><td>与 UAVProp 覆盖无关；问题来自电池模型缺少内阻和放电曲线。</td><td>正向电池库有 resistance，可估算负载电压；当前逆向电池算法没有该字段。</td></tr>
+<tr><td>12</td><td class="section">悬停性能</td><td>电池输出电流</td><td class="ok">可以计算</td><td>显示为估算总电流</td><td>总电流 = 单路悬停电流 * 电机数 + 附件电流。</td><td>电流覆盖 10301/10303。</td><td>能算电流，但不能用电池倍率校核是否安全，因为没有倍率数据。</td></tr>
+<tr><td>13</td><td class="section">悬停性能</td><td>能量效率</td><td class="estimate">可显示两种口径</td><td>推荐显示“力效 g/W”；机械效率仅在有扭矩时显示</td><td>力效 = 总拉力(g) / 电功率(W)。机械效率 = 机械功率 / 电功率，需要扭矩和转速。</td><td>力效列 10303/10303；功率 10039/10303；扭矩 5389/10303。机械效率覆盖不足。</td><td>原版正向输出是机械能量效率；无扭矩时逆向不能严肃复刻，只能显示力效或估算效率。</td></tr>
+
+<tr><td>14</td><td class="section">最大油门性能</td><td>飞行时间</td><td class="estimate">可以估算，安全性不足</td><td>显示为最大油门理论时间</td><td>最大油门时间 = 容量Ah * 可用比例 / 最大油门总电流 * 60。</td><td>最大电流可由 MaxCurrent 或 CSV 最大电流得到，电流覆盖很好。</td><td>没有电池倍率和内阻，无法判断电池是否可持续提供该最大电流；结果偏理论。</td></tr>
+<tr><td>15</td><td class="section">最大油门性能</td><td>总升力</td><td class="ok">可以计算</td><td>显示为估算最大总升力</td><td>总升力 = 单桨最大拉力 * 电机数 * 共轴效率 * 空气密度修正。</td><td>拉力覆盖 10303/10303；remodel 有 MaxThrustKg。</td><td>正向算法由桨/电机模型算最大升力；逆向用实测/二次处理最大拉力，反而适合此项。</td></tr>
+<tr><td>16</td><td class="section">最大油门性能</td><td>电调电流</td><td class="ok">可以计算</td><td>显示单路最大电流</td><td>取 CSV 最大测试电流或 remodel MaxCurrent。</td><td>电流覆盖 10301/10303。</td><td>RecESC 只是推荐型号文本；可算工作电流，但无法严肃校核该电调真实持续能力和散热。</td></tr>
+<tr><td>17</td><td class="section">最大油门性能</td><td>电机转速</td><td class="estimate">多数可计算，缺失时估算</td><td>显示最大转速或估算最大转速</td><td>用 CSV 最大转速；缺失时用 remodel MaxSpeed。</td><td>转速覆盖 9169/10303；remodel 有 MaxSpeed。</td><td>若 MaxSpeed 来自二次处理或厂家曲线，可信度取决于清洗质量。</td></tr>
+<tr><td>18</td><td class="section">最大油门性能</td><td>电机输出功率</td><td class="estimate">部分可计算，部分估算</td><td>有扭矩时显示机械功率，否则显示电功率/估算机械功率</td><td>机械功率 = 最大点扭矩 * 角速度；缺扭矩时使用 CSV 功率(W)作为输入电功率。</td><td>扭矩 5389/10303，功率 10039/10303。</td><td>正向算法用桨力矩模型给机械功率；逆向缺扭矩时不能严肃复刻机械输出功率。</td></tr>
+<tr><td>19</td><td class="section">最大油门性能</td><td>电池输出电压</td><td class="weak">不能严肃计算</td><td>只显示计算电压/标称电压</td><td>当前算法没有电池内阻，不能计算最大电流下压降。</td><td>与 UAVProp 覆盖无关，缺电池内阻和曲线。</td><td>正向 battery.resistance 可以估算；当前逆向电池算法不够。</td></tr>
+<tr><td>20</td><td class="section">最大油门性能</td><td>电池输出电流</td><td class="ok">可以计算</td><td>显示理论最大总电流</td><td>最大总电流 = 单路最大电流 * 电机数 + 附件电流。</td><td>电流覆盖 10301/10303。</td><td>能算需求电流，但不能判断电池是否可承受。</td></tr>
+<tr><td>21</td><td class="section">最大油门性能</td><td>能量效率</td><td class="estimate">部分可计算，部分估算</td><td>优先显示力效；机械效率仅在有扭矩时显示</td><td>机械效率需要扭矩、转速、电压、电流；缺扭矩或真实负载电压时只能估算。</td><td>扭矩 5389/10303；转速 9169/10303；电压可取当前模型电压但不是真实负载电压。</td><td>没有电池压降时，最大油门效率会偏乐观。</td></tr>
+
+<tr><td>22</td><td class="section">整体性能</td><td>正常使用</td><td class="weak">只能估算</td><td>建议定义为“巡航/轻微前飞估算时间”</td><td>用气动外形和速度假设估算前飞电流，再用容量计算时间。</td><td>静态台架数据无前飞工况；功率覆盖 10039/10303 只能辅助，不代表前飞。</td><td>正向页面本身也基于经验前飞模型；逆向无电池压降和前飞桨效，可信度低。</td></tr>
+<tr><td>23</td><td class="section">整体性能</td><td>整机重量</td><td class="ok">可以计算或估算</td><td>显示为输入/换算总重</td><td>若用户输入整机重量，直接显示；若输入负载或机架+负载，则用 MassMotPropESC * 电机数 + 电池估算重量 + 输入重量换算。</td><td>remodel 有 MassMotPropESC；电池重量来自用户输入或能量密度估算。</td><td>电机、桨、电调不分项，但整机总重可以闭合。</td></tr>
+<tr><td>24</td><td class="section">整体性能</td><td>剩余载重</td><td class="estimate">可以合理估算</td><td>显示估算值</td><td>同基本信息剩余负载。</td><td>拉力和电流覆盖较好。</td><td>缺电池放电能力校核。</td></tr>
+<tr><td>25</td><td class="section">整体性能</td><td>最大起飞海拔</td><td class="estimate">可以合理估算</td><td>显示估算值</td><td>同基本信息最大起飞海拔。</td><td>最大推力覆盖好。</td><td>缺电池压降，极限海拔和大油门工况偏乐观。</td></tr>
+<tr><td>26</td><td class="section">整体性能</td><td>最大倾斜角度</td><td class="estimate">可以合理估算</td><td>显示估算值</td><td>theta = acos(当前重量 / 最大可承载重量)，再受用户设置最大倾角限制。</td><td>依赖最大推力，拉力覆盖 10303/10303。</td><td>不含电池无法持续输出最大电流的约束。</td></tr>
+<tr><td>27</td><td class="section">整体性能</td><td>最大平飞速度</td><td class="weak">只能粗估</td><td>显示粗略估算</td><td>用最大倾角下水平分力等于机身阻力求解速度。</td><td>缺真实前飞数据；静态拉力覆盖好但不代表前飞状态。</td><td>正向也是经验阻力模型；逆向不提高该项可信度。</td></tr>
+<tr><td>28</td><td class="section">整体性能</td><td>单程飞行距离</td><td class="weak">只能粗估</td><td>显示粗略估算</td><td>用前飞速度扫描和电流估计求最大 S = V * t。</td><td>静态功率覆盖 10039/10303，但无前飞功耗曲线。</td><td>没有电池压降和前飞桨效，不能严肃计算。</td></tr>
+<tr><td>29</td><td class="section">整体性能</td><td>抗风等级</td><td class="weak">只能粗估</td><td>显示为从最大速度派生的估算等级</td><td>按最大平飞速度折算风级。</td><td>依赖最大速度估算，因此继承其不确定性。</td><td>不适合作为严肃安全指标。</td></tr>
+
+<tr><td>30</td><td class="section">控制模型</td><td>m 多旋翼总质量</td><td class="ok">可以显示</td><td>显示输入/换算总质量</td><td>由重量模式得到 m。</td><td>不依赖 UAVProp 覆盖。</td><td>正向与逆向都能给。</td></tr>
+<tr><td>31</td><td class="section">控制模型</td><td>g 重力加速度</td><td class="ok">可以显示</td><td>显示常数</td><td>g = 9.8 或 9.80665。</td><td>不依赖数据。</td><td>正向与逆向都能给。</td></tr>
+<tr><td>32</td><td class="section">控制模型</td><td>Jxx 转动惯量</td><td class="weak">只能粗估</td><td>建议标注“惯量粗估”</td><td>逆向只能把 MassMotPropESC 当作臂端组合质量，叠加电池和机架经验分布估算。</td><td>remodel 只有组合质量，没有电机/桨/电调分项质量。</td><td>正向算法可用 motor.weight、propeller.weight、esc.weight、battery.weight 和机架分布假设，明显更完整。</td></tr>
+<tr><td>33</td><td class="section">控制模型</td><td>Jyy 转动惯量</td><td class="weak">只能粗估</td><td>建议标注“惯量粗估”</td><td>同 Jxx，通常对称假设下 Jyy = Jxx。</td><td>同 Jxx。</td><td>逆向缺分项质量和几何分布。</td></tr>
+<tr><td>34</td><td class="section">控制模型</td><td>Jzz 转动惯量</td><td class="weak">只能粗估</td><td>建议标注“惯量粗估”</td><td>用臂端组合质量、机臂/机身/电池/载荷经验分布估算绕 z 轴惯量。</td><td>组合质量可用，但分布不明。</td><td>正向分项质量更多，估计链条更完整。</td></tr>
+<tr><td>35</td><td class="section">控制模型</td><td>d 机身半径</td><td class="ok">可以显示</td><td>显示计算值</td><td>d = 机架轴距 / 2。</td><td>不依赖 UAVProp 覆盖。</td><td>正向与逆向都能给。</td></tr>
+<tr><td>36</td><td class="section">控制模型</td><td>Ct 单桨综合拉力系数</td><td class="estimate">多数可直接算，缺转速时估算</td><td>有转速时显示实测拟合 Ct；缺失时显示估算</td><td>Ct = T / omega^2，其中 T = 拉力(g)/1000*g，omega = rpm*2*pi/60。可按悬停点或多点拟合。</td><td>拉力 10303/10303，转速 9169/10303。缺转速时不能直接算，只能用 MaxSpeed/sqrt 比例估。</td><td>正向可用桨径、螺距、桨叶数和修正系数全量计算；逆向对有转速的组合更实测，但覆盖不足。</td></tr>
+<tr><td>37</td><td class="section">控制模型</td><td>Cm 单桨综合力矩系数</td><td class="estimate">只有部分可直接算</td><td>有扭矩时显示；无扭矩时不建议严肃显示</td><td>Cm = M / omega^2，其中 M 为扭矩(N*m)。</td><td>扭矩 5389/10303，转速 9169/10303；直接计算覆盖最多约一半。</td><td>正向算法可由螺旋桨解析力矩模型和 CMCorrect 输出；逆向若无扭矩列则不够。</td></tr>
+<tr><td>38</td><td class="section">控制模型</td><td>CR 电机曲线斜率</td><td class="weak">部分组合可拟合，多数不稳</td><td>只有有油门点+转速多点数据时显示</td><td>拟合 omega = CR * sigma + wb。</td><td>油门点 4440/10303，转速 9169/10303；还需要同一组合有多个点，覆盖更低。</td><td>正向算法可通过电机、电调、电池、桨模型构造 CR；逆向当前 remodel 不含完整油门曲线。</td></tr>
+<tr><td>39</td><td class="section">控制模型</td><td>wb 电机曲线常数项</td><td class="weak">部分组合可拟合，多数不稳</td><td>同 CR</td><td>与 CR 同时拟合得到。</td><td>受油门点覆盖限制。</td><td>没有油门点时不应严肃显示。</td></tr>
+<tr><td>40</td><td class="section">控制模型</td><td>Jm 电机螺旋桨转动惯量</td><td class="no">不能严肃计算</td><td>不建议输出；最多显示“缺少数据”</td><td>需要电机转子惯量、桨重量、桨质量分布。逆向只有 MassMotPropESC 组合质量，包含电机、桨、电调和非旋转部分。</td><td>UAVProp 有电机重量但没有桨重量和旋转质量分布；remodel 只有组合总质量。</td><td>正向算法用 propeller.weight、propeller.diameter、motor.weight、motor.length 估算 Jm；逆向不够。</td></tr>
+<tr><td>41</td><td class="section">控制模型</td><td>Tm 电机响应时间常数</td><td class="no">不能严肃计算</td><td>不建议输出；最多显示“缺少动态数据”</td><td>Tm 需要一阶动态响应或由 Jm、电机电气参数、力矩系数推导。当前 CSV 是静态测试点。</td><td>UAVProp 没有动态阶跃响应；缺 Jm 时无法走正向估算链条。</td><td>正向算法用 Jm、motor.KV、motor.resistance、motor.IO、motor.UO、propeller 力矩模型等估算；逆向不够。</td></tr>
+<tr><td>42</td><td class="section">控制模型</td><td>Cd 机身阻力系数</td><td class="weak">只能粗估</td><td>显示为气动外形经验值</td><td>沿用正向经验模型：由机架轴距估算迎风面积，再由气动外形等级给阻力系数，CdOut = 1/2*rho*area*Cdd。</td><td>不依赖 UAVProp 覆盖。</td><td>正向也不是来自部件数据库，而是经验气动模型。逆向可复用，但不是严肃辨识。</td></tr>
+<tr><td>43</td><td class="section">控制模型</td><td>Cdm 机身阻尼力矩系数</td><td class="weak">只能粗估</td><td>显示为气动经验值</td><td>沿用正向经验换算：Cdm ≈ 0.01/0.073 * Cd。</td><td>不依赖 UAVProp 覆盖。</td><td>缺真实风洞/飞行辨识数据，只能作为仿真初值。</td></tr>
+</table>
+</body>
+</html>

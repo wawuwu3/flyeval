@@ -1,0 +1,558 @@
+[
+  {
+    "case_id": "T17_ambiguous",
+    "group_id": "T17",
+    "variant": "ambiguous",
+    "arm": "rule",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 11.0,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b1a633d197738c4365d8a7944dbe4a00",
+      "full_match": true,
+      "endurance_ratio": 0.9984152253306,
+      "motor": {
+        "brand": "DJI",
+        "model": "E2000-6010 Pro KV130",
+        "kv": 130,
+        "voltage_s": 12,
+        "max_current_a": 18,
+        "single_max_thrust_kg": 5.26,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.3,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 424.34,
+        "display_set_price_cny": 2546.04,
+        "prediction": {
+          "unit_price_cny": 424.34,
+          "set_price_cny": 2546.04,
+          "reference_lower_cny": 284.71,
+          "reference_upper_cny": 632.19,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E2000-25A"
+      },
+      "propeller": {
+        "model": "DJI 21x7",
+        "diameter_inch": 21
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 12S-44.4V-25C-11000mAh",
+        "cells": 12,
+        "nominal_voltage_v": 44.4,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.8,
+        "energy_wh": 488.4,
+        "estimated_mass_kg": 2.68
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 10972.37,
+        "price_breakdown": {
+          "motor_set_cny": 2546.04,
+          "esc_set_cny": 1151.22,
+          "propeller_set_cny": 809.34,
+          "battery_cny": 1589.16,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 11,
+        "hover_time_min": 25,
+        "payload_margin_kg": 4.7,
+        "max_forward_speed_m_s": 15.3
+      },
+      "performance": {
+        "hover_total_current_a": 22.48,
+        "hover_current_per_motor_a": 3.65,
+        "thrust_weight_ratio": 2.87,
+        "hover_efficiency_g_w": 11.33
+      },
+      "combo": "DJI|E2000-6010 Pro KV130|12|DJI 21x7|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "8b1ea5f397f040b79588dae39fff3c08e7960257001b3e9fa799694e777747ad",
+      "elapsed_sec": 0.18128199997590855,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "8b1ea5f397f040b79588dae39fff3c08e7960257001b3e9fa799694e777747ad",
+      "elapsed_sec": 0.18128199997590855,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "4af6fe4c3554ac991aa22b551dbc3ba99103ad4b13b68f91b44e541b4d4798ba",
+    "engine_error": null,
+    "engine_elapsed_sec": 4.6220570000004955
+  },
+  {
+    "case_id": "T17_ambiguous",
+    "group_id": "T17",
+    "variant": "ambiguous",
+    "arm": "llm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 11,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 300,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b1a633d197738c4365d8a7944dbe4a00",
+      "full_match": true,
+      "endurance_ratio": 0.9984152253306,
+      "motor": {
+        "brand": "DJI",
+        "model": "E2000-6010 Pro KV130",
+        "kv": 130,
+        "voltage_s": 12,
+        "max_current_a": 18,
+        "single_max_thrust_kg": 5.26,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.3,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 424.34,
+        "display_set_price_cny": 2546.04,
+        "prediction": {
+          "unit_price_cny": 424.34,
+          "set_price_cny": 2546.04,
+          "reference_lower_cny": 284.71,
+          "reference_upper_cny": 632.19,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E2000-25A"
+      },
+      "propeller": {
+        "model": "DJI 21x7",
+        "diameter_inch": 21
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 12S-44.4V-25C-11000mAh",
+        "cells": 12,
+        "nominal_voltage_v": 44.4,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.8,
+        "energy_wh": 488.4,
+        "estimated_mass_kg": 2.68
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 10972.37,
+        "price_breakdown": {
+          "motor_set_cny": 2546.04,
+          "esc_set_cny": 1151.22,
+          "propeller_set_cny": 809.34,
+          "battery_cny": 1589.16,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 11,
+        "hover_time_min": 25,
+        "payload_margin_kg": 4.7,
+        "max_forward_speed_m_s": 15.3
+      },
+      "performance": {
+        "hover_total_current_a": 22.48,
+        "hover_current_per_motor_a": 3.65,
+        "thrust_weight_ratio": 2.87,
+        "hover_efficiency_g_w": 11.33
+      },
+      "combo": "DJI|E2000-6010 Pro KV130|12|DJI 21x7|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "8b1ea5f397f040b79588dae39fff3c08e7960257001b3e9fa799694e777747ad",
+      "elapsed_sec": 0.18128199997590855,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "73e5d83987da0617534f44011fb77673873f359769b5bdb315955d87ad3c85e0",
+      "elapsed_sec": 0.17059900000458583,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "4af6fe4c3554ac991aa22b551dbc3ba99103ad4b13b68f91b44e541b4d4798ba",
+    "engine_error": null,
+    "engine_elapsed_sec": 4.6220570000004955
+  },
+  {
+    "case_id": "T17_ambiguous",
+    "group_id": "T17",
+    "variant": "ambiguous",
+    "arm": "rule_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 11.0,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b1a633d197738c4365d8a7944dbe4a00",
+      "full_match": true,
+      "endurance_ratio": 0.9984152253306,
+      "motor": {
+        "brand": "DJI",
+        "model": "E2000-6010 Pro KV130",
+        "kv": 130,
+        "voltage_s": 12,
+        "max_current_a": 18,
+        "single_max_thrust_kg": 5.26,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.3,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 424.34,
+        "display_set_price_cny": 2546.04,
+        "prediction": {
+          "unit_price_cny": 424.34,
+          "set_price_cny": 2546.04,
+          "reference_lower_cny": 284.71,
+          "reference_upper_cny": 632.19,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E2000-25A"
+      },
+      "propeller": {
+        "model": "DJI 21x7",
+        "diameter_inch": 21
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 12S-44.4V-25C-11000mAh",
+        "cells": 12,
+        "nominal_voltage_v": 44.4,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.8,
+        "energy_wh": 488.4,
+        "estimated_mass_kg": 2.68
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 10972.37,
+        "price_breakdown": {
+          "motor_set_cny": 2546.04,
+          "esc_set_cny": 1151.22,
+          "propeller_set_cny": 809.34,
+          "battery_cny": 1589.16,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 11,
+        "hover_time_min": 25,
+        "payload_margin_kg": 4.7,
+        "max_forward_speed_m_s": 15.3
+      },
+      "performance": {
+        "hover_total_current_a": 22.48,
+        "hover_current_per_motor_a": 3.65,
+        "thrust_weight_ratio": 2.87,
+        "hover_efficiency_g_w": 11.33
+      },
+      "combo": "DJI|E2000-6010 Pro KV130|12|DJI 21x7|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "8b1ea5f397f040b79588dae39fff3c08e7960257001b3e9fa799694e777747ad",
+      "elapsed_sec": 0.18128199997590855,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "8b1ea5f397f040b79588dae39fff3c08e7960257001b3e9fa799694e777747ad",
+      "elapsed_sec": 0.18128199997590855,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 2,
+    "rounds": 1,
+    "unresolved": [],
+    "selection_digest": "4af6fe4c3554ac991aa22b551dbc3ba99103ad4b13b68f91b44e541b4d4798ba",
+    "engine_error": null,
+    "engine_elapsed_sec": 4.6220570000004955
+  },
+  {
+    "case_id": "T17_ambiguous",
+    "group_id": "T17",
+    "variant": "ambiguous",
+    "arm": "llm_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 11,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 300,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b1a633d197738c4365d8a7944dbe4a00",
+      "full_match": true,
+      "endurance_ratio": 0.9984152253306,
+      "motor": {
+        "brand": "DJI",
+        "model": "E2000-6010 Pro KV130",
+        "kv": 130,
+        "voltage_s": 12,
+        "max_current_a": 18,
+        "single_max_thrust_kg": 5.26,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.3,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 424.34,
+        "display_set_price_cny": 2546.04,
+        "prediction": {
+          "unit_price_cny": 424.34,
+          "set_price_cny": 2546.04,
+          "reference_lower_cny": 284.71,
+          "reference_upper_cny": 632.19,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E2000-25A"
+      },
+      "propeller": {
+        "model": "DJI 21x7",
+        "diameter_inch": 21
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 12S-44.4V-25C-11000mAh",
+        "cells": 12,
+        "nominal_voltage_v": 44.4,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.8,
+        "energy_wh": 488.4,
+        "estimated_mass_kg": 2.68
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 10972.37,
+        "price_breakdown": {
+          "motor_set_cny": 2546.04,
+          "esc_set_cny": 1151.22,
+          "propeller_set_cny": 809.34,
+          "battery_cny": 1589.16,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 11,
+        "hover_time_min": 25,
+        "payload_margin_kg": 4.7,
+        "max_forward_speed_m_s": 15.3
+      },
+      "performance": {
+        "hover_total_current_a": 22.48,
+        "hover_current_per_motor_a": 3.65,
+        "thrust_weight_ratio": 2.87,
+        "hover_efficiency_g_w": 11.33
+      },
+      "combo": "DJI|E2000-6010 Pro KV130|12|DJI 21x7|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "8b1ea5f397f040b79588dae39fff3c08e7960257001b3e9fa799694e777747ad",
+      "elapsed_sec": 0.18128199997590855,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "73e5d83987da0617534f44011fb77673873f359769b5bdb315955d87ad3c85e0",
+      "elapsed_sec": 0.17059900000458583,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 1,
+    "rounds": 1,
+    "unresolved": [],
+    "selection_digest": "4af6fe4c3554ac991aa22b551dbc3ba99103ad4b13b68f91b44e541b4d4798ba",
+    "engine_error": null,
+    "engine_elapsed_sec": 4.6220570000004955
+  }
+]

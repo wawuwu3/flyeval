@@ -1,0 +1,174 @@
+{
+  "case_id": "T18_missing",
+  "rule": {
+    "airframe": "quad",
+    "mass_kg": 0.5,
+    "mass_basis": "payload",
+    "endurance_min": 17.0,
+    "endurance_basis": "hover",
+    "altitude_m": 500.0,
+    "battery": "lipo"
+  },
+  "rule_confirm": {
+    "airframe": "quad",
+    "mass_kg": 2.275,
+    "mass_basis": "payload",
+    "endurance_min": 24.0,
+    "endurance_basis": "hover",
+    "altitude_m": 500.0,
+    "battery": "lipo"
+  },
+  "rule_trace": [
+    {
+      "requested_fields": [
+        "endurance_basis",
+        "endurance_min",
+        "mass_basis",
+        "mass_kg"
+      ],
+      "reply": "补充确认：要求悬停至少24分钟；任务载荷质量2.275kg，仅指任务设备。其他不变。",
+      "parsed": {
+        "airframe": "quad",
+        "mass_kg": 2.275,
+        "mass_basis": "payload",
+        "endurance_min": 24.0,
+        "endurance_basis": "hover",
+        "altitude_m": 500.0,
+        "battery": "lipo"
+      },
+      "remaining": []
+    }
+  ],
+  "rule_unresolved": [],
+  "llm": {
+    "airframe": "quad",
+    "mass_kg": 0.5,
+    "mass_basis": "payload",
+    "endurance_min": 17,
+    "endurance_basis": "hover",
+    "altitude_m": 500,
+    "battery": "lipo"
+  },
+  "llm_confirm": {
+    "airframe": "quad",
+    "mass_kg": 2.275,
+    "mass_basis": "payload",
+    "endurance_min": 24,
+    "endurance_basis": "hover",
+    "altitude_m": 500,
+    "battery": "lipo"
+  },
+  "llm_initial": {
+    "fields": {
+      "airframe": "quad",
+      "altitude_m": 500,
+      "battery": "lipo"
+    },
+    "questions": [
+      "endurance_basis",
+      "endurance_min",
+      "mass_basis",
+      "mass_kg"
+    ],
+    "raw": {
+      "fields": {
+        "airframe": "quad",
+        "mass_kg": null,
+        "mass_basis": null,
+        "endurance_min": null,
+        "endurance_basis": null,
+        "altitude_m": 500,
+        "battery": "lipo"
+      },
+      "evidence": {
+        "airframe": "四旋翼构型",
+        "altitude_m": "起飞处海拔500米",
+        "battery": "使用lipo电池"
+      },
+      "clarify_fields": [
+        "mass_kg",
+        "mass_basis",
+        "endurance_min",
+        "endurance_basis"
+      ]
+    }
+  },
+  "llm_final": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 2.275,
+      "mass_basis": "payload",
+      "endurance_min": 24,
+      "endurance_basis": "hover",
+      "altitude_m": 500,
+      "battery": "lipo"
+    },
+    "questions": [],
+    "raw": {
+      "fields": {
+        "airframe": "quad",
+        "mass_kg": 2.275,
+        "mass_basis": "payload",
+        "endurance_min": 24,
+        "endurance_basis": "hover",
+        "altitude_m": 500,
+        "battery": "lipo"
+      },
+      "evidence": {
+        "airframe": "四旋翼构型",
+        "mass_kg": "任务载荷质量2.275kg，仅指任务设备",
+        "mass_basis": "任务载荷质量2.275kg，仅指任务设备",
+        "endurance_min": "悬停至少24分钟",
+        "endurance_basis": "悬停至少24分钟",
+        "altitude_m": "起飞处海拔500米",
+        "battery": "使用lipo电池"
+      },
+      "clarify_fields": []
+    }
+  },
+  "llm_trace": [
+    {
+      "requested_fields": [
+        "endurance_basis",
+        "endurance_min",
+        "mass_basis",
+        "mass_kg"
+      ],
+      "reply": "补充确认：要求悬停至少24分钟；任务载荷质量2.275kg，仅指任务设备。其他不变。",
+      "prediction": {
+        "fields": {
+          "airframe": "quad",
+          "mass_kg": 2.275,
+          "mass_basis": "payload",
+          "endurance_min": 24,
+          "endurance_basis": "hover",
+          "altitude_m": 500,
+          "battery": "lipo"
+        },
+        "questions": [],
+        "raw": {
+          "fields": {
+            "airframe": "quad",
+            "mass_kg": 2.275,
+            "mass_basis": "payload",
+            "endurance_min": 24,
+            "endurance_basis": "hover",
+            "altitude_m": 500,
+            "battery": "lipo"
+          },
+          "evidence": {
+            "airframe": "四旋翼构型",
+            "mass_kg": "任务载荷质量2.275kg，仅指任务设备",
+            "mass_basis": "任务载荷质量2.275kg，仅指任务设备",
+            "endurance_min": "悬停至少24分钟",
+            "endurance_basis": "悬停至少24分钟",
+            "altitude_m": "起飞处海拔500米",
+            "battery": "使用lipo电池"
+          },
+          "clarify_fields": []
+        }
+      }
+    }
+  ],
+  "llm_unresolved": []
+}

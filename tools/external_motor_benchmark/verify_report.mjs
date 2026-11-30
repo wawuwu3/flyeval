@@ -1,0 +1,35 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {createRequire} from 'node:module';
+import {pathToFileURL} from 'node:url';
+const require=createRequire(import.meta.url);
+const {chromium}=require('C:/Users/20584/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const root=path.resolve('..','output','uav-motor-benchmark-20261023');
+const paths=['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe','C:/Program Files/Google/Chrome/Application/chrome.exe',chromium.executablePath()];
+const executablePath=paths.find(p=>fs.existsSync(p));
+if(!executablePath)throw new Error('No installed browser executable for local HTML validation');
+const browser=await chromium.launch({headless:true,executablePath});
+try{
+ const page=await browser.newPage({viewport:{width:1440,height:1050}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(pathToFileURL(path.join(root,'index.html')).href);
+ await page.waitForSelector('#rows tr');
+ if(await page.locator('#rows tr').count()!==100)throw new Error('Expected 100 rendered rows');
+ await page.locator('#search').fill('MN4014');
+ if(await page.locator('#rows tr').count()!==1)throw new Error('Search should return X650 only');
+ await page.locator('#rows button').click();
+ await page.locator('#details').waitFor({state:'visible'});
+ if(!(await page.locator('#details').innerText()).includes('3.2'))throw new Error('Case details missing real input');
+ await page.locator('#search').fill('');
+ await page.locator('#tier').selectOption('source_hover_with_standard_environment');
+ if(await page.locator('#rows tr').count()!==12)throw new Error('Expected 12 hover cases');
+ await page.locator('#mode').selectOption('9');
+ await page.locator('#tier').selectOption('');
+ await page.evaluate(()=>{document.getElementById('details').hidden=true;window.scrollTo(0,0)});
+ await page.screenshot({path:path.join(root,'report-preview.png')});
+ await page.setViewportSize({width:390,height:844});
+ const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2);
+ if(overflow)throw new Error('Page overflows mobile viewport outside table scroller');
+ if(errors.length)throw new Error(errors.join('\n'));
+ console.log('HTML verified: 100 rows, search, 12-case filter, mode switching, evidence panel, desktop render and mobile layout.');
+}finally{await browser.close()}

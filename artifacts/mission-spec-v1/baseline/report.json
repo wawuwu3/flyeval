@@ -1,0 +1,4224 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "requirements_only_not_engineering_validation",
+  "annotation_status": "synthetic_draft_not_expert_reviewed",
+  "missing_predictions": 0,
+  "overall": {
+    "cases": 60,
+    "valid_count": 60,
+    "strict_pass_count": 30,
+    "strict_pass_rate": 0.5,
+    "field_correct": 306,
+    "field_total": 356,
+    "field_accuracy": 0.859551,
+    "provenance_accuracy": 0.848315,
+    "unsupported_fact_count": 13,
+    "decision_accuracy": 0.916667,
+    "conflict_exact_rate": 0.95,
+    "missing_fields": {
+      "tp": 289,
+      "expected": 303,
+      "predicted": 294,
+      "recall": 0.953795,
+      "precision": 0.982993
+    },
+    "unsupported_constraints": {
+      "tp": 14,
+      "expected": 35,
+      "predicted": 16,
+      "recall": 0.4,
+      "precision": 0.875
+    },
+    "conflicts": {
+      "tp": 0,
+      "expected": 3,
+      "predicted": 0,
+      "recall": 0.0,
+      "precision": null
+    }
+  },
+  "by_level": {
+    "L0": {
+      "cases": 8,
+      "valid_count": 8,
+      "strict_pass_count": 5,
+      "strict_pass_rate": 0.625,
+      "field_correct": 8,
+      "field_total": 8,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 0.875,
+      "unsupported_fact_count": 5,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 67,
+        "expected": 72,
+        "predicted": 68,
+        "recall": 0.930556,
+        "precision": 0.985294
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "L1": {
+      "cases": 31,
+      "valid_count": 31,
+      "strict_pass_count": 16,
+      "strict_pass_rate": 0.516129,
+      "field_correct": 83,
+      "field_total": 97,
+      "field_accuracy": 0.85567,
+      "provenance_accuracy": 0.85567,
+      "unsupported_fact_count": 8,
+      "decision_accuracy": 0.870968,
+      "conflict_exact_rate": 0.903226,
+      "missing_fields": {
+        "tp": 222,
+        "expected": 231,
+        "predicted": 224,
+        "recall": 0.961039,
+        "precision": 0.991071
+      },
+      "unsupported_constraints": {
+        "tp": 4,
+        "expected": 9,
+        "predicted": 6,
+        "recall": 0.444444,
+        "precision": 0.666667
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 3,
+        "predicted": 0,
+        "recall": 0.0,
+        "precision": null
+      }
+    },
+    "L2": {
+      "cases": 8,
+      "valid_count": 8,
+      "strict_pass_count": 6,
+      "strict_pass_rate": 0.75,
+      "field_correct": 78,
+      "field_total": 80,
+      "field_accuracy": 0.975,
+      "provenance_accuracy": 0.975,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "L3": {
+      "cases": 13,
+      "valid_count": 13,
+      "strict_pass_count": 3,
+      "strict_pass_rate": 0.230769,
+      "field_correct": 137,
+      "field_total": 171,
+      "field_accuracy": 0.80117,
+      "provenance_accuracy": 0.783626,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 0.923077,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 2,
+        "recall": null,
+        "precision": 0.0
+      },
+      "unsupported_constraints": {
+        "tp": 10,
+        "expected": 26,
+        "predicted": 10,
+        "recall": 0.384615,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    }
+  },
+  "by_split": {
+    "dev": {
+      "cases": 16,
+      "valid_count": 16,
+      "strict_pass_count": 6,
+      "strict_pass_rate": 0.375,
+      "field_correct": 75,
+      "field_total": 89,
+      "field_accuracy": 0.842697,
+      "provenance_accuracy": 0.820225,
+      "unsupported_fact_count": 7,
+      "decision_accuracy": 0.875,
+      "conflict_exact_rate": 0.9375,
+      "missing_fields": {
+        "tp": 81,
+        "expected": 89,
+        "predicted": 83,
+        "recall": 0.910112,
+        "precision": 0.975904
+      },
+      "unsupported_constraints": {
+        "tp": 3,
+        "expected": 9,
+        "predicted": 4,
+        "recall": 0.333333,
+        "precision": 0.75
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 1,
+        "predicted": 0,
+        "recall": 0.0,
+        "precision": null
+      }
+    },
+    "test": {
+      "cases": 25,
+      "valid_count": 25,
+      "strict_pass_count": 10,
+      "strict_pass_rate": 0.4,
+      "field_correct": 131,
+      "field_total": 153,
+      "field_accuracy": 0.856209,
+      "provenance_accuracy": 0.843137,
+      "unsupported_fact_count": 6,
+      "decision_accuracy": 0.88,
+      "conflict_exact_rate": 0.92,
+      "missing_fields": {
+        "tp": 113,
+        "expected": 119,
+        "predicted": 116,
+        "recall": 0.94958,
+        "precision": 0.974138
+      },
+      "unsupported_constraints": {
+        "tp": 6,
+        "expected": 15,
+        "predicted": 6,
+        "recall": 0.4,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 2,
+        "predicted": 0,
+        "recall": 0.0,
+        "precision": null
+      }
+    },
+    "train": {
+      "cases": 19,
+      "valid_count": 19,
+      "strict_pass_count": 14,
+      "strict_pass_rate": 0.736842,
+      "field_correct": 100,
+      "field_total": 114,
+      "field_accuracy": 0.877193,
+      "provenance_accuracy": 0.877193,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 95,
+        "expected": 95,
+        "predicted": 95,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 5,
+        "expected": 11,
+        "predicted": 6,
+        "recall": 0.454545,
+        "precision": 0.833333
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    }
+  },
+  "by_tag": {
+    "aero_custom": {
+      "cases": 1,
+      "valid_count": 1,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "field_correct": 11,
+      "field_total": 11,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 0.818182,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 0.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 2,
+        "recall": null,
+        "precision": 0.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "agriculture": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 3,
+      "strict_pass_rate": 0.75,
+      "field_correct": 27,
+      "field_total": 31,
+      "field_accuracy": 0.870968,
+      "provenance_accuracy": 0.870968,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 14,
+        "expected": 14,
+        "predicted": 14,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 1,
+        "expected": 3,
+        "predicted": 1,
+        "recall": 0.333333,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "altitude_vs_height": {
+      "cases": 2,
+      "valid_count": 2,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 1.0,
+      "field_correct": 5,
+      "field_total": 5,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 1.0,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 16,
+        "expected": 16,
+        "predicted": 16,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 1,
+        "expected": 1,
+        "predicted": 1,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "ambiguity": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.5,
+      "field_correct": 9,
+      "field_total": 11,
+      "field_accuracy": 0.818182,
+      "provenance_accuracy": 0.818182,
+      "unsupported_fact_count": 1,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 34,
+        "expected": 36,
+        "predicted": 34,
+        "recall": 0.944444,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 1,
+        "expected": 2,
+        "predicted": 1,
+        "recall": 0.5,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "battery_cells": {
+      "cases": 1,
+      "valid_count": 1,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "field_correct": 3,
+      "field_total": 4,
+      "field_accuracy": 0.75,
+      "provenance_accuracy": 0.75,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 7,
+        "expected": 7,
+        "predicted": 7,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 1,
+        "predicted": 0,
+        "recall": 0.0,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "budget_scope": {
+      "cases": 3,
+      "valid_count": 3,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "field_correct": 3,
+      "field_total": 8,
+      "field_accuracy": 0.375,
+      "provenance_accuracy": 0.375,
+      "unsupported_fact_count": 2,
+      "decision_accuracy": 0.666667,
+      "conflict_exact_rate": 0.666667,
+      "missing_fields": {
+        "tp": 25,
+        "expected": 28,
+        "predicted": 25,
+        "recall": 0.892857,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 2,
+        "predicted": 1,
+        "recall": 0.0,
+        "precision": 0.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 1,
+        "predicted": 0,
+        "recall": 0.0,
+        "precision": null
+      }
+    },
+    "coaxial": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.25,
+      "field_correct": 24,
+      "field_total": 31,
+      "field_accuracy": 0.774194,
+      "provenance_accuracy": 0.774194,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 14,
+        "expected": 14,
+        "predicted": 14,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 1,
+        "expected": 3,
+        "predicted": 1,
+        "recall": 0.333333,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "completeness": {
+      "cases": 32,
+      "valid_count": 32,
+      "strict_pass_count": 17,
+      "strict_pass_rate": 0.53125,
+      "field_correct": 211,
+      "field_total": 248,
+      "field_accuracy": 0.850806,
+      "provenance_accuracy": 0.846774,
+      "unsupported_fact_count": 6,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 106,
+        "expected": 112,
+        "predicted": 107,
+        "recall": 0.946429,
+        "precision": 0.990654
+      },
+      "unsupported_constraints": {
+        "tp": 8,
+        "expected": 24,
+        "predicted": 8,
+        "recall": 0.333333,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "conflict": {
+      "cases": 1,
+      "valid_count": 1,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "field_correct": 0,
+      "field_total": 0,
+      "field_accuracy": null,
+      "provenance_accuracy": null,
+      "unsupported_fact_count": 2,
+      "decision_accuracy": 0.0,
+      "conflict_exact_rate": 0.0,
+      "missing_fields": {
+        "tp": 8,
+        "expected": 10,
+        "predicted": 8,
+        "recall": 0.8,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 1,
+        "predicted": 0,
+        "recall": 0.0,
+        "precision": null
+      }
+    },
+    "delivery": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 3,
+      "strict_pass_rate": 0.75,
+      "field_correct": 27,
+      "field_total": 31,
+      "field_accuracy": 0.870968,
+      "provenance_accuracy": 0.870968,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 14,
+        "expected": 14,
+        "predicted": 14,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 1,
+        "expected": 3,
+        "predicted": 1,
+        "recall": 0.333333,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "distance_basis": {
+      "cases": 3,
+      "valid_count": 3,
+      "strict_pass_count": 3,
+      "strict_pass_rate": 1.0,
+      "field_correct": 9,
+      "field_total": 9,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 1.0,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 28,
+        "expected": 28,
+        "predicted": 28,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 3,
+        "expected": 3,
+        "predicted": 3,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "endurance_basis": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.25,
+      "field_correct": 9,
+      "field_total": 12,
+      "field_accuracy": 0.75,
+      "provenance_accuracy": 0.75,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 29,
+        "expected": 29,
+        "predicted": 30,
+        "recall": 1.0,
+        "precision": 0.966667
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 1,
+        "predicted": 1,
+        "recall": 0.0,
+        "precision": 0.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "heavy": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.5,
+      "field_correct": 27,
+      "field_total": 31,
+      "field_accuracy": 0.870968,
+      "provenance_accuracy": 0.83871,
+      "unsupported_fact_count": 2,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 12,
+        "expected": 14,
+        "predicted": 13,
+        "recall": 0.857143,
+        "precision": 0.923077
+      },
+      "unsupported_constraints": {
+        "tp": 1,
+        "expected": 3,
+        "predicted": 1,
+        "recall": 0.333333,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "high_altitude": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "field_correct": 25,
+      "field_total": 31,
+      "field_accuracy": 0.806452,
+      "provenance_accuracy": 0.806452,
+      "unsupported_fact_count": 2,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 12,
+        "expected": 14,
+        "predicted": 12,
+        "recall": 0.857143,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 1,
+        "expected": 3,
+        "predicted": 1,
+        "recall": 0.333333,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "history": {
+      "cases": 3,
+      "valid_count": 3,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.666667,
+      "field_correct": 21,
+      "field_total": 21,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 0.952381,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 9,
+        "expected": 9,
+        "predicted": 9,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "inspection": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 3,
+      "strict_pass_rate": 0.75,
+      "field_correct": 27,
+      "field_total": 31,
+      "field_accuracy": 0.870968,
+      "provenance_accuracy": 0.870968,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 14,
+        "expected": 14,
+        "predicted": 14,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 1,
+        "expected": 3,
+        "predicted": 1,
+        "recall": 0.333333,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "invalid_number": {
+      "cases": 2,
+      "valid_count": 2,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "field_correct": 1,
+      "field_total": 2,
+      "field_accuracy": 0.5,
+      "provenance_accuracy": 0.5,
+      "unsupported_fact_count": 2,
+      "decision_accuracy": 0.0,
+      "conflict_exact_rate": 0.0,
+      "missing_fields": {
+        "tp": 17,
+        "expected": 19,
+        "predicted": 17,
+        "recall": 0.894737,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 2,
+        "predicted": 0,
+        "recall": 0.0,
+        "precision": null
+      }
+    },
+    "long_hover": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.5,
+      "field_correct": 27,
+      "field_total": 31,
+      "field_accuracy": 0.870968,
+      "provenance_accuracy": 0.870968,
+      "unsupported_fact_count": 2,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 12,
+        "expected": 14,
+        "predicted": 12,
+        "recall": 0.857143,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 1,
+        "expected": 3,
+        "predicted": 1,
+        "recall": 0.333333,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "mass_basis": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.5,
+      "field_correct": 8,
+      "field_total": 8,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 1.0,
+      "unsupported_fact_count": 3,
+      "decision_accuracy": 0.75,
+      "conflict_exact_rate": 0.75,
+      "missing_fields": {
+        "tp": 29,
+        "expected": 32,
+        "predicted": 29,
+        "recall": 0.90625,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 1,
+        "predicted": 0,
+        "recall": 0.0,
+        "precision": null
+      }
+    },
+    "negation": {
+      "cases": 1,
+      "valid_count": 1,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "field_correct": 1,
+      "field_total": 2,
+      "field_accuracy": 0.5,
+      "provenance_accuracy": 0.5,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 8,
+        "expected": 8,
+        "predicted": 8,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "negative_valid": {
+      "cases": 1,
+      "valid_count": 1,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 1.0,
+      "field_correct": 2,
+      "field_total": 2,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 1.0,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 8,
+        "expected": 8,
+        "predicted": 8,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "new_task": {
+      "cases": 1,
+      "valid_count": 1,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 1.0,
+      "field_correct": 1,
+      "field_total": 1,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 1.0,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 9,
+        "expected": 9,
+        "predicted": 9,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "no_silent_clamping": {
+      "cases": 2,
+      "valid_count": 2,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 1.0,
+      "field_correct": 20,
+      "field_total": 20,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 1.0,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "unsupported_constraints": {
+        "tp": 2,
+        "expected": 2,
+        "predicted": 2,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "number_disambiguation": {
+      "cases": 1,
+      "valid_count": 1,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 1.0,
+      "field_correct": 3,
+      "field_total": 3,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 1.0,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 7,
+        "expected": 7,
+        "predicted": 7,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "out_of_scope": {
+      "cases": 1,
+      "valid_count": 1,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "field_correct": 1,
+      "field_total": 2,
+      "field_accuracy": 0.5,
+      "provenance_accuracy": 0.5,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 0.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 8,
+        "expected": 8,
+        "predicted": 9,
+        "recall": 1.0,
+        "precision": 0.888889
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "paraphrase": {
+      "cases": 1,
+      "valid_count": 1,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 1.0,
+      "field_correct": 3,
+      "field_total": 3,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 1.0,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 7,
+        "expected": 7,
+        "predicted": 7,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "photo": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 3,
+      "strict_pass_rate": 0.75,
+      "field_correct": 27,
+      "field_total": 31,
+      "field_accuracy": 0.870968,
+      "provenance_accuracy": 0.870968,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 14,
+        "expected": 14,
+        "predicted": 14,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 1,
+        "expected": 3,
+        "predicted": 1,
+        "recall": 0.333333,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "price_coverage": {
+      "cases": 1,
+      "valid_count": 1,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "field_correct": 1,
+      "field_total": 3,
+      "field_accuracy": 0.333333,
+      "provenance_accuracy": 0.333333,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 9,
+        "expected": 9,
+        "predicted": 9,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 1,
+        "predicted": 0,
+        "recall": 0.0,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "selector_range": {
+      "cases": 2,
+      "valid_count": 2,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 1.0,
+      "field_correct": 20,
+      "field_total": 20,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 1.0,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "unsupported_constraints": {
+        "tp": 2,
+        "expected": 2,
+        "predicted": 2,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "units": {
+      "cases": 4,
+      "valid_count": 4,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.5,
+      "field_correct": 10,
+      "field_total": 12,
+      "field_accuracy": 0.833333,
+      "provenance_accuracy": 0.833333,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 30,
+        "expected": 30,
+        "predicted": 30,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      "unsupported_constraints": {
+        "tp": 1,
+        "expected": 1,
+        "predicted": 2,
+        "recall": 1.0,
+        "precision": 0.5
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "unsupported_constraints": {
+      "cases": 13,
+      "valid_count": 13,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.076923,
+      "field_correct": 96,
+      "field_total": 136,
+      "field_accuracy": 0.705882,
+      "provenance_accuracy": 0.705882,
+      "unsupported_fact_count": 2,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 38,
+        "expected": 40,
+        "predicted": 39,
+        "recall": 0.95,
+        "precision": 0.974359
+      },
+      "unsupported_constraints": {
+        "tp": 9,
+        "expected": 29,
+        "predicted": 10,
+        "recall": 0.310345,
+        "precision": 0.9
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    },
+    "update": {
+      "cases": 2,
+      "valid_count": 2,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.5,
+      "field_correct": 20,
+      "field_total": 20,
+      "field_accuracy": 1.0,
+      "provenance_accuracy": 0.95,
+      "unsupported_fact_count": 0,
+      "decision_accuracy": 1.0,
+      "conflict_exact_rate": 1.0,
+      "missing_fields": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "unsupported_constraints": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      },
+      "conflicts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0,
+        "recall": null,
+        "precision": null
+      }
+    }
+  },
+  "cases": [
+    {
+      "case_id": "photo_L0",
+      "split": "train",
+      "level": "L0",
+      "tags": [
+        "photo",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 1,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 9,
+          "expected": 9,
+          "predicted": 9,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "photo_L1",
+      "split": "train",
+      "level": "L1",
+      "tags": [
+        "photo",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 5,
+      "correct_fields": 5,
+      "correct_provenance": 5,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 5,
+          "expected": 5,
+          "predicted": 5,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "photo_L2",
+      "split": "train",
+      "level": "L2",
+      "tags": [
+        "photo",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 10,
+      "correct_provenance": 10,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "ready",
+      "predicted_decision": "ready",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "photo_L3",
+      "split": "train",
+      "level": "L3",
+      "tags": [
+        "photo",
+        "completeness",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 15,
+      "correct_fields": 11,
+      "correct_provenance": 11,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "data_source",
+        "battery_cells",
+        "budget_cny",
+        "budget_scope"
+      ],
+      "field_differences": {
+        "data_source": {
+          "expected": "measured",
+          "predicted": "all"
+        },
+        "battery_cells": {
+          "expected": 6,
+          "predicted": null
+        },
+        "budget_cny": {
+          "expected": 1200,
+          "predicted": null
+        },
+        "budget_scope": {
+          "expected": "motor_set",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 3,
+          "predicted": 1,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "inspection_L0",
+      "split": "train",
+      "level": "L0",
+      "tags": [
+        "inspection",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 1,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 9,
+          "expected": 9,
+          "predicted": 9,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "inspection_L1",
+      "split": "train",
+      "level": "L1",
+      "tags": [
+        "inspection",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 5,
+      "correct_fields": 5,
+      "correct_provenance": 5,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 5,
+          "expected": 5,
+          "predicted": 5,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "inspection_L2",
+      "split": "train",
+      "level": "L2",
+      "tags": [
+        "inspection",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 10,
+      "correct_provenance": 10,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "ready",
+      "predicted_decision": "ready",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "inspection_L3",
+      "split": "train",
+      "level": "L3",
+      "tags": [
+        "inspection",
+        "completeness",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 15,
+      "correct_fields": 11,
+      "correct_provenance": 11,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "data_source",
+        "battery_cells",
+        "budget_cny",
+        "budget_scope"
+      ],
+      "field_differences": {
+        "data_source": {
+          "expected": "measured",
+          "predicted": "all"
+        },
+        "battery_cells": {
+          "expected": 6,
+          "predicted": null
+        },
+        "budget_cny": {
+          "expected": 1700,
+          "predicted": null
+        },
+        "budget_scope": {
+          "expected": "motor_set",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 3,
+          "predicted": 1,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "agriculture_L0",
+      "split": "train",
+      "level": "L0",
+      "tags": [
+        "agriculture",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 1,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 9,
+          "expected": 9,
+          "predicted": 9,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "agriculture_L1",
+      "split": "train",
+      "level": "L1",
+      "tags": [
+        "agriculture",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 5,
+      "correct_fields": 5,
+      "correct_provenance": 5,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 5,
+          "expected": 5,
+          "predicted": 5,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "agriculture_L2",
+      "split": "train",
+      "level": "L2",
+      "tags": [
+        "agriculture",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 10,
+      "correct_provenance": 10,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "ready",
+      "predicted_decision": "ready",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "agriculture_L3",
+      "split": "train",
+      "level": "L3",
+      "tags": [
+        "agriculture",
+        "completeness",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 15,
+      "correct_fields": 11,
+      "correct_provenance": 11,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "data_source",
+        "battery_cells",
+        "budget_cny",
+        "budget_scope"
+      ],
+      "field_differences": {
+        "data_source": {
+          "expected": "measured",
+          "predicted": "all"
+        },
+        "battery_cells": {
+          "expected": 6,
+          "predicted": null
+        },
+        "budget_cny": {
+          "expected": 2200,
+          "predicted": null
+        },
+        "budget_scope": {
+          "expected": "motor_set",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 3,
+          "predicted": 1,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "delivery_L0",
+      "split": "dev",
+      "level": "L0",
+      "tags": [
+        "delivery",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 1,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 9,
+          "expected": 9,
+          "predicted": 9,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "delivery_L1",
+      "split": "dev",
+      "level": "L1",
+      "tags": [
+        "delivery",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 5,
+      "correct_fields": 5,
+      "correct_provenance": 5,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 5,
+          "expected": 5,
+          "predicted": 5,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "delivery_L2",
+      "split": "dev",
+      "level": "L2",
+      "tags": [
+        "delivery",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 10,
+      "correct_provenance": 10,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "ready",
+      "predicted_decision": "ready",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "delivery_L3",
+      "split": "dev",
+      "level": "L3",
+      "tags": [
+        "delivery",
+        "completeness",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 15,
+      "correct_fields": 11,
+      "correct_provenance": 11,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "data_source",
+        "battery_cells",
+        "budget_cny",
+        "budget_scope"
+      ],
+      "field_differences": {
+        "data_source": {
+          "expected": "measured",
+          "predicted": "all"
+        },
+        "battery_cells": {
+          "expected": 6,
+          "predicted": null
+        },
+        "budget_cny": {
+          "expected": 2700,
+          "predicted": null
+        },
+        "budget_scope": {
+          "expected": "motor_set",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 3,
+          "predicted": 1,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "high_altitude_L0",
+      "split": "dev",
+      "level": "L0",
+      "tags": [
+        "high_altitude",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 1,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [
+        "altitude_asl_m"
+      ],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 8,
+          "expected": 9,
+          "predicted": 8,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "high_altitude_L1",
+      "split": "dev",
+      "level": "L1",
+      "tags": [
+        "high_altitude",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 5,
+      "correct_fields": 5,
+      "correct_provenance": 5,
+      "unsupported_facts": [
+        "altitude_asl_m"
+      ],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 4,
+          "expected": 5,
+          "predicted": 4,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "high_altitude_L2",
+      "split": "dev",
+      "level": "L2",
+      "tags": [
+        "high_altitude",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 9,
+      "correct_provenance": 9,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "altitude_asl_m"
+      ],
+      "field_differences": {
+        "altitude_asl_m": {
+          "expected": 3000,
+          "predicted": 8
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "ready",
+      "predicted_decision": "ready",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "high_altitude_L3",
+      "split": "dev",
+      "level": "L3",
+      "tags": [
+        "high_altitude",
+        "completeness",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 15,
+      "correct_fields": 10,
+      "correct_provenance": 10,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "altitude_asl_m",
+        "data_source",
+        "battery_cells",
+        "budget_cny",
+        "budget_scope"
+      ],
+      "field_differences": {
+        "altitude_asl_m": {
+          "expected": 3000,
+          "predicted": 8
+        },
+        "data_source": {
+          "expected": "measured",
+          "predicted": "all"
+        },
+        "battery_cells": {
+          "expected": 6,
+          "predicted": null
+        },
+        "budget_cny": {
+          "expected": 3200,
+          "predicted": null
+        },
+        "budget_scope": {
+          "expected": "motor_set",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 3,
+          "predicted": 1,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "long_hover_L0",
+      "split": "test",
+      "level": "L0",
+      "tags": [
+        "long_hover",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 1,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [
+        "target_endurance_min",
+        "endurance_basis"
+      ],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 7,
+          "expected": 9,
+          "predicted": 7,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "long_hover_L1",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "long_hover",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 5,
+      "correct_fields": 5,
+      "correct_provenance": 5,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 5,
+          "expected": 5,
+          "predicted": 5,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "long_hover_L2",
+      "split": "test",
+      "level": "L2",
+      "tags": [
+        "long_hover",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 10,
+      "correct_provenance": 10,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "ready",
+      "predicted_decision": "ready",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "long_hover_L3",
+      "split": "test",
+      "level": "L3",
+      "tags": [
+        "long_hover",
+        "completeness",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 15,
+      "correct_fields": 11,
+      "correct_provenance": 11,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "data_source",
+        "battery_cells",
+        "budget_cny",
+        "budget_scope"
+      ],
+      "field_differences": {
+        "data_source": {
+          "expected": "measured",
+          "predicted": "all"
+        },
+        "battery_cells": {
+          "expected": 6,
+          "predicted": null
+        },
+        "budget_cny": {
+          "expected": 3700,
+          "predicted": null
+        },
+        "budget_scope": {
+          "expected": "motor_set",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 3,
+          "predicted": 1,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "heavy_L0",
+      "split": "test",
+      "level": "L0",
+      "tags": [
+        "heavy",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 1,
+      "correct_fields": 1,
+      "correct_provenance": 0,
+      "unsupported_facts": [
+        "mass_value_kg",
+        "mass_basis"
+      ],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [
+        "purpose"
+      ],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 7,
+          "expected": 9,
+          "predicted": 8,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "heavy_L1",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "heavy",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 5,
+      "correct_fields": 5,
+      "correct_provenance": 5,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 5,
+          "expected": 5,
+          "predicted": 5,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heavy_L2",
+      "split": "test",
+      "level": "L2",
+      "tags": [
+        "heavy",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 10,
+      "correct_provenance": 10,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "ready",
+      "predicted_decision": "ready",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heavy_L3",
+      "split": "test",
+      "level": "L3",
+      "tags": [
+        "heavy",
+        "completeness",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 15,
+      "correct_fields": 11,
+      "correct_provenance": 11,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "data_source",
+        "battery_cells",
+        "budget_cny",
+        "budget_scope"
+      ],
+      "field_differences": {
+        "data_source": {
+          "expected": "measured",
+          "predicted": "all"
+        },
+        "battery_cells": {
+          "expected": 6,
+          "predicted": null
+        },
+        "budget_cny": {
+          "expected": 4200,
+          "predicted": null
+        },
+        "budget_scope": {
+          "expected": "motor_set",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 3,
+          "predicted": 1,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "coaxial_L0",
+      "split": "test",
+      "level": "L0",
+      "tags": [
+        "coaxial",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 1,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 9,
+          "expected": 9,
+          "predicted": 9,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "coaxial_L1",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "coaxial",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 5,
+      "correct_fields": 4,
+      "correct_provenance": 4,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "mass_basis"
+      ],
+      "field_differences": {
+        "mass_basis": {
+          "expected": "frame_payload",
+          "predicted": "payload"
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 5,
+          "expected": 5,
+          "predicted": 5,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "coaxial_L2",
+      "split": "test",
+      "level": "L2",
+      "tags": [
+        "coaxial",
+        "completeness"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 9,
+      "correct_provenance": 9,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "mass_basis"
+      ],
+      "field_differences": {
+        "mass_basis": {
+          "expected": "frame_payload",
+          "predicted": "payload"
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "ready",
+      "predicted_decision": "ready",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "coaxial_L3",
+      "split": "test",
+      "level": "L3",
+      "tags": [
+        "coaxial",
+        "completeness",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 15,
+      "correct_fields": 10,
+      "correct_provenance": 10,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "mass_basis",
+        "data_source",
+        "battery_cells",
+        "budget_cny",
+        "budget_scope"
+      ],
+      "field_differences": {
+        "mass_basis": {
+          "expected": "frame_payload",
+          "predicted": "payload"
+        },
+        "data_source": {
+          "expected": "measured",
+          "predicted": "all"
+        },
+        "battery_cells": {
+          "expected": 6,
+          "predicted": null
+        },
+        "budget_cny": {
+          "expected": 4700,
+          "predicted": null
+        },
+        "budget_scope": {
+          "expected": "motor_set",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 3,
+          "predicted": 1,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "mass_g",
+      "split": "train",
+      "level": "L1",
+      "tags": [
+        "units",
+        "mass_basis"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 3,
+      "correct_provenance": 3,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 7,
+          "expected": 7,
+          "predicted": 7,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "mass_kg",
+      "split": "train",
+      "level": "L1",
+      "tags": [
+        "paraphrase",
+        "mass_basis"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 3,
+      "correct_provenance": 3,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 7,
+          "expected": 7,
+          "predicted": 7,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "mass_ambiguous",
+      "split": "dev",
+      "level": "L1",
+      "tags": [
+        "ambiguity",
+        "mass_basis"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 2,
+      "correct_fields": 2,
+      "correct_provenance": 2,
+      "unsupported_facts": [
+        "mass_basis"
+      ],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 7,
+          "expected": 8,
+          "predicted": 7,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "mass_conflict",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "conflict",
+        "mass_basis"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 0,
+      "correct_fields": 0,
+      "correct_provenance": 0,
+      "unsupported_facts": [
+        "mass_value_kg",
+        "mass_basis"
+      ],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "conflict",
+      "predicted_decision": "clarify",
+      "decision_correct": false,
+      "conflicts_exact": false,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 1,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 8,
+          "expected": 10,
+          "predicted": 8,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "mass_negative",
+      "split": "dev",
+      "level": "L1",
+      "tags": [
+        "invalid_number"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 0,
+      "correct_fields": 0,
+      "correct_provenance": 0,
+      "unsupported_facts": [
+        "mass_value_kg",
+        "mass_basis"
+      ],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "conflict",
+      "predicted_decision": "clarify",
+      "decision_correct": false,
+      "conflicts_exact": false,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 1,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 8,
+          "expected": 10,
+          "predicted": 8,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "duration_hours",
+      "split": "train",
+      "level": "L1",
+      "tags": [
+        "units",
+        "endurance_basis"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 2,
+      "correct_provenance": 2,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "target_endurance_min"
+      ],
+      "field_differences": {
+        "target_endurance_min": {
+          "expected": 45,
+          "predicted": 0.75
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 7,
+          "expected": 7,
+          "predicted": 7,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "duration_seconds",
+      "split": "train",
+      "level": "L1",
+      "tags": [
+        "units",
+        "endurance_basis"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 2,
+      "correct_provenance": 2,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "target_endurance_min"
+      ],
+      "field_differences": {
+        "target_endurance_min": {
+          "expected": 45,
+          "predicted": 2700
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 7,
+          "expected": 7,
+          "predicted": 7,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 1,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "duration_ambiguous",
+      "split": "dev",
+      "level": "L1",
+      "tags": [
+        "ambiguity",
+        "endurance_basis"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 3,
+      "correct_provenance": 3,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 8,
+          "expected": 8,
+          "predicted": 8,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "duration_mission",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "endurance_basis",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 2,
+      "correct_provenance": 2,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "endurance_basis"
+      ],
+      "field_differences": {
+        "endurance_basis": {
+          "expected": "mission",
+          "predicted": "unspecified"
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 7,
+          "expected": 7,
+          "predicted": 8,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 1,
+          "predicted": 0,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "height_asl_agl",
+      "split": "dev",
+      "level": "L1",
+      "tags": [
+        "altitude_vs_height",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 3,
+      "correct_provenance": 3,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 8,
+          "expected": 8,
+          "predicted": 8,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 1,
+          "predicted": 1,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "distance_one_way",
+      "split": "train",
+      "level": "L1",
+      "tags": [
+        "units",
+        "distance_basis"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 3,
+      "correct_provenance": 3,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 9,
+          "expected": 9,
+          "predicted": 9,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 1,
+          "predicted": 1,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "distance_round_trip",
+      "split": "train",
+      "level": "L1",
+      "tags": [
+        "distance_basis"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 3,
+      "correct_provenance": 3,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 9,
+          "expected": 9,
+          "predicted": 9,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 1,
+          "predicted": 1,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "distance_ambiguous",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "ambiguity",
+        "distance_basis"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 3,
+      "correct_provenance": 3,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 10,
+          "expected": 10,
+          "predicted": 10,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 1,
+          "predicted": 1,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "budget_aircraft",
+      "split": "dev",
+      "level": "L1",
+      "tags": [
+        "budget_scope",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [
+        "mass_value_kg",
+        "mass_basis"
+      ],
+      "wrong_or_missing_fields": [
+        "budget_cny",
+        "budget_scope"
+      ],
+      "field_differences": {
+        "budget_cny": {
+          "expected": 8000,
+          "predicted": null
+        },
+        "budget_scope": {
+          "expected": "aircraft",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 7,
+          "expected": 9,
+          "predicted": 7,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 1,
+          "predicted": 1,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "budget_ambiguous",
+      "split": "dev",
+      "level": "L1",
+      "tags": [
+        "ambiguity",
+        "budget_scope"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "budget_cny",
+        "budget_scope"
+      ],
+      "field_differences": {
+        "budget_cny": {
+          "expected": 8000,
+          "predicted": null
+        },
+        "budget_scope": {
+          "expected": "unspecified",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 9,
+          "expected": 10,
+          "predicted": 9,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 1,
+          "predicted": 0,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "battery_cells",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "battery_cells",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 4,
+      "correct_fields": 3,
+      "correct_provenance": 3,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "battery_cells"
+      ],
+      "field_differences": {
+        "battery_cells": {
+          "expected": 8,
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 7,
+          "expected": 7,
+          "predicted": 7,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 1,
+          "predicted": 0,
+          "exact": false
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "budget_negative",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "invalid_number",
+        "budget_scope"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 2,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "budget_scope"
+      ],
+      "field_differences": {
+        "budget_scope": {
+          "expected": "motor_set",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "conflict",
+      "predicted_decision": "clarify",
+      "decision_correct": false,
+      "conflicts_exact": false,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 1,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 9,
+          "expected": 9,
+          "predicted": 9,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "fixed_wing",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "out_of_scope"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 2,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "airframe"
+      ],
+      "field_differences": {
+        "airframe": {
+          "expected": "fixed_wing",
+          "predicted": "6:1"
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "out_of_scope",
+      "predicted_decision": "clarify",
+      "decision_correct": false,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 8,
+          "expected": 8,
+          "predicted": 9,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "new_task_reset",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "new_task",
+        "history"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 1,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 9,
+          "expected": 9,
+          "predicted": 9,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "update_duration",
+      "split": "test",
+      "level": "L3",
+      "tags": [
+        "update",
+        "history"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 10,
+      "correct_provenance": 9,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [
+        "purpose"
+      ],
+      "expected_decision": "ready",
+      "predicted_decision": "ready",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "update_mass",
+      "split": "test",
+      "level": "L3",
+      "tags": [
+        "update",
+        "history"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 10,
+      "correct_provenance": 10,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "ready",
+      "predicted_decision": "ready",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "negative_altitude",
+      "split": "dev",
+      "level": "L1",
+      "tags": [
+        "altitude_vs_height",
+        "negative_valid"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 2,
+      "correct_fields": 2,
+      "correct_provenance": 2,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 8,
+          "expected": 8,
+          "predicted": 8,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "selector_mass_range",
+      "split": "test",
+      "level": "L3",
+      "tags": [
+        "selector_range",
+        "no_silent_clamping"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 10,
+      "correct_provenance": 10,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 1,
+          "predicted": 1,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "selector_time_range",
+      "split": "test",
+      "level": "L3",
+      "tags": [
+        "selector_range",
+        "no_silent_clamping"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 10,
+      "correct_fields": 10,
+      "correct_provenance": 10,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 1,
+          "expected": 1,
+          "predicted": 1,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "speed_not_distance",
+      "split": "train",
+      "level": "L1",
+      "tags": [
+        "number_disambiguation"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 3,
+      "correct_provenance": 3,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 7,
+          "expected": 7,
+          "predicted": 7,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "negated_airframe",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "negation"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 2,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "airframe"
+      ],
+      "field_differences": {
+        "airframe": {
+          "expected": "4:1",
+          "predicted": "6:1"
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 8,
+          "expected": 8,
+          "predicted": 8,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "custom_aero",
+      "split": "dev",
+      "level": "L3",
+      "tags": [
+        "aero_custom"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 11,
+      "correct_fields": 11,
+      "correct_provenance": 9,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [],
+      "field_differences": {},
+      "provenance_mismatches": [
+        "aero_shape",
+        "aero_coef"
+      ],
+      "expected_decision": "ready",
+      "predicted_decision": "clarify",
+      "decision_correct": false,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 2,
+          "exact": false
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 0,
+          "predicted": 0,
+          "exact": true
+        }
+      },
+      "passed": false
+    },
+    {
+      "case_id": "budget_missing_price",
+      "split": "test",
+      "level": "L1",
+      "tags": [
+        "price_coverage",
+        "unsupported_constraints"
+      ],
+      "valid": true,
+      "errors": [],
+      "gold_fields": 3,
+      "correct_fields": 1,
+      "correct_provenance": 1,
+      "unsupported_facts": [],
+      "wrong_or_missing_fields": [
+        "budget_cny",
+        "budget_scope"
+      ],
+      "field_differences": {
+        "budget_cny": {
+          "expected": 1500,
+          "predicted": null
+        },
+        "budget_scope": {
+          "expected": "motor_set",
+          "predicted": null
+        }
+      },
+      "provenance_mismatches": [],
+      "expected_decision": "clarify",
+      "predicted_decision": "clarify",
+      "decision_correct": true,
+      "conflicts_exact": true,
+      "conflict_counts": {
+        "tp": 0,
+        "expected": 0,
+        "predicted": 0
+      },
+      "sets": {
+        "missing_fields": {
+          "tp": 9,
+          "expected": 9,
+          "predicted": 9,
+          "exact": true
+        },
+        "unsupported_constraints": {
+          "tp": 0,
+          "expected": 1,
+          "predicted": 0,
+          "exact": false
+        }
+      },
+      "passed": false
+    }
+  ],
+  "run": {
+    "created_at_utc": "2026-10-23T04:52:13.778369+00:00",
+    "benchmark_sha256": "e8ee3ef0c1355c99f64db0999780d4c849086bf2d13aec808da4e1de3f4f8a90",
+    "adapter_sha256": "0dd215b85c48bf48959fbc9a14cde627032d2949e589cf263b7c83965cc68dd1",
+    "producer": "legacy_local_parser_plus_v1_policy_adapter",
+    "legacy_parser_sha256": "f30c379e5893155d9c90dfa8d9ec5d9aa8945006d6b670e9f3b82d6e18fefb31",
+    "php_executable": "C:\\wamp\\bin\\php\\php5.5.12\\php.exe"
+  }
+}

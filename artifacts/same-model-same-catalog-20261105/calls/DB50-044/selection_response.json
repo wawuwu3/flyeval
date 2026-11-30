@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "http_status": 200,
+  "transport_error_code": 0,
+  "error": null,
+  "model_requested": "deepseek-v4-flash",
+  "model_returned": "deepseek-flash",
+  "response_id": "0006f222-f803-49ae-b6f4-966f639615d7",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "prompt_tokens": 176918,
+    "completion_tokens": 20922,
+    "total_tokens": 197840,
+    "prompt_tokens_details": {
+      "cached_tokens": 176000
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 20459
+    },
+    "prompt_cache_hit_tokens": 176000,
+    "prompt_cache_miss_tokens": 918
+  },
+  "finish_reason": "stop",
+  "elapsed_sec": 119.79,
+  "content": "{\"candidate_id\":\"C0323\",\"battery_type\":\"liion\",\"battery_capacity_mah\":73300,\"frame_mm\":1200,\"reason\":\"选择C0323：HLY W60-35B KV220电机，配Carbon 22x5.5桨，6S电压，Hobbywing XRotor PRO 40A电调，六旋翼使用。按14.0kg、海拔600m密度约0.94折算，单桨悬停等效推力约2.48kg；用该行tKgiAp曲线估算单桨悬停电流约11.6A，约为MaxCurrent 25A的46%，满足<=80%。总悬停功率估算约1.50kW。动力组质量按6×0.4723×1.05≈2.98kg，机架按总重16%预留约2.24kg，任务设备按约1.9kg估计，则可用6S Li-ion电池质量约6.88kg；按230Wh/kg、约73.3Ah设计，标称能量约1.58kWh，可用约1.35kWh，估算悬停约54min，满足36min目标。最大总推力约6×4.078≈24.5kg，海平面推重比约1.75，600m海拔后仍明显大于1.2。22英寸桨建议约1200mm轴距以保证桨间距。\",\"uncertainties\":\"任务设备质量按约1.9kg假设；若实际设备更重，需减小电池容量或调整机架/任务配置。悬停电流、功率和续航由数据库曲线按海平面参考、600m密度修正和Li-ion 3.6V/节估算，未计电压跌落、ESC效率、气温及电池老化。电池能量密度、可用容量比0.85和机架16%总重为设计假设。最大推力与推重比为数据库标称值折算，海拔下实际推力会下降。22英寸桨在1200mm轴距下仍需校核桨尖间隙、机架刚度与振动。电调热余量和Li-ion pack持续C率需实测验证。\"}",
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "0006f222-f803-49ae-b6f4-966f639615d7",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 176918,
+        "completion_tokens": 20922,
+        "total_tokens": 197840,
+        "prompt_tokens_details": {
+          "cached_tokens": 176000
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 20459
+        },
+        "prompt_cache_hit_tokens": 176000,
+        "prompt_cache_miss_tokens": 918
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 119.79,
+      "content": "{\"candidate_id\":\"C0323\",\"battery_type\":\"liion\",\"battery_capacity_mah\":73300,\"frame_mm\":1200,\"reason\":\"选择C0323：HLY W60-35B KV220电机，配Carbon 22x5.5桨，6S电压，Hobbywing XRotor PRO 40A电调，六旋翼使用。按14.0kg、海拔600m密度约0.94折算，单桨悬停等效推力约2.48kg；用该行tKgiAp曲线估算单桨悬停电流约11.6A，约为MaxCurrent 25A的46%，满足<=80%。总悬停功率估算约1.50kW。动力组质量按6×0.4723×1.05≈2.98kg，机架按总重16%预留约2.24kg，任务设备按约1.9kg估计，则可用6S Li-ion电池质量约6.88kg；按230Wh/kg、约73.3Ah设计，标称能量约1.58kWh，可用约1.35kWh，估算悬停约54min，满足36min目标。最大总推力约6×4.078≈24.5kg，海平面推重比约1.75，600m海拔后仍明显大于1.2。22英寸桨建议约1200mm轴距以保证桨间距。\",\"uncertainties\":\"任务设备质量按约1.9kg假设；若实际设备更重，需减小电池容量或调整机架/任务配置。悬停电流、功率和续航由数据库曲线按海平面参考、600m密度修正和Li-ion 3.6V/节估算，未计电压跌落、ESC效率、气温及电池老化。电池能量密度、可用容量比0.85和机架16%总重为设计假设。最大推力与推重比为数据库标称值折算，海拔下实际推力会下降。22英寸桨在1200mm轴距下仍需校核桨尖间隙、机架刚度与振动。电调热余量和Li-ion pack持续C率需实测验证。\"}"
+    }
+  ]
+}

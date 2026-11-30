@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "http_status": 200,
+  "transport_error_code": 0,
+  "error": null,
+  "model_requested": "deepseek-v4-flash",
+  "model_returned": "deepseek-flash",
+  "response_id": "1638c6e4-22d9-4c8e-be12-5c4503717bbd",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "prompt_tokens": 176696,
+    "completion_tokens": 10294,
+    "total_tokens": 186990,
+    "prompt_tokens_details": {
+      "cached_tokens": 176000
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 9752
+    },
+    "prompt_cache_hit_tokens": 176000,
+    "prompt_cache_miss_tokens": 696
+  },
+  "finish_reason": "stop",
+  "elapsed_sec": 60.367,
+  "content": "{\"candidate_id\":\"C1530\",\"battery_type\":\"lipo\",\"battery_capacity_mah\":33000,\"frame_mm\":1000,\"reason\":\"选择数据库行 C1530（T-MOTOR MN4112 KV320 + T-MOTOR P17X5.8CF，6S，T-MOTOR AIR 40A）。该行绑定电机/螺旋桨/电调/电压，不替换。按六旋翼、总重11.0kg估计：单电机需推力约11/6=1.833kg；考虑truCoef=0.96后参考推力约1.91kg，由该行系数估算单电机悬停电流约9.4A，总电流含0.6A辅助约57A，6S LiPo按21.6V估算悬停功率约1.23kW。设计6S 33000mAh LiPo，可用能量约0.85×33×21.6≈606Wh，估计悬停约29.5min，满足28min目标并留少量余量。动力最大推力约6×3.639=21.8kg，推重比约1.98；按1.2推重比需求单电机约2.2kg时估算电流约12.4A，远低于40A电调/该行MaxCurrent的80%，电流利用率安全。动力装机质量约6×0.224×1.05≈1.41kg；电池按182.1Wh/kg粗估约3.9kg；按总重16%预留机架约1.76kg，则任务设备余量约3.9kg。1000mm六旋翼开放机架可为17英寸桨提供相邻桨间距余量，适合大型活动高位航拍并保留较高安全余量。\",\"uncertainties\":\"悬停时间、电流和电池质量均为估计：该行系数并非完整实测曲线，truCoef与电压跌落、ESC/电机损耗、桨效、温升及80m海拔影响会带来偏差；电池质量仅按能量密度粗算，未计Pack结构、线束和连接器；1000mm机架与任务设备重量需按实际结构复核，若设备超过约3.8-3.9kg或实际悬停功率偏高，28min目标可能不足；33000mAh为设计容量，不对应商品SKU，建议试飞标定悬停电流后微调容量。只做了一次方案选择，未调用外部评估器或验证工具。\"}",
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "1638c6e4-22d9-4c8e-be12-5c4503717bbd",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 176696,
+        "completion_tokens": 10294,
+        "total_tokens": 186990,
+        "prompt_tokens_details": {
+          "cached_tokens": 176000
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 9752
+        },
+        "prompt_cache_hit_tokens": 176000,
+        "prompt_cache_miss_tokens": 696
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 60.367,
+      "content": "{\"candidate_id\":\"C1530\",\"battery_type\":\"lipo\",\"battery_capacity_mah\":33000,\"frame_mm\":1000,\"reason\":\"选择数据库行 C1530（T-MOTOR MN4112 KV320 + T-MOTOR P17X5.8CF，6S，T-MOTOR AIR 40A）。该行绑定电机/螺旋桨/电调/电压，不替换。按六旋翼、总重11.0kg估计：单电机需推力约11/6=1.833kg；考虑truCoef=0.96后参考推力约1.91kg，由该行系数估算单电机悬停电流约9.4A，总电流含0.6A辅助约57A，6S LiPo按21.6V估算悬停功率约1.23kW。设计6S 33000mAh LiPo，可用能量约0.85×33×21.6≈606Wh，估计悬停约29.5min，满足28min目标并留少量余量。动力最大推力约6×3.639=21.8kg，推重比约1.98；按1.2推重比需求单电机约2.2kg时估算电流约12.4A，远低于40A电调/该行MaxCurrent的80%，电流利用率安全。动力装机质量约6×0.224×1.05≈1.41kg；电池按182.1Wh/kg粗估约3.9kg；按总重16%预留机架约1.76kg，则任务设备余量约3.9kg。1000mm六旋翼开放机架可为17英寸桨提供相邻桨间距余量，适合大型活动高位航拍并保留较高安全余量。\",\"uncertainties\":\"悬停时间、电流和电池质量均为估计：该行系数并非完整实测曲线，truCoef与电压跌落、ESC/电机损耗、桨效、温升及80m海拔影响会带来偏差；电池质量仅按能量密度粗算，未计Pack结构、线束和连接器；1000mm机架与任务设备重量需按实际结构复核，若设备超过约3.8-3.9kg或实际悬停功率偏高，28min目标可能不足；33000mAh为设计容量，不对应商品SKU，建议试飞标定悬停电流后微调容量。只做了一次方案选择，未调用外部评估器或验证工具。\"}"
+    }
+  ]
+}

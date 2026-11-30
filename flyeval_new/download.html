@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	
+<title>flyeval - 多旋翼在线性能评估-预估多旋翼的悬停时间载重能力飞行速度|多旋翼飞行器设计与控制|飞行在线评测|性能评测|四旋翼评估评测|无人机性能评估|优化设计|北航可靠飞行控制组</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="keywords" content="flyeval,无人机,多旋翼,四旋翼,多轴,四轴,性能,评测,评估,估算,电机,电调,电池,航模,模型,飞机,转速,飞行速度,阻力,转动惯量,基于模型开发" />   
+<meta name="description" id="descShare" content="多旋翼无人机的性能评估,飞行评测,估算各项性能.用户可简单地输入电机,电池,电调,螺旋桨,构型,海拔,温度,气动外形等信息,估算多旋翼的悬停时间,载重能力,飞行速度,飞行距离,数学模型等结果." />
+    <!-- Always force latest IE rendering engine (even in intranet) & Chrome Frame -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" id="descShare" content="" />
+<link href="css/style.css" rel="stylesheet" type="text/css" />
+<link rel="icon" href="images/logo1.png" type=" image/png" />
+<link rel="stylesheet" href="css/chosen.css"  type="text/css"/>
+<link href="css/videos.css" rel="stylesheet" type="text/css" />
+<link  href="css/lrtk.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="css/share.min.css"  type="text/css"/>
+</head>
+<body>
+	
+		
+<div class="main">
+  <div class="header">
+    <div class="block_header">
+      <a href="eval.html">
+      <div class="logo"><img id="logo_head" src="images/logo1.png" height="60" border="0" alt="logo" /></div>
+      <div class="LabName">RflySim</div></a>
+      <div class="clr"></div>
+      <div class="menu1">
+        <ul id="nav">
+          <li class="mainlevel"><a href="eval.html"><span id="uiHomeText"></span></a></li>
+          <li class="mainlevel"><a href="design.html"><span id="uiDesignText"></span></a></li>
+          <li class="mainlevel"><a href="https://rflysim.com"><span id="uiCourseText"></span></a></li>  
+          <li class="mainlevel"><a href="download.html"><span id="uiDownloadText"></span></a></li>           
+          <li class="mainlevel"><a href="contact.html"><span id="uiContactText"></span></a></li>      
+          <li class="mainlevel"  ><a ><span id="uiLangText"></span></a>
+          	<ul> 
+          		<li ><a href="javascript:applyItemLang('en');" onclick="javascript:rollUp(this);"><span id="uiLang0Text">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;English&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></a></li>
+          		<li ><a href="javascript:applyItemLang('zh');" onclick="javascript:rollUp(this);"><span id="uiLang1Text">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Chinese&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></a></li>        
+          	</ul>          	
+          </li>
+        </ul>
+      </div>       
+        
+  	</div>
+	</div>
+
+  <div class="clr"></div>
+  <div class="body">
+    <div class="body_resize1">
+
+      <div class="ContentRec" style="width: 950px;">
+
+		<div  class="serv"  id="Download" style="width: 950px;">                  
+       <div >  
+        <div style="float:left;"><div id="CourseDownloadText" style="width: 650px;float:left;"></div> <div style="float:right;"><img src="images/Feisi.jpg" width="230px"></div></div>
+          <div class="bg" style="margin:0px 0px 10px 0px;"></div>
+           <form action="php/contact.php" method="post" id="contactform">
+            <ol>
+              <li>
+                <label for="name"><span id="contactNameText"></span> <span style="color:#f00;">*</span></label>
+                <input id="name" name="name" class="text" style="width: 890px;"/>
+              </li>
+              <li>
+                <label for="email"><span id="contactEmailText"></span> <span style="color:#f00;">*</span></label>
+                <input id="email" name="email" class="text" style="width: 890px;" />
+              </li>
+              <li>
+                <label for="company"><span id="contactCompText"></span><span style="color:#f00;">*</span></label>
+                <input id="company" name="company" class="text" style="width: 890px;" />
+              </li>
+              <li>
+                <label for="subject"><span id="contactSubjText"></span></label>
+                <input id="subject" name="subject" class="text" style="width: 890px;" />
+              </li>
+              <li>
+                <label for="message"><span id="contactMsgText"></span> <span style="color:#f00;">*</span></label>
+                <textarea id="message" name="message" rows="6" cols="50" style="width: 890px;"></textarea>
+              </li>
+              <li class="buttons">
+                <button id="reqDwnldBtn" type="submit" style="width:auto;height:auto;background:#fff;margin:5px 0px;padding:8px 25px;"><span id="contSendMsgText"></span></button>
+              </li>
+          </ol>
+        </form>
+  
+	      </div>        
+		</div>	
+
+      <div class="clr"></div>
+    </div>
+    <div class="clr"></div>
+  </div>
+      </div>  
+
+    
+  <div class="footer">
+    <div class="resize">
+      <div >
+        <p class="footer_logo"><a href="eval.html"><img id="logo_foot" src="images/logo3.png" width="auto" height="50" border="0" /></a></p>
+        <p>Copyright © flyeval.com All Rights Reserved.<br />
+          <a href="eval.html">Home</a> | <a target="_blank" href="contact.html">Contact</a> | ICP证：<a target="_blank" href="http://beian.miit.gov.cn">京ICP备16006161号-1/-3</a></p>
+      </div>
+    </div>
+    <p class="clr"></p>
+  </div>
+  <script type="text/javascript" src="js/jquery.min.js"></script>
+<script language="javascript" type="text/javascript" src="js/jquery.imgbox.pack.js"></script>
+<script language="javascript" type="text/javascript" src="js/jquery.cookie.js"></script>
+<script language="javascript" type="text/javascript" src="js/preLoad.js" ></script>
+<script language="javascript" type="text/javascript" src="js/langData.js?v=20260715_course" ></script>
+<script language="javascript" type="text/javascript" src="js/player.js"></script>   
+<script language="javascript" type="text/javascript" src="js/mian.js"></script>
+<script language="javascript" type="text/javascript" src="js/langs.js" ></script>
+<script language="javascript" type="text/javascript" src="js/ajaxFeed.js" ></script>
+
+</body>
+</html>

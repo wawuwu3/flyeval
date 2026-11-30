@@ -1,0 +1,255 @@
+{
+  "case_id": "DB50-043",
+  "domain": "工业维护",
+  "scenario": "光伏电站热斑巡检",
+  "task": {
+    "airframe": "4:1",
+    "allup_weight_kg": 4.5,
+    "target_hover_min": 38.0,
+    "altitude_m": 100.0
+  },
+  "substitution": {
+    "propeller_model": "MP 17X5.8",
+    "battery_type": "liion",
+    "battery_cells": 6,
+    "battery_capacity_mah": 19000
+  },
+  "flyeval_design": {
+    "uid": "8372d9c2fd97c56878ad6893bfcf7d97",
+    "full_match": true,
+    "endurance_ratio": 0.99613179131151,
+    "motor": {
+      "brand": "HobbyWing",
+      "model": "M4006 HighProt KV330",
+      "kv": 330,
+      "voltage_s": 6,
+      "max_current_a": 15.8,
+      "single_max_thrust_kg": 2.35,
+      "max_thrust_efficiency_g_w": 16,
+      "powertrain_unit_mass_kg": 0.13,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "Hobbywing XRotor 40A"
+    },
+    "propeller": {
+      "model": "MP 17X5.8",
+      "diameter_inch": 17
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 6S-21.6V-10.7C-19000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 21.6,
+      "capacity_mah": 19000,
+      "selected_c": 10.7,
+      "required_c": 3.8,
+      "energy_wh": 410.4,
+      "estimated_mass_kg": 1.78
+    },
+    "aircraft": {
+      "frame_mm": 750,
+      "total_weight_kg": 4.5,
+      "hover_time_min": 37.9,
+      "payload_margin_kg": 1.4,
+      "max_forward_speed_m_s": 11.4
+    },
+    "performance": {
+      "hover_total_current_a": 25.6,
+      "hover_current_per_motor_a": 6.25,
+      "thrust_weight_ratio": 2.09,
+      "hover_efficiency_g_w": 8.14
+    },
+    "combo": "HobbyWing|M4006 HighProt KV330|6|MP 17X5.8|19000|liion"
+  },
+  "flyeval_forward": {
+    "request": {
+      "action": "calculate",
+      "frame": "QUAD",
+      "weight_mode": 0,
+      "weight": 4.5,
+      "frame_size_mm": 750,
+      "aero_shape": "2",
+      "aero_custom": 2.4,
+      "altitude": 100.0,
+      "temperature": 25,
+      "aux_current": 0.6,
+      "battery_capacity": 19000,
+      "battery_type": "liion",
+      "battery_weight": "",
+      "brand": "HobbyWing",
+      "model": "M4006 HighProt KV330",
+      "voltage": 6,
+      "prop": "MP 17X5.8"
+    },
+    "response": {
+      "success": true,
+      "result": {
+        "hover_time_min": 37.7,
+        "motor_brand": "HobbyWing",
+        "motor_model": "M4006 HighProt KV330",
+        "prop_model": "MP 17X5.8",
+        "esc": "Hobbywing XRotor 40A",
+        "weight_mode_label": "整机重量（含全部部件）",
+        "implicit_frame_mass_kg": null,
+        "total_weight_kg": 4.5,
+        "hover_current_total_a": 25.68,
+        "hover_current_single_a": 6.27,
+        "battery_voltage_v": 21.6,
+        "battery_calc_voltage_v": 21.6,
+        "voltage_ratio": 0.9,
+        "battery_type": "liion",
+        "battery_type_label": "Li-ion（三元锂）",
+        "battery_capacity_mah": 19000,
+        "battery_cells": 6,
+        "usable_ratio_pct": 85,
+        "thrust_ratio": 2.08,
+        "current_usage_pct": 39.7,
+        "hover_throttle_pct": 79.2,
+        "hover_eff_gw": 8.11,
+        "estimated_battery_mass_kg": 1.78,
+        "battery_mass_kg": 1.78,
+        "battery_mass_source": "按能量密度估算",
+        "battery_energy_density_whkg": 230,
+        "power_combo_mass_kg": 0.55,
+        "power_combo_factor": 1.05,
+        "power_mass_kg": 2.33,
+        "basic_info": {
+          "hover_time_min": 37.74,
+          "hover_time_bar_pct": 64.2,
+          "remaining_load_kg": 0.09,
+          "remaining_load_bar_pct": 8.2,
+          "max_altitude_km": 2.22,
+          "max_altitude_bar_pct": 42.5,
+          "range_km": 19.64,
+          "range_bar_pct": 79.7,
+          "max_speed_ms": 11.4,
+          "max_speed_bar_pct": 53.2
+        },
+        "hover_perf": {
+          "time_min": 37.74,
+          "throttle_pct": 79.2,
+          "motor_current_a": 6.27,
+          "motor_rpm": 5541.1,
+          "motor_power_w": 97.5,
+          "battery_voltage_v": 21.1,
+          "battery_current_a": 25.7,
+          "efficiency_pct": 72.1
+        },
+        "max_perf": {
+          "time_min": 13.4,
+          "lift_n": 91.9,
+          "motor_current_a": 17.9,
+          "motor_rpm": 7995.5,
+          "motor_power_w": 338.6,
+          "battery_voltage_v": 23.7,
+          "battery_current_a": 72.3,
+          "efficiency_pct": 79.2
+        },
+        "overall_perf": {
+          "normal_time_min": 34.7,
+          "total_weight_kg": 4.5,
+          "remaining_load_kg": 0.09,
+          "max_altitude_km": 2.22,
+          "max_tilt_deg": 33.1,
+          "max_speed_ms": 11.4,
+          "forward_throttle_pct": 90,
+          "forward_available_thrust_kg": 5.37,
+          "forward_motor_current_a": 8.58,
+          "forward_battery_voltage_v": 20.86,
+          "forward_curve_source": "formula",
+          "range_km": 19.64,
+          "wind_level": 4
+        },
+        "math_model": {
+          "mass_kg": 4.5,
+          "g": 9.81,
+          "jxx": "6.356e-2",
+          "jyy": "6.356e-2",
+          "jzz": "1.026e-1",
+          "d_m": 0.375,
+          "ct": "3.277e-5",
+          "cm": "4.990e-7",
+          "cr": 697.74,
+          "wb": 27.79,
+          "jm": "8.20e-4",
+          "tm": 0.0039,
+          "cd": "1.849e-1",
+          "cmd": "2.533e-2"
+        },
+        "model_detail": {
+          "frame_mm": 750,
+          "frame_mm_est": 680,
+          "frame_mm_source": "input",
+          "aero_coef": 2.4,
+          "aero_shape_label": "一般",
+          "aero_shape_source": "preset",
+          "prop_weight_kg_est": 0.0624,
+          "motor_weight_kg_est": 0.0421,
+          "esc_weight_kg_est": 0.0255,
+          "motor_radius_m_est": 0.025,
+          "motor_resistance_ohm_est": 0.08037,
+          "battery_pack_resistance_ohm_est": 0.02122,
+          "uavprop_points_matched": 0
+        },
+        "safety_warnings": [],
+        "notices": [
+          "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+          "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+          "partial_curve_estimated"
+        ],
+        "warnings": [
+          "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+          "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+          "partial_curve_estimated"
+        ]
+      }
+    },
+    "elapsed_sec": 0.16
+  },
+  "flyeval_metrics": {
+    "evaluated": true,
+    "hover_time_min": 37.7,
+    "normal_time_min": 34.7,
+    "hover_current_a": 25.68,
+    "hover_throttle_pct": 79.2,
+    "thrust_ratio": 2.08,
+    "remaining_load_kg": 0.09,
+    "curve_points": 0,
+    "warnings": [],
+    "hover_target_met": false,
+    "strict_predicted_pass": false
+  },
+  "llm_original_design": {
+    "type": "json_object",
+    "motor_brand": "T-Motor",
+    "motor_model": "MN4014 KV330",
+    "propeller_model": "T-Motor P16x5.4（CW/CCW 成对）",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 18000,
+    "esc_model": "Hobbywing XRotor 40A",
+    "frame_mm": 700,
+    "predicted_hover_min": 38,
+    "reasoning_brief": "四旋翼总重4.5 kg时，悬停每轴约1.125 kg。选用6S低KV的MN4014配16英寸桨，以降低悬停功率；按普通开放机架和一般气动外形，悬停功率估计约480-520 W。6S 18 Ah三元Li-ion约400 Wh，按80%可用容量约320 Wh，对应约37-40 min。40A电调可覆盖悬停及温和爬升电流，700 mm轴距可容纳16英寸桨并保留间隙。",
+    "uncertainties": "电机/桨实测效率、电池实际可用容量与内阻、悬停功率和整机气动效率均未通过外部数据库或试飞验证；predicted_hover_min为估计值，实际可能在34-41 min；若电池放电深度低于80%或悬停功率高于520 W，将达不到38 min。"
+  },
+  "llm_motor_kept": {
+    "brand": "T-Motor",
+    "model": "MN4014 KV330"
+  },
+  "llm_esc_kept": "Hobbywing XRotor 40A",
+  "llm_frame_mm_kept": 700,
+  "llm_match_status": "swapped_prop_not_tested_with_motor",
+  "llm_swapped_forward": null,
+  "llm_swapped_metrics": null
+}

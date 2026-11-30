@@ -1,0 +1,27 @@
+.env
+*.env
+.env.backup_*
+*.backup_*
+php/config/database.local.php
+php/config/price-review.local.php
+__pycache__/
+*.pyc
+tools/__pycache__/
+logreport/*.log
+
+# T-MOTOR 官网爬取的详情图缓存（体积大，不入库）
+flyeval_new/data/tmotor_images/
+
+# 数据流水线运行日志与临时输出（可再生，不入库）
+flyeval_new/data/*_log.txt
+flyeval_new/data/*.log
+flyeval_new/data/chars_out.txt
+
+# 本地运行记录、桌面浏览器配置和历史业务库
+/.data/
+/desktop/dist/FlyEvalWorkbench-data/
+*.lnk
+*.log
+**/bdm258386620_db.sql
+/数据库文件/备份/20260725Update/旧网站备份/
+/数据库文件/备份/20260725Update/webroot/

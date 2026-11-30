@@ -1,0 +1,89 @@
+{
+  "initial": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 4.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": null,
+      "altitude_m": 100,
+      "battery": "liion"
+    },
+    "clarify_fields": [
+      "endurance_basis"
+    ],
+    "priorities": [
+      "safety",
+      "payload"
+    ]
+  },
+  "final": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 4.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 100,
+      "battery": "liion"
+    },
+    "clarify_fields": [],
+    "priorities": [
+      "safety",
+      "payload"
+    ]
+  },
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "adb92013-12b0-4998-a552-0a364a547d68",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 380,
+      "completion_tokens": 1189,
+      "total_tokens": 1569,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1118
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 252
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 9.505,
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":4.5,\"mass_basis\":\"all_up\",\"endurance_min\":25,\"endurance_basis\":null,\"altitude_m\":100,\"battery\":\"liion\"},\"clarify_fields\":[\"endurance_basis\"],\"priorities\":[\"safety\",\"payload\"]}"
+  },
+  "clarification_reply": "补充确认。要求悬停至少25分钟。",
+  "followup": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "834f8fee-3391-45b5-b64f-62257f20eb42",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 464,
+      "completion_tokens": 181,
+      "total_tokens": 645,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 115
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 208
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 2.534,
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":4.5,\"mass_basis\":\"all_up\",\"endurance_min\":25,\"endurance_basis\":\"hover\",\"altitude_m\":100,\"battery\":\"liion\"},\"clarify_fields\":[],\"priorities\":[\"safety\",\"payload\"]}"
+  }
+}

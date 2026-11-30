@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-039",
+  "prompt": "请为“园区夜间安防巡逻”设计一架四旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为5.5kg，目标悬停时间为38分钟，起飞地海拔200米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN4014 KV400\",\"propeller_model\":\"T-Motor P16x5.4\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":30000,\"esc_model\":\"T-Motor AIR 40A\",\"frame_mm\":700,\"predicted_hover_min\":38,\"reasoning_brief\":\"按5.5kg四旋翼、悬停单电机推力约1.38kg选型：T-Motor MN4014 KV400配16x5.4桨在6S下可覆盖悬停并保留约1.6-1.8倍推力余量；700mm开放碳纤机架可容纳16英寸桨并留出桨尖间隙。电池采用6S三元Li-ion约30Ah，标称能量约666Wh，按可用80%和悬停功率约650-750W估算，悬停约38分钟；200m海拔对拉力影响较小，按估计修正。\",\"uncertainties\":\"predicted_hover_min为基于悬停功率650-750W、电池可用容量80%、电调/电机效率未实测的估计，实际可能在34-42分钟；MN4014 KV400与P16x5.4组合的拉力/电流曲线、30Ah Li-ion pack重量与持续放电能力、整机气动干扰和任务设备功耗均需样机实测确认；若电池pack重量超过约2.8kg或悬停功率高于750W，则38分钟目标可能达不到。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN4014 KV400",
+    "propeller_model": "T-Motor P16x5.4",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 30000,
+    "esc_model": "T-Motor AIR 40A",
+    "frame_mm": 700,
+    "predicted_hover_min": 38,
+    "reasoning_brief": "按5.5kg四旋翼、悬停单电机推力约1.38kg选型：T-Motor MN4014 KV400配16x5.4桨在6S下可覆盖悬停并保留约1.6-1.8倍推力余量；700mm开放碳纤机架可容纳16英寸桨并留出桨尖间隙。电池采用6S三元Li-ion约30Ah，标称能量约666Wh，按可用80%和悬停功率约650-750W估算，悬停约38分钟；200m海拔对拉力影响较小，按估计修正。",
+    "uncertainties": "predicted_hover_min为基于悬停功率650-750W、电池可用容量80%、电调/电机效率未实测的估计，实际可能在34-42分钟；MN4014 KV400与P16x5.4组合的拉力/电流曲线、30Ah Li-ion pack重量与持续放电能力、整机气动干扰和任务设备功耗均需样机实测确认；若电池pack重量超过约2.8kg或悬停功率高于750W，则38分钟目标可能达不到。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 17.34
+}

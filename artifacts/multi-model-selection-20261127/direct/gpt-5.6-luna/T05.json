@@ -1,0 +1,128 @@
+{
+  "group": "T05",
+  "model": "gpt-5.6-luna",
+  "response": {
+    "success": true,
+    "model_requested": "gpt-5.6-luna",
+    "model_returned": "gpt-5.6-luna",
+    "response_id": "resp_001a2124fa024f8a016b09278186dc87d283594234c40b3e85",
+    "usage": {
+      "input_tokens": 143156,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 1062,
+      "output_tokens_details": {
+        "reasoning_tokens": 824
+      },
+      "total_tokens": 144218,
+      "attribution": {
+        "items": {
+          "msg_001a2124fa024f8a016b092781872887d29b637d6c11b8234f": {
+            "input_tokens": 463,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 463,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_001a2124fa024f8a016b092781872887d2b74406fc15a2b8ff": {
+            "input_tokens": 137852,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 137852,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_001a2124fa024f8a016b092792c0e887d296ae05ad76e86829": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 238,
+            "content": [
+              {
+                "input_tokens": 0,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 238
+              }
+            ]
+          },
+          "rs_001a2124fa024f8a016b09278d078487d2bf8bc7d11aa26ae9": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 516
+          },
+          "rs_001a2124fa024f8a016b09279292e887d28b8a362e208b1618": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 308
+          }
+        },
+        "request_fields": {
+          "instructions": {
+            "input_tokens": 4839,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      }
+    },
+    "content": "{\"candidate_id\":341,\"battery_capacity_mah\":4200,\"frame_mm\":900,\"battery_type\":\"liion\",\"reason\":\"采用12S HobbyWing M6208 UL KV155配22X7.8桨，按4.5kg全重计算，悬停单电机推力约1.125kg，最大总推力约28.25kg，推重比约6.28，满足至少1.2；按拟合电流I=0.399477T²+1.20887T+0.053289，悬停单电机电流约1.77A，约为最大28.5A的6.2%，满足不超过80%；按13.3g/W及12S辅助电流0.6A估算悬停功率约364W，25分钟需约152Wh，按Li-ion可用容量85%配置约4200mAh。22英寸桨建议约900mm轴距，具体需结合桨尖间隙和机臂布局复核。\"}",
+    "finish_reason": "completed",
+    "elapsed_sec": 24.162
+  },
+  "choice": {
+    "candidate_id": 341,
+    "battery_capacity_mah": 4200.0,
+    "frame_mm": 900.0,
+    "battery_type": "liion",
+    "reason": "采用12S HobbyWing M6208 UL KV155配22X7.8桨，按4.5kg全重计算，悬停单电机推力约1.125kg，最大总推力约28.25kg，推重比约6.28，满足至少1.2；按拟合电流I=0.399477T²+1.20887T+0.053289，悬停单电机电流约1.77A，约为最大28.5A的6.2%，满足不超过80%；按13.3g/W及12S辅助电流0.6A估算悬停功率约364W，25分钟需约152Wh，按Li-ion可用容量85%配置约4200mAh。22英寸桨建议约900mm轴距，具体需结合桨尖间隙和机臂布局复核。"
+  },
+  "validation": {
+    "hover": 20.94,
+    "throttle": 44.5,
+    "current_usage": 8.4,
+    "thrust_ratio": 6.32,
+    "all_up": 4.5,
+    "budget_ok": true,
+    "warnings": [],
+    "pass_strict": false,
+    "input": {
+      "action": "calculate",
+      "frame": "QUAD",
+      "brand": "HobbyWing",
+      "model": "M6208 UL KV155",
+      "voltage": "12",
+      "prop": "ML 22X7.8",
+      "battery_type": "liion",
+      "battery_capacity": 4200.0,
+      "frame_size_mm": 900.0,
+      "weight_mode": 0,
+      "weight": 4.5,
+      "altitude": 100.0,
+      "temperature": 24.4,
+      "aux_current": 0.6
+    }
+  }
+}

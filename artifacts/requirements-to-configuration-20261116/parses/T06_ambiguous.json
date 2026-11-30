@@ -1,0 +1,168 @@
+{
+  "case_id": "T06_ambiguous",
+  "rule": {
+    "airframe": "hexa",
+    "mass_kg": 6.3,
+    "mass_basis": "payload",
+    "endurance_min": 18.0,
+    "endurance_basis": "hover",
+    "altitude_m": 50.0,
+    "battery": "lipo"
+  },
+  "rule_confirm": {
+    "airframe": "hexa",
+    "mass_kg": 6.3,
+    "mass_basis": "payload",
+    "endurance_min": 18.0,
+    "endurance_basis": "hover",
+    "altitude_m": 400.0,
+    "battery": "lipo"
+  },
+  "rule_trace": [
+    {
+      "requested_fields": [
+        "altitude_m"
+      ],
+      "reply": "补充确认：起飞处海拔400米。其他不变。",
+      "parsed": {
+        "airframe": "hexa",
+        "mass_kg": 6.3,
+        "mass_basis": "payload",
+        "endurance_min": 18.0,
+        "endurance_basis": "hover",
+        "altitude_m": 400.0,
+        "battery": "lipo"
+      },
+      "remaining": []
+    }
+  ],
+  "rule_unresolved": [],
+  "llm": {
+    "airframe": "hexa",
+    "mass_kg": 6.3,
+    "mass_basis": "payload",
+    "endurance_min": 18,
+    "endurance_basis": "hover",
+    "altitude_m": 50,
+    "battery": "lipo"
+  },
+  "llm_confirm": {
+    "airframe": "hexa",
+    "mass_kg": 6.3,
+    "mass_basis": "payload",
+    "endurance_min": 18,
+    "endurance_basis": "hover",
+    "altitude_m": 400,
+    "battery": "lipo"
+  },
+  "llm_initial": {
+    "fields": {
+      "airframe": "hexa",
+      "mass_kg": 6.3,
+      "mass_basis": "payload",
+      "endurance_min": 18,
+      "endurance_basis": "hover",
+      "battery": "lipo"
+    },
+    "questions": [
+      "altitude_m"
+    ],
+    "raw": {
+      "fields": {
+        "airframe": "hexa",
+        "mass_kg": 6.3,
+        "mass_basis": "payload",
+        "endurance_min": 18,
+        "endurance_basis": "hover",
+        "altitude_m": null,
+        "battery": "lipo"
+      },
+      "evidence": {
+        "airframe": "采用六旋翼构型",
+        "mass_kg": "任务载荷质量6.3kg，仅指任务设备",
+        "mass_basis": "任务载荷质量6.3kg，仅指任务设备",
+        "endurance_min": "要求悬停至少18分钟",
+        "endurance_basis": "要求悬停至少18分钟",
+        "battery": "使用lipo电池"
+      },
+      "clarify_fields": [
+        "altitude_m"
+      ]
+    }
+  },
+  "llm_final": {
+    "fields": {
+      "airframe": "hexa",
+      "mass_kg": 6.3,
+      "mass_basis": "payload",
+      "endurance_min": 18,
+      "endurance_basis": "hover",
+      "altitude_m": 400,
+      "battery": "lipo"
+    },
+    "questions": [],
+    "raw": {
+      "fields": {
+        "airframe": "hexa",
+        "mass_kg": 6.3,
+        "mass_basis": "payload",
+        "endurance_min": 18,
+        "endurance_basis": "hover",
+        "altitude_m": 400,
+        "battery": "lipo"
+      },
+      "evidence": {
+        "airframe": "采用六旋翼构型",
+        "mass_kg": "任务载荷质量6.3kg，仅指任务设备",
+        "mass_basis": "任务载荷质量6.3kg，仅指任务设备",
+        "endurance_min": "要求悬停至少18分钟",
+        "endurance_basis": "要求悬停至少18分钟",
+        "altitude_m": "起飞处海拔400米",
+        "battery": "使用lipo电池"
+      },
+      "clarify_fields": []
+    }
+  },
+  "llm_trace": [
+    {
+      "requested_fields": [
+        "altitude_m"
+      ],
+      "reply": "补充确认：起飞处海拔400米。其他不变。",
+      "prediction": {
+        "fields": {
+          "airframe": "hexa",
+          "mass_kg": 6.3,
+          "mass_basis": "payload",
+          "endurance_min": 18,
+          "endurance_basis": "hover",
+          "altitude_m": 400,
+          "battery": "lipo"
+        },
+        "questions": [],
+        "raw": {
+          "fields": {
+            "airframe": "hexa",
+            "mass_kg": 6.3,
+            "mass_basis": "payload",
+            "endurance_min": 18,
+            "endurance_basis": "hover",
+            "altitude_m": 400,
+            "battery": "lipo"
+          },
+          "evidence": {
+            "airframe": "采用六旋翼构型",
+            "mass_kg": "任务载荷质量6.3kg，仅指任务设备",
+            "mass_basis": "任务载荷质量6.3kg，仅指任务设备",
+            "endurance_min": "要求悬停至少18分钟",
+            "endurance_basis": "要求悬停至少18分钟",
+            "altitude_m": "起飞处海拔400米",
+            "battery": "使用lipo电池"
+          },
+          "clarify_fields": []
+        }
+      }
+    }
+  ],
+  "llm_unresolved": []
+}

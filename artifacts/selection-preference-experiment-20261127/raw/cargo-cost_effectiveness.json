@@ -1,0 +1,1454 @@
+{
+  "mission": "cargo",
+  "factor": "cost_effectiveness",
+  "request": {
+    "key": "6:1,1,2,20,300,6,0,9",
+    "preference": {
+      "version": "1.0",
+      "source": "user",
+      "weights": {
+        "cost_effectiveness": 1,
+        "lightweight": 0,
+        "agility": 0,
+        "endurance": 0,
+        "payload": 0,
+        "safety": 0
+      },
+      "ranking": "weighted"
+    }
+  },
+  "result": {
+    "success": true,
+    "warning": "",
+    "mission": {
+      "axes": 6,
+      "props_per_axis": 1,
+      "weight_mode": 1,
+      "total_weight": 2,
+      "hover_time": 20,
+      "altitude": 300,
+      "design_purpose": 6,
+      "battery_type": 0,
+      "data_select": 9,
+      "aero_shape": "2",
+      "aero_coef": 2.4,
+      "battery_type_key": "lipo"
+    },
+    "preference": {
+      "profile": "cargo",
+      "source": "user",
+      "ranking": "weighted",
+      "weights": {
+        "endurance": 0,
+        "payload": 0,
+        "efficiency": 0,
+        "current_margin": 0,
+        "thrust_margin": 0,
+        "lightweight": 0,
+        "agility": 0,
+        "voltage_conservative": 0,
+        "speed": 0,
+        "cost_effectiveness": 1
+      }
+    },
+    "search": {
+      "exhaustive": true,
+      "fetched_count": 2234,
+      "evaluated_count": 2234
+    },
+    "candidates": [
+      {
+        "uid": "98f1efb7a8202d82c42e16d335cd7633",
+        "full_match": true,
+        "endurance_ratio": 1.9666625435957,
+        "motor": {
+          "brand": "HobbyWing",
+          "model": "M13842 HighProt KV34",
+          "kv": 34,
+          "voltage_s": 25,
+          "max_current_a": 241,
+          "single_max_thrust_kg": 86.63,
+          "max_thrust_efficiency_g_w": 13.5,
+          "powertrain_unit_mass_kg": 4.75,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 455.62,
+          "display_set_price_cny": 2733.72,
+          "prediction": {
+            "unit_price_cny": 455.62,
+            "set_price_cny": 2733.72,
+            "reference_lower_cny": 305.73,
+            "reference_upper_cny": 678.76,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing Xrotor Pro HV 100A"
+        },
+        "propeller": {
+          "model": "58X24",
+          "diameter_inch": 58
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 25S-92.5V-15C-367000mAh",
+          "cells": 25,
+          "nominal_voltage_v": 92.5,
+          "capacity_mah": 367000,
+          "selected_c": 15,
+          "required_c": 3.4,
+          "energy_wh": 33947.5,
+          "estimated_mass_kg": 186.42
+        },
+        "aircraft": {
+          "frame_mm": 3600,
+          "estimated_price_cny": 36389.16,
+          "price_breakdown": {
+            "motor_set_cny": 2733.72,
+            "esc_set_cny": 2928,
+            "propeller_set_cny": 4554.48,
+            "battery_cny": 10000,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 259.67,
+          "hover_time_min": 39.3,
+          "hover_throttle_pct": 80,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 18.8
+        },
+        "performance": {
+          "hover_total_current_a": 475.86,
+          "hover_current_per_motor_a": 79.21,
+          "thrust_weight_ratio": 2,
+          "hover_efficiency_g_w": 6.06
+        },
+        "combo": "HobbyWing|M13842 HighProt KV34|25|58X24|367000|lipo"
+      },
+      {
+        "uid": "9e0c8d26963864e9bc9ef39889130381",
+        "full_match": true,
+        "endurance_ratio": 1.7722799582564,
+        "motor": {
+          "brand": "HobbyWing",
+          "model": "M13842 HighProt KV38",
+          "kv": 38,
+          "voltage_s": 25,
+          "max_current_a": 278,
+          "single_max_thrust_kg": 107.33,
+          "max_thrust_efficiency_g_w": 12,
+          "powertrain_unit_mass_kg": 4.78,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 455.62,
+          "display_set_price_cny": 2733.72,
+          "prediction": {
+            "unit_price_cny": 455.62,
+            "set_price_cny": 2733.72,
+            "reference_lower_cny": 305.73,
+            "reference_upper_cny": 678.76,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing Xrotor Pro HV 100A"
+        },
+        "propeller": {
+          "model": "58X24",
+          "diameter_inch": 58
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 25S-92.5V-15C-469000mAh",
+          "cells": 25,
+          "nominal_voltage_v": 92.5,
+          "capacity_mah": 469000,
+          "selected_c": 15,
+          "required_c": 4,
+          "energy_wh": 43382.5,
+          "estimated_mass_kg": 238.23
+        },
+        "aircraft": {
+          "frame_mm": 3600,
+          "estimated_price_cny": 36389.16,
+          "price_breakdown": {
+            "motor_set_cny": 2733.72,
+            "esc_set_cny": 2928,
+            "propeller_set_cny": 4554.48,
+            "battery_cny": 10000,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 321.72,
+          "hover_time_min": 35.4,
+          "hover_throttle_pct": 80,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 20.8
+        },
+        "performance": {
+          "hover_total_current_a": 674.81,
+          "hover_current_per_motor_a": 112.37,
+          "thrust_weight_ratio": 2,
+          "hover_efficiency_g_w": 5.3
+        },
+        "combo": "HobbyWing|M13842 HighProt KV38|25|58X24|469000|lipo"
+      },
+      {
+        "uid": "230a6c9c2783aabbb2f44bff1c9785d1",
+        "full_match": true,
+        "endurance_ratio": 1.3683765538736,
+        "motor": {
+          "brand": "Xoar",
+          "model": "TA130-20 KV96",
+          "kv": 96,
+          "voltage_s": 14,
+          "max_current_a": 180,
+          "single_max_thrust_kg": 35.27,
+          "max_thrust_efficiency_g_w": 9.9,
+          "powertrain_unit_mass_kg": 2.673,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 455.62,
+          "display_set_price_cny": 2733.72,
+          "prediction": {
+            "unit_price_cny": 455.62,
+            "set_price_cny": 2733.72,
+            "reference_lower_cny": 305.73,
+            "reference_upper_cny": 678.76,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "Xoar PJP-T-L 40X10",
+          "diameter_inch": 40
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 14S-51.8V-15C-238000mAh",
+          "cells": 14,
+          "nominal_voltage_v": 51.8,
+          "capacity_mah": 238000,
+          "selected_c": 15,
+          "required_c": 4.2,
+          "energy_wh": 12328.4,
+          "estimated_mass_kg": 67.7
+        },
+        "aircraft": {
+          "frame_mm": 2500,
+          "estimated_price_cny": 34221.6,
+          "price_breakdown": {
+            "motor_set_cny": 2733.72,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 4672.26,
+            "battery_cny": 10000,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 102.92,
+          "hover_time_min": 27.4,
+          "hover_throttle_pct": 80,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 16.8
+        },
+        "performance": {
+          "hover_total_current_a": 443.52,
+          "hover_current_per_motor_a": 73.82,
+          "thrust_weight_ratio": 1.97,
+          "hover_efficiency_g_w": 4.6
+        },
+        "combo": "Xoar|TA130-20 KV96|14|Xoar PJP-T-L 40X10|238000|lipo"
+      },
+      {
+        "uid": "1deea45ea3e051a18e6fbf0e6b6b0392",
+        "full_match": true,
+        "endurance_ratio": 1.5355958460164,
+        "motor": {
+          "brand": "Xoar",
+          "model": "TA130-20 KV80",
+          "kv": 80,
+          "voltage_s": 14,
+          "max_current_a": 180,
+          "single_max_thrust_kg": 34.67,
+          "max_thrust_efficiency_g_w": 10.68,
+          "powertrain_unit_mass_kg": 3.077,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 455.62,
+          "display_set_price_cny": 2733.72,
+          "prediction": {
+            "unit_price_cny": 455.62,
+            "set_price_cny": 2733.72,
+            "reference_lower_cny": 305.73,
+            "reference_upper_cny": 678.76,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "Xoar PJP-T-L 47X10",
+          "diameter_inch": 47
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 14S-51.8V-15C-224000mAh",
+          "cells": 14,
+          "nominal_voltage_v": 51.8,
+          "capacity_mah": 224000,
+          "selected_c": 15,
+          "required_c": 4.1,
+          "energy_wh": 11603.2,
+          "estimated_mass_kg": 63.72
+        },
+        "aircraft": {
+          "frame_mm": 2900,
+          "estimated_price_cny": 36609.91,
+          "price_breakdown": {
+            "motor_set_cny": 2733.72,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 5999.1,
+            "battery_cny": 10000,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 101.18,
+          "hover_time_min": 30.7,
+          "hover_throttle_pct": 80,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 14.4
+        },
+        "performance": {
+          "hover_total_current_a": 371.97,
+          "hover_current_per_motor_a": 61.9,
+          "thrust_weight_ratio": 1.97,
+          "hover_efficiency_g_w": 5.4
+        },
+        "combo": "Xoar|TA130-20 KV80|14|Xoar PJP-T-L 47X10|224000|lipo"
+      },
+      {
+        "uid": "1b9db770ad60811fdc531890e15d507c",
+        "full_match": true,
+        "endurance_ratio": 1.5349163123408,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN1018 KV72",
+          "kv": 72,
+          "voltage_s": 24,
+          "max_current_a": 79,
+          "single_max_thrust_kg": 30.62,
+          "max_thrust_efficiency_g_w": 7.96,
+          "powertrain_unit_mass_kg": 1.239,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 524.64,
+          "display_set_price_cny": 3147.84,
+          "prediction": {
+            "unit_price_cny": 524.64,
+            "set_price_cny": 3147.84,
+            "reference_lower_cny": 352.09,
+            "reference_upper_cny": 781.51,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "G36X11.5",
+          "diameter_inch": 36
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 24S-88.8V-15C-132000mAh",
+          "cells": 24,
+          "nominal_voltage_v": 88.8,
+          "capacity_mah": 132000,
+          "selected_c": 15,
+          "required_c": 4.1,
+          "energy_wh": 11721.6,
+          "estimated_mass_kg": 64.37
+        },
+        "aircraft": {
+          "frame_mm": 2200,
+          "estimated_price_cny": 30471.41,
+          "price_breakdown": {
+            "motor_set_cny": 3147.84,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 2174.7,
+            "battery_cny": 10000,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 88.19,
+          "hover_time_min": 30.7,
+          "hover_throttle_pct": 80,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 17.8
+        },
+        "performance": {
+          "hover_total_current_a": 219.3,
+          "hover_current_per_motor_a": 36.45,
+          "thrust_weight_ratio": 2,
+          "hover_efficiency_g_w": 4.65
+        },
+        "combo": "T-MOTOR|MN1018 KV72|24|G36X11.5|132000|lipo"
+      },
+      {
+        "uid": "d052c0b994f21ae992dc106df9d44a6b",
+        "full_match": true,
+        "endurance_ratio": 1.3231415969728,
+        "motor": {
+          "brand": "Xoar",
+          "model": "TA130-30 KV79",
+          "kv": 79,
+          "voltage_s": 14,
+          "max_current_a": 220,
+          "single_max_thrust_kg": 35.97,
+          "max_thrust_efficiency_g_w": 10,
+          "powertrain_unit_mass_kg": 3.613,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 455.62,
+          "display_set_price_cny": 2733.72,
+          "prediction": {
+            "unit_price_cny": 455.62,
+            "set_price_cny": 2733.72,
+            "reference_lower_cny": 305.73,
+            "reference_upper_cny": 678.76,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "Xoar PJP-T-L 47X10",
+          "diameter_inch": 47
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 14S-51.8V-15C-223000mAh",
+          "cells": 14,
+          "nominal_voltage_v": 51.8,
+          "capacity_mah": 223000,
+          "selected_c": 15,
+          "required_c": 4.4,
+          "energy_wh": 11551.4,
+          "estimated_mass_kg": 63.43
+        },
+        "aircraft": {
+          "frame_mm": 2900,
+          "estimated_price_cny": 36609.91,
+          "price_breakdown": {
+            "motor_set_cny": 2733.72,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 5999.1,
+            "battery_cny": 10000,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 104.96,
+          "hover_time_min": 26.5,
+          "hover_throttle_pct": 80,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 14.6
+        },
+        "performance": {
+          "hover_total_current_a": 429.77,
+          "hover_current_per_motor_a": 71.53,
+          "thrust_weight_ratio": 1.97,
+          "hover_efficiency_g_w": 4.85
+        },
+        "combo": "Xoar|TA130-30 KV79|14|Xoar PJP-T-L 47X10|223000|lipo"
+      },
+      {
+        "uid": "ce73e622a49c3814bf65b387bddd8eaa",
+        "full_match": true,
+        "endurance_ratio": 1.4682528715839,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "U13 II KV65",
+          "kv": 65,
+          "voltage_s": 27,
+          "max_current_a": 68,
+          "single_max_thrust_kg": 28.53,
+          "max_thrust_efficiency_g_w": 7.4,
+          "powertrain_unit_mass_kg": 1.108,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 520.51,
+          "display_set_price_cny": 3123.06,
+          "prediction": {
+            "unit_price_cny": 520.51,
+            "set_price_cny": 3123.06,
+            "reference_lower_cny": 349.32,
+            "reference_upper_cny": 775.36,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "G32X11",
+          "diameter_inch": 32
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 27S-99.9V-15C-110000mAh",
+          "cells": 27,
+          "nominal_voltage_v": 99.9,
+          "capacity_mah": 110000,
+          "selected_c": 15,
+          "required_c": 4.2,
+          "energy_wh": 10989,
+          "estimated_mass_kg": 60.35
+        },
+        "aircraft": {
+          "frame_mm": 2000,
+          "estimated_price_cny": 29773.51,
+          "price_breakdown": {
+            "motor_set_cny": 3123.06,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 1811.76,
+            "battery_cny": 10000,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 82.23,
+          "hover_time_min": 29.4,
+          "hover_throttle_pct": 80,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 18.9
+        },
+        "performance": {
+          "hover_total_current_a": 191.04,
+          "hover_current_per_motor_a": 31.74,
+          "thrust_weight_ratio": 2,
+          "hover_efficiency_g_w": 4.43
+        },
+        "combo": "T-MOTOR|U13 II KV65|27|G32X11|110000|lipo"
+      },
+      {
+        "uid": "fbe88d0b56c4a0b5c199b590942ec5e6",
+        "full_match": true,
+        "endurance_ratio": 1.6246778217783,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN1015 KV70",
+          "kv": 70,
+          "voltage_s": 24,
+          "max_current_a": 66.5,
+          "single_max_thrust_kg": 27.23,
+          "max_thrust_efficiency_g_w": 8.73,
+          "powertrain_unit_mass_kg": 1.074,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 519.8,
+          "display_set_price_cny": 3118.8,
+          "prediction": {
+            "unit_price_cny": 519.8,
+            "set_price_cny": 3118.8,
+            "reference_lower_cny": 348.84,
+            "reference_upper_cny": 774.31,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "G36X11.5",
+          "diameter_inch": 36
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 24S-88.8V-15C-117000mAh",
+          "cells": 24,
+          "nominal_voltage_v": 88.8,
+          "capacity_mah": 117000,
+          "selected_c": 15,
+          "required_c": 3.8,
+          "energy_wh": 10389.6,
+          "estimated_mass_kg": 57.05
+        },
+        "aircraft": {
+          "frame_mm": 2200,
+          "estimated_price_cny": 30419.14,
+          "price_breakdown": {
+            "motor_set_cny": 3118.8,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 2174.7,
+            "battery_cny": 10000,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 78.41,
+          "hover_time_min": 32.5,
+          "hover_throttle_pct": 80,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 16.8
+        },
+        "performance": {
+          "hover_total_current_a": 183.64,
+          "hover_current_per_motor_a": 30.51,
+          "thrust_weight_ratio": 2,
+          "hover_efficiency_g_w": 4.94
+        },
+        "combo": "T-MOTOR|MN1015 KV70|24|G36X11.5|117000|lipo"
+      },
+      {
+        "uid": "94c447efe20c33d10c8d163b63b1439c",
+        "full_match": true,
+        "endurance_ratio": 2.1983683448474,
+        "motor": {
+          "brand": "JFRC",
+          "model": "U90+ KV80",
+          "kv": 80,
+          "voltage_s": 12,
+          "max_current_a": 24.5,
+          "single_max_thrust_kg": 9.25,
+          "max_thrust_efficiency_g_w": 7.93,
+          "powertrain_unit_mass_kg": 1.089,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 427.4,
+          "display_set_price_cny": 2564.4,
+          "prediction": {
+            "unit_price_cny": 427.4,
+            "set_price_cny": 2564.4,
+            "reference_lower_cny": 286.78,
+            "reference_upper_cny": 636.76,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing Xrotor Pro HV 80A"
+        },
+        "propeller": {
+          "model": "JF 30x10",
+          "diameter_inch": 30
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 12S-44.4V-10C-58000mAh",
+          "cells": 12,
+          "nominal_voltage_v": 44.4,
+          "capacity_mah": 58000,
+          "selected_c": 10,
+          "required_c": 2.9,
+          "energy_wh": 2575.2,
+          "estimated_mass_kg": 14.14
+        },
+        "aircraft": {
+          "frame_mm": 1900,
+          "estimated_price_cny": 18313.02,
+          "price_breakdown": {
+            "motor_set_cny": 2564.4,
+            "esc_set_cny": 2190,
+            "propeller_set_cny": 1652.94,
+            "battery_cny": 3766.56,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 27.36,
+          "hover_time_min": 44,
+          "hover_throttle_pct": 80,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 11.6
+        },
+        "performance": {
+          "hover_total_current_a": 67.28,
+          "hover_current_per_motor_a": 11.11,
+          "thrust_weight_ratio": 2.03,
+          "hover_efficiency_g_w": 9.41
+        },
+        "combo": "JFRC|U90+ KV80|12|JF 30x10|58000|lipo"
+      },
+      {
+        "uid": "7e4f30b8a7e04592a61736a74ea9f920",
+        "full_match": true,
+        "endurance_ratio": 2.0394546050769,
+        "motor": {
+          "brand": "JFRC",
+          "model": "U90+ KV80",
+          "kv": 80,
+          "voltage_s": 12,
+          "max_current_a": 18.8,
+          "single_max_thrust_kg": 7.46,
+          "max_thrust_efficiency_g_w": 8.36,
+          "powertrain_unit_mass_kg": 1.039,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 427.4,
+          "display_set_price_cny": 2564.4,
+          "prediction": {
+            "unit_price_cny": 427.4,
+            "set_price_cny": 2564.4,
+            "reference_lower_cny": 286.78,
+            "reference_upper_cny": 636.76,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing Xrotor Pro HV 80A"
+        },
+        "propeller": {
+          "model": "JF 28x9",
+          "diameter_inch": 28
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 12S-44.4V-10C-40000mAh",
+          "cells": 12,
+          "nominal_voltage_v": 44.4,
+          "capacity_mah": 40000,
+          "selected_c": 10,
+          "required_c": 3.2,
+          "energy_wh": 1776,
+          "estimated_mass_kg": 9.75
+        },
+        "aircraft": {
+          "frame_mm": 1800,
+          "estimated_price_cny": 16381.89,
+          "price_breakdown": {
+            "motor_set_cny": 2564.4,
+            "esc_set_cny": 2190,
+            "propeller_set_cny": 1485.3,
+            "battery_cny": 2861.35,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 21.83,
+          "hover_time_min": 40.8,
+          "hover_throttle_pct": 80,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 11
+        },
+        "performance": {
+          "hover_total_current_a": 50.01,
+          "hover_current_per_motor_a": 8.24,
+          "thrust_weight_ratio": 2.05,
+          "hover_efficiency_g_w": 10.1
+        },
+        "combo": "JFRC|U90+ KV80|12|JF 28x9|40000|lipo"
+      },
+      {
+        "uid": "9216fa6d9d80dcd56763131d665541d4",
+        "full_match": true,
+        "endurance_ratio": 2.0290894788886,
+        "motor": {
+          "brand": "JFRC",
+          "model": "U80 KV140",
+          "kv": 140,
+          "voltage_s": 6,
+          "max_current_a": 30.1,
+          "single_max_thrust_kg": 6.28,
+          "max_thrust_efficiency_g_w": 8.35,
+          "powertrain_unit_mass_kg": 0.914,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 424.54,
+          "display_set_price_cny": 2547.24,
+          "prediction": {
+            "unit_price_cny": 424.54,
+            "set_price_cny": 2547.24,
+            "reference_lower_cny": 284.85,
+            "reference_upper_cny": 632.49,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor Pro 50A"
+        },
+        "propeller": {
+          "model": "JF 30x10",
+          "diameter_inch": 30
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 6S-22.2V-10C-73000mAh",
+          "cells": 6,
+          "nominal_voltage_v": 22.2,
+          "capacity_mah": 73000,
+          "selected_c": 10,
+          "required_c": 3,
+          "energy_wh": 1620.6,
+          "estimated_mass_kg": 8.9
+        },
+        "aircraft": {
+          "frame_mm": 1900,
+          "estimated_price_cny": 14187.83,
+          "price_breakdown": {
+            "motor_set_cny": 2547.24,
+            "esc_set_cny": 1008,
+            "propeller_set_cny": 1652.94,
+            "battery_cny": 2673.95,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 19.83,
+          "hover_time_min": 40.6,
+          "hover_throttle_pct": 66.4,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 11.5
+        },
+        "performance": {
+          "hover_total_current_a": 91.74,
+          "hover_current_per_motor_a": 15.19,
+          "thrust_weight_ratio": 1.9,
+          "hover_efficiency_g_w": 10.01
+        },
+        "combo": "JFRC|U80 KV140|6|JF 30x10|73000|lipo"
+      },
+      {
+        "uid": "d207660412ea3caaee0b8c06e48b0387",
+        "full_match": true,
+        "endurance_ratio": 1.8618074822234,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "X8030S KV100",
+          "kv": 100,
+          "voltage_s": 12,
+          "max_current_a": 80,
+          "single_max_thrust_kg": 19.16,
+          "max_thrust_efficiency_g_w": 16.09,
+          "powertrain_unit_mass_kg": 1.389,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 278.24,
+          "display_set_price_cny": 1669.44,
+          "prediction": {
+            "unit_price_cny": 278.24,
+            "set_price_cny": 1669.44,
+            "reference_lower_cny": 186.58,
+            "reference_upper_cny": 414.7,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 66,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing Xrotor Pro HV 80A"
+        },
+        "propeller": {
+          "model": "36X11.5",
+          "diameter_inch": 36
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 12S-44.4V-15C-153000mAh",
+          "cells": 12,
+          "nominal_voltage_v": 44.4,
+          "capacity_mah": 153000,
+          "selected_c": 15,
+          "required_c": 3.4,
+          "energy_wh": 6793.2,
+          "estimated_mass_kg": 37.3
+        },
+        "aircraft": {
+          "frame_mm": 2200,
+          "estimated_price_cny": 27205.78,
+          "price_breakdown": {
+            "motor_set_cny": 1669.44,
+            "esc_set_cny": 2190,
+            "propeller_set_cny": 2174.7,
+            "battery_cny": 9080.18,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 57.29,
+          "hover_time_min": 37.2,
+          "hover_throttle_pct": 80,
+          "payload_margin_kg": 2,
+          "max_forward_speed_m_s": 14.4
+        },
+        "performance": {
+          "hover_total_current_a": 209.55,
+          "hover_current_per_motor_a": 34.83,
+          "thrust_weight_ratio": 2.01,
+          "hover_efficiency_g_w": 6.33
+        },
+        "combo": "SunnySky|X8030S KV100|12|36X11.5|153000|lipo"
+      }
+    ]
+  },
+  "diagnostic": {
+    "candidate_limit": 0,
+    "fetched_count": 2234,
+    "evaluated_count": 2234,
+    "full_count": 1039,
+    "partial_count": 679,
+    "sql_ms": 12397.98,
+    "calculation_ms": 52639.6,
+    "before_log_ms": 68195.29,
+    "selected": [
+      {
+        "uid": "98f1efb7a8202d82c42e16d335cd7633",
+        "motor": "HobbyWing M13842 HighProt KV34",
+        "prop": "58X24",
+        "coarse_rank": 2232,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 85.5176,
+        "true_max_thrust": 86.6306,
+        "score": 0.8823,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.9667,
+        "max_speed_score": 0.6524,
+        "scores": {
+          "endurance": 0.63139026435175,
+          "payload": 0.97903709046605,
+          "efficiency": 0.50526780238948,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.080874296293498,
+          "agility": 0.14030307451603,
+          "voltage_conservative": 0.05,
+          "speed": 0.65239056355535,
+          "cost_effectiveness": 0.88230397954288
+        }
+      },
+      {
+        "uid": "9e0c8d26963864e9bc9ef39889130381",
+        "motor": "HobbyWing M13842 HighProt KV38",
+        "prop": "58X24",
+        "coarse_rank": 2234,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 105.9506,
+        "true_max_thrust": 107.3295,
+        "score": 0.869,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.7723,
+        "max_speed_score": 0.6756,
+        "scores": {
+          "endurance": 0.59971724690251,
+          "payload": 0.98143131099159,
+          "efficiency": 0.44144195623984,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.079080383377641,
+          "agility": 0.14262389771548,
+          "voltage_conservative": 0.05,
+          "speed": 0.6756134081484,
+          "cost_effectiveness": 0.86899978467642
+        }
+      },
+      {
+        "uid": "230a6c9c2783aabbb2f44bff1c9785d1",
+        "motor": "Xoar TA130-20 KV96",
+        "prop": "Xoar PJP-T-L 40X10",
+        "coarse_rank": 2224,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 34.7186,
+        "true_max_thrust": 35.2697,
+        "score": 0.68849,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.3684,
+        "max_speed_score": 0.6266,
+        "scores": {
+          "endurance": 0.53895316927121,
+          "payload": 0.90965470978064,
+          "efficiency": 0.38368646730116,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.11993950118367,
+          "agility": 0.17730144186324,
+          "voltage_conservative": 0.6,
+          "speed": 0.62661587341219,
+          "cost_effectiveness": 0.6884943496181
+        }
+      },
+      {
+        "uid": "1deea45ea3e051a18e6fbf0e6b6b0392",
+        "motor": "Xoar TA130-20 KV80",
+        "prop": "Xoar PJP-T-L 47X10",
+        "coarse_rank": 2227,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 34.1302,
+        "true_max_thrust": 34.6719,
+        "score": 0.68823,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.5356,
+        "max_speed_score": 0.5899,
+        "scores": {
+          "endurance": 0.57444239861624,
+          "payload": 0.92340558632626,
+          "efficiency": 0.44975046644799,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.10925920942873,
+          "agility": 0.15570424765348,
+          "voltage_conservative": 0.6,
+          "speed": 0.58992413986208,
+          "cost_effectiveness": 0.6882290985625
+        }
+      },
+      {
+        "uid": "1b9db770ad60811fdc531890e15d507c",
+        "motor": "T-MOTOR MN1018 KV72",
+        "prop": "G36X11.5",
+        "coarse_rank": 2219,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 30.215,
+        "true_max_thrust": 30.6153,
+        "score": 0.68522,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.5349,
+        "max_speed_score": 0.6401,
+        "scores": {
+          "endurance": 0.5619832909803,
+          "payload": 0.92406234106627,
+          "efficiency": 0.38787781817281,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.13396976990174,
+          "agility": 0.19622641517411,
+          "voltage_conservative": 0.1,
+          "speed": 0.64008887352341,
+          "cost_effectiveness": 0.68522143489429
+        }
+      },
+      {
+        "uid": "d052c0b994f21ae992dc106df9d44a6b",
+        "motor": "Xoar TA130-30 KV79",
+        "prop": "Xoar PJP-T-L 47X10",
+        "coarse_rank": 2230,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 35.4051,
+        "true_max_thrust": 35.9672,
+        "score": 0.68186,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.3231,
+        "max_speed_score": 0.5933,
+        "scores": {
+          "endurance": 0.53640002854548,
+          "payload": 0.89723699269325,
+          "efficiency": 0.40380651269305,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.10844982591072,
+          "agility": 0.1561046820654,
+          "voltage_conservative": 0.6,
+          "speed": 0.59334659770544,
+          "cost_effectiveness": 0.68185791251503
+        }
+      },
+      {
+        "uid": "ce73e622a49c3814bf65b387bddd8eaa",
+        "motor": "T-MOTOR U13 II KV65",
+        "prop": "G32X11",
+        "coarse_rank": 2220,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 28.1584,
+        "true_max_thrust": 28.5339,
+        "score": 0.6719,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.4683,
+        "max_speed_score": 0.6536,
+        "scores": {
+          "endurance": 0.5496882478862,
+          "payload": 0.91301426265326,
+          "efficiency": 0.36902073760585,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.14404448011005,
+          "agility": 0.21046186870941,
+          "voltage_conservative": 0,
+          "speed": 0.65355668922544,
+          "cost_effectiveness": 0.67190301755768
+        }
+      },
+      {
+        "uid": "fbe88d0b56c4a0b5c199b590942ec5e6",
+        "motor": "T-MOTOR MN1015 KV70",
+        "prop": "G36X11.5",
+        "coarse_rank": 2198,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 26.8785,
+        "true_max_thrust": 27.2317,
+        "score": 0.67062,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.6247,
+        "max_speed_score": 0.6268,
+        "scores": {
+          "endurance": 0.57756662804072,
+          "payload": 0.92302024999151,
+          "efficiency": 0.4118297110627,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.13711528251152,
+          "agility": 0.19440034450656,
+          "voltage_conservative": 0.1,
+          "speed": 0.62683586361469,
+          "cost_effectiveness": 0.67062355546411
+        }
+      },
+      {
+        "uid": "94c447efe20c33d10c8d163b63b1439c",
+        "motor": "JFRC U90+ KV80",
+        "prop": "JF 30x10",
+        "coarse_rank": 1343,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 9.1504,
+        "true_max_thrust": 9.2454,
+        "score": 0.66939,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 2.1984,
+        "max_speed_score": 0.5377,
+        "scores": {
+          "endurance": 0.70676900819593,
+          "payload": 0.82889739113691,
+          "efficiency": 0.78448273142703,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.19725587144623,
+          "agility": 0.20095671540883,
+          "voltage_conservative": 0.7,
+          "speed": 0.53766936634455,
+          "cost_effectiveness": 0.66938995017374
+        }
+      },
+      {
+        "uid": "7e4f30b8a7e04592a61736a74ea9f920",
+        "motor": "JFRC U90+ KV80",
+        "prop": "JF 28x9",
+        "coarse_rank": 1225,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 7.3998,
+        "true_max_thrust": 7.4596,
+        "score": 0.6651,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 2.0395,
+        "max_speed_score": 0.5236,
+        "scores": {
+          "endurance": 0.70519120977849,
+          "payload": 0.77800954782491,
+          "efficiency": 0.84198162575703,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.21817927692881,
+          "agility": 0.20671818467324,
+          "voltage_conservative": 0.7,
+          "speed": 0.52359723284549,
+          "cost_effectiveness": 0.66510062945696
+        }
+      },
+      {
+        "uid": "9216fa6d9d80dcd56763131d665541d4",
+        "motor": "JFRC U80 KV140",
+        "prop": "JF 30x10",
+        "coarse_rank": 569,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 5.9139,
+        "true_max_thrust": 6.2806,
+        "score": 0.66482,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 2.0291,
+        "max_speed_score": 0.534,
+        "scores": {
+          "endurance": 0.70270703616972,
+          "payload": 0.76512670406382,
+          "efficiency": 0.83406401562824,
+          "current_margin": 0.98448401511368,
+          "thrust_margin": 1,
+          "lightweight": 0.22067104607803,
+          "agility": 0.19269973679165,
+          "voltage_conservative": 1,
+          "speed": 0.53399281765661,
+          "cost_effectiveness": 0.66481913099466
+        }
+      },
+      {
+        "uid": "d207660412ea3caaee0b8c06e48b0387",
+        "motor": "SunnySky X8030S KV100",
+        "prop": "36X11.5",
+        "coarse_rank": 1765,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 18.9285,
+        "true_max_thrust": 19.1646,
+        "score": 0.6633,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.8618,
+        "max_speed_score": 0.5906,
+        "scores": {
+          "endurance": 0.62593076910252,
+          "payload": 0.90626188894828,
+          "efficiency": 0.52737190476249,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.14727771024929,
+          "agility": 0.189637774604,
+          "voltage_conservative": 0.7,
+          "speed": 0.59060737572887,
+          "cost_effectiveness": 0.66329876586184
+        }
+      }
+    ]
+  }
+}

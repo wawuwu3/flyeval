@@ -1,0 +1,15 @@
+<script language="javascript" type="text/javascript">
+
+    if (navigator.userLanguage) {
+        baseLang = navigator.userLanguage.substring(0, 2).toLowerCase();
+    } else {
+        baseLang = navigator.language.substring(0, 2).toLowerCase();
+    }
+
+    if (baseLang == "zh") {
+        window.location.href = 'https://rflysim.com/doc/zh/5.HW/c-books/book2-practice.html';
+    } else {
+        window.location.href = 'https://rflysim.com/doc/en/5.HW/c-books/book2-practice.html';
+    }
+
+</script>

@@ -1,0 +1,32 @@
+{
+  "case_id": "DB50-020",
+  "prompt": "请为“工地重物吊运”设计一架八旋翼无人机，用途为货运运输。包含电池和任务设备的整机起飞总重为45.0kg，目标悬停时间为15分钟，起飞地海拔450米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV100\",\"propeller_model\":\"T-Motor 30×10.5in 碳纤维桨（具体料号未核实）\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":33000,\"esc_model\":\"T-Motor Alpha 80A HV 12S\",\"frame_mm\":1600,\"predicted_hover_min\":15.0,\"reasoning_brief\":\"45kg八轴每轴悬停拉力约5.6kg；U8 Lite KV100配30×10.5in桨在12S下适合该拉力区间，八轴总悬停功率按约4.6-4.9kW估计，450m海拔约增加4-5%功率。12S 33Ah LiPo约1465Wh，按80%可用容量和约4.7kW悬停功率估算约15min。80A/12S电调对悬停约13A/轴、最大拉力电流留有裕度；1600mm轴距可容纳30in桨并留基本间隙。\",\"uncertainties\":[\"悬停功率与效率为估计，取决于实际桨型、电机KV、电调FOC效率和电池压降\",\"T-Motor 30×10.5in桨的具体料号未核实，需以实际采购型号和拉力测试为准\",\"12S 33Ah LiPo的重量、C数和可用容量会显著影响总重与续航\",\"predicted_hover_min为80%放电、450m海拔、无风悬停估计，未计任务设备功耗和余量\",\"机架1600mm为满足30in桨的估计值，实际需核对桨尖间隙与结构强度\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV100",
+    "propeller_model": "T-Motor 30×10.5in 碳纤维桨（具体料号未核实）",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 33000,
+    "esc_model": "T-Motor Alpha 80A HV 12S",
+    "frame_mm": 1600,
+    "predicted_hover_min": 15.0,
+    "reasoning_brief": "45kg八轴每轴悬停拉力约5.6kg；U8 Lite KV100配30×10.5in桨在12S下适合该拉力区间，八轴总悬停功率按约4.6-4.9kW估计，450m海拔约增加4-5%功率。12S 33Ah LiPo约1465Wh，按80%可用容量和约4.7kW悬停功率估算约15min。80A/12S电调对悬停约13A/轴、最大拉力电流留有裕度；1600mm轴距可容纳30in桨并留基本间隙。",
+    "uncertainties": [
+      "悬停功率与效率为估计，取决于实际桨型、电机KV、电调FOC效率和电池压降",
+      "T-Motor 30×10.5in桨的具体料号未核实，需以实际采购型号和拉力测试为准",
+      "12S 33Ah LiPo的重量、C数和可用容量会显著影响总重与续航",
+      "predicted_hover_min为80%放电、450m海拔、无风悬停估计，未计任务设备功耗和余量",
+      "机架1600mm为满足30in桨的估计值，实际需核对桨尖间隙与结构强度"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 25.08
+}

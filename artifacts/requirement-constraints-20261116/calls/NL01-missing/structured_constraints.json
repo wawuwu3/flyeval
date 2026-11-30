@@ -1,0 +1,38 @@
+{
+  "status": "clarify",
+  "constraints": [
+    {
+      "source_field": "mass_kg",
+      "target": "mass.all_up_kg",
+      "relation": "eq",
+      "value": 1.35,
+      "capability": "supported_or_symbolic"
+    },
+    {
+      "source_field": "mass_kg",
+      "target": "total_thrust_N",
+      "relation": "ge",
+      "expression": "lambda_min * total_mass_kg * 9.80665",
+      "lambda_min": "engineering_policy_parameter",
+      "capability": "supported_or_symbolic"
+    },
+    {
+      "source_field": "endurance_min",
+      "target": "hover_time_min",
+      "relation": "ge",
+      "value": 17,
+      "capability": "supported_or_symbolic"
+    },
+    {
+      "source_field": "budget_cny",
+      "target": "cost.aircraft_cny",
+      "relation": "le",
+      "value": 3800,
+      "capability": "requires_complete_cost_module"
+    }
+  ],
+  "preferences": {
+    "priority": "endurance"
+  },
+  "dispatch_allowed": false
+}

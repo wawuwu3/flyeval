@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "http_status": 200,
+  "transport_error_code": 0,
+  "error": null,
+  "model_requested": "deepseek-v4-flash",
+  "model_returned": "deepseek-flash",
+  "response_id": "3601e96b-9a03-4d19-9264-cff2e52adc00",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "prompt_tokens": 176856,
+    "completion_tokens": 15371,
+    "total_tokens": 192227,
+    "prompt_tokens_details": {
+      "cached_tokens": 176000
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 14911
+    },
+    "prompt_cache_hit_tokens": 176000,
+    "prompt_cache_miss_tokens": 856
+  },
+  "finish_reason": "stop",
+  "elapsed_sec": 106.636,
+  "content": "{\"candidate_id\":\"C0547\",\"battery_type\":\"liion\",\"battery_capacity_mah\":45000,\"frame_mm\":2100,\"reason\":\"选用C0547（JFRC U90+ KV80，28x9桨，12S，单组质量1.039kg，最大电流18.8A，推荐80A HV电调）。按26kg八旋翼悬停，单桨推力约3.25kg，由该行曲线估算单桨电流约5.38A，总电流约43.0A，12S Li-ion约1.86kW加辅助功耗，45Ah（12S，45Ah）电池按85%可用容量估算悬停约52分钟，300m海拔按空气密度折减后仍约51分钟，满足45分钟目标。电流利用率约5.38/18.8=28.6%，远低于80%；单桨最大推力7.545kg，总最大推力约60.4kg，推重比约2.32，满足>=1.2。动力装机质量约8*1.039*1.05=8.73kg，45Ah Li-ion电池约8.45kg，机架按16%总重预留约4.16kg，剩余约4.66kg可分配给任务设备与杂项，未突破26kg总重。28英寸桨八旋翼开放机架建议轴距/外接电机圆直径约2100mm以保证桨尖间隙。\",\"uncertainties\":\"悬停电流由数据库中部分负载拟合曲线估算，未经过整机实测；实际Li-ion包能量密度、BMS与散热质量可能低于/高于按230Wh/kg计算值；300m海拔、电压下降、ESC效率、桨面清理状态和悬停控制余量会改变续航；机架2100mm为满足28英寸桨间隙的估计值，需按实际折叠/臂长与任务设备安装复核；任务设备具体质量未给出，若超过约4.6kg则需降低电池容量或复算总重；45分钟目标为估计值，建议样机实测悬停功率后再定最终电池容量。\"}",
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "3601e96b-9a03-4d19-9264-cff2e52adc00",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 176856,
+        "completion_tokens": 15371,
+        "total_tokens": 192227,
+        "prompt_tokens_details": {
+          "cached_tokens": 176000
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 14911
+        },
+        "prompt_cache_hit_tokens": 176000,
+        "prompt_cache_miss_tokens": 856
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 106.636,
+      "content": "{\"candidate_id\":\"C0547\",\"battery_type\":\"liion\",\"battery_capacity_mah\":45000,\"frame_mm\":2100,\"reason\":\"选用C0547（JFRC U90+ KV80，28x9桨，12S，单组质量1.039kg，最大电流18.8A，推荐80A HV电调）。按26kg八旋翼悬停，单桨推力约3.25kg，由该行曲线估算单桨电流约5.38A，总电流约43.0A，12S Li-ion约1.86kW加辅助功耗，45Ah（12S，45Ah）电池按85%可用容量估算悬停约52分钟，300m海拔按空气密度折减后仍约51分钟，满足45分钟目标。电流利用率约5.38/18.8=28.6%，远低于80%；单桨最大推力7.545kg，总最大推力约60.4kg，推重比约2.32，满足>=1.2。动力装机质量约8*1.039*1.05=8.73kg，45Ah Li-ion电池约8.45kg，机架按16%总重预留约4.16kg，剩余约4.66kg可分配给任务设备与杂项，未突破26kg总重。28英寸桨八旋翼开放机架建议轴距/外接电机圆直径约2100mm以保证桨尖间隙。\",\"uncertainties\":\"悬停电流由数据库中部分负载拟合曲线估算，未经过整机实测；实际Li-ion包能量密度、BMS与散热质量可能低于/高于按230Wh/kg计算值；300m海拔、电压下降、ESC效率、桨面清理状态和悬停控制余量会改变续航；机架2100mm为满足28英寸桨间隙的估计值，需按实际折叠/臂长与任务设备安装复核；任务设备具体质量未给出，若超过约4.6kg则需降低电池容量或复算总重；45分钟目标为估计值，建议样机实测悬停功率后再定最终电池容量。\"}"
+    }
+  ]
+}

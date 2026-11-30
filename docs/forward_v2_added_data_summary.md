@@ -1,0 +1,559 @@
+# Forward V2 Added Data Summary
+
+This report compares `js/data_v2.js` with the original `js/data.js`.
+
+## Motor
+- DJI: 7
+  - E305-2312 KV800
+  - E310-2312 KV960
+  - E600-3508 KV425
+  - E800-3510 KV350
+  - E1200-4216 KV310
+  - E2000-6010 KV130
+  - E2000-6010 Pro KV130
+- Dualsky: 20
+  - XM5010HD KV390
+  - XM5010MR KV480
+  - XM5010MR KV390
+  - XM5010MR KV320
+  - XM5015HD KV390
+  - XM5015HD KV340
+  - XM5015MR KV390
+  - XM7010HD KV350
+  - XM7010HD KV155
+  - XM7010MR KV380
+  - XM7010MR KV330
+  - XM7015HD KV330
+  - XM7015HD KV150
+  - XM7015MR KV370
+  - XM7015MR KV330
+  - XM9010HD KV300
+  - XM9010HD KV140
+  - XM9010MR KV300
+  - XM9015HD KV120
+  - XM9025HD KV120
+- EMAX: 34
+  - MT5210-160KV
+  - MT3515-650kv
+  - MT5210-290KV
+  - MT4114-340KV
+  - MT3506-650KV
+  - RS2205-2300KV
+  - RS2205-2600KV
+  - MT3510-600KV
+  - MT2205II-2300KV Racing Edition
+  - MT2208II-2000KV
+  - MT2204 II -2300KV
+  - MT3110-700KV
+  - MT4008-600KV
+  - MT2206II-1900KV
+  - MT2808-850KV
+  - MT2216-810KV
+  - MT2216II-810KV
+  - MT4008-470KV
+  - MT2808-660KV
+  - RS1306-4000KV
+  - MT2212II-900KV
+  - MT2208II-1500KV
+  - RS1306-3300KV
+  - MT2213-935KV
+  - XA2212-1400KV
+  - MT2206-1500KV
+  - MT2206II-1500KV
+  - XA2212-980KV
+  - XA2212-820KV
+  - MT2204-2300KV
+  - MT1806-2280KV
+  - MT2206-1900KV
+  - MT1804- 2480KV
+  - MT1806-1430KV
+- JFRC: 10
+  - U2814 KV430
+  - U2814 KV900
+  - U2820 KV800
+  - U2820 KV920
+  - U3508 KV550
+  - U3530 KV620
+  - U80 KV260
+  - U80 KV140
+  - U90+ KV80
+  - U90+ KV100
+- SunnySky: 51
+  - M8 KV100
+  - M8 KV135
+  - M8 KV170
+  - M8 KV200
+  - M8 Pro KV100
+  - M8 Pro KV135
+  - M8 Pro KV170
+  - M8 Pro KV200
+  - R1106 KV5500
+  - R1106 KV8000
+  - R2207 KV1800
+  - R2207 KV2580
+  - V2806 KV400
+  - V2806 KV650
+  - V3506 KV400
+  - V3506 KV650
+  - V3508 KV380
+  - V3508 KV580
+  - V3508 KV700
+  - V4004 KV300
+  - V4004 KV400
+  - V4006 KV380
+  - V4006 KV740
+  - V4008 KV380
+  - V4008 KV600
+  - V4014 KV330
+  - V4014 KV400
+  - V5208 KV340
+  - V5210 KV300
+  - X3515S KV400
+  - X4110S KV340
+  - X4110S KV400
+  - X4112S KV340
+  - X4112S KV450
+  - X5212S KV280
+  - X5212S KV340
+  - X6212S KV180
+  - X6212S KV300
+  - X6212S KV340
+  - X6215S KV170
+  - X6215S KV210
+  - X6215S KV350
+  - X8012S KV150
+  - X8016S KV100
+  - X8016S KV120
+  - X8016S KV90
+  - X8020S KV120
+  - X8030S KV100
+  - X8030S KV120
+  - X8318S KV100
+  - X8318S KV120
+- T-MOTOR: 74
+  - MN4012 KV480
+  - U8 Pro KV142
+  - MN1005 V2.0 KV100
+  - MN1005 V2.0 KV90
+  - MN1010 KV135
+  - MN1010 KV90
+  - MN1015 KV70
+  - MN1018 KV72
+  - MN2806 EVO KV650
+  - MN2806 KV400
+  - MN2806 KV650
+  - MN4004 KV300
+  - MN4004 KV400
+  - MN4006 EVO KV380
+  - MN4006 KV380
+  - MN4110 KV300
+  - MN4110 KV340
+  - MN4110 KV400
+  - MN4112 KV320
+  - MN4112 KV420
+  - MN4116 KV340
+  - MN4116 KV450
+  - MN5006 KV300
+  - MN5006 KV450
+  - MN5008 KV170
+  - MN5008 KV340
+  - MN5008 KV400
+  - MN501S KV240
+  - MN501S KV300
+  - MN501S KV360
+  - MN505S KV320
+  - MN505S KV380
+  - MN6007 II KV160
+  - MN6007 II KV320
+  - MN601S KV170
+  - MN601S KV320
+  - MN7005 KV115
+  - MN7005 KV230
+  - MN701S KV135
+  - MN701S KV280
+  - MN705S KV125
+  - MN705S KV140
+  - MN705S KV260
+  - MN8012 KV100
+  - MN8014 KV100
+  - MN8017 KV120
+  - MN801S KV120
+  - MN801S KV150
+  - MN805S KV120
+  - MN805S KV150
+  - MN805S KV170
+  - P60 KV170
+  - P60 KV340
+  - P80 III KV100
+  - P80 III KV120
+  - U10 II KV100
+  - U11 II KV120
+  - U12II KV120
+  - U13 II KV130
+  - U13 II KV65
+  - U15II KV100
+  - U15II KV80
+  - U8 lite KV100
+  - U8 lite KV150
+  - U8 lite KV190
+  - U8 lite KV85
+  - U8 lite L KV110
+  - U8 lite L KV95
+  - U8 II KV100
+  - U8 II KV150
+  - U8 II KV190
+  - U8 II KV85
+  - U8 II lite- KV100
+  - U8 II Pro KV100
+- Hobbywing: 22
+  - M13842 HighProt KV34
+  - M13842 HighProt KV38
+  - M4006 HighProt KV330
+  - M4006 Light KV350
+  - M5208 HighProt KV320
+  - M5208 Light KV340
+  - M5208 Light KV380
+  - M6208 UL KV155
+  - M6208 UL KV310
+  - M6210 HP KV170
+  - M6210 HP KV320
+  - M6215 HP KV160
+  - M6215 HP KV320
+  - M8108 HP KV100
+  - M8108 HP KV85
+  - M8108 UL Light KV100
+  - M8108 UL Light KV150
+  - M8108 UL Light KV85
+  - M8110 HighProt KV110
+  - M8110 HighProt KV95
+  - M8110 Light KV110
+  - M8110 Light KV95
+- Xoar: 19
+  - TA110-10 KV100
+  - TA110-10 KV85
+  - TA110-15 KV80
+  - TA110-15 KV90
+  - TA110-20 KV80
+  - TA110-20 KV93
+  - TA130-20 KV80
+  - TA130-20 KV96
+  - TA130-25 KV102
+  - TA130-25 KV80
+  - TA130-30 KV79
+  - TA130-30 KV98
+  - TA6012 KV130
+  - TA6012 KV260
+  - TA6015 KV250
+  - TA8015 KV100
+  - TA8020 KV80
+  - TA8220 KV105
+  - TA8225 KV120
+
+## Propeller
+- APC: 17
+  - APC 15x4
+  - APC 10x3.8
+  - APC 14x4.7
+  - APC 12x3.8
+  - APC 10x4.7
+  - APC 11x4.7
+  - APC 8x3.8
+  - APC 9x4.7
+  - APC 7x3.5
+  - APC 9x4.5
+  - APC 10x4.5
+  - APC 12x4.5
+  - APC 14x5.5
+  - APC 13x5.5
+  - APC 10x5.5
+  - APC 11x5.5
+  - APC 13x6.5
+- Carbon: 45
+  - Carbon 15x5
+  - Carbon 16x5
+  - Carbon 18x6
+  - Carbon 20x6
+  - Carbon 22x7
+  - Carbon 24x8
+  - Carbon 26x8
+  - Carbon 30x10
+  - Carbon 20x5.5
+  - Carbon 18x5.5
+  - Carbon 12x3.8
+  - Carbon 15x5.5
+  - Carbon 13x4
+  - Carbon 11x4.7
+  - Carbon 10x4.5
+  - Carbon 8x4.5
+  - Carbon 12x5.5
+  - Carbon 5x4.5
+  - Carbon 9x4.7
+  - Carbon 6x3
+  - Carbon 5x3
+  - Carbon 38x9.5
+  - Carbon 10x4.7
+  - Carbon 13x5.5
+  - Carbon 14x4.7
+  - Carbon 16x5.5
+  - Carbon 17x5.5
+  - Carbon 22x5.5
+  - Carbon 22x6
+  - Carbon 30x8
+  - Carbon 25x6
+  - Carbon 30x9.5
+  - Carbon 15x4
+  - Carbon 8x3.8
+  - Carbon 16x4
+  - Carbon 17x5
+  - Carbon 18x5
+  - Carbon 17x4
+  - Carbon 16x8
+  - Carbon 13x5
+  - Carbon 18x6.5
+  - Carbon 19x6
+  - Carbon 17x6
+  - Carbon 20x6.5
+  - Carbon 22x6.5
+- DJI: 11
+  - DJI 9.4x5
+  - DJI 9.4x6
+  - DJI 12x4.2
+  - DJI 13x4.5
+  - DJI 17x6
+  - DJI 21x7
+  - DJI 16x5.5
+  - DJI 15x5
+  - DJI 15x5.5
+  - DJI Fold 21x7
+  - DJI 9.4x4.3
+- DYS: 1
+  - DYS 2030X3
+- GemFan Multirotor: 6
+  - GF 5x4.6
+  - GF 3x4
+  - GF 5x4
+  - GF 2035X4
+  - GF 5040X3
+  - GF 5045X3
+- GWS: 10
+  - GWS6030
+  - GWS 5x3
+  - GWS 8x4
+  - GWS 5x4.3
+  - GWS 9x4.7
+  - GWS 9x5
+  - GWS 8x4.3
+  - GWS 7x3.5
+  - GWS 10x4.7
+  - GWS 8x6
+- HQ Prop: 6
+  - HQ 5x4.5
+  - HQ 4x4.5
+  - HQ 6x4.5
+  - HQ 3x3
+  - HQ 5x4
+  - HQ 5x3
+- JXF: 3
+  - JXF 18x5
+  - JXF 16x6
+  - JXF 19x6
+- T-MOTOR: 58
+  - T-MOTOR 5X3
+  - T-MOTOR 6X2
+  - T-MOTOR 7X2.4
+  - T-MOTOR 8X2.7
+  - T-MOTOR 9545
+  - T-MOTOR 29X9.5CF (3PCS)
+  - T-MOTOR 28X9.2CF (3PCS)
+  - T-MOTOR 26X8.5CF (3PCS)
+  - T-MOTOR 27X8.8CF (3PCS)
+  - T-MOTOR Antigravity 9X3CF
+  - TM 13x5.5
+  - TM 18x6.1
+  - TM 17x5.8
+  - T-MOTOR G30X10.5
+  - T-MOTOR G32X11
+  - T-MOTOR 9545B
+  - T-MOTOR P12X4
+  - T-MOTOR P13X4.4
+  - T-MOTOR 16X5.4
+  - T-MOTOR P17X5.8 CF
+  - T-MOTOR P18X6.1 CF
+  - T-MOTOR P14X4.8 CF
+  - T-MOTOR P15X5 CF
+  - T-MOTOR P16X5.4 CF
+  - T-MOTOR P14X4.8
+  - T-MOTOR P15X5
+  - T-MOTOR P22X6.6
+  - T-MOTOR P20X6
+  - T-MOTOR P17X5.8
+  - T-MOTOR P18X6.1
+  - T-MOTOR P21X6.3
+  - T-MOTOR P24X7.2 CF
+  - T-MOTOR G26X8.5
+  - T-MOTOR P24X7.2
+  - T-MOTOR G27X8.8
+  - T-MOTOR G28X9.2
+  - T-MOTOR G29X9.5
+  - T-MOTOR G30X10.5CF
+  - T-MOTOR G32X11CF
+  - T-MOTOR MF3016
+  - T-MOTOR MF3218
+  - T-MOTOR G29X9.5CF
+  - T-MOTOR G28X9.2CF
+  - T-MOTOR 28X9.2CF Tri-blade
+  - T-MOTOR 29X9.5CF Tri-blade
+  - T-MOTOR 26X8.5 Tri-blade
+  - T-MOTOR 30X10.5
+  - T-MOTOR 32X11
+  - T-MOTOR 34X11
+  - T-MOTOR 27X8.8 Tri-blade
+  - T-MOTOR 28X9.2 Tri-blade
+  - T-MOTOR 29X9.5 Tri-blade
+  - T-MOTOR G36X11.5CF
+  - T-MOTOR G40X13.1CF
+  - T-MOTOR R11X3.7CF
+  - T-MOTOR G27X8.8CF
+  - T-MOTOR P22X6.6CF
+  - T-MOTOR 29X9.9CF(3PCS)
+- XOAR: 16
+  - XOAR PJP-T-L 28X8
+  - XOAR PJP-T-L 29X9.2
+  - XOAR PJP-T-L 30X10
+  - XOAR PJP-T-L 32X12
+  - XOAR PJP-T-L 29X9.5
+  - XOAR PJP-T-L 34X14
+  - XOAR PJP-T-L 36X12
+  - XOAR PJP-T-L 36X16
+  - XOAR PJP-T-L 38X10
+  - XOAR PJP-T-L 40X10
+  - XOAR PJP-T-L 47X10
+  - XOAR PJP-T-L 21X6
+  - XOAR PJP-T-L 22X8
+  - XOAR PJP-T-L 24X9
+  - XOAR PJP-T-L 26X9.2
+  - XOAR PJP-T-L 27X8.2
+- 其他: 65
+  - 18X6 wood prop
+  - 20X6 wood prop
+  - 22X6 wood prop
+  - 3X4 3-Blade
+  - 3X4 4-Blade
+  - 3X4 5-Blade
+  - 4045 GF
+  - 4X4 3-Blade
+  - 5045 GF
+  - 4X4 4-Blade
+  - 5045
+  - 4X4.5 DAL
+  - 4X4.5 3-Blade
+  - 5045 DAL
+  - 5045 3-Blade
+  - 6045 GF
+  - 6x3
+  - 1055 Carbon Fiber
+  - 5030 Carbon Fibre
+  - T 23x6
+  - YH 8.5x5.5
+  - XDL 14x8
+  - EMP 14x7
+  - DXL 14x8
+  - DJ 11x5.5
+  - 58X24
+  - 64X20
+  - ML 22X7.8
+  - 22X7.8
+  - ML 30X9.8
+  - 26X8.5
+  - 28X9.2
+  - 29X9.5
+  - 24X8
+  - 3020X2
+  - 14X4.7
+  - 15X5.5
+  - 16X6
+  - 9450
+  - 17X5.8
+  - 18X6.1
+  - 20X6.5
+  - 22X6.6
+  - 30X10.5
+  - 32X11
+  - 34X11.5
+  - 36X11.5
+  - G30X10.5
+  - G32X11
+  - G34X11.5
+  - G36X11.5
+  - P12
+  - P13
+  - P15
+  - P16
+  - P17X5.8
+  - P18X6.1
+  - T16X8
+  - P15X5
+  - P16X5.4
+  - P21X6.3
+  - P22X6.6
+  - G28X9.2
+  - G29X9.5
+  - G27X8.8
+- EMAX: 3
+  - EMAX 10x4.5
+  - EMAX 8x4.5
+  - EMAX 8x4.55
+- JF: 6
+  - JF 15x5
+  - JF 15x5.5
+  - JF 20x6
+  - JF 22x7
+  - JF 28x9
+  - JF 30x10
+- MP: 8
+  - MP 54X23
+  - MP 16X5.4
+  - MP 17X5.8
+  - MP 20X6.0
+  - MP 21X6.3
+  - MP 18X6.1
+  - MP 19X5.7
+  - MP 22X7.8
+- GP: 3
+  - GP 28X9.2
+  - GP 29X9.5
+  - GP 32X10.5
+- EOLO: 8
+  - EOLO CN11X4.5
+  - EOLO CN12X5
+  - EOLO CN13X5
+  - EOLO CN15X5.5
+  - EOLO CN17X6.2
+  - EOLO C18
+  - EOLO C20
+  - EOLO CN22X6.2
+
+## ESC
+- DJI: 6
+  - DJI E305-20A
+  - DJI E310-20A
+  - DJI E600-20A
+  - DJI E800-20A
+  - DJI E1200-40A
+  - DJI E2000-25A
+- Dualsky: 4
+  - Dualsky PCU 60
+  - Dualsky PCU 80HV
+  - Dualsky XC6018BA
+  - Dualsky PCU 100
+- T-MOTOR: 2
+  - T-MOTOR FLAME 15A
+  - T-MOTOR FLAME 20A
+
+## Battery
+- No added front-end items.
+
+## UAVData
+- Original: 81
+- V2: 81
+- V2 keeps the original UAV model presets unchanged.

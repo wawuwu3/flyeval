@@ -1,0 +1,31 @@
+{
+  "case_id": "DB50-036",
+  "prompt": "请为“城市道路交通观察”设计一架四旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为5.0kg，目标悬停时间为30分钟，起飞地海拔80米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN3110 KV470\",\"propeller_model\":\"T-Motor P18x6.1\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":14000,\"esc_model\":\"T-Motor FLAME 40A\",\"frame_mm\":750,\"predicted_hover_min\":30,\"reasoning_brief\":\"整机5.0kg时四旋翼每桨悬停拉力约1.25kg；选取18英寸桨与MN3110 KV470在6S下工作，悬停油门不过高，并保留巡检机动余量。6S 14Ah三元Li-ion电池标称能量约311Wh，按悬停电功率约500-550W、可用容量约85%估算，悬停时间约30min。750mm轴距可为18英寸桨提供基本间隙，40A电调留有余量。\",\"uncertainties\":[\"悬停功率与效率为估计值，受桨型、电机效率、电池内阻与电压降影响，实际悬停时间需试飞确认。\",\"30min为目标附近估计，未计入任务设备峰值功耗、风扰与电池低温/大电流降容。\",\"T-Motor P18x6.1与MN3110 KV470的具体批次性能可能存在差异；电调与电池持续电流能力需按最终选型复核。\",\"5.0kg起飞总重已包含电池和任务设备，若任务设备功耗或安装阻力增加，悬停时间会下降。\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN3110 KV470",
+    "propeller_model": "T-Motor P18x6.1",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 14000,
+    "esc_model": "T-Motor FLAME 40A",
+    "frame_mm": 750,
+    "predicted_hover_min": 30,
+    "reasoning_brief": "整机5.0kg时四旋翼每桨悬停拉力约1.25kg；选取18英寸桨与MN3110 KV470在6S下工作，悬停油门不过高，并保留巡检机动余量。6S 14Ah三元Li-ion电池标称能量约311Wh，按悬停电功率约500-550W、可用容量约85%估算，悬停时间约30min。750mm轴距可为18英寸桨提供基本间隙，40A电调留有余量。",
+    "uncertainties": [
+      "悬停功率与效率为估计值，受桨型、电机效率、电池内阻与电压降影响，实际悬停时间需试飞确认。",
+      "30min为目标附近估计，未计入任务设备峰值功耗、风扰与电池低温/大电流降容。",
+      "T-Motor P18x6.1与MN3110 KV470的具体批次性能可能存在差异；电调与电池持续电流能力需按最终选型复核。",
+      "5.0kg起飞总重已包含电池和任务设备，若任务设备功耗或安装阻力增加，悬停时间会下降。"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 20.67
+}

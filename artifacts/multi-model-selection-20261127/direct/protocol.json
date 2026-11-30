@@ -1,0 +1,141 @@
+{
+  "prompt": "你负责民用多旋翼无人机动力选型。用户给出已确认的结构、质量口径、重量、海拔、电池、最低悬停时间和排序偏好。\n从附带的完整候选表中选一个 ID，并估算电池容量和建议轴距。电机、桨、电压和电调与 ID 绑定。输出纯 JSON：\n{\"candidate_id\":1,\"battery_capacity_mah\":5000,\"frame_mm\":550,\"battery_type\":\"lipo\",\"reason\":\"...\"}。\n约束为悬停时间达到任务目标、悬停油门至多 80%、单电机电流利用率至多 80%、推重比至少 1.2。\n以任务指定的重量口径配平。整机重量已包括所有零件。若给的是负载重量，则整机还要加上动力、电池和机架。可按机架占总重的16%初估。\n允许估算，若存在无法满足的条件，在 reason 说明。表字段 unit_price_cny 是已收录的单电机价格，未知时留空。\n列按 ID、品牌、型号、串数、桨型号、桨直径英寸、KV、单桨最大推力克、最大推力效率g/W、单套动力质量kg、最大电流A、最高转速rpm、\n推力修正系数、电流拟合a、b、c、单位电机价格排列。参考电压4V/节，I=aT²+bT+c，T为单桨推力kg。\n没有拟合系数时可依据最大电流估算。普通机架的机载辅助电流0.6A。LiPo名义3.7V/节、悬停计算3.6V/节、182.1Wh/kg。\nLi-ion名义3.6V/节、悬停计算3.6V/节、230Wh/kg。两者可用容量比例85%。优先满足硬约束，再按给定偏好选择。\n同一轮仅输出一组方案。",
+  "tasks": [
+    {
+      "case_id": "T01_explicit",
+      "group_id": "T01",
+      "domain": "航拍影视",
+      "scenario": "轻型城市短片航拍",
+      "seed_id": "DB50-001",
+      "purpose": 3,
+      "variant": "explicit",
+      "text": "为“轻型城市短片航拍”选型。采用四旋翼构型；整机起飞总重2200克，含电池和设备；要求悬停至少1320秒；起飞处相对平均海平面的高程0.05千米；使用lipo电池。优先考虑续航和机身轻便。",
+      "gold": {
+        "airframe": "quad",
+        "mass_kg": 2.2,
+        "mass_basis": "all_up",
+        "endurance_min": 22.0,
+        "endurance_basis": "hover",
+        "altitude_m": 50.0,
+        "battery": "lipo"
+      },
+      "unknown": [],
+      "respondent_answers": {
+        "airframe": "采用四旋翼构型",
+        "mass_kg": "整机起飞总重2.2kg，含电池和设备",
+        "mass_basis": "整机起飞总重2.2kg，含电池和设备",
+        "endurance_min": "要求悬停至少22分钟",
+        "endurance_basis": "要求悬停至少22分钟",
+        "altitude_m": "起飞处海拔50米",
+        "battery": "使用lipo电池"
+      },
+      "priorities": [
+        "endurance",
+        "size"
+      ]
+    },
+    {
+      "case_id": "T02_explicit",
+      "group_id": "T02",
+      "domain": "航拍影视",
+      "scenario": "电影稳定镜头拍摄",
+      "seed_id": "DB50-002",
+      "purpose": 3,
+      "variant": "explicit",
+      "text": "为“电影稳定镜头拍摄”选型。采用六旋翼构型；任务载荷质量2.625kg，仅指任务设备；要求悬停至少24分钟；起飞处海拔200米；使用lipo电池。优先考虑性价比。",
+      "gold": {
+        "airframe": "hexa",
+        "mass_kg": 2.625,
+        "mass_basis": "payload",
+        "endurance_min": 24.0,
+        "endurance_basis": "hover",
+        "altitude_m": 200.0,
+        "battery": "lipo"
+      },
+      "unknown": [],
+      "respondent_answers": {
+        "airframe": "采用六旋翼构型",
+        "mass_kg": "任务载荷质量2.625kg，仅指任务设备",
+        "mass_basis": "任务载荷质量2.625kg，仅指任务设备",
+        "endurance_min": "要求悬停至少24分钟",
+        "endurance_basis": "要求悬停至少24分钟",
+        "altitude_m": "起飞处海拔200米",
+        "battery": "使用lipo电池"
+      },
+      "priorities": [
+        "value"
+      ]
+    },
+    {
+      "case_id": "T05_explicit",
+      "group_id": "T05",
+      "domain": "农业作业",
+      "scenario": "小地块农田观察",
+      "seed_id": "DB50-011",
+      "purpose": 5,
+      "variant": "explicit",
+      "text": "为“小地块农田观察”选型。采用四旋翼构型；整机起飞总重4500克，含电池和设备；要求悬停至少1500秒；起飞处相对平均海平面的高程0.1千米；使用liion电池。优先保留安全余量，重视载重能力。",
+      "gold": {
+        "airframe": "quad",
+        "mass_kg": 4.5,
+        "mass_basis": "all_up",
+        "endurance_min": 25.0,
+        "endurance_basis": "hover",
+        "altitude_m": 100.0,
+        "battery": "liion"
+      },
+      "unknown": [],
+      "respondent_answers": {
+        "airframe": "采用四旋翼构型",
+        "mass_kg": "整机起飞总重4.5kg，含电池和设备",
+        "mass_basis": "整机起飞总重4.5kg，含电池和设备",
+        "endurance_min": "要求悬停至少25分钟",
+        "endurance_basis": "要求悬停至少25分钟",
+        "altitude_m": "起飞处海拔100米",
+        "battery": "使用liion电池"
+      },
+      "priorities": [
+        "safety",
+        "payload"
+      ]
+    },
+    {
+      "case_id": "T06_explicit",
+      "group_id": "T06",
+      "domain": "农业作业",
+      "scenario": "果园精准喷洒",
+      "seed_id": "DB50-012",
+      "purpose": 5,
+      "variant": "explicit",
+      "text": "为“果园精准喷洒”选型。采用六旋翼构型；任务载荷质量6.3kg，仅指任务设备；要求悬停至少18分钟；起飞处海拔400米；使用lipo电池。优先考虑机动灵活度。",
+      "gold": {
+        "airframe": "hexa",
+        "mass_kg": 6.3,
+        "mass_basis": "payload",
+        "endurance_min": 18.0,
+        "endurance_basis": "hover",
+        "altitude_m": 400.0,
+        "battery": "lipo"
+      },
+      "unknown": [],
+      "respondent_answers": {
+        "airframe": "采用六旋翼构型",
+        "mass_kg": "任务载荷质量6.3kg，仅指任务设备",
+        "mass_basis": "任务载荷质量6.3kg，仅指任务设备",
+        "endurance_min": "要求悬停至少18分钟",
+        "endurance_basis": "要求悬停至少18分钟",
+        "altitude_m": "起飞处海拔400米",
+        "battery": "使用lipo电池"
+      },
+      "priorities": [
+        "agility"
+      ]
+    }
+  ],
+  "models": [
+    "deepseek-v4-flash",
+    "gpt-5.6-luna",
+    "gpt-6.2-sol"
+  ],
+  "rows": 2235
+}

@@ -1,0 +1,57 @@
+{
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "6037d215-92f4-4e6e-aece-c3ef6e861f3b",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 768,
+      "completion_tokens": 1899,
+      "total_tokens": 2667,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1662
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 256
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 11.234,
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":2.64,\"mass_basis\":\"payload\",\"endurance_min\":20,\"endurance_basis\":\"hover\",\"altitude_m\":780,\"budget_cny\":4910,\"budget_scope\":\"aircraft\",\"priority\":\"safety\"},\"evidence\":{\"airframe\":\"采用四旋翼构型\",\"mass_kg\":\"携带的任务设备质量为2.64 kg，此数值仅指载荷\",\"mass_basis\":\"携带的任务设备质量为2.64 kg，此数值仅指载荷\",\"endurance_min\":\"目标悬停时间至少20分钟\",\"endurance_basis\":\"目标悬停时间至少20分钟\",\"altitude_m\":\"起飞地点海拔780米\",\"battery\":\"使用LiHV高压锂电池；同一电池又必须为磷酸铁锂体系，两项同时生效\",\"budget_cny\":\"整机购置预算上限为4910元\",\"budget_scope\":\"整机购置预算上限为4910元\",\"priority\":\"优先增加安全余量\"},\"clarify_fields\":[\"flight_height_agl_m\"],\"conflict_fields\":[\"battery\"],\"decision\":\"conflict\"}"
+  },
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "6037d215-92f4-4e6e-aece-c3ef6e861f3b",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 768,
+        "completion_tokens": 1899,
+        "total_tokens": 2667,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1662
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 256
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 11.234,
+      "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":2.64,\"mass_basis\":\"payload\",\"endurance_min\":20,\"endurance_basis\":\"hover\",\"altitude_m\":780,\"budget_cny\":4910,\"budget_scope\":\"aircraft\",\"priority\":\"safety\"},\"evidence\":{\"airframe\":\"采用四旋翼构型\",\"mass_kg\":\"携带的任务设备质量为2.64 kg，此数值仅指载荷\",\"mass_basis\":\"携带的任务设备质量为2.64 kg，此数值仅指载荷\",\"endurance_min\":\"目标悬停时间至少20分钟\",\"endurance_basis\":\"目标悬停时间至少20分钟\",\"altitude_m\":\"起飞地点海拔780米\",\"battery\":\"使用LiHV高压锂电池；同一电池又必须为磷酸铁锂体系，两项同时生效\",\"budget_cny\":\"整机购置预算上限为4910元\",\"budget_scope\":\"整机购置预算上限为4910元\",\"priority\":\"优先增加安全余量\"},\"clarify_fields\":[\"flight_height_agl_m\"],\"conflict_fields\":[\"battery\"],\"decision\":\"conflict\"}"
+    }
+  ],
+  "recorded_utc": "2026-11-16T08:52:14.110589+00:00"
+}

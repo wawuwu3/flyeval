@@ -1,0 +1,1021 @@
+{
+  "request": {
+    "key": "6:1,1,0.5,17,400,5,0,9"
+  },
+  "response": {
+    "success": true,
+    "warning": "",
+    "mission": {
+      "axes": 6,
+      "props_per_axis": 1,
+      "weight_mode": 1,
+      "total_weight": 0.5,
+      "hover_time": 17,
+      "altitude": 400,
+      "design_purpose": 5,
+      "battery_type": 0,
+      "data_select": 9,
+      "aero_shape": "2",
+      "aero_coef": 2.4,
+      "battery_type_key": "lipo"
+    },
+    "preference": {
+      "profile": "plant_protection",
+      "source": "profile",
+      "ranking": "weighted",
+      "weights": {
+        "endurance": 0.15,
+        "payload": 0.35,
+        "efficiency": 0.12,
+        "current_margin": 0.18,
+        "thrust_margin": 0.15,
+        "lightweight": 0.05,
+        "voltage_conservative": 0,
+        "speed": 0,
+        "cost_effectiveness": 0
+      }
+    },
+    "search": {
+      "exhaustive": false,
+      "fetched_count": 100,
+      "evaluated_count": 100
+    },
+    "candidates": [
+      {
+        "uid": "6b4b724ca5e2cf139d7f66ad00f5126c",
+        "full_match": true,
+        "endurance_ratio": 1.1234617773266,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN3110 KV700",
+          "kv": 700,
+          "voltage_s": 3,
+          "max_current_a": 21,
+          "single_max_thrust_kg": 0.69,
+          "max_thrust_efficiency_g_w": 14.01,
+          "powertrain_unit_mass_kg": 0.136,
+          "unit_price_cny": 339,
+          "set_price_cny": 2034,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "T-MOTOR official CN store",
+          "price_source_url": "https://store.tmotor.com/cn/product/mn3110-motor-navigator-type.html",
+          "price_kind": "observed",
+          "display_unit_price_cny": 339,
+          "display_set_price_cny": 2034,
+          "prediction": null
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "T-MOTOR11X3.7CF",
+          "diameter_inch": 11
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 3S-11.1V-15C-9900mAh",
+          "cells": 3,
+          "nominal_voltage_v": 11.1,
+          "capacity_mah": 9900,
+          "selected_c": 15,
+          "required_c": 4.7,
+          "energy_wh": 109.9,
+          "estimated_mass_kg": 0.6
+        },
+        "aircraft": {
+          "frame_mm": 680,
+          "estimated_price_cny": 10325.3,
+          "price_breakdown": {
+            "motor_set_cny": 2034,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 2813.88,
+            "battery_cny": 429.63,
+            "size_factor": 1.5,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 2.34,
+          "hover_time_min": 19.1,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 5.9
+        },
+        "performance": {
+          "hover_total_current_a": 26.44,
+          "hover_current_per_motor_a": 4.31,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 8.18
+        },
+        "combo": "T-MOTOR|MN3110 KV700|3|T-MOTOR11X3.7CF|9900|lipo"
+      },
+      {
+        "uid": "69f11f72042a4bb5838dfeea58d21f96",
+        "full_match": true,
+        "endurance_ratio": 1.390976959118,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN4010 KV370",
+          "kv": 370,
+          "voltage_s": 4,
+          "max_current_a": 20,
+          "single_max_thrust_kg": 0.91,
+          "max_thrust_efficiency_g_w": 11.58,
+          "powertrain_unit_mass_kg": 0.172,
+          "unit_price_cny": 509,
+          "set_price_cny": 3054,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "T-MOTOR Official Store",
+          "price_source_url": "https://store.tmotor.com/cn/product/mn4010-kv370-motor-navigator-type.html",
+          "price_kind": "observed",
+          "display_unit_price_cny": 509,
+          "display_set_price_cny": 3054,
+          "prediction": null
+        },
+        "esc": {
+          "model": "T-MOTOR FLAME 25A"
+        },
+        "propeller": {
+          "model": "T-MOTOR14X4.8CF",
+          "diameter_inch": 14
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-15C-12000mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 12000,
+          "selected_c": 15,
+          "required_c": 3.6,
+          "energy_wh": 177.6,
+          "estimated_mass_kg": 0.98
+        },
+        "aircraft": {
+          "frame_mm": 860,
+          "estimated_price_cny": 15253.77,
+          "price_breakdown": {
+            "motor_set_cny": 3054,
+            "esc_set_cny": 660,
+            "propeller_set_cny": 4917.9,
+            "battery_cny": 612.81,
+            "size_factor": 1.65,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 3.07,
+          "hover_time_min": 23.6,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 5.6
+        },
+        "performance": {
+          "hover_total_current_a": 25.88,
+          "hover_current_per_motor_a": 4.21,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 8.24
+        },
+        "combo": "T-MOTOR|MN4010 KV370|4|T-MOTOR14X4.8CF|12000|lipo"
+      },
+      {
+        "uid": "13e632309fd01149e2e1151384c810c9",
+        "full_match": true,
+        "endurance_ratio": 2.0741210076732,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "V4004 KV300",
+          "kv": 300,
+          "voltage_s": 4,
+          "max_current_a": 10,
+          "single_max_thrust_kg": 0.65,
+          "max_thrust_efficiency_g_w": 20.83,
+          "powertrain_unit_mass_kg": 0.101,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 248.7,
+          "display_set_price_cny": 1492.2,
+          "prediction": {
+            "unit_price_cny": 248.7,
+            "set_price_cny": 1492.2,
+            "reference_lower_cny": 166.73,
+            "reference_upper_cny": 370.72,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 66,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor 40A"
+        },
+        "propeller": {
+          "model": "EOLO CN15X5.5",
+          "diameter_inch": 15
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-10C-9800mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 9800,
+          "selected_c": 10,
+          "required_c": 2.6,
+          "energy_wh": 145,
+          "estimated_mass_kg": 0.8
+        },
+        "aircraft": {
+          "frame_mm": 920,
+          "estimated_price_cny": 4300.82,
+          "price_breakdown": {
+            "motor_set_cny": 1492.2,
+            "esc_set_cny": 390,
+            "propeller_set_cny": 275.88,
+            "battery_cny": 448.48,
+            "size_factor": 1.65,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 2.3,
+          "hover_time_min": 35.3,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 4.2
+        },
+        "performance": {
+          "hover_total_current_a": 14.17,
+          "hover_current_per_motor_a": 2.26,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 11.25
+        },
+        "combo": "SunnySky|V4004 KV300|4|EOLO CN15X5.5|9800|lipo"
+      },
+      {
+        "uid": "af22b19f182193a33632af3100172b7e",
+        "full_match": true,
+        "endurance_ratio": 1.6741799054216,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN3510 KV360",
+          "kv": 360,
+          "voltage_s": 4,
+          "max_current_a": 15,
+          "single_max_thrust_kg": 0.86,
+          "max_thrust_efficiency_g_w": 15.77,
+          "powertrain_unit_mass_kg": 0.152,
+          "unit_price_cny": 439,
+          "set_price_cny": 2634,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "T-MOTOR official CN store",
+          "price_source_url": "https://store.tmotor.com/cn/product/mn3510-motor-navigator-type.html",
+          "price_kind": "observed",
+          "display_unit_price_cny": 439,
+          "display_set_price_cny": 2634,
+          "prediction": null
+        },
+        "esc": {
+          "model": "T-MOTOR FLAME 25A"
+        },
+        "propeller": {
+          "model": "T-MOTOR14X4.8CF",
+          "diameter_inch": 14
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-10C-12000mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 12000,
+          "selected_c": 10,
+          "required_c": 3.3,
+          "energy_wh": 177.6,
+          "estimated_mass_kg": 0.98
+        },
+        "aircraft": {
+          "frame_mm": 860,
+          "estimated_price_cny": 14409.24,
+          "price_breakdown": {
+            "motor_set_cny": 2634,
+            "esc_set_cny": 660,
+            "propeller_set_cny": 4917.9,
+            "battery_cny": 520.97,
+            "size_factor": 1.65,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 2.9,
+          "hover_time_min": 28.5,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 5.6
+        },
+        "performance": {
+          "hover_total_current_a": 21.5,
+          "hover_current_per_motor_a": 3.48,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 9.38
+        },
+        "combo": "T-MOTOR|MN3510 KV360|4|T-MOTOR14X4.8CF|12000|lipo"
+      },
+      {
+        "uid": "45ecf75fc307507436511f20deb7bd99",
+        "full_match": true,
+        "endurance_ratio": 1.6519151648679,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "V4004 KV300",
+          "kv": 300,
+          "voltage_s": 6,
+          "max_current_a": 10,
+          "single_max_thrust_kg": 0.65,
+          "max_thrust_efficiency_g_w": 15.02,
+          "powertrain_unit_mass_kg": 0.097,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 248.7,
+          "display_set_price_cny": 1492.2,
+          "prediction": {
+            "unit_price_cny": 248.7,
+            "set_price_cny": 1492.2,
+            "reference_lower_cny": 166.73,
+            "reference_upper_cny": 370.72,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 66,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor 40A"
+        },
+        "propeller": {
+          "model": "EOLO CN12X5",
+          "diameter_inch": 12
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 6S-22.2V-10C-6700mAh",
+          "cells": 6,
+          "nominal_voltage_v": 22.2,
+          "capacity_mah": 6700,
+          "selected_c": 10,
+          "required_c": 3.3,
+          "energy_wh": 148.7,
+          "estimated_mass_kg": 0.82
+        },
+        "aircraft": {
+          "frame_mm": 740,
+          "estimated_price_cny": 4123.09,
+          "price_breakdown": {
+            "motor_set_cny": 1492.2,
+            "esc_set_cny": 390,
+            "propeller_set_cny": 159.72,
+            "battery_cny": 456.92,
+            "size_factor": 1.65,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 2.29,
+          "hover_time_min": 28.1,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 5.7
+        },
+        "performance": {
+          "hover_total_current_a": 12.17,
+          "hover_current_per_motor_a": 1.93,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 8.72
+        },
+        "combo": "SunnySky|V4004 KV300|6|EOLO CN12X5|6700|lipo"
+      },
+      {
+        "uid": "d23956841002553e2e4dcd7465cbeba4",
+        "full_match": true,
+        "endurance_ratio": 1.8591096760678,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "V2806 KV400",
+          "kv": 400,
+          "voltage_s": 6,
+          "max_current_a": 10,
+          "single_max_thrust_kg": 0.82,
+          "max_thrust_efficiency_g_w": 15.02,
+          "powertrain_unit_mass_kg": 0.082,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 241.08,
+          "display_set_price_cny": 1446.48,
+          "prediction": {
+            "unit_price_cny": 241.08,
+            "set_price_cny": 1446.48,
+            "reference_lower_cny": 161.61,
+            "reference_upper_cny": 359.37,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 66,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor 40A"
+        },
+        "propeller": {
+          "model": "EOLO CN11X4.5",
+          "diameter_inch": 11
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 6S-22.2V-10C-12000mAh",
+          "cells": 6,
+          "nominal_voltage_v": 22.2,
+          "capacity_mah": 12000,
+          "selected_c": 10,
+          "required_c": 3,
+          "energy_wh": 266.4,
+          "estimated_mass_kg": 1.46
+        },
+        "aircraft": {
+          "frame_mm": 680,
+          "estimated_price_cny": 4023.99,
+          "price_breakdown": {
+            "motor_set_cny": 1446.48,
+            "esc_set_cny": 390,
+            "propeller_set_cny": 142.98,
+            "battery_cny": 703.2,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 2.9,
+          "hover_time_min": 31.6,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 7.1
+        },
+        "performance": {
+          "hover_total_current_a": 19.36,
+          "hover_current_per_motor_a": 3.13,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 6.93
+        },
+        "combo": "SunnySky|V2806 KV400|6|EOLO CN11X4.5|12000|lipo"
+      },
+      {
+        "uid": "210ca5570e35da3188b68cbdfe13444f",
+        "full_match": true,
+        "endurance_ratio": 1.6925754475271,
+        "motor": {
+          "brand": "EMAX",
+          "model": "XA2212-820KV",
+          "kv": 820,
+          "voltage_s": 2,
+          "max_current_a": 7.3,
+          "single_max_thrust_kg": 0.5,
+          "max_thrust_efficiency_g_w": 8.6,
+          "powertrain_unit_mass_kg": 0.056,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 338.36,
+          "display_set_price_cny": 2030.16,
+          "prediction": {
+            "unit_price_cny": 338.36,
+            "set_price_cny": 2030.16,
+            "reference_lower_cny": 226.96,
+            "reference_upper_cny": 504.2,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 61,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "EMAX Simonk 12A"
+        },
+        "propeller": {
+          "model": "APC 11x4.7",
+          "diameter_inch": 11
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 2S-7.4V-15C-14000mAh",
+          "cells": 2,
+          "nominal_voltage_v": 7.4,
+          "capacity_mah": 14000,
+          "selected_c": 15,
+          "required_c": 3.9,
+          "energy_wh": 103.6,
+          "estimated_mass_kg": 0.57
+        },
+        "aircraft": {
+          "frame_mm": 680,
+          "estimated_price_cny": 4137.66,
+          "price_breakdown": {
+            "motor_set_cny": 2030.16,
+            "esc_set_cny": 174,
+            "propeller_set_cny": 142.98,
+            "battery_cny": 411.3,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.71,
+          "hover_time_min": 28.8,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 6.9
+        },
+        "performance": {
+          "hover_total_current_a": 24.81,
+          "hover_current_per_motor_a": 4.04,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 9.55
+        },
+        "combo": "EMAX|XA2212-820KV|2|APC 11x4.7|14000|lipo"
+      },
+      {
+        "uid": "3450dacf335dd5b7c29eb33174279359",
+        "full_match": true,
+        "endurance_ratio": 1.8092809381641,
+        "motor": {
+          "brand": "EMAX",
+          "model": "XA2212-980KV",
+          "kv": 980,
+          "voltage_s": 2,
+          "max_current_a": 9.5,
+          "single_max_thrust_kg": 0.55,
+          "max_thrust_efficiency_g_w": 7.2,
+          "powertrain_unit_mass_kg": 0.048,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 342.03,
+          "display_set_price_cny": 2052.18,
+          "prediction": {
+            "unit_price_cny": 342.03,
+            "set_price_cny": 2052.18,
+            "reference_lower_cny": 229.42,
+            "reference_upper_cny": 509.65,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 61,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "EMAX Simonk 20A"
+        },
+        "propeller": {
+          "model": "APC 10x4.7",
+          "diameter_inch": 10
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 2S-7.4V-15C-19000mAh",
+          "cells": 2,
+          "nominal_voltage_v": 7.4,
+          "capacity_mah": 19000,
+          "selected_c": 15,
+          "required_c": 3.7,
+          "energy_wh": 140.6,
+          "estimated_mass_kg": 0.77
+        },
+        "aircraft": {
+          "frame_mm": 610,
+          "estimated_price_cny": 4392.05,
+          "price_breakdown": {
+            "motor_set_cny": 2052.18,
+            "esc_set_cny": 234,
+            "propeller_set_cny": 126.3,
+            "battery_cny": 515.55,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.88,
+          "hover_time_min": 30.8,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 8.2
+        },
+        "performance": {
+          "hover_total_current_a": 31.5,
+          "hover_current_per_motor_a": 5.15,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 8.28
+        },
+        "combo": "EMAX|XA2212-980KV|2|APC 10x4.7|19000|lipo"
+      },
+      {
+        "uid": "cb9341dcfbc1480bcfb37bbc18f3d1c9",
+        "full_match": true,
+        "endurance_ratio": 1.3848800060247,
+        "motor": {
+          "brand": "JFRC",
+          "model": "U2208 KV1500",
+          "kv": 1500,
+          "voltage_s": 2,
+          "max_current_a": 12.5,
+          "single_max_thrust_kg": 0.57,
+          "max_thrust_efficiency_g_w": 6.05,
+          "powertrain_unit_mass_kg": 0.063,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 151.93,
+          "display_set_price_cny": 911.58,
+          "prediction": {
+            "motor_num": 2331,
+            "unit_price_cny": 151.93,
+            "set_price_cny": 911.58,
+            "reference_lower_cny": 101.73,
+            "reference_upper_cny": 226.66,
+            "risk_level": "high",
+            "risk_flags": [
+              "unknown_brand"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-02 15:56:19",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor 20A"
+        },
+        "propeller": {
+          "model": "APC 9x4.7",
+          "diameter_inch": 9
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 2S-7.4V-15C-19000mAh",
+          "cells": 2,
+          "nominal_voltage_v": 7.4,
+          "capacity_mah": 19000,
+          "selected_c": 15,
+          "required_c": 5,
+          "energy_wh": 140.6,
+          "estimated_mass_kg": 0.77
+        },
+        "aircraft": {
+          "frame_mm": 550,
+          "estimated_price_cny": 2747.21,
+          "price_breakdown": {
+            "motor_set_cny": 911.58,
+            "esc_set_cny": 294,
+            "propeller_set_cny": 110.34,
+            "battery_cny": 515.55,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 2.01,
+          "hover_time_min": 23.5,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 9.8
+        },
+        "performance": {
+          "hover_total_current_a": 41.16,
+          "hover_current_per_motor_a": 6.76,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 6.78
+        },
+        "combo": "JFRC|U2208 KV1500|2|APC 9x4.7|19000|lipo"
+      },
+      {
+        "uid": "102d0a2b82a97e47b53146acebad4d6f",
+        "full_match": true,
+        "endurance_ratio": 1.813883967358,
+        "motor": {
+          "brand": "JFRC",
+          "model": "U2212 KV750",
+          "kv": 750,
+          "voltage_s": 3,
+          "max_current_a": 8.3,
+          "single_max_thrust_kg": 0.69,
+          "max_thrust_efficiency_g_w": 7.44,
+          "powertrain_unit_mass_kg": 0.081,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 221.45,
+          "display_set_price_cny": 1328.7,
+          "prediction": {
+            "motor_num": 2333,
+            "unit_price_cny": 221.45,
+            "set_price_cny": 1328.7,
+            "reference_lower_cny": 148.43,
+            "reference_upper_cny": 330.15,
+            "risk_level": "high",
+            "risk_flags": [
+              "unknown_brand"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-02 15:56:19",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor 10A"
+        },
+        "propeller": {
+          "model": "APC 10x4.7",
+          "diameter_inch": 10
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 3S-11.1V-15C-17000mAh",
+          "cells": 3,
+          "nominal_voltage_v": 11.1,
+          "capacity_mah": 17000,
+          "selected_c": 15,
+          "required_c": 3.7,
+          "energy_wh": 188.7,
+          "estimated_mass_kg": 1.04
+        },
+        "aircraft": {
+          "frame_mm": 610,
+          "estimated_price_cny": 3494.88,
+          "price_breakdown": {
+            "motor_set_cny": 1328.7,
+            "esc_set_cny": 234,
+            "propeller_set_cny": 126.3,
+            "battery_cny": 640.92,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 2.45,
+          "hover_time_min": 30.8,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 9.7
+        },
+        "performance": {
+          "hover_total_current_a": 28.12,
+          "hover_current_per_motor_a": 4.59,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 8.07
+        },
+        "combo": "JFRC|U2212 KV750|3|APC 10x4.7|17000|lipo"
+      },
+      {
+        "uid": "b654afc110a879d9f69210fd784cf4c6",
+        "full_match": true,
+        "endurance_ratio": 2.5601020559597,
+        "motor": {
+          "brand": "DJI",
+          "model": "E310-2312 KV960",
+          "kv": 960,
+          "voltage_s": 3,
+          "max_current_a": 8,
+          "single_max_thrust_kg": 0.81,
+          "max_thrust_efficiency_g_w": 6,
+          "powertrain_unit_mass_kg": 0.073,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 381.49,
+          "display_set_price_cny": 2288.94,
+          "prediction": {
+            "unit_price_cny": 381.49,
+            "set_price_cny": 2288.94,
+            "reference_lower_cny": 255.93,
+            "reference_upper_cny": 568.4,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "DJI E310-20A"
+        },
+        "propeller": {
+          "model": "DJI 9.4x5",
+          "diameter_inch": 9.4
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 3S-11.1V-10C-23000mAh",
+          "cells": 3,
+          "nominal_voltage_v": 11.1,
+          "capacity_mah": 23000,
+          "selected_c": 10,
+          "required_c": 2.6,
+          "energy_wh": 255.3,
+          "estimated_mass_kg": 1.4
+        },
+        "aircraft": {
+          "frame_mm": 580,
+          "estimated_price_cny": 5791.38,
+          "price_breakdown": {
+            "motor_set_cny": 2288.94,
+            "esc_set_cny": 657.78,
+            "propeller_set_cny": 232.8,
+            "battery_cny": 681.4,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "predicted",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 2.85,
+          "hover_time_min": 43.5,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 10.7
+        },
+        "performance": {
+          "hover_total_current_a": 26.95,
+          "hover_current_per_motor_a": 4.39,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 9.78
+        },
+        "combo": "DJI|E310-2312 KV960|3|DJI 9.4x5|23000|lipo"
+      },
+      {
+        "uid": "fcc09fb89bf19a7a1bb17946bad103fb",
+        "full_match": true,
+        "endurance_ratio": 1.4507347237214,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN3110 KV470",
+          "kv": 470,
+          "voltage_s": 4,
+          "max_current_a": 15,
+          "single_max_thrust_kg": 0.77,
+          "max_thrust_efficiency_g_w": 13.06,
+          "powertrain_unit_mass_kg": 0.132,
+          "unit_price_cny": 339,
+          "set_price_cny": 2034,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "T-MOTOR official CN store",
+          "price_source_url": "https://store.tmotor.com/cn/product/mn3110-motor-navigator-type.html",
+          "price_kind": "observed",
+          "display_unit_price_cny": 339,
+          "display_set_price_cny": 2034,
+          "prediction": null
+        },
+        "esc": {
+          "model": "T-MOTOR FLAME 25A"
+        },
+        "propeller": {
+          "model": "T-MOTOR13X4.4CF",
+          "diameter_inch": 13
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-15C-11000mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 11000,
+          "selected_c": 15,
+          "required_c": 3.6,
+          "energy_wh": 162.8,
+          "estimated_mass_kg": 0.89
+        },
+        "aircraft": {
+          "frame_mm": 800,
+          "estimated_price_cny": 11960.17,
+          "price_breakdown": {
+            "motor_set_cny": 2034,
+            "esc_set_cny": 660,
+            "propeller_set_cny": 3979.98,
+            "battery_cny": 574.61,
+            "size_factor": 1.65,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 2.6,
+          "hover_time_min": 24.7,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 5.5
+        },
+        "performance": {
+          "hover_total_current_a": 22.75,
+          "hover_current_per_motor_a": 3.69,
+          "thrust_weight_ratio": 1.7,
+          "hover_efficiency_g_w": 7.95
+        },
+        "combo": "T-MOTOR|MN3110 KV470|4|T-MOTOR13X4.4CF|11000|lipo"
+      }
+    ]
+  },
+  "elapsed_sec": 11.76511959999334
+}

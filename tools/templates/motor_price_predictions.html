@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电机回归预测 · 价格图表</title>
+<style>
+:root{--bg:#f5f7fa;--surface:#fff;--ink:#193249;--muted:#586b7c;--grid:#dce4eb;--blue:#177da2;--orange:#b76724;--soft:#e8f4f8;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1400px;margin:auto;padding:36px 32px 56px}h1{font-size:30px;letter-spacing:-.5px;margin:8px 0}h2{font-size:19px;margin:0 0 6px}p{margin:6px 0 14px}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--blue)}.intro{max-width:960px;color:var(--muted)}.meta{font-size:13px;color:var(--muted)}.metrics{display:flex;flex-wrap:wrap;gap:12px 32px;margin:24px 0}.metrics span{color:var(--muted);font-size:13px}.metrics strong{display:block;font-size:24px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}.panels{display:grid;grid-template-columns:1fr 1fr;gap:24px}.panel{background:var(--surface);border:1px solid var(--grid);border-radius:12px;padding:22px;margin-bottom:24px;min-width:0}.panel-head{display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}.sub{color:var(--muted);font-size:13px;margin:0 0 12px}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin:8px 0}.normal{color:var(--blue)}.high{color:var(--orange)}.legend i{font-style:normal;font-size:17px;vertical-align:middle;margin-right:5px}.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:18px 0}.controls label{display:flex;flex-direction:column;gap:5px;color:var(--muted);font-size:13px}input,select,button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid #b9c9d4;border-radius:6px;padding:9px 12px;min-height:42px}input{width:280px;max-width:100%}button{cursor:pointer}button:hover{background:var(--soft)}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.chart{width:100%;position:relative}.chart svg{display:block;width:100%;overflow:visible}.chart text{font:12px system-ui,"Microsoft YaHei",sans-serif;fill:var(--muted)}.chart .label{fill:var(--ink)}.chart .axis-title{fill:var(--ink);font-size:12px}.chart .grid{stroke:var(--grid);stroke-width:1}.chart .identity{stroke:var(--muted);stroke-width:1;stroke-dasharray:5 5}.chart .hit{fill:transparent;cursor:pointer}.detail{font-size:13px;color:var(--muted);min-height:50px;margin:8px 0 0;overflow-wrap:anywhere}.selection{background:var(--soft);padding:10px 14px;border-radius:6px;margin:12px 0 0;min-height:48px}.summary{color:var(--muted);font-size:13px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--grid);white-space:nowrap}th{font-weight:500;color:var(--muted)}td.model{white-space:normal;min-width:180px}.tag{display:inline-block;font-size:12px;white-space:nowrap}.paging{display:flex;gap:12px;justify-content:center;align-items:center;margin-top:18px}.empty{font-size:14px;color:var(--muted);padding:24px}.foot{color:var(--muted);font-size:13px}#count{margin-left:auto;align-self:center}label.check{display:flex;flex-direction:row;align-items:center;gap:8px;color:var(--muted);font-size:13px}input[type=checkbox]{width:16px;min-height:16px}a{color:var(--blue)}
+@media(max-width:900px){.panels{grid-template-columns:1fr}.metrics{gap:12px 24px}main{padding:24px 18px}.panel{padding:16px}}
+@media(max-width:520px){main{padding:20px 12px}.panel{padding:12px}h1{font-size:25px}.controls label{width:100%}.controls input,.controls select{width:100%}#count{margin-left:0}.metrics strong{font-size:21px}.detail{min-height:72px}}
+</style>
+</head>
+<body>
+<main>
+<div class="eyebrow">MOTOR PRICE / REGRESSION</div>
+<h1>电机回归预测价格</h1>
+<p class="intro">查看缺价电机的预测金额、经验参考区间与风险标记。预测价用于预算参考，非商家售价；下方独立测试图用已知真实报价检验模型表现。</p>
+<p class="meta" id="model-meta"></p>
+<div class="metrics" id="metrics"></div>
+<div class="panels">
+  <section class="panel" aria-labelledby="test-title">
+    <div class="panel-head"><h2 id="test-title">真实报价与回归预测</h2><label class="check"><input type="checkbox" id="log-scale" checked>对数坐标</label></div>
+    <p class="sub">独立测试集 · 虚线表示预测值等于真实报价；点越靠近虚线，误差越小。</p>
+    <div class="chart" id="test-chart"></div>
+    <p class="detail" id="test-detail" aria-live="polite">点击或聚焦数据点，查看型号、真实报价与预测金额。</p>
+  </section>
+  <section class="panel" aria-labelledby="distribution-title">
+    <h2 id="distribution-title">缺价电机的预测价格分布</h2>
+    <p class="sub">覆盖当前筛选的全部电机 · 每一柱为对应价格范围内的数量。</p>
+    <div class="legend"><span class="normal"><i>●</i>一般风险预测</span><span class="high"><i>▲</i>较高风险预测</span></div>
+    <div class="chart" id="distribution-chart"></div>
+    <p class="detail" id="distribution-detail" aria-live="polite"></p>
+  </section>
+</div>
+<section class="panel" aria-labelledby="comparison-title">
+  <h2 id="comparison-title">逐台电机预测价与参考区间</h2>
+  <p class="sub">点标记为预测价，横线为经验参考区间；图与明细表同步筛选、排序和翻页。区间不代表商家报价范围。</p>
+  <div class="controls">
+    <label>搜索电机<input id="query" type="search" placeholder="品牌、完整型号或编号"></label>
+    <label>风险标记<select id="risk"><option value="">全部风险</option><option value="high">较高风险</option><option value="standard">一般风险</option></select></label>
+    <label>排序<select id="sort"><option value="id">电机编号</option><option value="price-desc">预测价从高到低</option><option value="price-asc">预测价从低到高</option></select></label>
+    <span id="count" class="summary" aria-live="polite"></span>
+  </div>
+  <div class="chart" id="comparison-chart"></div>
+  <p class="selection" id="motor-detail" aria-live="polite">选择标记可查看预测价、参考区间和风险原因。</p>
+  <div class="table-wrap"><table><thead><tr><th>编号</th><th>品牌 / 型号</th><th>预测价（元）</th><th>经验参考区间（元）</th><th>品牌训练样本</th><th>风险标记</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <div class="paging"><button type="button" id="previous">上一页</button><span id="page"></span><button type="button" id="next">下一页</button></div>
+</section>
+<p class="foot">● 一般风险仍有预测误差。▲ 较高风险包括品牌无训练样本、样本较少、参数越界或缺失较多；其误差可能高于测试集。经验区间来自训练集分组交叉验证残差，不保证新品牌的覆盖率。<a href="训练与预测报告.md">查看训练报告</a></p>
+</main>
+<script id="prediction-data" type="application/json">__PREDICTION_PAYLOAD__</script>
+<script>
+(() => {
+'use strict';
+const payload=JSON.parse(document.getElementById('prediction-data').textContent);
+const data=payload.predictions.map(r=>({motor_num:r[0],brand:r[1],model:r[2],predicted_price_cny:r[3],reference_lower_cny:r[4],reference_upper_cny:r[5],brand_training_rows:r[6],risk_flags:r[7],risk_level:r[8]}));
+const tests=payload.tests, report=payload.metrics;
+const $=id=>document.getElementById(id), NS='http://www.w3.org/2000/svg';
+const format=n=>Number(n).toLocaleString('zh-CN',{maximumFractionDigits:2,minimumFractionDigits:2});
+const tick=n=>n>=10000?(n/10000).toFixed(1)+'万':Math.round(n).toLocaleString('zh-CN');
+const labels={unknown_brand:'品牌无训练样本',few_brand_samples:'品牌样本不足10条',outside_parameter_range:'部分参数超出训练范围',sparse_parameters:'原始参数缺失较多'};
+const blue='var(--blue)',orange='var(--orange)';
+let page=0, filtered=[], visible=[], selected=null;const size=12;
+function el(tag,attrs={},text){const n=document.createElementNS(NS,tag);for(const [key,value] of Object.entries(attrs))n.setAttribute(key,value);if(text!==undefined)n.textContent=text;return n}
+function add(svg,tag,attrs,text){const n=el(tag,attrs,text);svg.append(n);return n}
+function frame(id,height,label){const root=$(id);root.replaceChildren();const w=Math.max(280,Math.round(root.getBoundingClientRect().width)||560);const svg=el('svg',{viewBox:`0 0 ${w} ${height}`,role:'img','aria-label':label});root.append(svg);return {svg,w,h:height}}
+function message(id,text){$(id).replaceChildren();const p=document.createElement('p');p.className='empty';p.textContent=text;$(id).append(p)}
+function line(svg,x1,y1,x2,y2,attrs={}){return add(svg,'line',{x1,y1,x2,y2,...attrs})}
+function triangle(svg,x,y,r,color){return add(svg,'path',{d:`M ${x} ${y-r} L ${x+r} ${y+r} L ${x-r} ${y+r} Z`,fill:color})}
+function onMark(mark,label,action){mark.setAttribute('role','button');mark.setAttribute('tabindex','0');mark.setAttribute('aria-label',label);mark.append(el('title',{},label));mark.addEventListener('pointerenter',action);mark.addEventListener('focus',action);mark.addEventListener('click',action);mark.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action()}})}
+function numericTicks(max,number){if(max<=0)return [0,1];const raw=max/number;const base=10**Math.floor(Math.log10(raw));const f=raw/base;const step=(f<=1?1:f<=2?2:f<=5?5:10)*base;const out=[];for(let x=0;x<=max+step*.001;x+=step)out.push(x);return out}
+function drawTest(){
+  if(!tests.length){message('test-chart','没有可用测试样本');return}
+  const {svg,w,h}=frame('test-chart',320,`独立测试集 ${tests.length} 台电机真实报价与预测价散点图`);
+  const left=64,right=w-22,top=12,bottom=h-52,log=$('log-scale').checked;
+  const values=tests.flatMap(t=>[t.actual_price_cny,t.predicted_price_cny]);
+  const min=Math.min(...values),max=Math.max(...values);let lo=0,hi=max*1.08;
+  if(log){lo=10**(Math.log10(min)-.08);hi=10**(Math.log10(max)+.08)}
+  const norm=v=>log?(Math.log10(v)-Math.log10(lo))/(Math.log10(hi)-Math.log10(lo)):(v-lo)/(hi-lo);
+  const x=v=>left+norm(v)*(right-left),y=v=>bottom-norm(v)*(bottom-top);
+  let ticks=log?[min,...[100,300,1000,3000,10000].filter(t=>t>min&&t<max&&x(t)-x(min)>48&&x(max)-x(t)>48),max]:numericTicks(hi,3);
+  if(w<420&&ticks.length>4)ticks=ticks.filter((t,i)=>i===0||i===ticks.length-1||i===2||i===4).slice(0,4);
+  for(const t of ticks){line(svg,x(t),top,x(t),bottom,{class:'grid'});line(svg,left,y(t),right,y(t),{class:'grid'});add(svg,'text',{x:x(t),y:bottom+20,'text-anchor':'middle'},tick(t));add(svg,'text',{x:left-8,y:y(t)+4,'text-anchor':'end'},tick(t))}
+  line(svg,x(lo),y(lo),x(hi),y(hi),{class:'identity'});
+  for(const t of tests){const group=add(svg,'g',{});group.append(el('circle',{cx:x(t.actual_price_cny),cy:y(t.predicted_price_cny),r:4,fill:blue,opacity:.65}));group.append(el('circle',{cx:x(t.actual_price_cny),cy:y(t.predicted_price_cny),r:13,class:'hit'}));const detail=`${t.brand} ${t.model} · 真实 ¥${format(t.actual_price_cny)} / 预测 ¥${format(t.predicted_price_cny)} · 相对误差 ${t.relative_error_pct.toFixed(2)}%`;onMark(group,detail,()=>{$('test-detail').textContent=detail})}
+  add(svg,'text',{x:(left+right)/2,y:h-9,'text-anchor':'middle',class:'axis-title'},'真实报价（元）');
+  add(svg,'text',{transform:`translate(16 ${(top+bottom)/2}) rotate(-90)`,'text-anchor':'middle',class:'axis-title'},'回归预测价（元）');
+}
+function drawDistribution(){
+  if(!filtered.length){message('distribution-chart','当前筛选没有预测记录');$('distribution-detail').textContent='';return}
+  const {svg,w,h}=frame('distribution-chart',285,'当前筛选电机的预测价格分布，按风险分组堆叠');
+  const left=56,right=w-14,top=12,bottom=h-48,n=10;
+  const max=Math.max(...filtered.map(r=>r.predicted_price_cny))*1.001,step=max/n;
+  const bins=Array.from({length:n},(_,i)=>({lo:i*step,hi:(i+1)*step,standard:0,high:0}));
+  for(const row of filtered)bins[Math.min(n-1,Math.floor(row.predicted_price_cny/step))][row.risk_level==='high'?'high':'standard']++;
+  const ceiling=Math.max(...bins.map(b=>b.standard+b.high))*1.12;
+  const y=v=>bottom-v/ceiling*(bottom-top),bw=(right-left)/n;
+  for(const v of numericTicks(ceiling,3)){line(svg,left,y(v),right,y(v),{class:'grid'});add(svg,'text',{x:left-8,y:y(v)+4,'text-anchor':'end'},tick(v))}
+  bins.forEach((b,i)=>{const x=left+i*bw+2,barWidth=Math.max(1,bw-4);add(svg,'rect',{x,y:y(b.standard),width:barWidth,height:bottom-y(b.standard),fill:blue});add(svg,'rect',{x,y:y(b.standard+b.high),width:barWidth,height:y(b.standard)-y(b.standard+b.high),fill:orange});const mark=add(svg,'rect',{x:left+i*bw,y:top,width:bw,height:bottom-top,class:'hit'});const detail=`¥${format(b.lo)}–¥${format(b.hi)}：${b.standard+b.high} 台（一般风险 ${b.standard} 台，较高风险 ${b.high} 台）`;onMark(mark,detail,()=>{$('distribution-detail').textContent=detail})});
+  for(let i=0;i<=n;i+=w<430?5:2){add(svg,'text',{x:left+i*bw,y:bottom+20,'text-anchor':i===0?'start':i===n?'end':'middle'},tick(i*step))}
+  add(svg,'text',{x:(left+right)/2,y:h-6,'text-anchor':'middle',class:'axis-title'},'预测单价（元）');
+  add(svg,'text',{transform:`translate(15 ${(top+bottom)/2}) rotate(-90)`,'text-anchor':'middle',class:'axis-title'},'电机数量（台）');
+  const values=filtered.map(r=>r.predicted_price_cny).sort((a,b)=>a-b),mid=Math.floor(values.length/2),median=values.length%2?values[mid]:(values[mid-1]+values[mid])/2;
+  $('distribution-detail').textContent=`当前 ${filtered.length.toLocaleString()} 台 · 预测单价中位数 ¥${format(median)} · 点击柱形查看数量。`;
+}
+function selectMotor(row){selected=row.motor_num;const risk=row.risk_flags.map(x=>labels[x]||x).join('；')||'一般风险，仍有预测误差';$('motor-detail').textContent=`#${row.motor_num} ${row.brand} ${row.model} ｜ 预测单价 ¥${format(row.predicted_price_cny)} ｜ 经验区间 ¥${format(row.reference_lower_cny)}–¥${format(row.reference_upper_cny)} ｜ 品牌训练样本 ${row.brand_training_rows} 条 ｜ ${risk}`}
+function drawComparison(){
+  if(!visible.length){message('comparison-chart','没有匹配的电机，请调整筛选条件');return}
+  const h=visible.length*38+64,{svg,w}=frame('comparison-chart',h,`当前页 ${visible.length} 台电机的预测价格和经验区间`);
+  const left=w<500?112:Math.min(270,w*.3),right=w-24,top=24,bottom=h-40;
+  const max=Math.max(...visible.map(r=>r.reference_upper_cny))*1.04;
+  const x=v=>left+v/max*(right-left);
+  for(const t of numericTicks(max,w<500?2:5)){line(svg,x(t),top-12,x(t),bottom,{class:'grid'});add(svg,'text',{x:x(t),y:bottom+20,'text-anchor':'middle'},tick(t))}
+  visible.forEach((r,i)=>{const y=top+i*38+8,color=r.risk_level==='high'?orange:blue;const full=r.brand+' '+r.model,maxChars=w<500?11:28,label=full.length>maxChars?full.slice(0,maxChars-1)+'…':full;const text=add(svg,'text',{x:left-12,y:y+4,'text-anchor':'end',class:'label'},label);text.append(el('title',{},full));line(svg,x(r.reference_lower_cny),y,x(r.reference_upper_cny),y,{stroke:color,'stroke-width':2,opacity:.65});line(svg,x(r.reference_lower_cny),y-4,x(r.reference_lower_cny),y+4,{stroke:color});line(svg,x(r.reference_upper_cny),y-4,x(r.reference_upper_cny),y+4,{stroke:color});if(r.risk_level==='high')triangle(svg,x(r.predicted_price_cny),y,5,color);else add(svg,'circle',{cx:x(r.predicted_price_cny),cy:y,r:5,fill:color});const hit=add(svg,'rect',{x:0,y:y-16,width:w,height:34,class:'hit'});onMark(hit,`${full}，预测 ¥${format(r.predicted_price_cny)}，经验区间 ¥${format(r.reference_lower_cny)}–¥${format(r.reference_upper_cny)}`,()=>selectMotor(r))});
+  add(svg,'text',{x:(left+right)/2,y:h-3,'text-anchor':'middle',class:'axis-title'},'预测单价与经验参考区间（元）');
+}
+function cell(tr,text,className){const td=document.createElement('td');td.textContent=text;if(className)td.className=className;tr.append(td);return td}
+function drawTable(){
+  $('rows').replaceChildren();for(const r of visible){const tr=document.createElement('tr');cell(tr,r.motor_num);cell(tr,r.brand+' '+r.model,'model');cell(tr,'≈¥'+format(r.predicted_price_cny));cell(tr,format(r.reference_lower_cny)+'–'+format(r.reference_upper_cny));cell(tr,r.brand_training_rows);cell(tr,(r.risk_level==='high'?'▲ 较高风险':'● 一般风险')+' · '+(r.risk_flags.map(x=>labels[x]||x).join('；')||'仍有预测误差'),r.risk_level==='high'?'high':'normal');$('rows').append(tr)}
+}
+function render(){
+  const q=$('query').value.trim().toLowerCase(),risk=$('risk').value,sort=$('sort').value;
+  filtered=data.filter(r=>(r.brand+' '+r.model+' '+r.motor_num).toLowerCase().includes(q)&&(!risk||r.risk_level===risk));
+  filtered.sort(sort==='price-desc'?(a,b)=>b.predicted_price_cny-a.predicted_price_cny:sort==='price-asc'?(a,b)=>a.predicted_price_cny-b.predicted_price_cny:(a,b)=>Number(a.motor_num)-Number(b.motor_num));
+  const pages=Math.max(1,Math.ceil(filtered.length/size));page=Math.max(0,Math.min(page,pages-1));visible=filtered.slice(page*size,(page+1)*size);
+  $('count').textContent=`${filtered.length.toLocaleString()} 条预测 · 本页 ${visible.length} 台`;
+  $('page').textContent=`第 ${page+1} / ${pages} 页`;$('previous').disabled=page===0;$('next').disabled=page>=pages-1;
+  drawDistribution();drawComparison();drawTable();
+  if(visible.length)selectMotor(visible.find(r=>r.motor_num===selected)||visible[0]);else $('motor-detail').textContent='没有匹配记录。';
+}
+const metrics=[['缺价电机预测',data.length.toLocaleString()+' 台'],['独立测试 MAE','¥'+format(report.test_metrics.mae_cny)],['平均相对误差',report.test_metrics.mape_pct.toFixed(2)+'%'],['测试集 R²',report.test_metrics.r2.toFixed(4)]];
+for(const [label,value] of metrics){const span=document.createElement('span');span.textContent=label;const strong=document.createElement('strong');strong.textContent=value;span.append(strong);$('metrics').append(span)}
+$('model-meta').textContent=`${report.selected_model} · 训练 ${report.train_rows} 条 / 测试 ${report.test_rows} 条 · 模型时间 ${report.generated_at}。测试指标来自保留测试模型，缺价预测来自全部核实样本重训模型。`;
+for(const id of ['query','risk','sort'])$(id).addEventListener(id==='query'?'input':'change',()=>{page=0;render()});
+$('previous').addEventListener('click',()=>{page--;render()});$('next').addEventListener('click',()=>{page++;render()});$('log-scale').addEventListener('change',drawTest);
+drawTest();render();
+let timer;const resize=()=>{clearTimeout(timer);timer=setTimeout(()=>{drawTest();drawDistribution();drawComparison()},80)};
+if(typeof ResizeObserver!=='undefined'){const ro=new ResizeObserver(resize);for(const id of ['test-chart','distribution-chart','comparison-chart'])ro.observe($(id))}else window.addEventListener('resize',resize);
+})();
+</script>
+</body>
+</html>

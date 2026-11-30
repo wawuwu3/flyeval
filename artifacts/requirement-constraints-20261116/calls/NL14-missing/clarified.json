@@ -1,0 +1,95 @@
+{
+  "prediction": {
+    "fields": {
+      "airframe": "hexa",
+      "mass_kg": 6.94,
+      "mass_basis": "payload",
+      "endurance_min": 30,
+      "endurance_basis": "hover",
+      "altitude_m": 1900,
+      "battery": "liion",
+      "budget_cny": 8610,
+      "budget_scope": "aircraft",
+      "priority": "cost"
+    },
+    "evidence": {
+      "airframe": "六旋翼构型",
+      "mass_kg": "任务设备质量为6.94 kg",
+      "mass_basis": "此数值仅指载荷",
+      "endurance_min": "至少30分钟",
+      "endurance_basis": "悬停时间",
+      "altitude_m": "起飞地点海拔1900米",
+      "battery": "Li-ion锂离子电池",
+      "budget_cny": "预算上限为8610元",
+      "budget_scope": "整机购置预算上限为8610元",
+      "priority": "优先降低成本"
+    },
+    "clarify_fields": [
+      "flight_height_agl_m"
+    ],
+    "conflict_fields": [],
+    "decision": "clarify",
+    "gate_removed_fields": []
+  },
+  "rounds": 1,
+  "trace": [
+    {
+      "turn": 1,
+      "requested_fields": [
+        "battery",
+        "endurance_basis",
+        "endurance_min",
+        "flight_height_agl_m",
+        "mass_basis",
+        "mass_kg"
+      ],
+      "user_response": "用户补充确认：使用Li-ion锂离子电池；目标悬停时间至少30分钟；携带的任务设备质量为6.94 kg，此数值仅指载荷。其他明确要求保持不变。",
+      "answered_fields": [
+        "battery",
+        "endurance_basis",
+        "endurance_min",
+        "mass_basis",
+        "mass_kg"
+      ],
+      "prediction": {
+        "fields": {
+          "airframe": "hexa",
+          "mass_kg": 6.94,
+          "mass_basis": "payload",
+          "endurance_min": 30,
+          "endurance_basis": "hover",
+          "altitude_m": 1900,
+          "battery": "liion",
+          "budget_cny": 8610,
+          "budget_scope": "aircraft",
+          "priority": "cost"
+        },
+        "evidence": {
+          "airframe": "六旋翼构型",
+          "mass_kg": "任务设备质量为6.94 kg",
+          "mass_basis": "此数值仅指载荷",
+          "endurance_min": "至少30分钟",
+          "endurance_basis": "悬停时间",
+          "altitude_m": "起飞地点海拔1900米",
+          "battery": "Li-ion锂离子电池",
+          "budget_cny": "预算上限为8610元",
+          "budget_scope": "整机购置预算上限为8610元",
+          "priority": "优先降低成本"
+        },
+        "clarify_fields": [
+          "flight_height_agl_m"
+        ],
+        "conflict_fields": [],
+        "decision": "clarify",
+        "gate_removed_fields": []
+      }
+    }
+  ],
+  "answered_fields": [
+    "battery",
+    "endurance_basis",
+    "endurance_min",
+    "mass_basis",
+    "mass_kg"
+  ]
+}

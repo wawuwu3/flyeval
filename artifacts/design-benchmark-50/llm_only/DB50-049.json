@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-049",
+  "prompt": "请为“多传感器融合载荷试验”设计一架六旋翼无人机，用途为最大载重。包含电池和任务设备的整机起飞总重为18.0kg，目标悬停时间为24分钟，起飞地海拔700米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV150\",\"propeller_model\":\"T-Motor P28x9.2 CF\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":22000,\"esc_model\":\"Hobbywing XRotor Pro 80A HV\",\"frame_mm\":1400,\"predicted_hover_min\":23.5,\"reasoning_brief\":\"按18.0kg整机起飞重量设计六旋翼，单电机悬停拉力约3.0kg；选用12S大直径低KV动力组以降低悬停功率，28英寸桨在700m海拔仍有较大桨盘面积。12S 22000mAh LiPo约976Wh标称能量，按约80%可用容量和约2000W级悬停功率估算，悬停时间约23-24分钟，接近24分钟目标。1400mm级开放碳纤维机架可容纳28英寸桨并留出间隙。\",\"uncertainties\":\"悬停时间、悬停功率和整机效率均为估计，未用外部数据库或实测曲线校核；实际结果取决于电机/桨效率、ESC效率、电池可用容量与压降、18.0kg称重是否含全部任务设备、700m海拔下的散热与拉力衰减、机架刚度及气动干扰。电机型号、桨型号和电调型号需按厂家最新规格书核对兼容性与最大电流。battery_capacity_mah=22000的12S LiPo重量较大，需复核整机重量与重心。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV150",
+    "propeller_model": "T-Motor P28x9.2 CF",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 22000,
+    "esc_model": "Hobbywing XRotor Pro 80A HV",
+    "frame_mm": 1400,
+    "predicted_hover_min": 23.5,
+    "reasoning_brief": "按18.0kg整机起飞重量设计六旋翼，单电机悬停拉力约3.0kg；选用12S大直径低KV动力组以降低悬停功率，28英寸桨在700m海拔仍有较大桨盘面积。12S 22000mAh LiPo约976Wh标称能量，按约80%可用容量和约2000W级悬停功率估算，悬停时间约23-24分钟，接近24分钟目标。1400mm级开放碳纤维机架可容纳28英寸桨并留出间隙。",
+    "uncertainties": "悬停时间、悬停功率和整机效率均为估计，未用外部数据库或实测曲线校核；实际结果取决于电机/桨效率、ESC效率、电池可用容量与压降、18.0kg称重是否含全部任务设备、700m海拔下的散热与拉力衰减、机架刚度及气动干扰。电机型号、桨型号和电调型号需按厂家最新规格书核对兼容性与最大电流。battery_capacity_mah=22000的12S LiPo重量较大，需复核整机重量与重心。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 23.45
+}

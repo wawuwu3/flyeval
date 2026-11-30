@@ -1,0 +1,914 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<script type="text/javascript">
+  window.flyevalNewSite = true;
+</script>	
+<title>flyeval-多旋翼在线性能评估-预估多旋翼的悬停时间载重能力飞行速度|多旋翼飞行器设计与控制|飞行在线评测|性能评测|四旋翼评估评测|无人机性能评估|优化设计|北航可靠飞行控制组</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="keywords" content="flyeval,无人机,多旋翼,四旋翼,多轴,四轴,性能,评测,评估,估算,电机,电调,电池,航模,模型,飞机,转速,飞行速度,阻力,转动惯量,基于模型开发" />   
+<meta name="description" id="descShare" content="多旋翼无人机的性能评估,飞行评测,估算各项性能.用户可简单地输入电机,电池,电调,螺旋桨,构型,海拔,温度,气动外形等信息,估算多旋翼的悬停时间,载重能力,飞行速度,飞行距离,数学模型等结果." />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<link href="css/style.css" rel="stylesheet" type="text/css" />
+<link rel="icon" href="images/logo1.png" type=" image/png" />
+<link rel="stylesheet" href="css/chosen.css"  type="text/css"/>
+<link rel="stylesheet" href="css/share.min.css"  type="text/css"/>
+</head>
+<body>
+		
+<div class="main">	
+  <div class="header">
+  	 	
+    <div class="block_header"><a href="index.html">
+      <div class="logo"><img id="logo_head" src="images/logo1.png" height="60" border="0" alt="logo" /></div>
+      <div class="LabName"><span id="uiLabNameText"> </span></div></a>
+      <div class="clr"></div>
+     
+      <div class="menu1">         	       	      		
+        <ul id="nav">
+          <li class="mainlevel"><a href="index.html"><span id="uiHomeText"></span></a></li> 
+          <li class="mainlevel"><a href="recalc.html"><span id="uiDesignText"></span></a></li>
+          <li class="mainlevel"><a href="https://rflysim.com"><span id="uiCourseText"></span></a></li>  
+          <li class="mainlevel"><a href="download.html"><span id="uiDownloadText"></span></a></li>           
+          <li class="mainlevel"><a href="contact.html"><span id="uiContactText"></span></a></li>      
+          <li class="mainlevel"  ><a ><span id="uiLangText"></span></a>
+          	<ul> 
+          		<li ><a href="javascript:applyItemLang('en');" onclick="javascript:rollUp(this);"><span id="uiLang0Text">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;English&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></a></li>
+          		<li ><a href="javascript:applyItemLang('zh');" onclick="javascript:rollUp(this);"><span id="uiLang1Text">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Chinese&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></a></li>        
+          	</ul>          	
+          </li>
+        </ul>
+      </div>       
+        
+  	</div>
+	</div>
+     
+  <div class="clr"></div>   
+  <div class="slider">
+  	
+		<div class="clr" style="width:950px;margin:10px 10px;"></div>	  	
+  	
+		 <div class="flyEvrmt">
+				<table cellpadding="3" cellspacing="0" width="100%" >
+					  <td width="80px">
+							<dl id="sample" class="dropdown">
+							  <dt id="inFrmType"><a id="inFrameShTitle" title="Frame Shape"><img class="flag" src="images/frame/QUAD.png" /><span class="value">QUAD</span></a></dt>
+							  <dd>
+							    <ul>
+							          <li><a ><img class="flag" src="images/frame/TRI.png" /><span class="value">TRI</span></a></li>							    	
+							          <li><a ><img class="flag" src="images/frame/Y6A.png" /><span class="value">Y6A</span></a></li>							          
+							          <li><a ><img class="flag" src="images/frame/QUAD.png" /><span class="value">QUAD</span></a></li>  				    	
+							          <li><a ><img class="flag" src="images/frame/HEXA.png" /><span class="value">HEXA</span></a></li>							          
+							          <li><a ><img class="flag" src="images/frame/OCTO_QUAD.png" /><span class="value">OCTO_QUAD</span></a></li>
+							          <li><a ><img class="flag" src="images/frame/OCTO.png" /><span class="value">OCTO</span></a></li>
+			        
+							    </ul>
+							  </dd>
+							</dl>		   
+					    <br/>	      			
+						</td>
+			 			<td>&nbsp;</td>     					
+
+						<td  id="inTWeightTD"  >
+					  	  <select name="select" title="" id="inTWeightOp" style="width:90px;">
+			                <option value="0" id="inTWeightOp0Text"></option>
+			                <option value="1" id="inTWeightOp1Text"></option>
+			                <option value="2" id="inTWeightOp2Text"></option>             
+			          </select>							
+							<br>
+						  <input class="input" name="inTWeight" id="inTWeight" style="width:86px;" value="1.5" onchange="javascript:isPosNum(this,1.5,0,250);"><span id="inTWeightUnit">kg</span>
+						</td>
+						<td >&nbsp;</td>
+						<td id="inFrLenTD"><span id="inFrLenText"></span><br>
+						<input class="input" name="inFrLen" id="inFrLen" size="4" value="450" onchange="javascript:isPosNum(this,450,0,5000);"><span id="inFrLenUnit">mm</span>
+						</td>
+			
+						<td id="inAltTD"><span id="inAltText"></span><br>
+						  <input class="input" name="inAlt" id="inAlt" size="4" value="200" style="width:60px;"  onchange="javascript:isPosNum(this,200,-1500,10000);"><span id="inAltUnit">m</span><br>
+						</td>	
+						
+						<td >&nbsp;</td>
+						<td ><span id="inTempText"></span><br>
+						 <input class="input" name="inGTemp" id="inTemp" size="4" value="25"  onchange="javascript:isPosNum(this,25,-30,80);"><span id="inTempUnit">°C</span>
+						</td>		
+						<td >&nbsp;</td>
+						<td ><span id="inShapAeroText"></span><br>
+					  	  <select name="select" title="" id="inShapAero" style="width:75px;">
+			                <option value="0" id="inShapAeroOp0Text">excellent</option>
+			                <option value="1" id="inShapAeroOp1Text">good</option>
+			                <option value="2" id="inShapAeroOp2Text" selected="" >medium</option>
+			                <option value="3" id="inShapAeroOp3Text">poor</option>
+			                <option value="4" id="inShapAeroOp4Text">very poor</option>                
+			          </select>
+			      </td>	
+				</table>	
+		 </div>
+	    
+			<div class="clr" style="width:950px;margin:10px 10px;"></div>	
+
+
+
+		 <div class="flyEvrmt">
+				<table cellpadding="3" cellspacing="0" width="100%" >
+					  <td width="80px">
+								<img id="inFCUPic" title="Additional Settings" src="images/FCU/Custom.png" style="height:30px;width:60px;margin:15px 10px;"  />      			
+						</td>
+			 			<td width="10px">&nbsp;</td>     					
+
+						<td  id="inTBatRanTD">
+							<span id="inTBatRanText" ></span><br>
+					  	  <select name="select" title="" id="inTBatRanCuSel" style="width:100px">
+			                <option value="25" >25%</option>
+			                <option value="20" >20%</option>
+			                <option value="15"  selected="" >15%</option>
+			                <option value="10" >10%</option>
+			                <option value="5" > 5%</option>
+			                <option value="0" > 0%</option>                
+			          </select>  
+						  <br>
+						  						
+						</td>
+						
+						<td id="inSafePowTD"><span id="inSafePowText"></span><br>
+						  <select name="select" title="" id="inSafePow" style="width:100px">
+		                <option value="60"  >60%</option>
+		                <option value="65"  >65%</option>		                
+		                <option value="70" >70%</option>
+		                <option value="75" >75%</option>		                
+		                <option value="80" >80%</option>
+		                <option value="85" selected="">85%</option> 		                
+		                <option value="90" >90%</option> 
+		                <option value="95" >95%</option> 		                
+		                <option value="100" >100%</option>    	                		                	                		                               
+		          </select>		
+						</td>
+
+
+						<td >&nbsp;</td>
+						<td ><span id="inMaxTiltText"></span><br>
+		  	 			 <select name="select" title="" id="inMaxTilt" style="width:100px">
+	                <option value="90" selected="" id="inMaxTiltOp0Text" ></option>
+	                <option value="10">10°</option>
+	                <option value="20">20°</option>
+	                <option value="25">25°</option>
+	                <option value="30">30°</option>
+	                <option value="35">35°</option>
+	                <option value="40">40°</option>
+	                <option value="45">45°</option>
+	                <option value="50">50°</option>
+	                <option value="55">55°</option>
+	                <option value="60">60°</option>
+	                <option value="65">65°</option>
+	                <option value="70">70°</option>
+	                <option value="75">75°</option>
+	                <option value="80">80°</option>
+             	 </select>
+      			</td>
+						<td >&nbsp;</td>			
+						<td id="inAddCurTD"><span id="inAddCurText"></span><br>
+						  <input class="input" id="inAddCur" size="8" value="0.5"  onchange="javascript:isPosNum(this,0.5,0,5);"><span id="inAddCurUnit">A</span>
+						</td>	
+						<td >&nbsp;</td>														
+				</table>	
+		 </div>
+
+     <div class="clr" style="width:950px;margin:10px 10px;"></div>
+			
+
+
+	    	        
+	    <div class="flyEvrmt" style="padding-bottom:8px;" id="inMotorBlock">
+				<table cellpadding="3" cellspacing="0" width="100%">	
+					<tr style="display:" id="inMotSimTr">
+						<td width="80px">						
+						<img id="inMotorBrandPic" title="Motor Picture" src="images/motor/Custom.png" style="height:45px;width:45px;margin:15px 15px;vertical-align:middle;"  />
+						</td>
+						<td >&nbsp;</td>						
+						<td aligh="center"><span id="inMotorBrandText"></span><br>
+			         <select  class="chzn-select" style="width:250px;" tabindex="2" id="inMotorBrand">
+		
+		           </select>	
+		           
+		         </td>
+		         <td >&nbsp;</td>
+		         <td id="inMotorTypeTD">
+		         	
+			      	<span id="inMotorTypeText"></span><br>
+
+			         <select  class="chzn-select" style="width:250px;" tabindex="2" id="inMotorType">
+		
+		           </select>		            
+		            
+			      </td>	
+			      <td id="inMotorTypeTD1" style="display:none;width:430px;"></td>
+			      									    
+					</tr>	
+					</table>
+					
+					<table cellpadding="3" cellspacing="0" width="100%">
+					<tr style="display:none" id="inMotAdvTr">
+						<td width="89px">						
+							
+						</td>						
+						<td >&nbsp;</td>
+						<td ><span id="inMotorKvText">KV</span><br>
+							<input class="input" id="inMotorKv" size="4" value="980" onchange="javascript:isPosNum(this,980,0,4000);">&nbsp;<span id="inMotorKvUnit">rpm/V</span>
+						</td>
+						<td >&nbsp;</td>		      
+
+						<td ><span id="inNoLoCurText"></span><br>
+							<input class="input" id="inNoLoCur" size="3" value="0.3" onchange="javascript:isPosNum(this,0.3,0,5);"> <span id="inNoLoCurUnit">A</span> - 
+							<input class="input" id="inNoLoVo" size="3" value="10" onchange="javascript:isPosNum(this,10,0,100);"> <span id="inNoLoVoUnit">V</span>
+						</td>
+			      		      
+						<td ><span id="inMotorLimitCurText">Max cont. current</span><br>
+							<input class="input" id="inMotorLimitCur" size="6" value="20" onchange="javascript:isPosNum(this,20,0,500);">
+	            <select class="input" id="inMotorLimitCurType" style="width:60px;"> 		              
+	           	 	<option value="0">W</option>
+	           	 	<option value="1" selected="">A</option>
+	            </select>							
+						</td>
+						<td >&nbsp;</td>
+	
+						<td ><span id="inMotorRText"></span><br>
+							<input class="input" id="inMotorR" size="6" value="130" onchange="javascript:isPosNum(this,130,0,1000);">&nbsp;<span id="inMotorRUnit">m&Omega;</span>
+						</td>					
+
+						<td ><span id="inChoOutLenText"></span><br>
+							<input class="input" id="inChoOutLen" size="6" value="28" onchange="javascript:isPosNum(this,28,0,300);">&nbsp;<span id="inChoOutLenUnit">mm</span>
+						</td>	
+
+						<td ><span id="inChoWeightText"></span><span id="inChoNotText" style="color:#a10"></span><br>
+							<input class="input" id="inMotorWeight" size="6" value="" onchange="javascript:isPosNum(this,100,0,2000,1);">&nbsp;<span id="inMotorWeightUnit">g</span>
+						</td>	
+								
+					</tr>
+																		
+				</table>
+	    </div>
+
+     <div class="clr" style="width:950px;margin:10px 10px;"></div>
+
+
+	    <div class="flyEvrmt"  style="padding-bottom:8px;" id="inPropBlock" >
+				<table cellpadding="3" cellspacing="0" width="100%" >	
+					<tr style="display:" id="inPropSimTr">
+						<td width="80px">						
+							<img id="inPropBrandPic" title="Propeller Picture" src="images/propeller/Custom.png" style="height:28px;margin:15px 12px;"  />
+						</td>
+						<td >&nbsp;</td>							
+						<td><span id="inPropBrandText"></span><br>	            
+			         <select  class="chzn-select" style="width:250px;" tabindex="2" id="inPropBrand">
+		
+		           </select>		           
+		        </td>			
+		        
+		         <td >&nbsp;</td>
+		         <td id="inPropTypeTD">
+			      	<span id="inPropTypeText" ></span><br>
+
+			         <select  class="chzn-select" style="width:250px;" tabindex="2" id="inPropType">
+		
+		           </select>		            
+		            
+			      </td>	
+			       <td id="inPropTypeTD1" style="display:none;width:430px;"></td>		        
+						
+					</tr>	
+					
+				</table>
+				
+				<table cellpadding="3" cellspacing="0" width="100%" >
+					<tr style="display:none" id="inPropAdvTr">
+						<td width="76px">						
+							
+						</td>						
+						<td >&nbsp;</td>				        
+		        		      
+						<td ><span id="inPropDiaText">Diameter</span><br>
+							<input class="input" id="inPropDia" size="4" value="10" onchange="javascript:isPosNum(this,10,0,100);">&nbsp;<span id="inPropDiaUnitText">inch</span>
+						</td>
+					 <td >&nbsp;</td>	
+			      
+
+						<td ><span id="inPropPitchText">Pitch</span><br>
+							<input class="input" id="inPropPitch" size="4" value="4.7" onchange="javascript:isPosNum(this,4.7,0,50);">&nbsp;<span id="inPropPitchUnitText">inch</span>
+						</td>
+					 <td >&nbsp;</td>				      		      
+	
+						<td ><span id="inPropbladeText"># of blade</span><br>
+              <select class="input" id="inPropblade" style="width:60px;">
+                <option value="2" selected="">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>								
+							
+						</td>
+						
+						<td ><span id="inChoWeightText"></span><span id="inChoNotText" style="color:#a10"></span><br>
+							<input class="input" id="inPropWeight" size="6" value="" onchange="javascript:isPosNum(this,50,0,2000,1);">&nbsp;<span id="inPropWeightUnit">g</span>
+						</td>														       				
+					</tr>									
+				</table>
+	    </div>
+
+	    
+     <div class="clr" style="width:950px;margin:10px 10px;"></div>
+	
+
+	    <div class="flyEvrmt"  style="padding-bottom:8px;" id="inESCBlock">
+				<table cellpadding="3" cellspacing="0" width="100%" >	
+					
+					<tr style="display:" id="inESCSimTr">
+						<td width="80px">						
+						<img id="inESCBrandPic" title="ESC Picture" src="images/esc/Custom.png" style="height:28px;margin:15px 5px;" />
+						</td>
+						
+						<td>&nbsp;</td>
+						<td><span id="inESCBrandText"></span><br>	            
+			         <select  class="chzn-select" style="width:250px;" tabindex="2" id="inESCBrand">
+		
+		           </select>          
+		        </td>
+					 <td>&nbsp;</td>			        
+		        <td id="inESCTypeTD">          
+			      	<span id="inESCTypeText"></span><br>
+
+			         <select  class="chzn-select" style="width:250px;" tabindex="2" id="inESCType">
+		
+		           </select>		            
+		            
+			      </td>	
+						<td id="inESCTypeTD1" style="display:none;width:430px;"></td>		
+					 </tr>
+					 
+					 </table>
+					 <table cellpadding="3" cellspacing="0" width="100%">
+					 
+					 <tr  style="display:none" id="inESCAdvTr">
+					 	
+						<td width="97px">						
+
+						</td>
+										 			      
+						<td ><span id="inESCContIText">Cont. Current</span><br>
+							<input class="input" id="inESCContI" size="8" value="30" onchange="javascript:isPosNum(this,30,0,200);">&nbsp;<span  id="inESCContIUnit">A</span>
+						</td>
+			      
+						<td ><span id="inESCMaxVText">Max. Voltage</span><br>
+						  	  <select name="select" class="batSelec3" id="inESCMaxV" style="width:70px">			                		                		                				                
+				          </select>	<span>S</span>							
+						</td>			      		      
+	
+						<td ><span id="inESCRText"></span> <span id="inChoNotText" style="color:#a10"></span><br>
+							<input class="input" id="inESCR" size="6" value="" onchange="javascript:isPosNum(this,26,0,1000,1);">&nbsp;<span id="inESCRUnit">m&Omega;</span>
+						</td>
+										
+						<td ><span id="inChoWeightText"></span><span id="inChoNotText" style="color:#a10"></span><br>
+							<input class="input" id="inESCWeight" size="6" value="" onchange="javascript:isPosNum(this,30,0,1000,1);">&nbsp;<span id="inESCWeightUnit">g</span>
+						</td>	
+       				
+					</tr>									
+				</table>
+	    </div>	
+
+
+     <div class="clr" style="width:950px;margin:10px 10px;"></div>
+	
+	    <div class="flyEvrmt"  style="padding-bottom:8px;"  id="inBattBlock">
+	    	
+					<table cellpadding="3" cellspacing="0" width="100%" >	
+						<tr style="display:" id="inBattSimTr"> 
+							<td width="80px">					
+								<img id="inBattBrandPic" title="Battery Cell" src="images/battery/Custom.png" style="height:30px;width:60px;margin:15px 10px;"  />
+							</td>
+							
+							<td >&nbsp;</td>
+							
+							<td  colspan="3"><span id="inBattBrandText"></span><br>
+				         <select  class="chzn-select" style="width:250px;" tabindex="2" id="inBattBrand">
+			
+			           </select>
+				      </td>
+							
+						 <td>&nbsp;</td>			        
+			        <td id="inBattTypeTD">          
+				      	<span id="inBattTypeText"></span><br>
+	
+				         <select  class="chzn-select" style="width:250px;" tabindex="2" id="inBattType">
+			
+			           </select>		            		            
+				      </td>	
+	        		
+	        		<td id="inBattTypeTD1" style="display:none;width:430px;"></td>
+	        		
+			        <td id="inBattComSNumTd" style="display:none">          
+				      	<span id="inBattComSNumText">Structure</span><br>
+	
+						  	  <select name="select" class="batSelec3" style="width:50px;" id="inBattComSNum">				                		                
+				          </select>	<span>S</span>            
+						  	  <select name="select" class="batSelec1" id="inBattComParal">				                
+				          </select>	<span>P</span>				            
+				      </td>	
+
+			        <td id="inBattSNumTd" style="display:none">          
+				      	<span id="inBattSNumText">Structure</span><br>
+						  	  <select class="batSelec1" name="select" style="width:40px;" id="inBattSNum">				                
+				          </select>	<span>S</span> 				      	
+						  	  <select name="select" class="batSelec1" style="width:40px;" id="inBattPNum">				                
+				          </select>	<span>P</span>	
+           		            
+				      </td>	
+
+							
+							</table>
+							<table cellpadding="3" cellspacing="0" width="100%">
+							
+							<tr style="display:none" id="inBattAdvTr">
+							<td width="84px">
+
+							</td>			      
+							<td >&nbsp;</td>		
+	      
+							<td  colspan="3"><span id="inBattType1Text">Type</span><br>
+			            <select class="input" id="inBattType1"> 		              	          
+			            </select> 
+			            
+			        </td>
+			        
+			        <td><span id="inBattStructText">Structure</span><br>
+									<input class="input" id="inBattSeries" size="5" value="3" onchange="javascript:isPosNum(this,3,0,30);">&nbsp;<span id="inBattSeriesUnit">S</span>		            		            
+	      	
+				      </td>	      
+		
+
+							<td  colspan="3"><span id="inBattCapaText">Capacity</span><br>			            
+			            <input class="input" id="inBattCapa" size="5" value="5000" onchange="javascript:isPosNum(this,5000,99,500000);">&nbsp;<span  id="inBattCapaUnit">mAh</span>		            
+				      </td>		
+		
+
+							<td  colspan="6"><span id="inBattCurText">Cont. / max. C</span><br>
+									<input class="input" id="inBattCur" size="4" value="25" onchange="javascript:isPosNum(this,25,0,200);">&nbsp;<span id="inBattReUnit">C</span>
+				      </td>		
+				      		      
+
+							<td ><span id="inBattReText">Resistance</span> <span id="inChoNotText" style="color:#a10"></span><br>
+							<input class="input" id="inBattRe" size="4" value="" onchange="javascript:isPosNum(this,30,0,5500,1);">&nbsp;<span id="inBattReUnit">m&Omega;</span></td>
+
+						<td ><span id="inChoWeightText"></span><span id="inChoNotText" style="color:#a10"></span><br>
+							<input class="input" id="inBattWeight" size="6" value="" onchange="javascript:isPosNum(this,500,0,10000,1);">&nbsp;<span id="inBatWeightUnit">g</span>
+						</td>	
+					
+						</tr>																								
+					</table>
+				
+	    </div>	
+
+
+			<div class="clr" style="width:950px;margin:10px 10px;"></div>	
+
+			<div style="float:left;margin:10px 0px;width:400px;"><span id="outStrShow" style="color:#f00;"></span></div>
+			<div style="float:left;margin:10px 0px;width:400px;display:none;"><span id="outStrShow1" style="color:#f00;"></span></div>
+			
+			 <div style="float:right;">		
+					<select  class="chzn-select" style="width:400px;" tabindex="2" id="UAVModel">
+			
+			    </select>
+			 		<button type="button" id="inCalcButton" style="width:150px;height:40px;background:#fff;margin:15px 0px;padding-top:6px;font-size:18px;" onclick="CalcRes()"><span id="outCalcText"></span></button>
+			 </div>			    
+
+			<div class="clr" style="width:950px;margin:20px 10px;"></div>	
+			
+			<h2><span id="outBasInfoText"></span></h2>				
+			<div class="flyEvrmt">
+				<div style="padding:10px 20px;">
+					<table >	
+						<tr>
+							
+							<td >&nbsp;</td>
+							<td  width="120px">
+								<div><span id="outHoverTimeText"></span> : &nbsp;&nbsp;</div>
+							</td>	
+							<td>
+								<div style="width:500px;height:25px;background:#e5e9eb;margin:10px 10px 10px 10px;">
+									<div id="outHoverTimeBar" class="progress" style="float:left;width:10px;">
+								    <div class="progress-bar" >
+								      <div class="progress-shadow"></div>
+								    </div>
+							  	</div>
+						  	</div>
+						  </td>	
+						  <td>
+						  	&nbsp;<span id="outHoverTime" style="color:#f55843;">&nbsp;-&nbsp;</span> min.
+							</td>	
+							<td width="50px">&nbsp;</td>
+		 				  <td>
+						  	&ge;&nbsp;<span id="outHoverTimePer" style="color:#f55843;">&nbsp;-&nbsp;</span>%&nbsp;<span id="outMultiText"></span>
+							</td>	
+		
+		  				<td></td>
+	  					
+						</tr>
+												
+						<tr>							
+							<td >&nbsp;</td>
+							<td width="120px">
+								<div><span id="outLoadWeightText" ></span> : &nbsp;&nbsp;</div>
+							</td>	
+							<td>
+								<div style="width:500px;height:25px;background:#e5e9eb;margin:10px 10px 10px 10px;">
+									<div id="outLoadWeightBar" class="progress" style="float:left;width:10px;">
+								    <div class="progress-bar" >
+								      <div class="progress-shadow"></div>
+								    </div>
+							  	</div>
+						  	</div>
+						  </td>	
+						  <td>
+						  	&nbsp;<span id="outLoadWeight" style="color:#f55843;">&nbsp;-&nbsp;</span> kg
+							</td>	
+							<td width="50px">&nbsp;</td>
+		 				  <td>
+		 				  	&ge;&nbsp;<span id="outLoadWeightPer" style="color:#f55843;">&nbsp;-&nbsp;</span>%&nbsp;<span id="outMultiText"></span>
+							</td>	
+		
+		  				<td></td>
+	  					
+						</tr>
+												
+						<tr>							
+							<td >&nbsp;</td>
+							<td  width="120px">
+								<div><span id="outFlyAltText"></span>: &nbsp;&nbsp;</div>
+							</td>	
+							<td>
+								<div style="width:500px;height:25px;background:#e5e9eb;margin:10px 10px 10px 10px;">
+									<div id="outFlyAltBar" class="progress" style="float:left;width:10px;">
+								    <div class="progress-bar" >
+								      <div class="progress-shadow"></div>
+								    </div>
+							  	</div>
+						  	</div>
+						  </td>	
+						  <td>
+						  	&nbsp;<span id="outFlyAlt" style="color:#f55843;">&nbsp;-&nbsp;</span> km
+							</td>	
+							<td width="50px">&nbsp;</td>
+		 				  <td>
+		 				  	&ge;&nbsp;<span id="outFlyAltPer" style="color:#f55843;">&nbsp;-&nbsp;</span>%&nbsp;<span id="outMultiText"></span>
+							</td>	
+		
+		  				<td></td>
+	  					
+						</tr>
+													
+						<tr>							
+								<td >&nbsp;</td>
+								<td  width="120px">
+									<div><span id="outFlyRangeText"></span>: &nbsp;&nbsp;</div>
+								</td>	
+								<td>
+									<div style="width:500px;height:25px;background:#e5e9eb;margin:10px 10px 10px 10px;">
+										<div id="outFlyRangeBar" class="progress" style="float:left;width:10px;">
+									    <div class="progress-bar" >
+									      <div class="progress-shadow"></div>
+									    </div>
+								  	</div>
+							  	</div>
+							  </td>	
+							  <td>
+							  	&nbsp;<span id="outFlyRange" style="color:#f55843;">&nbsp;-&nbsp;</span> km
+								</td>	
+							<td width="50px">&nbsp;</td>
+		 				  <td>
+		 				  	&ge;&nbsp;<span id="outFlyRangePer" style="color:#f55843;">&nbsp;-&nbsp;</span>%&nbsp;<span id="outMultiText"></span>
+						  	
+							</td>	
+			
+			  				<td></td>
+	  					
+						</tr>
+	
+						<tr>							
+								<td >&nbsp;</td>
+								<td  width="120px">
+									<div><span id="outForSpeedText"></span>: &nbsp;&nbsp;</div>
+								</td>	
+								<td>
+									<div style="width:500px;height:25px;background:#e5e9eb;margin:10px 10px 10px 10px;">
+										<div id="outForSpeedBar" class="progress" style="float:left;width:10px;">
+									    <div class="progress-bar" >
+									      <div class="progress-shadow"></div>
+									    </div>
+								  	</div>
+							  	</div>
+							  </td>	
+							  <td>
+							  	&nbsp;<span id="outForSpeed" style="color:#f55843;">&nbsp;-&nbsp;</span> m/s
+								</td>	
+							<td width="50px">&nbsp;</td>
+		 				  <td>
+		 				  	&ge;&nbsp;<span id="outForSpeedPer" style="color:#f55843;">&nbsp;-&nbsp;</span>%&nbsp;<span id="outMultiText">MultiCopters</span>
+						  	
+							</td>	
+			
+			  				<td></td>	  					
+						</tr>
+																		
+					</table>	
+			
+				</div>
+				
+				
+				
+					<div style="height:50px;margin-right:20px;">					
+							<div id="outShareBar" class="social-share" data-url="http://www.flyeval.com/"  style="float:right;"></div>	
+							<div  style="float:right;font-size:20px;margin-top:8px;"><span id="outShareText">Share</span>:&nbsp;&nbsp;</div>
+				
+					</div>	
+					
+			</div>				 
+	
+
+			<div class="clr" style="width:950px;margin:10px 10px;"></div>	
+			<h2><br><span id="outDetInfoText"></span></h2>
+			 <div class="flyEvrmt">	
+			 	<div style="padding:10px 20px;">		 		
+				 	<table>
+				 		<td valign="top">
+				 			<table>
+					 			<tr><h3><span id="outHoverPerfText"></span> :</h3></tr>
+					 			<tr height="20px">
+					 				<td width="150px"><span id="outHovTimeText"></span></td><td>: <span id="outHovTime" style="color:#f55843;">&nbsp;-&nbsp;</span> min.</td>
+					 			</tr>
+					 			
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outHovThrPercText"></span></td><td>: <span id="outHovThrPerc" style="color:#f55843;">&nbsp;-&nbsp;</span> %</td>
+					 			</tr>		
+					 						 			
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outHovMotCurText"></span></td><td>: <span id="outHovMotCur" style="color:#f55843;">&nbsp;-&nbsp;</span> A</td>
+					 			</tr>
+
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outHovMotRPMText"></span></td><td>: <span id="outHovMotRPM" style="color:#f55843;">&nbsp;-&nbsp;</span> rpm</td>
+					 			</tr>	
+
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outHovMotPwrText"></span></td><td>: <span id="outHovMotPwr" style="color:#f55843;">&nbsp;-&nbsp;</span> W</td>
+					 			</tr>		
+					 				
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outHovBattVolText"></span></td><td>: <span id="outHovBattVol" style="color:#f55843;">&nbsp;-&nbsp;</span> V</td>
+					 			</tr>
+	
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outHovBattCurText"></span></td><td>: <span id="outHovBattCur" style="color:#f55843;">&nbsp;-&nbsp;</span> A</td>
+					 			</tr>	
+					 							 			
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outHovEffText"></span></td><td>: <span id="outHovEff" style="color:#f55843;">&nbsp;-&nbsp;</span> %</td>
+					 			</tr>
+					 			
+					 		</table>
+						</td>	
+				
+						<td width="100px"></td>
+				
+						<td valign="top"> 		
+					 		<table>
+					 			<tr><h3><span id="outMaxThrPerfText"></span> :</h3></tr>
+					 			<tr height="20px">
+					 				<td width="150px"><span id="outMaxTimeText"></span></td><td>: <span id="outMaxTime" style="color:#f55843;">&nbsp;-&nbsp;</span> min.</td>
+					 			</tr>
+					 			
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outMaxLiftText"></span></td><td>: <span id="outMaxLift" style="color:#f55843;">&nbsp;-&nbsp;</span> N</td>
+					 			</tr>		
+					 						 			
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outMaxMotCurText"></span></td><td>: <span id="outMaxMotCur" style="color:#f55843;">&nbsp;-&nbsp;</span> A</td>
+					 			</tr>
+
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outMaxMotRPMText"></span></td><td>: <span id="outMaxMotRPM" style="color:#f55843;">&nbsp;-&nbsp;</span> rpm</td>
+					 			</tr>	
+
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outMaxMotPwrText"></span></td><td>: <span id="outMaxMotPwr" style="color:#f55843;">&nbsp;-&nbsp;</span> W</td>
+					 			</tr>		
+					 				
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outMaxBattVolText"></span></td><td>: <span id="outMaxBattVol" style="color:#f55843;">&nbsp;-&nbsp;</span> V</td>
+					 			</tr>
+	
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outMaxBattCurText"></span></td><td>: <span id="outMaxBattCur" style="color:#f55843;">&nbsp;-&nbsp;</span> A</td>
+					 			</tr>	
+					 							 			
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outMaxEffText"></span></td><td>: <span id="outMaxEff" style="color:#f55843;">&nbsp;-&nbsp;</span> %</td>
+					 			</tr>
+					 								 						 			
+					 		</table>
+					 		
+			 			</td>
+				 	
+				 	
+						<td width="100px"></td>
+				
+						<td valign="top"> 		
+					 		<table>
+					 			<tr><h3><span id="outIntPerfText"></span> :</h3></tr>
+					 			
+					 			<tr height="20px">
+					 				<td width="150px"><span id="outTotGenFlyText"></span></td><td>: <span id="outTotGenFly" style="color:#f55843;">&nbsp;-&nbsp;</span> min.</td>
+					 			</tr>	
+					 			
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outTotWeightText"></span></td><td>: <span id="outTotWeight" style="color:#f55843;">&nbsp;-&nbsp;</span> kg</td>
+					 			</tr>	
+					 									 			
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outTotRemLoadText"></span></td><td>: <span id="outTotRemLoad" style="color:#f55843;">&nbsp;-&nbsp;</span> kg</td>
+					 			</tr>		
+					 							 			
+
+
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outTotMaxAltText"></span></td><td>: <span id="outTotMaxAlt" style="color:#f55843;">&nbsp;-&nbsp;</span> km</td>
+					 			</tr>	
+					 			
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outTotMaxTiltText"></span></td><td>: <span id="outTotMaxTilt" style="color:#f55843;">&nbsp;-&nbsp;</span> &deg;</td>
+					 			</tr>	
+
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outTotMaxSpeedText"></span></td><td>: <span id="outTotMaxSpeed" style="color:#f55843;">&nbsp;-&nbsp;</span> m/s</td>
+					 			</tr>
+
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outTotMaxRangText"></span></td><td>: <span id="outTotMaxRang" style="color:#f55843;">&nbsp;-&nbsp;</span> km</td>
+					 			</tr>	
+			 								 							 			
+
+				 								 								 			
+					 			<tr height="30px">
+					 				<td width="150px"><span id="outTotWindResiText"></span></td><td>: <span id="outTotWindResi" style="color:#f55843;">&nbsp;-&nbsp;</span> <span id="outWindDegText">degree</span></td>
+					 			</tr>
+					 						 					 								 						 			
+					 		</table>
+					 					 				 	
+				 	
+						</td> 	
+				 	
+				 	
+				</table>
+				 			 	
+				 	</div>					 	
+			 </div>		
+			 
+			 
+			 <div id="outInfoFbBlk" style="display:none">
+					<div class="clr" style="width:950px;margin:10px 10px;"></div>	
+					<h3><br><span id="reTureTitleText"></span></h3>
+					 <div class="flyEvrmt">	
+					
+				 			<div style="padding:10px 20px;">	
+									<table cellpadding="3" cellspacing="0" width="100%" >
+										<tr>	        							        		      
+											<td ><span id="reTrueLoTimeText"></span> <span id="inChoNotText" style="color:#a10"></span><br>
+												<input class="input" id="reTrueLoTime" size="4" value="" onchange="javascript:isPosNum(this,20,0,1000,1);">&nbsp;<span>min</span>
+											</td>
+								
+								      
+
+											<td ><span id="reTrueThrText"></span> <span id="inChoNotText" style="color:#a10"></span><br>
+												<input class="input" id="reTrueThr" size="4" value="" onchange="javascript:isPosNum(this,50,0,100,1);">&nbsp;<span>%</span>
+											</td>
+											      		      
+						
+											<td ><span id="reTrueWeightText"></span> <span id="inChoNotText" style="color:#a10"></span><br>
+												<input class="input" id="reTrueWeight" size="4" value="" onchange="javascript:isPosNum(this,1.5,0,100,1);">&nbsp;<span>kg</span>
+											</td>
+
+										 
+										 
+											
+											<td ><span id="reTrueSpeedText"></span> <span id="inChoNotText" style="color:#a10"></span><br>
+												<input class="input" id="reTrueSpeed" size="4" value="" onchange="javascript:isPosNum(this,18,0,50,1);">&nbsp;<span>m/s</span>
+											</td>
+
+										 
+											<td ><span id="reTrueDistText"></span> <span id="inChoNotText" style="color:#a10"></span><br>
+												<input class="input" id="reTrueDist" size="4" value="" onchange="javascript:isPosNum(this,5,0,60,1);">&nbsp;<span>km</span>
+											</td>										 
+
+											<td ><span id="reTrueEmailText"></span> <span id="inChoNotText" style="color:#a10"></span><br>
+												<input class="input" id="reTrueEmail" size="10" value="" >
+											</td>	
+										 													       				
+										</tr>	
+
+							
+									</table> 	
+									<table>
+										<tr>
+											<br>
+											<span id="reTrueMsgText"></span> &nbsp;<span id="inChoNotText" style="color:#a10"></span><br>
+												<textarea id="reTrueMsg"  rows="6" cols="112"></textarea>		
+												<button type="button" style="float:right;width:100px;height:95px;margin-right:2px;background:#fff;font-size:16px;" onclick="reTrueMsgBtn()"><span id="reTrueSendText"></span></button>
+																															
+										</tr>
+																								
+									</table>
+									
+									
+													 	
+						</div>					 	
+					 </div>					 
+			 </div>			 	
+			<div class="clr" style="width:950px;margin:10px 10px;"></div>	
+			<h2><br><span id="outMathModelText"></span></h2>
+			 <div class="flyEvrmt">	
+			 	 <div  style="position:absolute;z-index:-99;width:850px;"><p><span>This is a performance evaluation website for multicopters . Users can obtain the detail evaluations after providing the body frame parameters, the environment and propulsion system parameters.</span></p></div>
+		 			<div style="padding:10px 20px;font-family:Georgia">	
+					 	 <table align="center">
+						 	<td width="450px">
+						 		<table>	<img src="images/MathematicalModel.gif" style="width:450px;margin:20px 30px 20px 20px;"/>
+						 		</table>
+						 	</td>
+						 	<td width="550px">
+						 		<table>
+						 			<tr><td width="200px" height="20px"><span id="outTotMassText"></span></td><td>:&nbsp;&nbsp; m</td><td>= <span id="outTotMass" style="color:#f55843;">&nbsp;-&nbsp;</span> kg</td></tr>
+						 			<tr><td width="200px" height="20px"><span id="outGText"></span></td><td>: &nbsp;&nbsp;g</td><td>= <span id="outG" style="color:#f55843;">&nbsp;-&nbsp;</span> m/s²</td></tr>
+						 			<tr><td width="200px" height="10px"><span id="outInMatText"></span></td><td>: &nbsp;J<sub>xx</sub></td><td>= <span id="outInMatJxx" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> kg.m²</span></td></tr>
+						 			<tr><td width="200px" height="10px"><span id="outInMat1Text"></span></td><td>&nbsp; &nbsp;J<sub>yy</sub></td><td>= <span id="outInMatJyy" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> kg.m²</span></td></tr>
+						 			<tr><td width="200px" height="10px"></td><td>&nbsp; &nbsp;J<sub>zz</sub></td><td>= <span id="outInMatJzz" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> kg.m²</span></td></tr>
+						 			<tr><td width="200px" height="20px"><span id="outdMcText"></span></td><td>: &nbsp;&nbsp;d</td><td>= <span id="outdMc" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> m</span></td></tr>
+						 			<tr><td width="200px" height="20px"><span id="outCtText"></span></td><td>: &nbsp;C<sub>t</sub> </td><td>= <span id="outCt" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> N/(rad/s)²</span></td></tr>
+						 			<tr><td width="200px" height="20px"><span id="outCmText"></span></td><td>: &nbsp;C<sub>m</sub> </td><td>= <span id="outCm" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> N.m/(rad/s)²</span></td></tr>
+						 			<tr><td width="200px" height="20px"><span id="outCRText"></span></td><td>: &nbsp;C<sub>R</sub> </td><td>= <span id="outCR" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> rad/s</span></td></tr>
+						 			<tr><td width="200px" height="20px"><span id="outWbText"></span></td><td>: &nbsp;&#969;<sub>b</sub> </td><td>= <span id="outWb" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> rad/s</span></td></tr>
+						 			<tr><td width="200px" height="20px"><span id="outJmText"></span></td><td>: &nbsp;J<sub>m</sub> </td><td>= <span id="outJm" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> kg.m²</span></td></tr>
+						 			<tr><td width="200px" height="20px"><span id="outTmText"></span></td><td>: &nbsp;T<sub>m</sub> </td><td>= <span id="outTm" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> s</span></td></tr>
+						 			<tr><td width="200px" height="20px"><span id="outCdText"></span></td><td>: &nbsp;C<sub>d</sub> </td><td>= <span id="outCd" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> N/(m/s)²</span></td></tr>
+						 			<tr><td width="200px" height="20px"><span id="outCMdText"></span></td><td>: &nbsp;C<sub>dm</sub> </td><td>= <span id="outCMd" style="color:#f55843;">&nbsp;-&nbsp;</span> <span> N.m/(rad/s)²</span></td></tr>
+						 		</table>
+						 	</td>
+						</table> 	
+				 	
+				</div>	
+					 
+				
+			</div>		
+			<div class="clr" style="width:950px;margin:10px 10px;"></div>		
+			<h2><br><span id="NewsTitleText"></span></h2>			 			 
+			<div class="flyEvrmt" style="padding:5px 15px 5px 15px;width: 935px;">	
+			 <p><span id="News1Text"></span></p>	
+			 <div class="bg"></div>
+			 <p><span id="News2Text"></span></p>	
+			 <div class="bg"></div>
+			 <p><span id="News3Text"></span></p>	
+			 <div class="bg"></div>
+			 <p><span id="News4Text"></span></p>			
+			 <div class="bg"></div>
+			 <p><span id="News5Text"></span></p>			
+			 <div class="bg"></div>
+			 <p><span id="News6Text"></span></p>				 	
+		 </div>	 		
+
+
+
+			 </div>						 	
+				 	
+				 		
+	
+</div>
+    
+  <div class="footer">
+    <div class="resize">
+      <div >
+        <p class="footer_logo"><a href="index.html"><img id="logo_foot" src="images/logo3.png" width="auto" height="50" border="0" /></a></p>
+        <p>Copyright © flyeval.com All Rights Reserved.<br />
+          <a href="index.html">Home</a> | <a target="_blank" href="contact.html">Contact</a> |  ICP证：<a target="_blank" href="http://beian.miit.gov.cn">京ICP备16006161号-1/-3</a></p>
+      </div>
+            
+    </div> 
+    
+  </div>
+  
+<script language="javascript" type="text/javascript" src="js/jquery-1.11.3.min.js"></script>		
+<script language="javascript" type="text/javascript" src="js/jquery.cookie.js"></script>
+<script language="javascript" type="text/javascript" src="js/preLoad.js"></script>
+<script language="javascript" type="text/javascript" src="js/langData.js?v=20260715_course" ></script>
+<script language="javascript" type="text/javascript" src="js/chosen.jquery.js"></script> 
+<script language="javascript" type="text/javascript" src="js/langs.js" ></script>
+<script language="javascript" type="text/javascript" src="js/data.js"></script>
+<script language="javascript" type="text/javascript" src="js/share.min.js"></script>
+<script language="javascript" type="text/javascript" src="js/endLoad.js"></script>
+<script language="javascript" type="text/javascript" src="js/ajax.js"></script>
+<script language="javascript" type="text/javascript" src="js/errMsg.js"></script>
+
+</body>
+</html>

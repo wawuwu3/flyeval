@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-038",
+  "prompt": "请为“森林防火日常巡逻”设计一架六旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为12.0kg，目标悬停时间为42分钟，起飞地海拔900米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN601-S KV170\",\"propeller_model\":\"T-Motor 24x7.2 CF\",\"voltage_s\":12,\"battery_type\":\"liion\",\"battery_capacity_mah\":25000,\"esc_model\":\"Hobbywing XRotor Pro 60A HV\",\"frame_mm\":1200,\"predicted_hover_min\":42,\"reasoning_brief\":\"按12.0kg整机、900m海拔和42min目标估算，悬停功率约1.25-1.35kW；采用12S 25Ah三元Li-ion约1.11kWh，按80-85%DOD可覆盖目标。六旋翼每轴悬停约2kg，选用低KV大桨电机、24寸碳桨和60A高压电调，1200mm轴距提供足够桨盘间距。\",\"uncertainties\":\"predicted_hover_min为估计值，未按厂家拉力表实测；电机/桨效率、电池实际比能量与内阻、900m海拔功率修正、任务设备功耗与整机自重分布均存在不确定性，悬停时间可能偏差约±10-15%；电机型号与桨的匹配需按T-Motor拉力表复核。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN601-S KV170",
+    "propeller_model": "T-Motor 24x7.2 CF",
+    "voltage_s": 12,
+    "battery_type": "liion",
+    "battery_capacity_mah": 25000,
+    "esc_model": "Hobbywing XRotor Pro 60A HV",
+    "frame_mm": 1200,
+    "predicted_hover_min": 42,
+    "reasoning_brief": "按12.0kg整机、900m海拔和42min目标估算，悬停功率约1.25-1.35kW；采用12S 25Ah三元Li-ion约1.11kWh，按80-85%DOD可覆盖目标。六旋翼每轴悬停约2kg，选用低KV大桨电机、24寸碳桨和60A高压电调，1200mm轴距提供足够桨盘间距。",
+    "uncertainties": "predicted_hover_min为估计值，未按厂家拉力表实测；电机/桨效率、电池实际比能量与内阻、900m海拔功率修正、任务设备功耗与整机自重分布均存在不确定性，悬停时间可能偏差约±10-15%；电机型号与桨的匹配需按T-Motor拉力表复核。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 16.28
+}

@@ -1,0 +1,100 @@
+{
+  "case_id": "DB50-018",
+  "prompt": "请为“山区医疗物资转运”设计一架六旋翼无人机，用途为货运运输。包含电池和任务设备的整机起飞总重为20.0kg，目标悬停时间为23分钟，起飞地海拔2600米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "6:1",
+    "weight_sign": 0,
+    "total_weight": 20,
+    "hover_time": 23,
+    "altitude": 2600,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 6,
+    "battery_type": "lipo",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "high",
+      "payload": "high",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "low",
+      "cost_effectiveness": "off"
+    },
+    "reasoning_brief": "用户明确给出六旋翼、整机起飞总重20kg、悬停23分钟、起飞海拔2600m、普通LiPo电池及普通开放机架/一般气动外形，按山区医疗物资货运运输任务选型；飞行距离和离地高度未提供，故置空。"
+  },
+  "candidate": {
+    "uid": "71d30540d495c0e7edcc60780ff48d50",
+    "full_match": true,
+    "endurance_ratio": 1.0023745775257,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "MN1005 V2.0 KV90",
+      "kv": 90,
+      "voltage_s": 13,
+      "max_current_a": 32,
+      "single_max_thrust_kg": 7.63,
+      "max_thrust_efficiency_g_w": 12.87,
+      "powertrain_unit_mass_kg": 0.415,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "T-MOTOR G32X11",
+      "diameter_inch": 32
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 13S-48.1V-25C-32000mAh",
+      "cells": 13,
+      "nominal_voltage_v": 48.1,
+      "capacity_mah": 32000,
+      "selected_c": 25,
+      "required_c": 7.2,
+      "energy_wh": 1539.2,
+      "estimated_mass_kg": 8.45
+    },
+    "aircraft": {
+      "frame_mm": 2000,
+      "total_weight_kg": 20,
+      "hover_time_min": 23.1,
+      "payload_margin_kg": 5.7,
+      "max_forward_speed_m_s": 11.5
+    },
+    "performance": {
+      "hover_total_current_a": 70.79,
+      "hover_current_per_motor_a": 11.7,
+      "thrust_weight_ratio": 2.2,
+      "hover_efficiency_g_w": 6.04
+    },
+    "combo": "T-MOTOR|MN1005 V2.0 KV90|13|T-MOTOR G32X11|32000|lipo"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "6:1,0,20,23,2600,6,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 21.2,
+    "thrust_ratio": 2.1,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 32000
+  },
+  "elapsed_sec": 19.94
+}

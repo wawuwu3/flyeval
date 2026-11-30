@@ -1,0 +1,383 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html4" lang="zh-CN" >
+<head>
+  <meta charset="utf-8" />
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>1. RflySim &mdash; RflySim文档 1.0 documentation</title>
+  
+
+  
+  <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+
+  
+  
+
+  
+  
+
+  
+
+  
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+    
+      <script type="text/javascript" id="documentation_options" data-url_root="../" src="../_static/documentation_options.js"></script>
+        <script type="text/javascript" src="../_static/jquery.js"></script>
+        <script type="text/javascript" src="../_static/underscore.js"></script>
+        <script type="text/javascript" src="../_static/doctools.js"></script>
+        <script type="text/javascript" src="../_static/language_data.js"></script>
+    
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+
+    
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="2. 快速开始" href="GettingStarted.html" />
+    <link rel="prev" title="欢迎访问RflySim文档!" href="../index.html" /> 
+</head>
+
+<body class="wy-body-for-nav">
+
+   
+  <div class="wy-grid-for-nav">
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> RflySim文档
+          
+
+          
+          </a>
+
+          
+            
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+              
+            
+            
+              <p class="caption"><span class="caption-text">首页</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">1. 什么是RflySim</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id1">1.1. RflySim是什么</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id2">1.2. 特色</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id3">1.3. 效果展示</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStarted.html">2. 快速开始</a></li>
+</ul>
+<p class="caption"><span class="caption-text">模型</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../1_Modeling/Modeling.html">1. 建模</a></li>
+</ul>
+<p class="caption"><span class="caption-text">平台配置</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../2_Configuration/Introduction.html">1. 总体介绍</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../2_Configuration/SoftwareInstallation.html">2. 软件包安装</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../2_Configuration/HardwareConfiguration.html">3. 硬件平台配置</a></li>
+</ul>
+<p class="caption"><span class="caption-text">平台使用</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../3_Using/Introduction.html">1. 实验平台总体介绍</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../3_Using/ControllerDesignAndSimulationPlatform.html">2. 控制器设计与仿真平台</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../3_Using/PSPToolbox.html">3. PSP工具箱</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../3_Using/PixhawkHardwareSystem.html">4. Pixhawk硬件系统</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../3_Using/HILSimulator.html">5. 硬件在环仿真器</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../3_Using/Examples.html">6. Examples</a></li>
+</ul>
+<p class="caption"><span class="caption-text">高级功能</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../4_Pro/Advanced.html">1. 安装方法</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4_Pro/Advanced.html#id7">2. 基本功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4_Pro/Advanced.html#id12">3. 其他机型</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4_Pro/Advanced.html#id15">4. 自定义三维场景</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4_Pro/Advanced.html#id18">5. 集群控制</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4_Pro/Advanced.html#ai">6. 视觉/AI控制</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4_Pro/Advanced.html#id27">7. 未来计划</a></li>
+</ul>
+<p class="caption"><span class="caption-text">课程</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../5_Course/Book.html">1. 教材</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../5_Course/Content.html">2. 课程内容</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../5_Course/Course.html">3. 线上线下课程（中文版）</a></li>
+</ul>
+<p class="caption"><span class="caption-text">下载和支持</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../7_DownloadAndSupport/DownloadAndSupport.html">1. 下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../7_DownloadAndSupport/DownloadAndSupport.html#id3">2. 常见问题</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../7_DownloadAndSupport/DownloadAndSupport.html#id4">3. 支持</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../7_DownloadAndSupport/DownloadAndSupport.html#id5">4. 引用</a></li>
+</ul>
+
+            
+          
+        </div>
+        
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" aria-label="top navigation">
+        
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">RflySim文档</a>
+        
+      </nav>
+
+
+      <div class="wy-nav-content">
+        
+        <div class="rst-content">
+        
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div role="navigation" aria-label="breadcrumbs navigation">
+
+  <ul class="wy-breadcrumbs">
+    
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+        
+      <li>1. RflySim</li>
+    
+    
+      <li class="wy-breadcrumbs-aside">
+        
+          
+            <a href="../_sources/0_Start/WhatIsRflysim.rst.txt" rel="nofollow"> View page source</a>
+          
+        
+      </li>
+    
+  </ul>
+
+  
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="rflysim">
+<h1>1. RflySim<a class="headerlink" href="#rflysim" title="Permalink to this headline">¶</a></h1>
+<div class="section" id="id1">
+<h2>1.1. RflySim是什么<a class="headerlink" href="#id1" title="Permalink to this headline">¶</a></h2>
+<p>RflySim是由北航可靠飞行控制组(<a class="reference external" href="http://rfly.buaa.edu.cn">http://rfly.buaa.edu.cn</a>)发布的生态系统或者说工具链。它由全权副教授指导，戴训华博士主导开发，采用基于模型设计（Model-Based Design，MBD）的思想，可用于无人系统的控制和安全测试。因MATLAB/Simulink支持MBD的整个设计阶段，我们选择它们作为控制/视觉/集群算法开发的核心编程平台；同时，因Python是免费的且有丰富的视觉处理库，我们也支持它作为顶层视觉与集群算法开发。除了MATLAB/Simulink 和 Python，RflySim还有其他开源的软件和工具，也包括我们为此专门设计的软件和工具。</p>
+<ul class="simple">
+<li>RflySim是一套专门为教育和研究打造的基于 <a class="reference external" href="https://pixhawk.org/">Pixhawk</a> /<a class="reference external" href="https://px4.io/">PX4</a> 和MATLAB/Simulink的快速开发平台。</li>
+<li>基于Windows平台，一键安装。</li>
+<li>采用基于模型的开发理念，应用软件在环（SIL）和硬件在环（HIL）仿真加速开发过程。</li>
+<li>RflySim允许开发者无需接触C++，而是直接使用MATLAB/Simulink设计底层控制器（如姿态控制器和位置控制器）和顶层应用（如顶层决策和自主飞行），并直接将其部署到多旋翼自驾仪上。</li>
+<li>可以很方便的修改多旋翼模型的参数来适配你自己的多旋翼飞行器进而采用SIL和HIL验证控制算法。</li>
+</ul>
+<div class="figure align-center" id="id4">
+<img alt="../_images/1-1.jpg" src="../_images/1-1.jpg" />
+<p class="caption"><span class="caption-text">RflySim平台的基本开发流程</span></p>
+</div>
+<p>基于RflySim的开发通常包括以下五个阶段：建模阶段、控制器设计阶段、软件在环仿真阶段（Software-In-the-Loop，SIL）、硬件在环仿真阶段（Hardware-In-the-Loop，HIL）和实飞测试阶段。通过MATLAB/Simulink的自动代码生成技术，控制器能够被方便地自动下载到硬件中，用于HIL仿真和实际飞行测试。</p>
+<p>目前，RflySim根据硬件在环仿真方式的差别分为两个版本，即 <strong>教育版</strong> 和 <strong>商业版</strong> 。</p>
+<ul class="simple">
+<li><strong>教育版RflySim</strong> 强调易用性，使用个人电脑就可以运行模型，通过串口与控制板进行通信。</li>
+<li><strong>商业版RflySim</strong> 强调可靠性，使用FPGA实时仿真器运行模型、传感器芯片，采用高速通信接口与控制板通信。</li>
+</ul>
+<div class="figure align-center" id="id5">
+<img alt="../_images/1-2.jpg" src="../_images/1-2.jpg" />
+<p class="caption"><span class="caption-text">RflySim视觉与集群平台的分布式构架</span></p>
+</div>
+</div>
+<div class="section" id="id2">
+<h2>1.2. 特色<a class="headerlink" href="#id2" title="Permalink to this headline">¶</a></h2>
+<dl class="docutils">
+<dt>（1）教育版RflySim的优势</dt>
+<dd><p class="first">与其他仿真器（如AirSim, Gazebo等）相比，教育版RflySim有下面几个优点：</p>
+<dl class="last docutils">
+<dt>1）易用性。</dt>
+<dd>在Windows平台下进行一键安装、一键代码生成、一键固件部署、一键软硬件在环仿真和快速实飞, 非常方便易用。用户不需要了解飞控源码、Linux编程、C/C++编程、网络通信、飞机组装等底层知识，只需具备基础的Simulink（或Python）知识，即可快速将自己的算法经过层层验证并应用于真机上，有助于更专注于算法的开发与测试。</dd>
+<dt>2）分布式构架。</dt>
+<dd>RflySim的构架完全是分布式的。RflySim中的所有应用软件都可以在同一台或多台电脑上多开，并且各个应用之间可以通过UDP网络相互收发消息。这种分布式的构架非常适合于大规模带视觉的无人机集群仿真测试。</dd>
+<dt>3）无人机集群仿真。</dt>
+<dd>在同一局域网下，读者可以使用CopterSim连接多个Pixhawk进行硬件或软件在环仿真。同时，读者还可以使用Simulink或者C++程序控制飞行器，控制指令会由Mavlink协议经过串口（数传）或者网络（WIFI）发送给Pixhawk.</dd>
+<dt>4）多种机型仿真。</dt>
+<dd>RflySim支持小车、固定翼、垂直起降飞行器（VTOL）等多种机型。用户可以在Simulink中根据规范的接口搭建机架模型，然后自动生成DLL文件用于HIL仿真。进一步实验平台能被拓展到任意无人系统中。</dd>
+<dt>5）高逼真的3D环境。</dt>
+<dd>我们提供了源码和教程帮助用户在虚幻4 （Unreal Engine 4 ，UE4）中搭建高度逼真的3D场景，用于室内外环境仿真或者基于视觉算法的开发。</dd>
+<dt>6）基于视觉的控制。</dt>
+<dd>基于UE4的三维视景平台还支持视角切换功能，可以获取方便地获取到多个视角的图像数据。还支持通过共享内存的方式在Simulink、Python、C/C++等代码平台中实时获取到图像数据并进行处理，处理得到的视觉数据可以通过UDP再返回给CopterSim或者Simulink控制，形成带有视觉的硬件在环仿真闭环。</dd>
+</dl>
+</dd>
+</dl>
+<div class="figure align-center" id="id6">
+<img alt="../_images/1-3.jpg" src="../_images/1-3.jpg" />
+<p class="caption"><span class="caption-text">针对不同机型与自驾仪产品的统一测试框架</span></p>
+</div>
+<dl class="docutils">
+<dt>（2）商业版RflySim的优势</dt>
+<dd><p class="first">商业版RflySim使用高性能的实时仿真计算机，用实时系统来模拟飞机动态，并用FPGA来模拟所有的飞控传感器芯片，再将芯片级别信号直接连接(屏蔽原有机载传感器)到飞控处理器上，从而实现真正意义上的硬件在环仿真。商业版RflySim的目标是为各种不同的机型和自驾仪系统提供一个统一测试框架。商业版RflySim的软硬件结构如下图所示，与教育版RflySim或其他仿真平台相比，它具有以下优势:</p>
+<dl class="last docutils">
+<dt>1）可拓展性。</dt>
+<dd>模型在Simulink中搭建并通过自动代码生成部署到实时计算机，因此用户只需在Simulink中改变机型特性，就可以使用本平台模拟任意的载具系统，包括无人机(多旋翼、固定翼、垂直起降等)、无人车、无人船等。</dd>
+<dt>2）实用性。</dt>
+<dd>即插即测，不需要接触或修改飞控软件，只需要知道飞控使用的传感器硬件型号，即可多任意品牌飞控硬件进行黑箱测试。</dd>
+<dt>3）标准性。</dt>
+<dd>平台采用模块化图形编程，每个模型组件尽量使用经过认证的标准模型，来保证模型标准化。整个仿真软件通过自动代码生成得到，确保了开发过程标准化，排除了人工的差异与疏忽对仿真模型的影响。</dd>
+<dt>4）自动化。</dt>
+<dd>只要建模足够全面且精确，本平台可以模拟室外飞行实验的正常与故障情形，而且可以自动化进行测试、用例遍历与安全性评估，提高无人系统的可靠性。</dd>
+</dl>
+</dd>
+</dl>
+<div class="figure align-center" id="id7">
+<img alt="../_images/1-4.jpg" src="../_images/1-4.jpg" />
+<p class="caption"><span class="caption-text">商业版RflySim平台的硬件构架</span></p>
+</div>
+<div class="figure align-center" id="id8">
+<img alt="../_images/1-5.jpg" src="../_images/1-5.jpg" />
+<p class="caption"><span class="caption-text">商业版RflySim平台的模型软件构架</span></p>
+</div>
+</div>
+<div class="section" id="id3">
+<h2>1.3. 效果展示<a class="headerlink" href="#id3" title="Permalink to this headline">¶</a></h2>
+<div class="figure align-left" id="id9">
+<a class="reference internal image-reference" href="../_images/PlatGif1.gif"><img alt="../_images/PlatGif1.gif" src="../_images/PlatGif1.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">软件在环仿真</span></p>
+</div>
+<div class="figure align-right" id="id10">
+<a class="reference internal image-reference" href="../_images/PlatGif2.gif"><img alt="../_images/PlatGif2.gif" src="../_images/PlatGif2.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">自动代码生成</span></p>
+</div>
+<div class="figure align-left" id="id11">
+<a class="reference internal image-reference" href="../_images/PlatGif3.gif"><img alt="../_images/PlatGif3.gif" src="../_images/PlatGif3.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">硬件在环仿真</span></p>
+</div>
+<div class="figure align-right" id="id12">
+<a class="reference internal image-reference" href="../_images/PlatGif4.gif"><img alt="../_images/PlatGif4.gif" src="../_images/PlatGif4.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">带安全防护的真机实验</span></p>
+</div>
+<div class="figure align-left" id="id13">
+<a class="reference internal image-reference" href="../_images/PX4SITLSim.gif"><img alt="../_images/PX4SITLSim.gif" src="../_images/PX4SITLSim.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">一键连接PX4的集群软件在环仿真</span></p>
+</div>
+<div class="figure align-right" id="id14">
+<a class="reference internal image-reference" href="../_images/AutoInstall.gif"><img alt="../_images/AutoInstall.gif" src="../_images/AutoInstall.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">一键安装与部属</span></p>
+</div>
+<div class="figure align-left" id="id15">
+<a class="reference internal image-reference" href="../_images/AdvancedGIF1.gif"><img alt="../_images/AdvancedGIF1.gif" src="../_images/AdvancedGIF1.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">基于UE4的室内硬件在环仿真</span></p>
+</div>
+<div class="figure align-right" id="id16">
+<a class="reference internal image-reference" href="../_images/AdvancedGIF2.gif"><img alt="../_images/AdvancedGIF2.gif" src="../_images/AdvancedGIF2.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">无人车的室外硬件在环仿真场景</span></p>
+</div>
+<div class="figure align-left" id="id17">
+<a class="reference internal image-reference" href="../_images/AdvancedGIF3.gif"><img alt="../_images/AdvancedGIF3.gif" src="../_images/AdvancedGIF3.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">集群控制和硬件在环仿真</span></p>
+</div>
+<div class="figure align-right" id="id18">
+<a class="reference internal image-reference" href="../_images/AdvancedGIF4.gif"><img alt="../_images/AdvancedGIF4.gif" src="../_images/AdvancedGIF4.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">基于视觉的一键穿环控制例程</span></p>
+</div>
+<div class="figure align-left" id="id19">
+<a class="reference internal image-reference" href="../_images/AdvancedGIF9.gif"><img alt="../_images/AdvancedGIF9.gif" src="../_images/AdvancedGIF9.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">电机失效故障硬件在环仿真</span></p>
+</div>
+<div class="figure align-right" id="id20">
+<a class="reference internal image-reference" href="../_images/AdvancedGIF10.gif"><img alt="../_images/AdvancedGIF10.gif" src="../_images/AdvancedGIF10.gif" style="width: 320px; height: 160px;" /></a>
+<p class="caption"><span class="caption-text">Simulink控制集群飞机室内飞行实验</span></p>
+</div>
+</div>
+</div>
+
+
+           </div>
+           
+          </div>
+          <footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="footer navigation">
+        <a href="GettingStarted.html" class="btn btn-neutral float-right" title="2. 快速开始" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="../index.html" class="btn btn-neutral float-left" title="欢迎访问RflySim文档!" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+        &#169; Copyright 2020, Rfly.
+
+    </p>
+  </div>
+    
+    
+    
+    Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    
+    provided by <a href="https://readthedocs.org">Read the Docs</a>. 
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+  
+  
+    
+   
+
+</body>
+</html>

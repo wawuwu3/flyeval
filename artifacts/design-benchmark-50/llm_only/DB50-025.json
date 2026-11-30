@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-025",
+  "prompt": "请为“夜间失踪人员定位”设计一架四旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为7.0kg，目标悬停时间为35分钟，起飞地海拔900米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN5008 KV340\",\"propeller_model\":\"T-Motor P18x6.0 CF\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":30000,\"esc_model\":\"Hobbywing XRotor 40A (2-6S)\",\"frame_mm\":900,\"predicted_hover_min\":35,\"reasoning_brief\":\"7.0kg四旋翼按每电机悬停拉力约1.75kg选型，MN5008 KV340配18x6.0桨属于低KV大桨效率方案，900mm开放机架可容纳18英寸桨并保留相邻桨尖间隙。电池按6S6P三元锂21700（约5Ah电芯）估算为30Ah/约666Wh，考虑900m海拔空气密度下降、悬停功率约850-950W及可用电量约85%，预测悬停约35min，该值为估计。\",\"uncertainties\":\"预测悬停时间为估计，未绑定具体21700电芯型号、BMS、线缆与任务设备功耗；实际悬停功率受桨效、电机效率、电调设定、低温、Li-ion电压降、900m海拔和整机气动干扰影响，可能偏差±10%-15%；18x6.0桨与MN5008 KV340的匹配需实测拉力/电流确认。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN5008 KV340",
+    "propeller_model": "T-Motor P18x6.0 CF",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 30000,
+    "esc_model": "Hobbywing XRotor 40A (2-6S)",
+    "frame_mm": 900,
+    "predicted_hover_min": 35,
+    "reasoning_brief": "7.0kg四旋翼按每电机悬停拉力约1.75kg选型，MN5008 KV340配18x6.0桨属于低KV大桨效率方案，900mm开放机架可容纳18英寸桨并保留相邻桨尖间隙。电池按6S6P三元锂21700（约5Ah电芯）估算为30Ah/约666Wh，考虑900m海拔空气密度下降、悬停功率约850-950W及可用电量约85%，预测悬停约35min，该值为估计。",
+    "uncertainties": "预测悬停时间为估计，未绑定具体21700电芯型号、BMS、线缆与任务设备功耗；实际悬停功率受桨效、电机效率、电调设定、低温、Li-ion电压降、900m海拔和整机气动干扰影响，可能偏差±10%-15%；18x6.0桨与MN5008 KV340的匹配需实测拉力/电流确认。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 25.31
+}

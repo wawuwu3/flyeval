@@ -1,0 +1,100 @@
+{
+  "case_id": "DB50-038",
+  "prompt": "请为“森林防火日常巡逻”设计一架六旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为12.0kg，目标悬停时间为42分钟，起飞地海拔900米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "6:1",
+    "weight_sign": 0,
+    "total_weight": 12,
+    "hover_time": 42,
+    "altitude": 900,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 8,
+    "battery_type": "liion",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "priority",
+      "payload": "low",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "medium",
+      "cost_effectiveness": "off"
+    },
+    "reasoning_brief": "按用户明确给出的6旋翼、整机起飞总重12.0kg、目标悬停42min、起飞海拔900m、Li-ion三元锂电池及普通开放机架/一般气动外形选型，任务定位为森林防火日常侦查巡检；未提供任务航程与离地飞行高度，均按未知处理。"
+  },
+  "candidate": {
+    "uid": "b1a633d197738c4365d8a7944dbe4a00",
+    "full_match": true,
+    "endurance_ratio": 1.0196154486768,
+    "motor": {
+      "brand": "DJI",
+      "model": "E2000-6010 Pro KV130",
+      "kv": 130,
+      "voltage_s": 12,
+      "max_current_a": 18,
+      "single_max_thrust_kg": 5.04,
+      "max_thrust_efficiency_g_w": 6,
+      "powertrain_unit_mass_kg": 0.3,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "DJI E2000-25A"
+    },
+    "propeller": {
+      "model": "DJI 21x7",
+      "diameter_inch": 21
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 12S-43.2V-10.7C-24000mAh",
+      "cells": 12,
+      "nominal_voltage_v": 43.2,
+      "capacity_mah": 24000,
+      "selected_c": 10.7,
+      "required_c": 5.6,
+      "energy_wh": 1036.8,
+      "estimated_mass_kg": 4.51
+    },
+    "aircraft": {
+      "frame_mm": 1300,
+      "total_weight_kg": 12,
+      "hover_time_min": 42.8,
+      "payload_margin_kg": 3.7,
+      "max_forward_speed_m_s": 14.2
+    },
+    "performance": {
+      "hover_total_current_a": 28.58,
+      "hover_current_per_motor_a": 4.66,
+      "thrust_weight_ratio": 2.52,
+      "hover_efficiency_g_w": 9.72
+    },
+    "combo": "DJI|E2000-6010 Pro KV130|12|DJI 21x7|24000|liion"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "6:1,0,12,42,900,8,2,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 41.5,
+    "thrust_ratio": 2.49,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 24000
+  },
+  "elapsed_sec": 20.84
+}

@@ -1,0 +1,362 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<script type="text/javascript">
+  window.forceSelectionV2Mode = true;
+  window.flyevalNewSite = true;
+</script>
+<script type="text/javascript">
+/* 界面风格偏好：ui=new/classic 显式切换并记忆；无 ui 参数时按记忆自动跳转（保留查询参数） */
+(function(){
+  var KEY="fe_ui_style", THIS_STYLE="classic", PEER="recalc.html";
+  try{
+    var q=window.location.search||"";
+    if(q.indexOf("ui=new")>-1){localStorage.setItem(KEY,"new");}
+    else if(q.indexOf("ui=classic")>-1){localStorage.setItem(KEY,"classic");}
+    var pref=localStorage.getItem(KEY);
+    if(pref&&pref!==THIS_STYLE&&q.indexOf("ui=")===-1){window.location.replace(PEER+q);}
+  }catch(e){}
+})();
+</script>
+	
+<title>多旋翼在线选型设计-输入多旋翼的需求，为您输出最优的配置设计|多旋翼飞行器设计与控制|飞行在线评测|性能评测|四旋翼评估评测|无人机性能评估|优化设计|北航可靠飞行控制组</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="keywords" content="flyeval,无人机,多旋翼,四旋翼,多轴,四轴,性能,评测,评估,估算,电机,电调,电池,航模,模型,飞机,转速,飞行速度,阻力,转动惯量,基于模型开发" />   
+<meta name="description" id="descShare" content="输入多旋翼的需求，为您输出最优的配置设.多旋翼无人机的性能评估,估算各项性能.用户可简单地输入电机,电池,电调,螺旋桨,构型,海拔,温度,气动外形等信息,估算多旋翼的悬停时间,载重能力,飞行速度,飞行距离,数学模型等结果." />
+    <!-- Always force latest IE rendering engine (even in intranet) & Chrome Frame -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" id="descShare" content="" />
+<link href="css/style.css" rel="stylesheet" type="text/css" />
+<link rel="icon" href="images/logo1.png" type=" image/png" />
+<link rel="stylesheet" href="css/chosen.css"  type="text/css"/>
+<link rel="stylesheet" href="css/share.min.css"  type="text/css"/>
+<link rel="stylesheet" href="css/uav-assistant-widget.css?v=20260722_ai_limit30"  type="text/css"/>
+<style type="text/css">
+.recalc-toolbar{clear:both;width:966px;margin:0 auto 4px auto;display:grid;grid-template-columns:668px 142px 156px;align-items:start;min-height:50px;border-top:1px solid #d7dfe2;}
+.recalc-toolbar-pref{min-height:58px;display:flex;align-items:center;gap:20px;}
+.recalc-toolbar-ai{min-height:50px;display:flex;align-items:center;justify-content:center;}
+.recalc-toolbar-actions{min-height:50px;display:flex;align-items:center;justify-content:flex-end;}
+.recalc-toolbar-db{height:58px;width:320px;display:flex;align-items:center;gap:12px;padding-left:0;font-size:14px;line-height:18px;}
+.recalc-toolbar-db span{white-space:nowrap;}
+.recalc-toolbar-db select{width:120px;height:28px;transition:background-color .12s ease,border-color .12s ease,color .12s ease;}
+.recalc-toolbar-db select:focus,.recalc-toolbar-db select:active,.recalc-toolbar-db select.is-feedback-active{border-color:#157a96!important;background:#e8f7f9!important;color:#006d7a!important;outline:none;}
+.recalc-toolbar-actions button{transition:background-color .12s ease,border-color .12s ease,color .12s ease;}
+.recalc-toolbar-actions button:active,.recalc-toolbar-actions button.is-feedback-active{background:#157a96!important;border-color:#157a96!important;color:#fff!important;}
+.recalc-inline-panel-slot{clear:both;width:966px;margin:0 auto 8px auto;}
+.recalc-result-title{clear:both;width:966px;margin:0 auto;}
+.recalc-result-title h2{margin:22px 0 12px 0;padding:0;font-size:22px;line-height:1.3;}
+/* 模型参数：推荐结果整行可双击 */
+.reShowInfo.mp-clickable{cursor:pointer;}
+.reShowInfo.mp-clickable td{transition:background .12s;}
+.reShowInfo.mp-clickable:hover td{background:#eaf6f8;}
+.reShowInfo.mp-clickable:hover td:first-child{box-shadow:inset 3px 0 0 #157a96;}
+.mp-hint{margin-left:10px;font-size:13px;font-weight:400;color:#157a96;}
+.mp-tip{position:absolute;z-index:9999;background:#157a96;color:#fff;font-size:13px;line-height:1;padding:7px 14px;border-radius:16px;box-shadow:0 3px 12px rgba(0,0,0,.28);pointer-events:none;white-space:nowrap;}
+</style>
+
+
+
+</head>
+<body>
+	
+		
+<div class="main">
+  <div class="header">
+    <div class="block_header">
+      <a href="index.html">
+      <div class="logo"><img id="logo_head" src="images/logo1.png" height="60" border="0" alt="logo" /></div>
+      <div class="LabName"><span id="uiLabNameText"> </span></div></a>
+      <div class="clr"></div>
+      <div class="menu1">
+        <ul id="nav">
+          <li class="mainlevel"><a href="index.html"><span id="uiHomeText"></span></a></li>
+          <li class="mainlevel"><a href="recalc.html"><span id="uiDesignText"></span></a></li>
+          <li class="mainlevel"><a href="https://rflysim.com"><span id="uiCourseText"></span></a></li>  
+          <li class="mainlevel"><a href="download.html"><span id="uiDownloadText"></span></a></li>           
+          <li class="mainlevel"><a href="contact.html"><span id="uiContactText"></span></a></li>      
+          <li class="mainlevel"  ><a ><span id="uiLangText"></span></a>
+          	<ul> 
+          		<li ><a href="javascript:applyItemLang('en');" onclick="javascript:rollUp(this);"><span id="uiLang0Text">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;English&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></a></li>
+          		<li ><a href="javascript:applyItemLang('zh');" onclick="javascript:rollUp(this);"><span id="uiLang1Text">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Chinese&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></a></li>        
+          	</ul>          	
+          </li>
+        </ul>
+      </div>       
+        
+  	</div>
+	</div>
+    
+  <div class="clr"></div> 
+  
+   <div class="slider">
+		<div style="width:966px;margin:0 auto 6px;text-align:right;">
+			<a href="recalc.html?ui=new" style="display:inline-block;height:32px;line-height:32px;padding:0 16px;background:#157a96;color:#fff;font-size:13.5px;font-weight:700;text-decoration:none;">✦ 体验新版界面</a>
+		</div>
+		 <div class="flyEvrmt" style="padding:15px 0px;;">
+				<table cellpadding="3" cellspacing="0" width="100%" >   					
+						
+						<td width="30px;">&nbsp;</td>
+						<td>
+							<span id="reCopterTypeText" ></span><br>
+					  	  <select name="select" title="" id="reCopterType" onchange="reCalcPaid()">
+			                <option value="3:1" id="reCopterTypeOp0Text"></option>
+			                <option value="4:1" id="reCopterTypeOp1Text" selected=""></option>
+			                <option value="6:1" id="reCopterTypeOp2Text"></option>
+			                <option value="8:1" id="reCopterTypeOp3Text"></option>
+			                <option value="3:2" id="reCopterTypeOp5Text"></option>
+			                <option value="4:2" id="reCopterTypeOp6Text"></option>
+			                <option value="8" id="reCopterTypeOpOtherText"></option>	                             
+			          </select>
+						  <br>						  						
+						</td>
+						
+		
+						<td>					  	  
+							<select name="select" title="" id="inTWeightOp" style="width:103px;">
+			                <option value="0" id="inTWeightOp0Text" selected=""></option>
+			                <option value="1" id="inTWeightOp1Text"></option>
+			                <option value="2" id="inTWeightOp2Text"></option>             
+			        </select>							
+							<br>
+						  <input id="reTotWei" size="11" value="0.5" onchange="javascript:isPosNum(this,0.5,0,150);"><span id="reTotWeiUnit">kg</span>
+						</td>	
+
+						<td><span id="reHovTimeText"></span><br>
+						  <input id="reHovTime" size="6" value="17" onchange="javascript:isPosNum(this,17,0,200);"><span id="reHovTimeUnit">min.</span>
+						</td>	
+
+						<td><span id="reAltText"></span><br>
+						  <input id="reAlt" size="6" value="50"  onchange="javascript:isPosNum(this,50,-1500,10000);"><span id="reAltUnit">m</span>
+						</td>
+
+						<td><span id="reSpeedText"></span><br>
+						  <input id="reSpeed" size="6" value="1" onchange="javascript:isPosNum(this,1,0,200,-1);"><span id="reSpeedUnit">m/s</span>
+						</td>	
+						
+						<td><span id="reDesignText"></span><br>
+							<select name="select" title="" id="reDesignOp">
+			                <option value="0" id="reDesignOp0Text" selected=""></option>
+			                <option value="1" id="reDesignOp1Text"></option>
+			                <option value="2" id="reDesignOp2Text"></option>
+			                <option value="3" id="reDesignOp3Text"></option> 
+			                <option value="4" id="reDesignOp4Text"></option>
+			                <option value="5" id="reDesignOp5Text"></option>  
+			                <option value="6" id="reDesignOp6Text"></option> 
+			                <option value="7" id="reDesignOp7Text"></option>    
+			                <option value="8" id="reDesignOp8Text"></option>			                         
+			        </select>								
+							
+						</td>	
+
+						<td ><span id="reBatDensText"></span><br>
+											<select name="select" title="" id="reBatType" style="width:150px;">
+			                <option value="0" id="reBatTypeLipoText" selected=""></option>
+			                <option value="1" id="reBatTypeLihvText"></option>
+			                <option value="2" id="reBatTypeLiionText"></option>
+			                <option value="3" id="reBatTypeLfpText"></option>
+			        </select>	
+							
+						</td>													
+				</table>	
+		 </div>
+			<div class="clr" style="width:950px;margin:0 10px;"></div>
+			
+			 <div class="recalc-toolbar">
+				<div id="selectionV2Slot" class="recalc-toolbar-pref">
+					<div class="recalc-toolbar-db">
+					  <span id="selectDatabaTypeText" ></span>
+					  <select name="select" title="" id="selectDatabaType" style="width:120px;">
+			                <option value="0" id="selectDatabaTypeDefaultText" selected=""></option>
+			                <option value="1" >T-MOTOR</option>
+			                <option value="2" >SunnySky</option>
+			                <option value="3" >Xoar</option>
+			                <option value="4" >HobbyWing</option>
+			                <option value="5" >KAIYUE</option>
+			                <option value="9" id="selectDatabaTypeAllText"></option>	                             
+			          </select>
+					</div>
+				</div>
+				<div id="aiAssistantSlot" class="recalc-toolbar-ai"></div>
+				<div class="recalc-toolbar-actions">
+					<button type="button" id="reverseCalcBtn" style="width:136px;height:42px;background:#fff;margin:0;font-size:16px;" onclick="ReCalc()"><span id="reCalcText"></span></button>
+				</div>
+			 </div>
+			 <div id="inlinePanelSlot" class="recalc-inline-panel-slot"></div>
+					 
+		 <div class="recalc-result-title"><h2><span id="reItemOutText"></span><span class="mp-hint">双击任意一行配置，可在新页面查看该配置的基本信息和模型参数</span></h2></div>
+			<div style="float:left;margin:10px 0px;width:500px;"><span id="outStrShow" style="color:#f00;"></span></div>
+			<div style="float:left;margin:10px 0px;width:500px;display:none;"><span id="outStrShow1" style="color:#f00;"></span></div>			 
+			<div class="clr" style="width:950px;margin:10px 10px;"></div>	
+					 			
+			 <div class="flyEvrmt">	
+		 			<div style="padding:10px 0px;">	
+					 	 <table width="100%">
+								<tr align="center" height="40px">
+									<th width="5%"><span id="reTabNumText"></span></th>
+									<th width="13%"><span id="reTabMotText"></span></th>
+									<th width="13%"><span id="reTabEscText"></span></th>
+									<th width="13%"><span id="reTabPropText"></span></th>
+									<th width="13%"><span id="reTabBattText"></span></th>
+									<th width="7%"><span id="reTabFrSzText"></span></th>
+									<th width="8%"><span id="reTabHvTmText"></span></th>
+									<th width="7%"><span id="reTabRmLdText"></span></th>
+									<th width="7%"><span id="reTabSpeedText"></span></th>
+									<th width="7%"><span id="reTotWeiText"></span></th>
+								</tr>
+
+								<tr align="center"  height="40px" class="reShowInfo">
+									<td><span>1</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>								
+
+								<tr align="center" height="35px" class="reShowInfo"> 
+									<td><span>2</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>	
+								
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>3</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>																	
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>4</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>									
+
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>5</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>		
+
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>6</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>	
+
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>7</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>	
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>8</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>	
+								
+						</table> 													
+				 	
+				</div>	
+				 	
+			 </div>		
+			 <div class="clr" style="width:950px;margin:10px 10px;"></div>				
+			 <h2><br><span id="NewsTitleText"></span></h2>			 			 
+			 <div class="flyEvrmt" style="padding:5px 15px 5px 15px;width: 935px;">	
+				<p><span id="News3Text"></span></p>	
+				<div class="bg"></div>
+				<p><span id="News4Text"></span></p>	
+				<div class="bg"></div>
+				<p><span id="News5Text"></span></p>	
+				<div class="bg"></div>
+				<p><span id="News6Text"></span></p>							
+			</div>	 		 
+			
+	 </div>
+
+</div>
+ 
+  <div class="footer">
+    <div class="resize">
+      <div >
+        <p class="footer_logo"><a href="index.html"><img id="logo_foot" src="images/logo3.png" width="auto" height="50" border="0" /></a></p>
+        <p>Copyright © flyeval.com All Rights Reserved.<br />
+          <a href="index.html">Home</a> | <a target="_blank" href="contact.html">Contact</a> | ICP证：<a target="_blank" href="http://beian.miit.gov.cn">京ICP备16006161号-1/-3</a></p>
+      </div>
+    </div>
+    <p class="clr"></p>
+  </div>
+<script language="javascript" type="text/javascript" src="js/jquery-1.11.3.min.js"></script>
+<script language="javascript" type="text/javascript" src="js/jquery.cookie.js"></script>
+<script language="javascript" type="text/javascript" src="js/preLoad.js" ></script>
+<script language="javascript" type="text/javascript" src="js/langData.js?v=20261127_selection_preferences" ></script>
+<script language="javascript" type="text/javascript" src="js/langs.js?v=20261113_translation" ></script>
+<script language="javascript" type="text/javascript" src="js/ajaxReCalc.js?v=20261127_selection_preferences" ></script>
+<script language="javascript" type="text/javascript" src="js/errMsg.js"></script>
+<script language="javascript" type="text/javascript" src="js/uav-assistant-widget.js?v=20261127_selection_preferences"></script>
+<script type="text/javascript">
+$(function(){
+  function flashFeedback($el){
+    $el.addClass("is-feedback-active");
+    window.setTimeout(function(){ $el.removeClass("is-feedback-active"); }, 180);
+  }
+  $("#selectDatabaType").on("mousedown change", function(){ flashFeedback($(this)); });
+  $("#reverseCalcBtn").on("mousedown click", function(){ flashFeedback($(this)); });
+});
+</script>
+</body>
+</html>
+
+
+

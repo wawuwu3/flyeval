@@ -1,0 +1,1127 @@
+﻿.uav-assistant-root {
+  position: static;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  color: #1d2733;
+}
+
+.uav-assistant-root *,
+.uav-assistant-root *::before,
+.uav-assistant-root *::after {
+  box-sizing: border-box;
+}
+
+.uav-assistant-toggle {
+  width: 142px;
+  height: 42px;
+  border: 1px solid #1f6f8b;
+  border-radius: 0;
+  background: #157a96;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: none;
+  transition: background-color .12s ease, border-color .12s ease, color .12s ease;
+}
+
+.uav-assistant-panel {
+  display: none;
+  position: relative;
+  /* 跟随 #inlinePanelSlot 撑满内容区，与上方需求卡、下方推荐配置表左右对齐
+     （原为写死 966px，比 .wrap 内容宽度 1032px 窄 66px，右边缘对不齐） */
+  width: 100%;
+  max-width: 100%;
+  height: 560px;
+  min-height: 560px;
+  max-height: none;
+  border: 1px solid #b8c8d2;
+  border-radius: 0;
+  background: #f7fafc;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+.uav-assistant-root.is-open .uav-assistant-toggle {
+  background: #0f6f86;
+  border-color: #0f6f86;
+}
+
+.uav-assistant-toggle:active {
+  background: #0b5a6c;
+  border-color: #0b5a6c;
+}
+
+.uav-assistant-panel.is-open {
+  display: flex;
+  flex-direction: column;
+}
+
+.uav-assistant-body {
+  display: grid;
+  position: relative;
+  flex: 1 1 0;
+  grid-template-columns: 300px minmax(0, 1fr);
+  min-height: 0;
+  overflow: hidden;
+}
+
+.uav-assistant-chat {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.uav-assistant-results-bar {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-bottom: 1px solid #d8e1df;
+  background: #fff;
+}
+
+.uav-assistant-results-bar strong {
+  color: #263638;
+  font-size: 13px;
+}
+
+.uav-assistant-results-state {
+  color: #6f7e7c;
+  font-size: 11px;
+}
+
+.uav-assistant-side {
+  min-width: 0;
+  min-height: 0;
+  overflow: visible;
+  overflow-x: hidden;
+  background: #fff;
+  border-right: 1px solid #d4e0e6;
+}
+
+.uav-assistant-header {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 42px;
+  padding: 6px 12px;
+  background: #12384a;
+  color: #fff;
+  cursor: default;
+  user-select: none;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.uav-assistant-root.is-dragging .uav-assistant-panel {
+  user-select: none;
+}
+
+.uav-assistant-title {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.uav-assistant-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.uav-assistant-close {
+  width: 28px;
+  height: 28px;
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 6px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+/* 清空对话：与关闭按钮同款，放在标题栏（原来是输入框旁的「+」，容易被误认为添加文件） */
+.uav-assistant-clear,
+.uav-assistant-history-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 6px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+.uav-assistant-clear:hover,
+.uav-assistant-history-toggle:hover,
+.uav-assistant-history-toggle[aria-expanded="true"] {
+  background: rgba(255,255,255,0.14);
+}
+
+.uav-assistant-clear svg,
+.uav-assistant-history-toggle svg {
+  display: block;
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+}
+
+.uav-assistant-history {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  background: #f4f7f6;
+}
+
+.uav-assistant-history.is-open { display: flex; }
+.uav-assistant-history-head {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 50px;
+  padding: 8px 16px;
+  border-bottom: 1px solid #d7e1df;
+  background: #fff;
+}
+.uav-assistant-history-head > div { display: flex; align-items: center; gap: 8px; }
+.uav-assistant-history-head strong { color: #263638; font-size: 15px; }
+.uav-assistant-history-count {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px;
+  padding: 0 6px; border-radius: 6px; background: #e5efed; color: #316d67; font-size: 12px; font-weight: 700;
+}
+.uav-assistant-history-close,
+.uav-history-delete {
+  display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px;
+  padding: 0; border: 1px solid #ced8d6; border-radius: 6px; background: #fff; color: #5c6d6b;
+  font-size: 18px; line-height: 1; cursor: pointer;
+}
+.uav-assistant-history-close:hover,
+.uav-history-delete:hover { border-color: #aebfbc; background: #edf3f2; color: #263638; }
+.uav-assistant-history-list {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+  min-height: 0; padding: 14px 16px 18px; overflow-y: auto;
+}
+.uav-history-empty {
+  grid-column: 1 / -1; align-self: start; padding: 28px 18px; border: 1px dashed #c7d2d0;
+  border-radius: 7px; background: #fff; color: #6a7876; text-align: center; font-size: 13px; line-height: 1.6;
+}
+.uav-history-record {
+  display: flex; min-width: 0; flex-direction: column; padding: 13px; border: 1px solid #d5dfdd;
+  border-radius: 7px; background: #fff;
+}
+.uav-history-record-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.uav-history-record-head time { color: #71807f; font-size: 11px; }
+.uav-history-prompt { margin-top: 8px; }
+.uav-history-prompt span { display: block; margin-bottom: 3px; color: #82908e; font-size: 10px; }
+.uav-history-prompt strong {
+  display: -webkit-box; color: #263638; font-size: 13px; line-height: 1.45; overflow: hidden;
+  overflow-wrap: anywhere; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+}
+.uav-history-mission { margin-top: 7px; color: #61706f; font-size: 11px; line-height: 1.45; overflow-wrap: anywhere; }
+.uav-history-solutions { margin-top: 10px; border-top: 1px solid #edf1f0; }
+.uav-history-solution {
+  display: grid; grid-template-columns: 76px minmax(0, 1fr) auto; align-items: center; gap: 8px;
+  padding: 8px 0; border-bottom: 1px solid #edf1f0;
+}
+.uav-history-solution span { color: #287c73; font-size: 11px; font-weight: 700; }
+.uav-history-solution span.is-endurance { color: #326f97; }
+.uav-history-solution span.is-value { color: #9a6b20; }
+.uav-history-solution strong { min-width: 0; color: #263638; font-size: 11.5px; overflow-wrap: anywhere; }
+.uav-history-solution small { color: #758180; font-size: 10.5px; text-align: right; overflow-wrap: anywhere; }
+.uav-history-view {
+  align-self: flex-start; min-height: 34px; margin-top: 11px; padding: 0 13px; border: 1px solid #3f9a90;
+  border-radius: 6px; background: #fff; color: #287c73; font-size: 12px; font-weight: 700; cursor: pointer;
+}
+.uav-history-view:hover { background: #edf7f5; }
+
+.uav-assistant-messages {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 0;
+  min-height: 0;
+  max-height: none;
+  padding: 12px;
+  overflow-y: auto;
+  background: #eef4f7;
+}
+
+.uav-assistant-message {
+  width: fit-content;
+  max-width: 78%;
+  margin-bottom: 10px;
+  padding: 9px 10px;
+  border-radius: 8px;
+  line-height: 1.45;
+  font-size: 13px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.uav-assistant-message.assistant {
+  margin-right: auto;
+  background: #fff;
+  border: 1px solid #d9e4e9;
+}
+
+.uav-assistant-message.user {
+  margin-left: auto;
+  background: #d9edf3;
+  border: 1px solid #b7d5df;
+}
+
+/* 「正在思考」气泡：等待反馈放进对话流，比输入框下方的小字状态明显得多 */
+.uav-assistant-typing {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #60717c;
+}
+
+.uav-assistant-typing-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.uav-assistant-typing-dots i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #157a96;
+  animation: uavTypingBlink 1.2s infinite ease-in-out;
+}
+
+.uav-assistant-typing-dots i:nth-child(2) {
+  animation-delay: 0.18s;
+}
+
+.uav-assistant-typing-dots i:nth-child(3) {
+  animation-delay: 0.36s;
+}
+
+@keyframes uavTypingBlink {
+  0%, 60%, 100% { opacity: 0.28; transform: translateY(0); }
+  30% { opacity: 1; transform: translateY(-3px); }
+}
+
+.uav-assistant-send:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.uav-assistant-send:disabled:hover {
+  background: #157a96;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uav-assistant-typing-dots i { animation: none; opacity: 0.7; }
+}
+
+.uav-assistant-params {
+  background: #fff;
+  padding: 10px;
+}
+
+.uav-assistant-params-title,
+.uav-assistant-pref-title {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #12384a;
+}
+
+.uav-assistant-params-title {
+  margin: 0 0 7px;
+}
+
+.uav-assistant-param-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 5px;
+  font-size: 12px;
+}
+
+.uav-assistant-param-item,
+.uav-assistant-pref-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  padding: 4px 8px;
+  border: 1px solid #d7e3e9;
+  border-radius: 6px;
+  background: #f7fafc;
+}
+
+.uav-assistant-param-label,
+.uav-assistant-pref-label {
+  color: #60717c;
+  white-space: nowrap;
+}
+
+.uav-assistant-param-value,
+.uav-assistant-pref-value {
+  color: #157a96;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.uav-assistant-param-value {
+  min-width: 0;
+  overflow: hidden;
+  text-align: right;
+  text-overflow: ellipsis;
+}
+
+.uav-assistant-pref-title {
+  margin: 8px 0 6px;
+}
+
+.uav-assistant-pref-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 5px;
+  font-size: 12px;
+}
+
+.uav-assistant-input-area {
+  position: relative;
+  z-index: 20;
+  flex: 0 0 auto;
+  max-height: none;
+  overflow: visible;
+  padding: 8px 18px 10px 18px;
+  border-top: 1px solid #d4e0e6;
+  background: #f7fafc;
+}
+
+.uav-assistant-textarea {
+  display: block;
+  width: calc(100% - 14px);
+  max-width: calc(100% - 14px);
+  height: 78px;
+  resize: none;
+  padding: 8px 66px 34px 14px;
+  border: 0;
+  border-radius: 0;
+  color: #1d2733;
+  background: transparent;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overflow-wrap: break-word;
+  outline: none;
+}
+
+.uav-assistant-textarea:focus {
+  box-shadow: none;
+}
+
+.uav-assistant-composer {
+  position: relative;
+  z-index: 30;
+  overflow: hidden;
+  border: 1px solid #b8c8d2;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.uav-assistant-composer .uav-assistant-textarea {
+  display: block;
+  width: calc(100% - 14px);
+  max-width: calc(100% - 14px);
+  height: 78px;
+  max-height: 120px;
+  resize: none;
+  padding: 8px 66px 34px 14px;
+  border: 0;
+  border-radius: 0;
+  color: #1d2733;
+  background: transparent;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overflow-wrap: break-word;
+  outline: none;
+}
+
+.uav-assistant-root.is-feedback-expanded .uav-assistant-textarea {
+  height: 70px;
+}
+
+.uav-assistant-actions {
+  position: absolute;
+  right: 14px;
+  bottom: 8px;
+  left: 14px;
+  display: flex;
+  align-items: center;
+  /* 清空按钮移走后只剩发送键，需右对齐（原为 space-between） */
+  justify-content: flex-end;
+  min-height: 30px;
+  pointer-events: none;
+  z-index: 100;
+}
+
+.uav-assistant-confirm-card {
+  display: block;
+  max-width: 86%;
+}
+
+.uav-assistant-confirm-card.is-resolved {
+  opacity: 0.72;
+}
+
+.uav-assistant-confirm-title {
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #12384a;
+}
+
+.uav-assistant-confirm-card.has-service-warning {
+  max-width: 100%;
+  border: 2px solid #d92d20;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(217, 45, 32, 0.12);
+}
+
+.uav-assistant-service-warning {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-left: 4px solid #d92d20;
+  border-radius: 6px;
+  background: #fff1f0;
+  color: #7a271a;
+}
+
+.uav-assistant-service-warning-icon {
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #d92d20;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.uav-assistant-service-warning strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #912018;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.uav-assistant-service-warning-text {
+  color: #7a271a;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.uav-assistant-confirm-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.uav-assistant-confirm-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 7px;
+  border: 1px solid #d7e3e9;
+  border-radius: 6px;
+  background: #f7fafc;
+}
+
+.uav-assistant-confirm-item span {
+  color: #60717c;
+}
+
+.uav-assistant-confirm-item strong {
+  color: #157a96;
+  font-weight: 700;
+}
+
+.uav-assistant-confirm-note {
+  margin-top: 8px;
+  color: #60717c;
+  line-height: 1.45;
+}
+
+.uav-assistant-confirm-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.uav-assistant-confirm-actions button {
+  min-height: 32px;
+  border: 1px solid #b8c8d2;
+  border-radius: 6px;
+  background: #fff;
+  color: #12384a;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.uav-assistant-confirm-actions .uav-assistant-confirm-yes {
+  border-color: #157a96;
+  background: #157a96;
+  color: #fff;
+}
+
+.uav-assistant-options-card {
+  max-width: 100%;
+}
+
+.uav-assistant-option-notice {
+  margin-bottom: 8px;
+  padding: 7px 9px;
+  border-left: 3px solid #d9972f;
+  background: #fff8e8;
+  color: #76551c;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.uav-assistant-option-list {
+  border-top: 1px solid #d7e3e9;
+}
+
+.uav-assistant-option {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 5px 10px;
+  padding: 11px 0;
+  border-bottom: 1px solid #d7e3e9;
+}
+
+.uav-assistant-option-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.uav-assistant-option-head strong {
+  color: #12384a;
+  font-size: 14px;
+}
+
+.uav-assistant-option-head span {
+  display: inline-flex;
+  width: 20px;
+  height: 20px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e7f5f3;
+  color: #157a96;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.uav-assistant-option p {
+  grid-column: 1;
+  margin: 0;
+  color: #60717c;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.uav-assistant-option-specs {
+  display: flex;
+  grid-column: 1;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  color: #334e5c;
+  font-size: 11px;
+}
+
+.uav-assistant-option-specs span {
+  white-space: nowrap;
+}
+
+.uav-assistant-option-choose {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  align-self: center;
+  min-width: 112px;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #157a96;
+  border-radius: 6px;
+  background: #157a96;
+  color: #fff;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.uav-assistant-option-choose:hover {
+  background: #0f657e;
+}
+
+.uav-assistant-confirm-card.is-resolved .uav-assistant-option-choose {
+  cursor: default;
+}
+
+@media (max-width: 620px) {
+  .uav-assistant-option {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .uav-assistant-option-choose {
+    grid-column: 1;
+    grid-row: auto;
+    width: 100%;
+  }
+}
+
+.uav-assistant-button {
+  min-height: 34px;
+  border: 1px solid #b8c8d2;
+  border-radius: 6px;
+  background: #fff;
+  color: #1d2733;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.uav-assistant-send {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+  font-size: 0;
+  font-weight: 700;
+  line-height: 30px;
+  pointer-events: auto;
+}
+
+.uav-assistant-send {
+  border: 0;
+  background: #157a96;
+  color: #fff;
+  font-size: 0;
+}
+
+.uav-assistant-send:hover {
+  background: #0f657e;
+}
+
+.uav-assistant-send-stem,
+.uav-assistant-send-head {
+  position: absolute;
+  left: 50%;
+  display: block;
+  pointer-events: none;
+}
+
+.uav-assistant-send-stem {
+  top: 9px;
+  width: 2px;
+  height: 13px;
+  border-radius: 2px;
+  background: #fff;
+  transform: translateX(-50%);
+}
+
+.uav-assistant-send-head {
+  top: 8px;
+  width: 9px;
+  height: 9px;
+  border-top: 2px solid #fff;
+  border-left: 2px solid #fff;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.uav-assistant-feedback {
+  display: none;
+  position: relative;
+  z-index: 60;
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid #d4e0e6;
+  scroll-margin-bottom: 14px;
+}
+
+.uav-assistant-feedback-title {
+  margin-bottom: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #12384a;
+}
+
+.uav-assistant-feedback-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.uav-assistant-feedback-button,
+.uav-assistant-feedback-tag {
+  min-height: 30px;
+  border: 1px solid #b8c8d2;
+  border-radius: 6px;
+  background: #fff;
+  color: #1d2733;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.uav-assistant-feedback-button.positive {
+  border-color: #157a96;
+  color: #157a96;
+}
+
+.uav-assistant-feedback-button.negative {
+  border-color: #b3832e;
+  color: #754e0f;
+}
+
+.uav-assistant-feedback-button.is-selected {
+  background: #157a96;
+  border-color: #157a96;
+  color: #fff;
+  box-shadow: none;
+}
+
+.uav-assistant-feedback-reasons {
+  display: none;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 8px;
+  position: relative;
+  z-index: 70;
+}
+
+.uav-assistant-feedback-reasons.is-open {
+  display: grid !important;
+}
+
+.uav-assistant-feedback-tag {
+  min-height: 26px;
+  padding: 0 8px;
+  font-size: 11px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.uav-assistant-feedback.is-submitted .uav-assistant-feedback-button,
+.uav-assistant-feedback.is-submitted .uav-assistant-feedback-tag {
+  cursor: default;
+  opacity: 0.48;
+}
+
+.uav-assistant-feedback-note {
+  display: none;
+  width: 100%;
+  min-height: 64px;
+  margin-top: 8px;
+  padding: 8px 10px;
+  border: 1px solid #b8c8d2;
+  border-radius: 6px;
+  resize: vertical;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #1d2733;
+  background: #fff;
+}
+
+.uav-assistant-feedback-note:focus {
+  border-color: #157a96;
+  outline: none;
+}
+
+.uav-assistant-feedback-note.is-open {
+  display: block;
+}
+
+.uav-assistant-feedback-submit {
+  display: none;
+  width: 100%;
+  min-height: 30px;
+  margin-top: 6px;
+  border: 1px solid #157a96;
+  border-radius: 6px;
+  background: #fff;
+  color: #157a96;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.uav-assistant-feedback-submit.is-open {
+  display: block;
+}
+.uav-assistant-feedback-done {
+  display: none;
+  margin-top: 8px;
+  padding: 7px 8px;
+  border: 1px solid #cfe3d7;
+  border-radius: 6px;
+  background: #f2fbf5;
+  color: #27613b;
+  font-size: 11px;
+}
+
+.uav-assistant-status {
+  min-height: 18px;
+  margin-top: 8px;
+  font-size: 11px;
+  color: #60717c;
+}
+
+@media (max-width: 820px) {
+  .uav-assistant-panel {
+    width: calc(100vw - 20px);
+    max-width: calc(100vw - 20px);
+    height: 520px;
+    min-height: 520px;
+  }
+
+  .uav-assistant-body {
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+  }
+
+  .uav-assistant-chat {
+    min-height: 360px;
+    border-right: 0;
+  }
+
+  .uav-assistant-side {
+    min-width: 0;
+    min-height: 0;
+    overflow: visible;
+    background: #fff;
+    border-right: 0;
+    border-bottom: 1px solid #d4e0e6;
+  }
+
+  .uav-assistant-param-grid,
+  .uav-assistant-pref-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Inline AI workspace on the redesigned selection page. */
+.ai-experience-slot .uav-assistant-panel {
+  display: flex;
+  flex-direction: column;
+  height: 720px;
+  min-height: 620px;
+  border: 1px solid #d7e1df;
+  border-radius: 8px;
+  background: #f7faf9;
+  overflow: hidden;
+}
+
+.ai-experience-slot .uav-assistant-header {
+  min-height: 50px;
+  padding: 8px 16px;
+  background: #263638;
+}
+
+.ai-experience-slot .uav-assistant-close { display: none; }
+.ai-experience-slot .uav-assistant-body { grid-template-columns: 260px minmax(0, 1fr); }
+.ai-experience-slot .uav-assistant-chat { height: 100%; }
+.ai-experience-slot .uav-assistant-messages { padding: 16px; background: #f1f5f4; }
+.ai-experience-slot .uav-assistant-message.assistant.uav-ai-solutions-message {
+  width: 100%; max-width: 100%; padding: 0; border: 0; background: transparent;
+}
+
+.uav-ai-solutions-heading {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 2px 0 10px;
+}
+.uav-ai-solutions-heading strong { color: #263638; font-size: 15px; }
+.uav-ai-solutions-heading span { color: #71807f; font-size: 12px; }
+.uav-ai-solutions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.uav-ai-solution {
+  display: flex; min-width: 0; flex-direction: column; border: 1px solid #d5dfdd;
+  border-top: 3px solid #3f9a90; border-radius: 7px; background: #fff; overflow: hidden;
+}
+.uav-ai-solution.is-endurance { border-top-color: #3b78a0; }
+.uav-ai-solution.is-value { border-top-color: #b7832f; }
+.uav-ai-solution-head { min-height: 105px; padding: 12px 12px 10px; border-bottom: 1px solid #e7eceb; }
+.uav-ai-solution-kicker { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 7px; }
+.uav-ai-solution-kicker strong { color: #287c73; font-size: 13px; }
+.uav-ai-solution.is-endurance .uav-ai-solution-kicker strong { color: #326f97; }
+.uav-ai-solution.is-value .uav-ai-solution-kicker strong { color: #9a6b20; }
+.uav-ai-price { max-width: 58%; color: #7a591f; font: 700 12px/1.35 Consolas, "SF Mono", monospace; text-align: right; overflow-wrap: anywhere; }
+.uav-ai-price.is-contributed { color: #8a641f; font-size: 10.5px; }
+.uav-ai-solution h3 { margin: 0; color: #202b2d; font-size: 14px; line-height: 1.35; overflow-wrap: anywhere; }
+.uav-ai-solution-subtitle { margin-top: 5px; color: #758180; font-size: 11.5px; line-height: 1.4; overflow-wrap: anywhere; }
+.uav-ai-spec-section { padding: 9px 12px 7px; border-bottom: 1px solid #edf1f0; }
+.uav-ai-spec-section h4 { margin: 0 0 6px; color: #61706f; font-size: 11px; font-weight: 700; }
+.uav-ai-spec-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 10px; }
+.uav-ai-spec { min-width: 0; }
+.uav-ai-spec span, .uav-ai-metric span { display: block; color: #84908f; font-size: 10px; line-height: 1.25; }
+.uav-ai-spec b, .uav-ai-metric b {
+  display: block; margin-top: 1px; color: #263638; font: 700 11.5px/1.35 Consolas, "SF Mono", monospace; overflow-wrap: anywhere;
+}
+.uav-ai-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding: 9px 12px; background: #f7faf9; }
+.uav-ai-solution-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 8px; margin-top: auto; padding: 10px 12px 12px; }
+.uav-ai-evaluate, .uav-ai-source, .uav-ai-contribute-price, .uav-ai-use-manual {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 0 10px;
+  border-radius: 6px; font-size: 12px; font-weight: 700; text-decoration: none; cursor: pointer;
+}
+.uav-ai-evaluate { border: 1px solid #3f9a90; background: #3f9a90; color: #fff; }
+.uav-ai-evaluate:hover { background: #2e7f76; }
+.uav-ai-source { border: 1px solid #b7832f; background: #fff; color: #8a641f; }
+.uav-ai-source:hover { background: #fbf6ec; color: #704f17; }
+.uav-ai-contribute-price { border: 1px solid #3b78a0; background: #fff; color: #326f97; }
+.uav-ai-contribute-price:hover { background: #eef6fa; }
+.uav-ai-contribute-price:disabled { cursor: default; opacity: .65; }
+.uav-ai-use-manual { border: 1px solid #c9d4d2; background: #fff; color: #4f6260; }
+.uav-ai-empty { padding: 20px; border: 1px dashed #c7d2d0; border-radius: 7px; background: #fff; color: #677573; text-align: center; }
+
+.uav-price-contribution {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 120;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(30, 43, 45, .58);
+}
+.uav-price-contribution.is-open { display: flex; }
+.uav-price-contribution-form {
+  width: min(480px, 100%);
+  max-height: 100%;
+  padding: 18px;
+  border: 1px solid #cbd7d5;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 16px 44px rgba(25, 38, 40, .25);
+  overflow-y: auto;
+}
+.uav-price-contribution-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.uav-price-contribution-head strong { color: #263638; font-size: 16px; }
+.uav-price-contribution-close {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #60706e;
+  font-size: 23px;
+  line-height: 30px;
+  cursor: pointer;
+}
+.uav-price-contribution-form label { display: block; margin-bottom: 12px; }
+.uav-price-contribution-form label > span {
+  display: block;
+  margin-bottom: 5px;
+  color: #687674;
+  font-size: 11px;
+  font-weight: 700;
+}
+.uav-price-contribution-motor {
+  display: block;
+  color: #263638;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.uav-price-contribution-price-row { display: grid; grid-template-columns: minmax(0, 1fr) 120px; gap: 10px; }
+.uav-price-contribution-form input,
+.uav-price-contribution-form select,
+.uav-price-contribution-form textarea {
+  width: 100%;
+  border: 1px solid #c8d4d2;
+  border-radius: 6px;
+  background: #fff;
+  color: #263638;
+  font: 13px Arial, "Microsoft YaHei", sans-serif;
+  outline: none;
+}
+.uav-price-contribution-form input,
+.uav-price-contribution-form select { height: 38px; padding: 0 10px; }
+.uav-price-contribution-form textarea { min-height: 74px; padding: 9px 10px; resize: vertical; }
+.uav-price-contribution-form input:focus,
+.uav-price-contribution-form select:focus,
+.uav-price-contribution-form textarea:focus { border-color: #3f9a90; box-shadow: 0 0 0 3px rgba(63, 154, 144, .14); }
+.uav-price-contribution-status { min-height: 20px; margin-bottom: 8px; color: #647270; font-size: 11px; }
+.uav-price-contribution-status.is-error { color: #b84b3b; }
+.uav-price-contribution-status.is-success { color: #2f7e57; }
+.uav-price-contribution-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.uav-price-contribution-actions button {
+  min-height: 38px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.uav-price-contribution-cancel { border: 1px solid #c8d4d2; background: #fff; color: #566664; }
+.uav-price-contribution-submit { border: 1px solid #3f9a90; background: #3f9a90; color: #fff; }
+.uav-price-contribution-submit:disabled { cursor: progress; opacity: .7; }
+
+@media (max-width: 1100px) {
+  .uav-ai-solutions { grid-template-columns: 1fr; }
+  .uav-assistant-history-list { grid-template-columns: 1fr; }
+  .ai-experience-slot .uav-assistant-panel { height: 760px; }
+}
+
+@media (max-width: 820px) {
+  .ai-experience-slot .uav-assistant-panel { width: 100%; max-width: 100%; height: auto; min-height: 760px; }
+  .ai-experience-slot .uav-assistant-body { grid-template-columns: 1fr; }
+  .ai-experience-slot .uav-assistant-side { max-height: 270px; overflow-y: auto; }
+  .ai-experience-slot .uav-assistant-chat { height: auto; min-height: 560px; }
+  .uav-ai-solution-actions { grid-template-columns: 1fr; }
+  .uav-assistant-history-list { padding: 10px; }
+  .uav-history-solution { grid-template-columns: 68px minmax(0, 1fr); }
+  .uav-history-solution small { grid-column: 2; text-align: left; }
+  .uav-price-contribution { padding: 10px; }
+  .uav-price-contribution-price-row { grid-template-columns: minmax(0, 1fr) 100px; }
+}

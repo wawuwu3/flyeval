@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-006",
+  "prompt": "请为“配电线路近距巡检”设计一架四旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为5.5kg，目标悬停时间为25分钟，起飞地海拔300米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN5008 KV340\",\"propeller_model\":\"T-Motor P18x6.0\",\"voltage_s\":6,\"battery_type\":\"lipo\",\"battery_capacity_mah\":14000,\"esc_model\":\"Hobbywing XRotor 40A\",\"frame_mm\":750,\"predicted_hover_min\":26,\"reasoning_brief\":\"按整机5.5kg、四旋翼、开放机架和一般气动外形估算，18英寸桨在6S下具有较高悬停效率；以悬停总功率约520-560W、LiPo可用容量按80%计，6S 14000mAh约可支撑26min左右，接近25min目标。750mm轴距可容纳18英寸桨并保留基本桨尖间隙，40A电调对MN5008 KV340有足够余量。海拔300m对密度影响约3%，已作为保守估计考虑。\",\"uncertainties\":\"predicted_hover_min为估计值，未使用外部数据库核对电机-桨实测拉力/效率曲线；电池实际可用容量、放电倍率、整机效率、任务设备功耗、桨型号具体变体及6S 14000mAh LiPo重量均需实测校核；若实际悬停功率高于560W或电池可用容量低于80%，悬停时间可能低于25min。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN5008 KV340",
+    "propeller_model": "T-Motor P18x6.0",
+    "voltage_s": 6,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 14000,
+    "esc_model": "Hobbywing XRotor 40A",
+    "frame_mm": 750,
+    "predicted_hover_min": 26,
+    "reasoning_brief": "按整机5.5kg、四旋翼、开放机架和一般气动外形估算，18英寸桨在6S下具有较高悬停效率；以悬停总功率约520-560W、LiPo可用容量按80%计，6S 14000mAh约可支撑26min左右，接近25min目标。750mm轴距可容纳18英寸桨并保留基本桨尖间隙，40A电调对MN5008 KV340有足够余量。海拔300m对密度影响约3%，已作为保守估计考虑。",
+    "uncertainties": "predicted_hover_min为估计值，未使用外部数据库核对电机-桨实测拉力/效率曲线；电池实际可用容量、放电倍率、整机效率、任务设备功耗、桨型号具体变体及6S 14000mAh LiPo重量均需实测校核；若实际悬停功率高于560W或电池可用容量低于80%，悬停时间可能低于25min。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 16.06
+}

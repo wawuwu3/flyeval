@@ -1,0 +1,102 @@
+{
+  "case_id": "DB50-035",
+  "prompt": "请为“高原冰川气象测量”设计一架六旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为12.0kg，目标悬停时间为24分钟，起飞地海拔3500米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "6:1",
+    "weight_sign": 0,
+    "total_weight": 12,
+    "hover_time": 24,
+    "altitude": 3500,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 8,
+    "battery_type": "lipo",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "high",
+      "payload": "low",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "medium",
+      "cost_effectiveness": "off"
+    },
+    "total_weight_min": 12,
+    "total_weight_max": 12,
+    "reasoning_brief": "按用户给定的六旋翼、整机起飞总重12kg、悬停24分钟、起飞海拔3500m、普通开放机架和普通LiPo电池，并按勘探侦查任务配置偏好；飞行距离和离地飞行高度未给出，保持null。"
+  },
+  "candidate": {
+    "uid": "a874b97b3fcfc9e0b709084362b66522",
+    "full_match": true,
+    "endurance_ratio": 1.0113228406425,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 lite KV190",
+      "kv": 190,
+      "voltage_s": 6,
+      "max_current_a": 43.7,
+      "single_max_thrust_kg": 5.27,
+      "max_thrust_efficiency_g_w": 13.98,
+      "powertrain_unit_mass_kg": 0.377,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "T-MOTOR G29X9.5CF",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 6S-22.2V-25C-40000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 22.2,
+      "capacity_mah": 40000,
+      "selected_c": 25,
+      "required_c": 7.6,
+      "energy_wh": 888,
+      "estimated_mass_kg": 4.88
+    },
+    "aircraft": {
+      "frame_mm": 1800,
+      "total_weight_kg": 12,
+      "hover_time_min": 24.3,
+      "payload_margin_kg": 2.8,
+      "max_forward_speed_m_s": 11.6
+    },
+    "performance": {
+      "hover_total_current_a": 84.05,
+      "hover_current_per_motor_a": 13.91,
+      "thrust_weight_ratio": 2.53,
+      "hover_efficiency_g_w": 6.61
+    },
+    "combo": "T-MOTOR|U8 lite KV190|6|T-MOTOR G29X9.5CF|40000|lipo"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "6:1,0,12,24,3500,8,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 21.8,
+    "thrust_ratio": 2.36,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 40000
+  },
+  "elapsed_sec": 21.49
+}

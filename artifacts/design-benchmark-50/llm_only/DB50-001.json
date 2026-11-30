@@ -1,0 +1,31 @@
+{
+  "case_id": "DB50-001",
+  "prompt": "请为“轻型城市短片航拍”设计一架四旋翼无人机，用途为航拍摄影。包含电池和任务设备的整机起飞总重为2.2kg，目标悬停时间为22分钟，起飞地海拔50米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN3110 KV470\",\"propeller_model\":\"T-Motor P15x5\",\"voltage_s\":6,\"battery_type\":\"lipo\",\"battery_capacity_mah\":6000,\"esc_model\":\"Hobbywing XRotor 40A\",\"frame_mm\":550,\"predicted_hover_min\":24,\"reasoning_brief\":\"按2.2kg整机、550mm开放机架、6S LiPo与15寸低KV动力估算，悬停功率约260-280W；6S 6000mAh电池按80%-85%可用容量估算，悬停时间约23-25分钟，取24分钟为估计值。海拔50m对动力影响可忽略。\",\"uncertainties\":[\"predicted_hover_min为估算值，实际受桨效、电调效率、电池可用容量和任务设备功耗影响\",\"T-Motor MN3110 KV470与P15x5的推力/电流匹配需以厂家实测表复核\",\"2.2kg总重已含电池和任务设备，若实际配重、重心或相机功耗变化需重新校核\",\"普通开放机架的气动干扰和城市风况会降低实际悬停时间\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN3110 KV470",
+    "propeller_model": "T-Motor P15x5",
+    "voltage_s": 6,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 6000,
+    "esc_model": "Hobbywing XRotor 40A",
+    "frame_mm": 550,
+    "predicted_hover_min": 24,
+    "reasoning_brief": "按2.2kg整机、550mm开放机架、6S LiPo与15寸低KV动力估算，悬停功率约260-280W；6S 6000mAh电池按80%-85%可用容量估算，悬停时间约23-25分钟，取24分钟为估计值。海拔50m对动力影响可忽略。",
+    "uncertainties": [
+      "predicted_hover_min为估算值，实际受桨效、电调效率、电池可用容量和任务设备功耗影响",
+      "T-Motor MN3110 KV470与P15x5的推力/电流匹配需以厂家实测表复核",
+      "2.2kg总重已含电池和任务设备，若实际配重、重心或相机功耗变化需重新校核",
+      "普通开放机架的气动干扰和城市风况会降低实际悬停时间"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 16.56
+}

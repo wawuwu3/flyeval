@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<title>flyeval - 多旋翼在线性能评估-预估多旋翼的悬停时间载重能力飞行速度|多旋翼飞行器设计与控制|飞行在线评测|性能评测|四旋翼评估评测|无人机性能评估|优化设计|北航可靠飞行控制组</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="keywords" content="flyeval,无人机,多旋翼,四旋翼,多轴,四轴,性能,评测,评估,估算,电机,电调,电池,航模,模型,飞机,转速,飞行速度,阻力,转动惯量,基于模型开发" />
+<meta name="description" id="descShare" content="多旋翼无人机的性能评估,飞行评测,估算各项性能.用户可简单地输入电机,电池,电调,螺旋桨,构型,海拔,温度,气动外形等信息,估算多旋翼的悬停时间,载重能力,飞行速度,飞行距离,数学模型等结果." />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<link rel="icon" href="images/logo1.png" type="image/png" />
+<style type="text/css">
+  /* ═══ 与 index.html 一致的新版薄荷绿主题（仅样式；表单/语言逻辑保持原样） ═══ */
+  :root{
+    --nav:#2f3336; --mint:#80CBC4; --mint-dk:#3f9a90; --mint-bg:#eaf6f4;
+    --ink:#2a3234; --sub:#7b8687;
+    --bg:#f3f6f5; --card:#ffffff; --line:#e3e9e8; --crit:#e0604d;
+    --mono:"Consolas","SF Mono",monospace;
+    --page-max:1360px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--bg);color:var(--ink);font:14.5px/1.65 "PingFang SC","Microsoft YaHei",sans-serif;}
+  .wrap{width:100%;max-width:var(--page-max);margin:0 auto;padding:0 24px;}
+  img{max-width:100%;}
+
+  /* ═══ 导航（品牌设计稿：深色 + 薄荷绿梯形挂牌） ═══ */
+  .fe-nav{background:var(--nav);position:sticky;top:0;z-index:60;}
+  .fe-nav .in{width:100%;max-width:var(--page-max);margin:0 auto;padding:0 24px;height:70px;display:flex;align-items:center;justify-content:space-between;}
+  .fe-logo{display:flex;align-items:center;gap:11px;text-decoration:none;flex-shrink:0;padding-right:18px;}
+  .fe-logo img{height:44px;display:block;}
+  .fe-menu{display:flex;align-items:stretch;height:70px;gap:16px;list-style:none;}
+  .fe-menu li{position:relative;display:flex;}
+  .fe-menu a{display:flex;align-items:center;padding:0 16px;color:#c9cfcf;font-size:15.5px;letter-spacing:1px;white-space:nowrap;text-decoration:none;position:relative;z-index:1;cursor:pointer;}
+  .fe-menu a:hover{color:#fff;}
+  .fe-menu li.on a{color:#2f3336;font-weight:600;}
+  .fe-menu li.on a::before{content:"";position:absolute;inset:0;background:var(--mint);clip-path:polygon(0 0,100% 0,86% 100%,14% 100%);z-index:-1;}
+  .fe-menu li.lang{position:relative;}
+  .fe-menu li.lang ul{display:none;position:absolute;top:100%;right:0;background:var(--nav);border-top:2px solid var(--mint);list-style:none;min-width:130px;box-shadow:0 10px 24px rgba(0,0,0,.28);z-index:20;}
+  .fe-menu li.lang:hover ul{display:block;}
+  .fe-menu li.lang ul a{padding:10px 18px;font-size:14px;}
+  @media(max-width:860px){
+    .fe-nav .in{height:58px;flex-wrap:nowrap;}
+    .fe-logo img{height:34px;}
+    .fe-menu{height:58px;gap:2px;}
+    .fe-menu a{padding:0 10px;font-size:13.5px;letter-spacing:0;}
+  }
+
+  /* ═══ 标题行 ═══ */
+  .titlebar{display:flex;align-items:center;justify-content:space-between;margin:26px 0 14px;gap:12px;flex-wrap:wrap;}
+  .titlebar h1{font-size:26px;font-weight:700;letter-spacing:1px;}
+
+  /* ═══ 表单卡片 ═══ */
+  .form-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px 30px;box-shadow:0 1px 3px rgba(42,50,52,.04);margin-bottom:30px;}
+  .form-intro{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap;margin-bottom:22px;padding-bottom:20px;border-bottom:1px solid var(--line);}
+  .form-intro .txt{flex:1;min-width:280px;font-size:14px;color:#4d5a5b;line-height:1.8;}
+  .form-intro img{width:230px;border-radius:8px;}
+  .form-card ol{list-style:none;}
+  .form-card li{margin-bottom:16px;}
+  .form-card li.buttons{margin-top:24px;margin-bottom:0;}
+  .form-card label{display:block;font-size:13px;color:var(--sub);font-weight:600;margin-bottom:6px;}
+  .form-card label .req{color:var(--crit);}
+  .form-card input.text,.form-card textarea{width:100%;border:1px solid #cfd8d7;border-radius:7px;background:#fbfdfc;padding:10px 12px;font-size:14px;color:var(--ink);font-family:inherit;outline:none;transition:border-color .12s,box-shadow .12s;}
+  .form-card input.text:focus,.form-card textarea:focus{border-color:var(--mint-dk);box-shadow:0 0 0 3px rgba(128,203,196,.25);}
+  .form-card textarea{resize:vertical;min-height:120px;}
+  .form-card button{background:var(--mint);border:0;border-radius:8px;color:#22403c;font-size:15px;font-weight:700;letter-spacing:1px;padding:11px 34px;cursor:pointer;transition:.15s;}
+  .form-card button:hover{background:var(--mint-dk);color:#fff;}
+
+  /* ═══ 页脚 ═══ */
+  .footer{margin-top:40px;background:var(--nav);color:#9aa5a4;}
+  .footer .in{width:100%;max-width:var(--page-max);margin:0 auto;padding:20px 24px;display:flex;justify-content:space-between;font-size:12.5px;flex-wrap:wrap;gap:8px;}
+  .footer a{color:var(--mint);text-decoration:none;}
+</style>
+<link rel="stylesheet" href="css/site-nav.css?v=20260725_mobile_nav5" type="text/css"/>
+</head>
+<body>
+
+<!-- ═══ 导航（结构换新，span id 与语言机制保持原样） ═══ -->
+<nav class="fe-nav"><div class="in">
+  <a class="fe-logo" href="index.html"><img id="logo_head" width="482" height="93" style="visibility:hidden;width:auto" alt="飞行评测 Flight Evaluation"/></a>
+  <script type="text/javascript" src="js/site-nav.js?v=20260727_domain_logo3"></script>
+  <button class="fe-menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="展开导航"><span></span><span></span><span></span></button>
+  <ul class="fe-menu" id="nav">
+    <li><a href="index.html"><span id="uiHomeText"></span></a></li>
+    <li><a href="recalc.html"><span id="uiDesignText"></span></a></li>
+    <li><a href="https://rflysim.com"><span id="uiCourseText"></span></a></li>
+    <li class="on"><a href="download.html"><span id="uiDownloadText"></span></a></li>
+    <li><a href="contact.html"><span id="uiContactText"></span></a></li>
+    <li class="lang"><a><span id="uiLangText">语言 ▾</span></a>
+      <ul>
+        <li><a href="javascript:applyItemLang('en');"><span id="uiLang0Text">English</span></a></li>
+        <li><a href="javascript:applyItemLang('zh');"><span id="uiLang1Text">中文</span></a></li>
+      </ul>
+    </li>
+  </ul>
+</div></nav>
+
+<div class="wrap">
+  <div class="titlebar"><h1><span id="uiDownloadText"></span></h1></div>
+
+  <div class="form-card">
+    <!-- 下载说明区（文案 id 保留，由 langData 填充） -->
+    <div class="form-intro">
+      <div class="txt"><div id="CourseDownloadText"></div></div>
+      <img src="images/Feisi.jpg" alt="飞思实验室"/>
+    </div>
+
+    <!-- 下载申请表单：action / 字段 id / name / 按钮 id 全部保持原样，仅去掉行内固定宽度 -->
+    <form action="php/contact.php" method="post" id="contactform">
+      <ol>
+        <li>
+          <label for="name"><span id="contactNameText"></span> <span class="req">*</span></label>
+          <input id="name" name="name" class="text"/>
+        </li>
+        <li>
+          <label for="email"><span id="contactEmailText"></span> <span class="req">*</span></label>
+          <input id="email" name="email" class="text" />
+        </li>
+        <li>
+          <label for="company"><span id="contactCompText"></span> <span class="req">*</span></label>
+          <input id="company" name="company" class="text" />
+        </li>
+        <li>
+          <label for="subject"><span id="contactSubjText"></span></label>
+          <input id="subject" name="subject" class="text" />
+        </li>
+        <li>
+          <label for="message"><span id="contactMsgText"></span> <span class="req">*</span></label>
+          <textarea id="message" name="message" rows="6" cols="50"></textarea>
+        </li>
+        <li class="buttons">
+          <button id="reqDwnldBtn" type="submit"><span id="contSendMsgText"></span></button>
+        </li>
+      </ol>
+    </form>
+  </div>
+</div>
+
+<div class="footer"><div class="in">
+  <span>Copyright © flyeval.com All Rights Reserved.</span>
+  <span><a href="index.html">Home</a> · <a target="_blank" href="contact.html">Contact</a> · ICP证：<a target="_blank" href="http://beian.miit.gov.cn">京ICP备16006161号-1/-3</a></span>
+</div></div>
+
+<!-- 语言与表单提交脚本：与原页面一致，逻辑不变 -->
+<script language="javascript" type="text/javascript" src="js/jquery-1.11.3.min.js"></script>
+<script language="javascript" type="text/javascript" src="js/jquery.cookie.js"></script>
+<script language="javascript" type="text/javascript" src="js/preLoad.js"></script>
+<script language="javascript" type="text/javascript" src="js/langData.js?v=20260715_course"></script>
+<script language="javascript" type="text/javascript" src="js/langs.js?v=20260717_langattr"></script>
+<script language="javascript" type="text/javascript" src="js/ajaxFeed.js"></script>
+
+</body>
+</html>

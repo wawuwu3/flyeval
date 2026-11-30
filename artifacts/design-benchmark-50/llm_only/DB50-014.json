@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-014",
+  "prompt": "请为“丘陵茶园喷洒”设计一架六旋翼无人机，用途为植保作业。包含电池和任务设备的整机起飞总重为22.0kg，目标悬停时间为20分钟，起飞地海拔1300米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"Hobbywing\",\"motor_model\":\"X6 6215\",\"propeller_model\":\"Hobbywing 3011（30英寸折叠桨）\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":28000,\"esc_model\":\"Hobbywing X6 80A HV\",\"frame_mm\":1700,\"predicted_hover_min\":20.0,\"reasoning_brief\":\"六旋翼整机起飞重量为22kg，在海拔1300m处空气密度约为海平面的0.87。按30英寸桨和12S动力系统估算，悬停效率约7.5g/W，悬停功率约2.9kW；12S 28000mAh LiPo电池标称能量约1.24kWh，按80%可用容量计算，可支撑约20分钟悬停。1700mm轴距可为30英寸桨提供净空；X6 6215/3011/80A是植保机常用组合，但需按实际桨和电机版本复核。\",\"uncertainties\":\"predicted_hover_min为估算值，未经过实测；电机和桨的实际效率、高海拔温升、电池可用容量与老化、整机气动阻力、任务设备功耗和电池重量都会影响悬停时间；Hobbywing X6存在不同版本，6215/3011/80A的具体匹配和最大拉力需以实物规格书为准。\"}",
+  "design": {
+    "motor_brand": "Hobbywing",
+    "motor_model": "X6 6215",
+    "propeller_model": "Hobbywing 3011（30英寸折叠桨）",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 28000,
+    "esc_model": "Hobbywing X6 80A HV",
+    "frame_mm": 1700,
+    "predicted_hover_min": 20.0,
+    "reasoning_brief": "六旋翼整机起飞重量为22kg，在海拔1300m处空气密度约为海平面的0.87。按30英寸桨和12S动力系统估算，悬停效率约7.5g/W，悬停功率约2.9kW；12S 28000mAh LiPo电池标称能量约1.24kWh，按80%可用容量计算，可支撑约20分钟悬停。1700mm轴距可为30英寸桨提供净空；X6 6215/3011/80A是植保机常用组合，但需按实际桨和电机版本复核。",
+    "uncertainties": "predicted_hover_min为估算值，未经过实测；电机和桨的实际效率、高海拔温升、电池可用容量与老化、整机气动阻力、任务设备功耗和电池重量都会影响悬停时间；Hobbywing X6存在不同版本，6215/3011/80A的具体匹配和最大拉力需以实物规格书为准。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 21.66
+}

@@ -1,0 +1,102 @@
+{
+  "case_id": "DB50-006",
+  "prompt": "请为“配电线路近距巡检”设计一架四旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为5.5kg，目标悬停时间为25分钟，起飞地海拔300米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "4:1",
+    "weight_sign": 0,
+    "total_weight": 5.5,
+    "hover_time": 25,
+    "altitude": 300,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 7,
+    "battery_type": "lipo",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "high",
+      "payload": "medium",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "medium",
+      "cost_effectiveness": "off"
+    },
+    "total_weight_min": 5,
+    "total_weight_max": 6,
+    "reasoning_brief": "按用户明确给出的整机起飞总重5.5kg、25min悬停、300m起飞海拔、LiPo电池及普通开放机架/一般气动外形选取；配电线路近距离巡检未给精确距离和离地高度，故距离/离地高度置空，任务画像定为行业巡检。"
+  },
+  "candidate": {
+    "uid": "b73788c10805f6d6592246a6d2b8903b",
+    "full_match": true,
+    "endurance_ratio": 1.0342378244463,
+    "motor": {
+      "brand": "DJI",
+      "model": "E1200-4216 KV310",
+      "kv": 310,
+      "voltage_s": 6,
+      "max_current_a": 27,
+      "single_max_thrust_kg": 3.88,
+      "max_thrust_efficiency_g_w": 6,
+      "powertrain_unit_mass_kg": 0.28,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "DJI E1200-40A"
+    },
+    "propeller": {
+      "model": "DJI 17x6",
+      "diameter_inch": 17
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 6S-22.2V-25C-11000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 22.2,
+      "capacity_mah": 11000,
+      "selected_c": 25,
+      "required_c": 11.7,
+      "energy_wh": 244.2,
+      "estimated_mass_kg": 1.34
+    },
+    "aircraft": {
+      "frame_mm": 750,
+      "total_weight_kg": 5.5,
+      "hover_time_min": 25.9,
+      "payload_margin_kg": 2.1,
+      "max_forward_speed_m_s": 18.1
+    },
+    "performance": {
+      "hover_total_current_a": 21.7,
+      "hover_current_per_motor_a": 5.27,
+      "thrust_weight_ratio": 2.82,
+      "hover_efficiency_g_w": 11.74
+    },
+    "combo": "DJI|E1200-4216 KV310|6|DJI 17x6|11000|lipo"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "4:1,0,5.5,25,300,7,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 25.6,
+    "thrust_ratio": 2.81,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 11000
+  },
+  "elapsed_sec": 23.08
+}

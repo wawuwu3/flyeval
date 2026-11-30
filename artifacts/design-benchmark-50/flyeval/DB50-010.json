@@ -1,0 +1,75 @@
+{
+  "case_id": "DB50-010",
+  "prompt": "请为“山区长时间定点观测”设计一架六旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为14.0kg，目标悬停时间为40分钟，起飞地海拔2400米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "selector_key": "6:1,0,14.0,40,2400,7,2,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "candidate": {
+    "uid": "a874b97b3fcfc9e0b709084362b66522",
+    "full_match": true,
+    "endurance_ratio": 1.0035132422201,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 lite KV190",
+      "kv": 190,
+      "voltage_s": 6,
+      "max_current_a": 43.7,
+      "single_max_thrust_kg": 5.89,
+      "max_thrust_efficiency_g_w": 13.98,
+      "powertrain_unit_mass_kg": 0.377,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "T-MOTOR G29X9.5CF",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 6S-21.6V-10.7C-70000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 21.6,
+      "capacity_mah": 70000,
+      "selected_c": 10.7,
+      "required_c": 4.3,
+      "energy_wh": 1512,
+      "estimated_mass_kg": 6.57
+    },
+    "aircraft": {
+      "frame_mm": 1800,
+      "total_weight_kg": 14,
+      "hover_time_min": 40.1,
+      "payload_margin_kg": 2.8,
+      "max_forward_speed_m_s": 10.9
+    },
+    "performance": {
+      "hover_total_current_a": 88.94,
+      "hover_current_per_motor_a": 14.72,
+      "thrust_weight_ratio": 2.43,
+      "hover_efficiency_g_w": 7.29
+    },
+    "combo": "T-MOTOR|U8 lite KV190|6|T-MOTOR G29X9.5CF|70000|liion"
+  },
+  "engine_sha256": "1e034bfda4bc53cf9a97451dff93e38a0316fa942c7d716fba8f534e1110d444",
+  "forward": {
+    "success": true,
+    "hover_time_min": 37.3,
+    "thrust_ratio": 2.31,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 70000
+  },
+  "elapsed_sec": 2.36
+}

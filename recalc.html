@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<script type="text/javascript">
+  window.forceSelectionV2Mode = true;
+  window.flyevalNewSite = true;
+</script>
+<script type="text/javascript">
+/* 界面风格偏好：ui=new/classic 显式切换并记忆；无 ui 参数时按记忆自动跳转（保留查询参数） */
+(function(){
+  var KEY="fe_ui_style", THIS_STYLE="new", PEER="design_classic.html";
+  try{
+    var q=window.location.search||"";
+    if(q.indexOf("ui=new")>-1){localStorage.setItem(KEY,"new");}
+    else if(q.indexOf("ui=classic")>-1){localStorage.setItem(KEY,"classic");}
+    var pref=localStorage.getItem(KEY);
+    if(pref&&pref!==THIS_STYLE&&q.indexOf("ui=")===-1){window.location.replace(PEER+q);}
+  }catch(e){}
+})();
+</script>
+<title>多旋翼在线选型设计-输入多旋翼的需求，为您输出最优的配置设计|多旋翼飞行器设计与控制|飞行在线评测|性能评测|四旋翼评估评测|无人机性能评估|优化设计|北航可靠飞行控制组</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="keywords" content="flyeval,无人机,多旋翼,四旋翼,多轴,四轴,性能,评测,评估,估算,电机,电调,电池,航模,模型,飞机,转速,飞行速度,阻力,转动惯量,基于模型开发" />
+<meta name="description" id="descShare" content="输入多旋翼的需求，为您输出最优的配置设.多旋翼无人机的性能评估,估算各项性能.用户可简单地输入电机,电池,电调,螺旋桨,构型,海拔,温度,气动外形等信息,估算多旋翼的悬停时间,载重能力,飞行速度,飞行距离,数学模型等结果." />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<link rel="icon" href="images/logo1.png" type="image/png" />
+<link rel="stylesheet" href="css/chosen.css" type="text/css"/>
+<link rel="stylesheet" href="css/share.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/uav-assistant-widget.css?v=20261106_card_spacing_mobile2" type="text/css"/>
+<link rel="stylesheet" href="css/field-tooltips.css?v=20260725_fieldtips3" type="text/css"/>
+<style type="text/css">
+  :root{
+    --nav:#2f3336; --mint:#80CBC4; --mint-dk:#3f9a90; --mint-bg:#eaf6f4;
+    --ink:#2a3234; --sub:#7b8687;
+    --bg:#f3f6f5; --card:#ffffff; --line:#e3e9e8;
+    --good:#3aa876; --warn:#d9972f; --crit:#e0604d;
+    --mono:"Consolas","SF Mono",monospace;
+    --page-max:1360px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{background:var(--bg);color:var(--ink);font:14.5px/1.65 "PingFang SC","Microsoft YaHei",sans-serif;}
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums;}
+  .wrap{width:100%;max-width:var(--page-max);margin:0 auto;padding:0 24px;}
+  img{max-width:100%;}
+
+  /* ═══ 导航（与评估页同款） ═══ */
+  .fe-nav{background:var(--nav);position:sticky;top:0;z-index:60;}
+  .fe-nav .in{width:100%;max-width:var(--page-max);margin:0 auto;padding:0 24px;height:70px;display:flex;align-items:center;justify-content:space-between;}
+  .fe-logo{display:flex;align-items:center;gap:11px;text-decoration:none;flex-shrink:0;padding-right:18px;}
+  .fe-logo img{height:44px;display:block;}
+  .fe-menu{display:flex;align-items:stretch;height:70px;gap:16px;list-style:none;margin:0;padding:0;}
+  .fe-menu li{position:relative;display:flex;}
+  .fe-menu a{display:flex;align-items:center;padding:0 16px;color:#c9cfcf;font-size:15.5px;letter-spacing:1px;white-space:nowrap;text-decoration:none;position:relative;z-index:1;cursor:pointer;}
+  .fe-menu a:hover{color:#fff;}
+  .fe-menu li.on a{color:#2f3336;font-weight:600;}
+  .fe-menu li.on a::before{content:"";position:absolute;inset:0;background:var(--mint);clip-path:polygon(0 0,100% 0,86% 100%,14% 100%);z-index:-1;}
+  .fe-menu li.lang ul{display:none;position:absolute;top:100%;right:0;background:var(--nav);border-top:2px solid var(--mint);list-style:none;min-width:130px;box-shadow:0 10px 24px rgba(0,0,0,.28);z-index:20;margin:0;padding:0;}
+  .fe-menu li.lang:hover ul{display:block;}
+  .fe-menu li.lang ul a{padding:10px 18px;font-size:14px;}
+  @media(max-width:860px){
+    .fe-nav{max-width:100vw;overflow-x:auto;overflow-y:hidden;}
+    .fe-nav .in{width:max-content;min-width:100%;height:58px;padding:0 12px;justify-content:flex-start;}
+    .fe-logo{padding-right:14px;}
+    .fe-logo img{height:34px;}
+    .fe-menu{height:58px;gap:2px;flex:0 0 auto;}
+    .fe-menu a{padding:0 10px;font-size:13.5px;letter-spacing:0;}
+  }
+
+  /* ═══ 标题行 ═══ */
+  .titlebar{display:flex;align-items:baseline;justify-content:space-between;margin:26px 0 14px;gap:12px;flex-wrap:wrap;}
+  .titlebar h1{font-size:26px;font-weight:700;letter-spacing:1px;margin:0;}
+  .titlebar p{color:var(--sub);font-size:13.5px;margin:0;}
+  .legacy{font-size:13px;color:var(--mint-dk);text-decoration:none;border:1px solid var(--mint);background:#fff;padding:7px 16px;border-radius:6px;white-space:nowrap;}
+  .legacy:hover{background:var(--mint);color:#2f3336;}
+
+  /* ═══ 两种工作方式：AI 选型 / 自助选型 ═══ */
+  .design-mode-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,220px));gap:4px;margin:0 0 14px;padding:4px;border:1px solid var(--line);border-radius:8px;background:#e9efee;width:max-content;max-width:100%;}
+  .design-mode-tab{height:42px;padding:0 22px;border:0;border-radius:6px;background:transparent;color:#596667;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;}
+  .design-mode-tab[aria-selected="true"]{background:#fff;color:#176f67;box-shadow:0 1px 5px rgba(42,50,52,.12);}
+  .design-mode-tab:focus-visible{outline:2px solid var(--mint-dk);outline-offset:2px;}
+  .ai-experience-slot{display:block;margin-bottom:16px;}
+  body:not(.design-mode-manual) .manual-design-only{display:none!important;}
+  body.design-mode-manual .ai-experience-slot{display:none;}
+  body.design-mode-manual .manual-design-only{display:block!important;}
+  body.design-mode-manual .recalc-toolbar.manual-design-only{display:grid!important;}
+  @media(max-width:520px){
+    .design-mode-tabs{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));}
+    .design-mode-tab{padding:0 10px;}
+  }
+
+  /* ═══ 需求行卡 ═══ */
+  .req{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:12px;box-shadow:0 1px 3px rgba(42,50,52,.04);}
+  .fields{display:grid;grid-template-columns:minmax(105px,.9fr) minmax(230px,1.8fr) minmax(85px,.7fr) minmax(90px,.75fr) minmax(80px,.65fr) minmax(105px,.9fr) minmax(115px,.95fr) minmax(105px,.9fr);gap:0 10px;align-items:end;}
+  .fld{display:flex;flex-direction:column;gap:5px;min-width:0;}
+  .fld>span{font-size:12.5px;color:var(--sub);font-weight:600;line-height:1.3;min-height:1.3em;display:flex;align-items:flex-end;white-space:nowrap;}
+  .fld .ctl{position:relative;display:flex;align-items:center;}
+  .fld select,.fld input{width:100%;height:38px;border:1px solid #cfd8d7;border-radius:7px;background:#fbfdfc;padding:0 11px;font-size:14px;color:var(--ink);outline:none;transition:border-color .12s,box-shadow .12s;}
+  .fld select:focus,.fld input:focus{border-color:var(--mint-dk);box-shadow:0 0 0 3px rgba(128,203,196,.25);}
+  .fld .unit{position:absolute;right:11px;font-size:12px;color:var(--sub);pointer-events:none;}
+  .fld .unit~input{padding-right:44px;}
+  .aero-custom{display:none;}
+  .aero-custom-active #reAeroShape{width:58%;}
+  .aero-custom-active .aero-custom{display:block;width:42%;}
+  .aero-field .ctl{gap:6px;}
+  .req .field-tooltip{display:none;}
+  .req .field-tip-label:hover .field-tooltip,
+  .req .field-tip-label:focus .field-tooltip,
+  .req .field-tip-label.is-field-tip-open .field-tooltip,
+  .req .field-tooltip:hover{display:block;}
+  @media(min-width:1101px){
+    .fields>.fld:nth-last-child(-n+2) .field-tooltip{left:auto;right:0;--tip-arrow-left:calc(100% - 24px);}
+  }
+  @media(max-width:1100px){
+    .fields{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 16px;}
+  }
+  @media(max-width:720px){
+    .fields{grid-template-columns:repeat(2,minmax(0,1fr));}
+  }
+  @media(max-width:520px){
+    .fields{grid-template-columns:minmax(0,1fr);}
+    .fld>span{min-height:0;}
+  }
+
+  /* ═══ 工具行：推荐倾向槽 / 数据库 / AI / 求解 ═══ */
+  .recalc-toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:12px;margin:0 0 8px;}
+  .recalc-toolbar-pref{display:flex;align-items:center;gap:18px;min-width:0;}
+  .recalc-toolbar-db{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--sub);}
+  .recalc-toolbar-db select{height:42px;border:1px solid #cfd8d7;border-radius:7px;background:#fff;padding:0 10px;font-size:13.5px;color:var(--ink);outline:none;transition:background-color .12s ease,border-color .12s ease,color .12s ease;}
+  .recalc-toolbar-db select:focus,.recalc-toolbar-db select:active,.recalc-toolbar-db select.is-feedback-active{border-color:var(--mint-dk)!important;background:var(--mint-bg)!important;color:#1f6f66!important;outline:none;}
+  .recalc-toolbar-ai{display:flex;align-items:center;}
+  .recalc-toolbar-actions{display:flex;align-items:center;justify-content:flex-end;}
+  .recalc-toolbar-actions button{width:170px;height:42px;background:var(--mint);border:0;border-radius:8px;color:#22403c;font-size:16px;font-weight:700;letter-spacing:4px;cursor:pointer;box-shadow:0 4px 14px rgba(128,203,196,.45);transition:background-color .12s ease,border-color .12s ease,color .12s ease;}
+  .recalc-toolbar-actions button:hover{background:var(--mint-dk);color:#fff;}
+  .recalc-toolbar-actions button:active,.recalc-toolbar-actions button.is-feedback-active{background:var(--mint-dk)!important;color:#fff!important;}
+  /* 逆向求解「计算中」：按钮转圈并禁用，避免重复提交 */
+  @keyframes reSpin{to{transform:rotate(360deg);}}
+  .recalc-spinner{width:18px;height:18px;border:2.5px solid rgba(63,154,144,.25);border-top-color:var(--mint-dk);border-radius:50%;animation:reSpin .7s linear infinite;flex:0 0 auto;}
+  #reCalcLoadingWrap{display:none;align-items:center;justify-content:center;gap:8px;letter-spacing:2px;}
+  #reverseCalcBtn.is-loading{background:var(--mint-dk);color:#fff;cursor:progress;box-shadow:none;}
+  #reverseCalcBtn.is-loading #reCalcText{display:none;}
+  #reverseCalcBtn.is-loading #reCalcLoadingWrap{display:inline-flex;}
+  #reverseCalcBtn .recalc-spinner{width:14px;height:14px;border-color:rgba(255,255,255,.35);border-top-color:#fff;}
+  @media(prefers-reduced-motion:reduce){.recalc-spinner{animation:none;}}
+  .recalc-inline-panel-slot{margin:0;}
+
+  @media(max-width:920px){
+    .recalc-toolbar{grid-template-columns:minmax(0,1fr) auto;}
+    .recalc-toolbar-pref{grid-column:1/-1;justify-content:space-between;}
+  }
+  @media(max-width:620px){
+    .recalc-toolbar-pref{align-items:stretch;flex-direction:column;gap:10px;}
+    .recalc-toolbar-db{justify-content:space-between;}
+    .recalc-toolbar-db select{min-width:0;max-width:58%;}
+    #selectionV2Slot .selection-v2-pref{width:100%;}
+    #selectionV2Slot .selection-v2-pref-head{width:100%;justify-content:space-between;}
+  }
+  @media(max-width:520px){
+    .recalc-toolbar{grid-template-columns:minmax(0,1fr);}
+    .recalc-toolbar-pref,.recalc-toolbar-ai,.recalc-toolbar-actions{grid-column:1;width:100%;}
+    .recalc-toolbar-ai .uav-assistant-root,.recalc-toolbar-ai .uav-assistant-toggle,.recalc-toolbar-actions button{width:100%;}
+  }
+
+  /* ═══ 结果区 ═══ */
+  .recalc-result-title h2{margin:16px 0 8px;padding-left:12px;border-left:4px solid var(--mint);font-size:20px;font-weight:700;letter-spacing:1px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;}
+  .mp-hint{font-size:13px;font-weight:400;color:var(--mint-dk);}
+  .outmsg{min-height:0;color:#e0604d;font-size:13.5px;margin:0 0 8px;}
+
+  .tblcard{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(42,50,52,.04);position:relative;}
+  /* 求解期间结果表被清空，盖一层蒙层说明正在计算 */
+  .recalc-mask{position:absolute;inset:0;background:rgba(247,250,249,.9);display:none;align-items:center;justify-content:center;gap:10px;z-index:5;color:var(--sub);font-size:14px;font-weight:600;letter-spacing:1px;}
+  .tblcard.is-calculating .recalc-mask{display:flex;}
+  .tblwrap{overflow-x:auto;}
+  .tbl{width:100%;border-collapse:collapse;font-size:12.5px;}
+  .tbl th{background:#f6faf9;font-size:12px;color:var(--sub);font-weight:700;padding:10px 6px;border-bottom:1px solid var(--line);white-space:normal;text-align:center;line-height:1.35;}
+  .tbl th .field-tip-label{align-items:center;justify-content:center;margin:0 auto;}
+  /* 表头限定语（如「含负载」）：弱化为小字副行，且不跟主标题挤在一起换行 */
+  .tbl th small{font-size:10.5px;font-weight:400;opacity:.75;white-space:nowrap;}
+  .tbl td{padding:11px 6px;border-bottom:1px solid #eef2f1;text-align:center;white-space:nowrap;height:20px;}
+  .tbl tr:last-child td{border-bottom:0;}
+  .tbl td:first-child{font:700 13px var(--mono);color:var(--sub);}
+  .tbl .motor-unit-price{font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--mint-dk);}
+  .tbl .motor-unit-price.is-price-unknown{font-family:inherit;font-size:12px;color:var(--sub);}
+  .tbl .motor-unit-price.is-price-predicted{font-family:inherit;font-size:12px;color:#9a5700;}
+  .uav-ai-price.is-predicted{color:#9a5700;}
+  .reShowInfo.mp-clickable{cursor:pointer;}
+  .reShowInfo.mp-clickable td{transition:background .12s;}
+  .reShowInfo.mp-clickable:hover td{background:var(--mint-bg);}
+  .reShowInfo.mp-clickable:hover td:first-child{box-shadow:inset 3px 0 0 var(--mint-dk);}
+  .mp-tip{position:absolute;z-index:9999;background:var(--mint-dk);color:#fff;font-size:13px;line-height:1;padding:7px 14px;border-radius:16px;box-shadow:0 3px 12px rgba(0,0,0,.28);pointer-events:none;white-space:nowrap;}
+  .mobile-result-toggle,.mobile-result-open{display:none;}
+  .re-result-placeholder{display:none;}
+
+  @media(min-width:1101px){
+    .tblcard,.tblwrap{overflow:visible;}
+  }
+
+  @media(max-width:1100px){
+    .recalc-result-title h2{align-items:flex-start;gap:4px;margin-top:18px;font-size:19px;}
+    .mp-hint{display:block;width:100%;font-size:12px;line-height:1.5;letter-spacing:0;}
+    .tblcard{border:0;background:transparent;box-shadow:none;overflow:visible;}
+    .tblcard.is-calculating{min-height:104px;border:1px solid var(--line);background:#fff;}
+    .tblwrap{overflow:visible;}
+    .tbl{display:block;width:100%;}
+    .tbl tbody{display:grid;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;}
+    .tbl tr:not(.reShowInfo),.tbl .reShowInfo{display:none;}
+    .tbl tr.re-result-placeholder{display:grid;grid-column:1/-1;min-height:200px;margin:0;padding:14px;border:1px dashed #cbd8d6;border-radius:8px;background:#fbfdfc;box-sizing:border-box;}
+    .tbl tr.re-result-placeholder td{display:block;height:auto;padding:0;border:0;text-align:left;white-space:normal;color:var(--sub);}
+    .re-placeholder-heading{display:flex;align-items:center;gap:10px;min-height:28px;padding-bottom:12px;border-bottom:1px solid #e5edeb;font-size:13px;font-weight:600;}
+    .re-placeholder-rank{display:flex;flex:0 0 28px;align-items:center;justify-content:center;width:28px;height:28px;border-radius:4px;background:#edf5f3;color:#78918d;font:700 13px var(--mono);}
+    .re-placeholder-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 16px;}
+    .re-placeholder-field{display:flex;min-width:0;flex-direction:column;gap:2px;padding:10px 2px 2px;}
+    .re-placeholder-label{font:500 11px/1.35 "PingFang SC","Microsoft YaHei",sans-serif;color:var(--sub);overflow-wrap:anywhere;}
+    .re-placeholder-value{font:600 13px/1.4 var(--mono);color:#9aa8a5;}
+    .tblcard.has-results .re-result-placeholder,.tblcard.is-calculating .re-result-placeholder{display:none;}
+    .tbl .reShowInfo.has-result{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;margin:0;padding:14px;border:1px solid var(--line);border-radius:8px;background:#fff;box-shadow:0 1px 3px rgba(42,50,52,.05);overflow:hidden;}
+    .tbl .reShowInfo.mp-clickable:hover td{background:transparent;}
+    .tbl .reShowInfo.mp-clickable:hover td:first-child{box-shadow:none;}
+    .tbl .reShowInfo.has-result:active{border-color:var(--mint-dk);}
+    .tbl .reShowInfo.has-result td{display:none;height:auto;padding:0;border:0;text-align:left;white-space:normal;min-width:0;}
+    .tbl .reShowInfo.has-result td:first-child{display:flex;position:absolute;top:14px;left:14px;align-items:center;justify-content:center;width:28px;height:28px;border-radius:4px;background:var(--mint-bg);color:var(--mint-dk);font:700 13px var(--mono);}
+    .tbl .reShowInfo.has-result td:nth-child(2){display:flex;align-items:center;grid-column:1/-1;order:0;min-height:28px;padding:2px 38px 12px 38px;border-bottom:1px solid #edf2f1;font-size:14px;font-weight:700;line-height:1.35;color:var(--ink);overflow-wrap:anywhere;}
+    .tbl .reShowInfo.has-result td:nth-child(n+7):nth-child(-n+11){display:flex;flex-direction:column;gap:2px;padding:10px 2px 2px;font:600 13px/1.4 var(--mono);color:var(--ink);overflow-wrap:anywhere;}
+    .tbl .reShowInfo.has-result td:nth-child(n+7):nth-child(-n+11)::before,
+    .tbl .reShowInfo.has-result.is-expanded td:nth-child(n+3):nth-child(-n+6)::before{content:attr(data-label);font:500 11px/1.35 "PingFang SC","Microsoft YaHei",sans-serif;color:var(--sub);}
+    .tbl .reShowInfo.has-result td:nth-child(7){order:1;}
+    .tbl .reShowInfo.has-result td:nth-child(8){order:2;}
+    .tbl .reShowInfo.has-result td:nth-child(9){order:3;}
+    .tbl .reShowInfo.has-result td:nth-child(10){order:4;}
+    .tbl .reShowInfo.has-result td:nth-child(11){order:4;color:var(--mint-dk);}
+    .tbl .reShowInfo.has-result.is-expanded{padding-bottom:66px;}
+    .tbl .reShowInfo.has-result.is-expanded td:nth-child(n+3):nth-child(-n+6){display:grid;grid-template-columns:78px minmax(0,1fr);grid-column:1/-1;align-items:start;gap:8px;order:5;padding:9px 2px 0;border-top:1px dashed #e4eae9;font-size:12.5px;line-height:1.45;overflow-wrap:anywhere;}
+    .tbl .reShowInfo.has-result.is-expanded td:nth-child(4){order:6;}
+    .tbl .reShowInfo.has-result.is-expanded td:nth-child(5){order:7;}
+    .tbl .reShowInfo.has-result.is-expanded td:nth-child(6){order:8;}
+    .mobile-result-toggle{display:flex;position:absolute;top:12px;right:12px;align-items:center;justify-content:center;width:32px;height:32px;padding:0;border:0;background:transparent;color:var(--mint-dk);cursor:pointer;}
+    .mobile-result-toggle::before{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .14s ease;}
+    .reShowInfo.is-expanded .mobile-result-toggle::before{transform:translateY(2px) rotate(225deg);}
+    .reShowInfo.is-expanded .mobile-result-open{display:block;position:absolute;left:14px;right:14px;bottom:12px;width:calc(100% - 28px);height:38px;border:0;border-radius:6px;background:var(--mint-dk);color:#fff;font-size:13px;font-weight:700;cursor:pointer;}
+    .mp-tip{display:none!important;}
+  }
+
+  @media(max-width:700px){
+    .tbl tbody{grid-template-columns:minmax(0,1fr);}
+    .re-placeholder-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;}
+  }
+
+  /* ═══ 新闻 ═══ */
+  h2.sec{font-size:20px;font-weight:700;letter-spacing:1px;margin:30px 0 14px;padding-left:12px;border-left:4px solid var(--mint);}
+  .news{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 26px;}
+  .news p{font-size:13.5px;color:#4d5a5b;padding:12px 0;border-bottom:1px solid #eef2f1;line-height:1.75;margin:0;}
+  .news p:last-child{border-bottom:0;}
+  .news a{color:var(--mint-dk);}
+
+  /* ═══ 页脚 ═══ */
+  .footer{margin-top:40px;background:var(--nav);color:#9aa5a4;}
+  .footer .in{width:100%;max-width:var(--page-max);margin:0 auto;padding:20px 24px;display:flex;justify-content:space-between;font-size:12.5px;flex-wrap:wrap;gap:8px;}
+  .footer a{color:var(--mint);text-decoration:none;}
+</style>
+<link rel="stylesheet" href="css/site-nav.css?v=20260725_mobile_nav5" type="text/css"/>
+</head>
+<body>
+
+<!-- ═══ 导航 ═══ -->
+<nav class="fe-nav"><div class="in">
+  <a class="fe-logo" href="index.html"><img id="logo_head" width="482" height="93" style="visibility:hidden;width:auto" alt="飞行评测 Flight Evaluation"/></a>
+  <script type="text/javascript" src="js/site-nav.js?v=20260727_domain_logo3"></script>
+  <button class="fe-menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="展开导航"><span></span><span></span><span></span></button>
+  <ul class="fe-menu" id="nav">
+    <li><a href="index.html"><span id="uiHomeText"></span></a></li>
+    <li class="on"><a href="recalc.html"><span id="uiDesignText"></span></a></li>
+    <li><a href="https://rflysim.com"><span id="uiCourseText"></span></a></li>
+    <li><a href="download.html"><span id="uiDownloadText"></span></a></li>
+    <li><a href="contact.html"><span id="uiContactText"></span></a></li>
+    <li class="lang"><a><span id="uiLangText">语言 ▾</span></a>
+      <ul>
+        <li><a href="javascript:applyItemLang('en');"><span id="uiLang0Text">English</span></a></li>
+        <li><a href="javascript:applyItemLang('zh');"><span id="uiLang1Text">中文</span></a></li>
+      </ul>
+    </li>
+  </ul>
+</div></nav>
+
+<div class="wrap">
+  <div class="titlebar">
+    <h1 id="reDesignTitleText">多旋翼需求设计</h1>
+  </div>
+
+  <div class="design-mode-tabs" role="tablist" aria-label="选型方式">
+    <button type="button" class="design-mode-tab" id="designModeAi" role="tab" aria-selected="true" aria-controls="aiExperienceSlot"><span id="designModeAiText">AI 选型助手</span></button>
+    <button type="button" class="design-mode-tab" id="designModeManual" role="tab" aria-selected="false" aria-controls="manualDesignWorkspace"><span id="designModeManualText">自助选型</span></button>
+  </div>
+  <div id="aiExperienceSlot" class="ai-experience-slot" role="tabpanel" aria-labelledby="designModeAi"></div>
+
+  <!-- ═══ 需求行 ═══ -->
+  <div class="req manual-design-only" id="manualDesignWorkspace" role="tabpanel" aria-labelledby="designModeManual">
+    <div class="fields">
+      <div class="fld"><span class="field-tip-label" tabindex="0" aria-describedby="reCopterTypeHelpTooltip"><span class="field-tip-text" id="reCopterTypeText"></span><span class="field-tooltip" id="reCopterTypeHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reCopterTypeHelpTitleText"></strong><span id="reCopterTypeHelpText"></span></span></span><div class="ctl">
+        <select name="select" title="" id="reCopterType" onchange="reCalcPaid()">
+          <option value="3:1" id="reCopterTypeOp0Text"></option>
+          <option value="4:1" id="reCopterTypeOp1Text" selected=""></option>
+          <option value="6:1" id="reCopterTypeOp2Text"></option>
+          <option value="8:1" id="reCopterTypeOp3Text"></option>
+          <option value="3:2" id="reCopterTypeOp5Text"></option>
+          <option value="4:2" id="reCopterTypeOp6Text"></option>
+          <option value="8" id="reCopterTypeOpOtherText"></option>
+        </select></div></div>
+      <div class="fld wtype"><span class="field-tip-label" tabindex="0" aria-describedby="reWeightModeHelpTooltip"><span class="field-tip-text" id="reWeightModeText"></span><span class="field-tooltip" id="reWeightModeHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reWeightModeHelpTitleText"></strong><span class="field-tooltip-row"><b id="reWeightModeTotalLabelText"></b><span id="reWeightModeTotalHelpText"></span></span><span class="field-tooltip-row"><b id="reWeightModePayloadLabelText"></b><span id="reWeightModePayloadHelpText"></span></span><span class="field-tooltip-row"><b id="reWeightModeFramePayloadLabelText"></b><span id="reWeightModeFramePayloadHelpText"></span></span><span class="field-tooltip-note" id="reWeightModeNoteText"></span></span></span><div class="ctl">
+        <select name="select" title="" id="inTWeightOp" onchange="this.title=this.options[this.selectedIndex].text;">
+          <option value="0" id="inTWeightOp0Text" selected=""></option>
+          <option value="1" id="inTWeightOp1Text"></option>
+          <option value="2" id="inTWeightOp2Text"></option>
+        </select></div></div>
+      <div class="fld wval"><span class="field-tip-label" tabindex="0" aria-describedby="reWeightValueHelpTooltip"><span class="field-tip-text" id="reWeightValueText"></span><span class="field-tooltip" id="reWeightValueHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reWeightValueHelpTitleText"></strong><span id="reWeightValueHelpText"></span></span></span><div class="ctl">
+        <span class="unit" id="reTotWeiUnit">kg</span><input id="reTotWei" class="num" value="1.2" onchange="javascript:isPosNum(this,1.2,0,150);"/></div></div>
+      <div class="fld"><span class="field-tip-label" tabindex="0" aria-describedby="reHovTimeHelpTooltip"><span class="field-tip-text" id="reHovTimeText"></span><span class="field-tooltip" id="reHovTimeHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reHovTimeHelpTitleText"></strong><span id="reHovTimeHelpText"></span></span></span><div class="ctl">
+        <span class="unit" id="reHovTimeUnit">min.</span><input id="reHovTime" class="num" value="17" onchange="javascript:isPosNum(this,17,0,200);"/></div></div>
+      <div class="fld"><span class="field-tip-label" tabindex="0" aria-describedby="reAltHelpTooltip"><span class="field-tip-text" id="reAltText"></span><span class="field-tooltip" id="reAltHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reAltHelpTitleText"></strong><span id="reAltHelpText"></span></span></span><div class="ctl">
+        <span class="unit" id="reAltUnit">m</span><input id="reAlt" class="num" value="50" onchange="javascript:isPosNum(this,50,-1500,10000);"/></div></div>
+      <div class="fld"><span class="field-tip-label" tabindex="0" aria-describedby="reDesignHelpTooltip"><span class="field-tip-text" id="reDesignText"></span><span class="field-tooltip" id="reDesignHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reDesignHelpTitleText"></strong><span id="reDesignHelpText"></span></span></span><div class="ctl">
+        <select name="select" title="" id="reDesignOp">
+          <option value="0" id="reDesignOp0Text" selected=""></option>
+          <option value="1" id="reDesignOp1Text"></option>
+          <option value="2" id="reDesignOp2Text"></option>
+          <option value="3" id="reDesignOp3Text"></option>
+          <option value="4" id="reDesignOp4Text"></option>
+          <option value="5" id="reDesignOp5Text"></option>
+          <option value="6" id="reDesignOp6Text"></option>
+          <option value="7" id="reDesignOp7Text"></option>
+          <option value="8" id="reDesignOp8Text"></option>
+        </select></div></div>
+      <div class="fld">
+        <span class="field-tip-label" tabindex="0" aria-describedby="reBatHelpTooltip"><span class="field-tip-text" id="reBatDensText"></span><span class="field-tooltip" id="reBatHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reBatHelpTitleText"></strong><span class="field-tooltip-row"><b>LiPo: </b><span id="reBatHelpLipoText"></span></span><span class="field-tooltip-row"><b>LiHV: </b><span id="reBatHelpLihvText"></span></span><span class="field-tooltip-row"><b>Li-ion: </b><span id="reBatHelpLiionText"></span></span><span class="field-tooltip-row"><b>LFP: </b><span id="reBatHelpLfpText"></span></span><span class="field-tooltip-note" id="reBatHelpNoteText"></span></span></span>
+        <div class="ctl">
+        <select name="select" title="" id="reBatType">
+          <option value="0" id="reBatTypeLipoText" selected=""></option>
+          <option value="1" id="reBatTypeLihvText"></option>
+          <option value="2" id="reBatTypeLiionText"></option>
+          <option value="3" id="reBatTypeLfpText"></option>
+        </select></div></div>
+      <div class="fld aero-field" id="reAeroField">
+        <span class="field-tip-label" tabindex="0" aria-describedby="reAeroHelpTooltip"><span class="field-tip-text" id="reAeroShapeText"></span><span class="field-tooltip" id="reAeroHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reAeroHelpTitleText"></strong><span id="reAeroHelpText"></span></span></span>
+        <div class="ctl">
+          <select name="select" title="" id="reAeroShape">
+            <option value="0" id="reAeroShape0Text"></option>
+            <option value="1" id="reAeroShape1Text"></option>
+            <option value="2" id="reAeroShape2Text" selected="selected"></option>
+            <option value="3" id="reAeroShape3Text"></option>
+            <option value="4" id="reAeroShape4Text"></option>
+            <option value="custom" id="reAeroShapeCustomText"></option>
+          </select>
+          <input id="reAeroCoef" class="num aero-custom" value="2.4" aria-label="Aerodynamic drag coefficient"/>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ 工具行（保留 JS 注入槽位） ═══ -->
+  <div class="recalc-toolbar manual-design-only">
+    <div id="selectionV2Slot" class="recalc-toolbar-pref">
+      <div class="recalc-toolbar-db">
+        <span class="field-tip-label" tabindex="0" aria-describedby="reDatabaseHelpTooltip"><span class="field-tip-text" id="selectDatabaTypeText"></span><span class="field-tooltip" id="reDatabaseHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reDatabaseHelpTitleText"></strong><span class="field-tooltip-row"><b id="reDatabaseAllLabelText"></b><span id="reDatabaseAllHelpText"></span></span><span class="field-tooltip-row"><b id="reDatabaseMeasuredLabelText"></b><span id="reDatabaseMeasuredHelpText"></span></span></span></span>
+        <select name="select" title="" id="selectDatabaType">
+          <option value="9" id="selectDatabaTypeAllText" selected=""></option>
+          <option value="0" id="selectDatabaTypeDefaultText"></option>
+        </select>
+      </div>
+    </div>
+    <div class="recalc-toolbar-actions">
+      <button type="button" id="reverseCalcBtn" onclick="ReCalc()"><span id="reCalcText"></span><span id="reCalcLoadingWrap"><span class="recalc-spinner"></span><span id="reCalcLoadingText"></span></span></button>
+    </div>
+  </div>
+  <div id="inlinePanelSlot" class="recalc-inline-panel-slot manual-design-only"></div>
+
+  <!-- ═══ 推荐配置 ═══ -->
+  <div class="recalc-result-title manual-design-only"><h2><span class="field-tip-label" tabindex="0" aria-describedby="reResultRuleTooltip"><span class="field-tip-text" id="reItemOutText"></span><span class="field-tooltip" id="reResultRuleTooltip" role="tooltip"><strong class="field-tooltip-title" id="reResultRuleTitleText"></strong><span id="reResultRuleText"></span></span></span><span class="mp-hint" id="reDblClickHintText">双击任意一行配置，可在新页面查看该配置的基本信息和模型参数</span></h2></div>
+  <div class="outmsg manual-design-only"><span id="outStrShow"></span></div>
+  <div style="display:none;"><span id="outStrShow1"></span></div>
+
+  <div class="tblcard manual-design-only" id="reResultCard"><div class="recalc-mask"><span class="recalc-spinner"></span><span id="reCalcMaskText"></span></div><div class="tblwrap">
+    <table class="tbl">
+      <tr>
+        <th width="5%"><span class="field-tip-label" tabindex="0" aria-describedby="reTabNumHelpTooltip"><span class="field-tip-text" id="reTabNumText"></span><span class="field-tooltip" id="reTabNumHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reTabNumHelpTitleText"></strong><span id="reTabNumHelpText"></span></span></span></th>
+        <th width="13%"><span class="field-tip-label" tabindex="0" aria-describedby="reTabMotHelpTooltip"><span class="field-tip-text" id="reTabMotText"></span><span class="field-tooltip" id="reTabMotHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reTabMotHelpTitleText"></strong><span id="reTabMotHelpText"></span></span></span></th>
+        <th width="13%"><span class="field-tip-label" tabindex="0" aria-describedby="reTabEscHelpTooltip"><span class="field-tip-text" id="reTabEscText"></span><span class="field-tooltip" id="reTabEscHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reTabEscHelpTitleText"></strong><span id="reTabEscHelpText"></span></span></span></th>
+        <th width="13%"><span class="field-tip-label" tabindex="0" aria-describedby="reTabPropHelpTooltip"><span class="field-tip-text" id="reTabPropText"></span><span class="field-tooltip" id="reTabPropHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reTabPropHelpTitleText"></strong><span id="reTabPropHelpText"></span></span></span></th>
+        <th width="13%"><span class="field-tip-label" tabindex="0" aria-describedby="reTabBattHelpTooltip"><span class="field-tip-text" id="reTabBattText"></span><span class="field-tooltip" id="reTabBattHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reTabBattHelpTitleText"></strong><span id="reTabBattHelpText"></span></span></span></th>
+        <th width="7%"><span class="field-tip-label" tabindex="0" aria-describedby="reTabFrSzHelpTooltip"><span class="field-tip-text" id="reTabFrSzText"></span><span class="field-tooltip" id="reTabFrSzHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reTabFrSzHelpTitleText"></strong><span id="reTabFrSzHelpText"></span></span></span></th>
+        <th width="8%"><span class="field-tip-label" tabindex="0" aria-describedby="reTabHvTmHelpTooltip"><span class="field-tip-text" id="reTabHvTmText"></span><span class="field-tooltip" id="reTabHvTmHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reTabHvTmHelpTitleText"></strong><span id="reTabHvTmHelpText"></span></span></span></th>
+        <th width="7%"><span class="field-tip-label" tabindex="0" aria-describedby="reTabRmLdHelpTooltip"><span class="field-tip-text" id="reTabRmLdText"></span><span class="field-tooltip" id="reTabRmLdHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reTabRmLdHelpTitleText"></strong><span id="reTabRmLdHelpText"></span></span></span></th>
+        <th width="7%"><span class="field-tip-label" tabindex="0" aria-describedby="reTabSpeedHelpTooltip"><span class="field-tip-text" id="reTabSpeedText"></span><span class="field-tooltip" id="reTabSpeedHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reTabSpeedHelpTitleText"></strong><span id="reTabSpeedHelpText"></span></span></span></th>
+        <th width="7%"><span class="field-tip-label" tabindex="0" aria-describedby="reTabTotWeiHelpTooltip"><span class="field-tip-text" id="reTotWeiText"></span><span class="field-tooltip" id="reTabTotWeiHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reTabTotWeiHelpTitleText"></strong><span id="reTabTotWeiHelpText"></span></span></span></th>
+        <th width="8%"><span class="field-tip-label" tabindex="0" aria-describedby="reTabMotorPriceHelpTooltip"><span class="field-tip-text" id="reTabMotorPriceText"></span><span class="field-tooltip" id="reTabMotorPriceHelpTooltip" role="tooltip"><strong class="field-tooltip-title" id="reTabMotorPriceHelpTitleText"></strong><span id="reTabMotorPriceHelpText"></span></span></span></th>
+      </tr>
+      <tr class="re-result-placeholder" id="reResultPlaceholder"><td colspan="11">
+        <div class="re-placeholder-heading"><span class="re-placeholder-rank">1</span><span id="reResultPlaceholder1Text">推荐方案将在计算后显示</span></div>
+        <div class="re-placeholder-fields">
+          <span class="re-placeholder-field" data-column="1"><span class="re-placeholder-label">电机</span><span class="re-placeholder-value">--</span></span>
+          <span class="re-placeholder-field" data-column="2"><span class="re-placeholder-label">电调</span><span class="re-placeholder-value">--</span></span>
+          <span class="re-placeholder-field" data-column="3"><span class="re-placeholder-label">螺旋桨</span><span class="re-placeholder-value">--</span></span>
+          <span class="re-placeholder-field" data-column="4"><span class="re-placeholder-label">电池</span><span class="re-placeholder-value">--</span></span>
+          <span class="re-placeholder-field" data-column="5"><span class="re-placeholder-label">轴距</span><span class="re-placeholder-value">--</span></span>
+          <span class="re-placeholder-field" data-column="6"><span class="re-placeholder-label">悬停时间</span><span class="re-placeholder-value">--</span></span>
+          <span class="re-placeholder-field" data-column="7"><span class="re-placeholder-label">剩余载荷</span><span class="re-placeholder-value">--</span></span>
+          <span class="re-placeholder-field" data-column="8"><span class="re-placeholder-label">最大速度</span><span class="re-placeholder-value">--</span></span>
+          <span class="re-placeholder-field" data-column="9"><span class="re-placeholder-label">整机重量</span><span class="re-placeholder-value">--</span></span>
+          <span class="re-placeholder-field" data-column="10"><span class="re-placeholder-label">电机单价</span><span class="re-placeholder-value">--</span></span>
+        </div>
+      </td></tr>
+<tr class="reShowInfo"><td><span>1</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+      <tr class="reShowInfo"><td><span>2</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+      <tr class="reShowInfo"><td><span>3</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+      <tr class="reShowInfo"><td><span>4</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+      <tr class="reShowInfo"><td><span>5</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+      <tr class="reShowInfo"><td><span>6</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+      <tr class="reShowInfo"><td><span>7</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+      <tr class="reShowInfo"><td><span>8</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+      <tr class="reShowInfo"><td><span>9</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+      <tr class="reShowInfo"><td><span>10</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+      <tr class="reShowInfo"><td><span>11</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+      <tr class="reShowInfo"><td><span>12</span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td class="motor-unit-price"><span></span></td></tr>
+    </table>
+  </div></div>
+
+  <!-- ═══ 新闻与文档 ═══ -->
+  <h2 class="sec"><span id="NewsTitleText"></span></h2>
+  <div class="news">
+    <p><span id="News3Text"></span></p>
+    <p><span id="News4Text"></span></p>
+    <p><span id="News5Text"></span></p>
+    <p><span id="News6Text"></span></p>
+  </div>
+</div>
+
+<div class="footer"><div class="in">
+  <span>Copyright © flyeval.com All Rights Reserved.</span>
+  <span><a href="index.html" id="reFooterHomeText">首页</a> · <a target="_blank" href="contact.html" id="reFooterContactText">联系</a> · <span id="reFooterIcpText">ICP备案：</span><a target="_blank" href="http://beian.miit.gov.cn">京ICP备16006161号-1/-3</a></span>
+</div></div>
+
+<script language="javascript" type="text/javascript" src="js/jquery-1.11.3.min.js"></script>
+<script language="javascript" type="text/javascript" src="js/jquery.cookie.js"></script>
+<script language="javascript" type="text/javascript" src="js/preLoad.js"></script>
+<script language="javascript" type="text/javascript" src="js/langData.js?v=20261127_selection_preferences"></script>
+<script language="javascript" type="text/javascript" src="js/langs.js?v=20261113_translation"></script>
+<script language="javascript" type="text/javascript" src="js/ajaxReCalc.js?v=20261127_selection_preferences"></script>
+<script language="javascript" type="text/javascript" src="js/errMsg.js"></script>
+<script language="javascript" type="text/javascript" src="js/uav-assistant-widget.js?v=20261127_selection_preferences"></script>
+<script language="javascript" type="text/javascript" src="js/field-tooltips.js?v=20260725_fieldtips2"></script>
+<script type="text/javascript">
+$(function(){
+  function flashFeedback($el){
+    $el.addClass("is-feedback-active");
+    window.setTimeout(function(){ $el.removeClass("is-feedback-active"); }, 180);
+  }
+  $("#selectDatabaType").on("mousedown change", function(){ flashFeedback($(this)); });
+  $("#reverseCalcBtn").on("mousedown click", function(){ flashFeedback($(this)); });
+  // 语言词典填充完成后，同步重量类型下拉的完整文本到 title（悬停可见全文）
+  window.setTimeout(function(){
+    var s = document.getElementById("inTWeightOp");
+    if (s && s.options[s.selectedIndex]) { s.title = s.options[s.selectedIndex].text; }
+  }, 500);
+});
+</script>
+</body>
+</html>

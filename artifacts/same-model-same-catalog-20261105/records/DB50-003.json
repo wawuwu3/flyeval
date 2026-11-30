@@ -1,0 +1,1152 @@
+{
+  "case_id": "DB50-003",
+  "domain": "航拍影视",
+  "gold_task": {
+    "case_id": "DB50-003",
+    "domain": "航拍影视",
+    "scenario": "山地风光航拍",
+    "airframe": "4:1",
+    "allup_weight_kg": "4.0",
+    "hover_min": "25",
+    "altitude_m": "2200",
+    "battery_type": "liion",
+    "purpose_index": "3"
+  },
+  "shared_requirements": {
+    "copter_type": "4:1",
+    "weight_sign": 0,
+    "total_weight": 4.0,
+    "hover_time": 25,
+    "altitude": 2200,
+    "aero_shape": 2,
+    "aero_coef": 2.4,
+    "design_purpose": 3,
+    "battery_type": "liion",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "high",
+      "payload": "medium",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "medium",
+      "cost_effectiveness": "off"
+    },
+    "flight_distance_km": null,
+    "flight_distance_kind": "unspecified",
+    "flight_height_m": null,
+    "reasoning_brief": "按用户明确给出的4.0kg整机起飞总重、25分钟悬停、2200m起飞海拔、普通开放机架与一般气动外形，并结合山地航拍任务对续航和安全性的要求确定参数。"
+  },
+  "parser_valid": true,
+  "parser_model": "deepseek-flash",
+  "parser_elapsed_sec": 6.193,
+  "flyeval": {
+    "selector_key": "4:1,0,4.0,25,2200,3,2,9",
+    "engine": {
+      "success": true,
+      "warning": "",
+      "mission": {
+        "axes": 4,
+        "props_per_axis": 1,
+        "weight_mode": 0,
+        "total_weight": 4,
+        "hover_time": 25,
+        "altitude": 2200,
+        "design_purpose": 3,
+        "battery_type": 2,
+        "data_select": 9,
+        "aero_shape": "2",
+        "aero_coef": 2.4,
+        "battery_type_key": "liion"
+      },
+      "preference": {
+        "profile": "aerial_photo",
+        "source": "profile",
+        "ranking": "weighted",
+        "weights": {
+          "endurance": 0.3,
+          "payload": 0.15,
+          "efficiency": 0.2,
+          "current_margin": 0.15,
+          "thrust_margin": 0.1,
+          "lightweight": 0.1,
+          "voltage_conservative": 0,
+          "speed": 0,
+          "cost_effectiveness": 0
+        }
+      },
+      "search": {
+        "exhaustive": false,
+        "fetched_count": 40,
+        "evaluated_count": 40
+      },
+      "candidates": [
+        {
+          "uid": "416adf5518c32999a5faa6921baadaee",
+          "full_match": true,
+          "endurance_ratio": 1.0053310735331,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 PRO KV100",
+            "kv": 100,
+            "voltage_s": 6,
+            "max_current_a": 15,
+            "single_max_thrust_kg": 2.18,
+            "max_thrust_efficiency_g_w": 20.95,
+            "powertrain_unit_mass_kg": 0.329,
+            "unit_price_cny": 1999,
+            "set_price_cny": 7996,
+            "price_known": true,
+            "sale_status": "available",
+            "price_source_name": "T-MOTOR Official Store",
+            "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+            "price_kind": "observed",
+            "display_unit_price_cny": 1999,
+            "display_set_price_cny": 7996,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR FLAME 25A"
+          },
+          "propeller": {
+            "model": "T-MOTOR 29X9.5CF",
+            "diameter_inch": 29
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 6S-21.6V-10.7C-8000mAh",
+            "cells": 6,
+            "nominal_voltage_v": 21.6,
+            "capacity_mah": 8000,
+            "selected_c": 10.7,
+            "required_c": 4.9,
+            "energy_wh": 172.8,
+            "estimated_mass_kg": 0.75
+          },
+          "aircraft": {
+            "frame_mm": 1300,
+            "total_weight_kg": 4,
+            "hover_time_min": 25.1,
+            "payload_margin_kg": 1.2,
+            "max_forward_speed_m_s": 6.7
+          },
+          "performance": {
+            "hover_total_current_a": 16.23,
+            "hover_current_per_motor_a": 3.91,
+            "thrust_weight_ratio": 2.09,
+            "hover_efficiency_g_w": 11.41
+          },
+          "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 29X9.5CF|8000|liion"
+        },
+        {
+          "uid": "65384d50bff461857ae864dfe525ba6e",
+          "full_match": true,
+          "endurance_ratio": 1.0012221269292,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 PRO KV100",
+            "kv": 100,
+            "voltage_s": 6,
+            "max_current_a": 15,
+            "single_max_thrust_kg": 2.95,
+            "max_thrust_efficiency_g_w": 18.03,
+            "powertrain_unit_mass_kg": 0.329,
+            "unit_price_cny": 1999,
+            "set_price_cny": 7996,
+            "price_known": true,
+            "sale_status": "available",
+            "price_source_name": "T-MOTOR Official Store",
+            "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+            "price_kind": "observed",
+            "display_unit_price_cny": 1999,
+            "display_set_price_cny": 7996,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR FLAME 25A"
+          },
+          "propeller": {
+            "model": "T-MOTOR 29X9.9CF(3PCS)",
+            "diameter_inch": 29
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 6S-21.6V-10.7C-8100mAh",
+            "cells": 6,
+            "nominal_voltage_v": 21.6,
+            "capacity_mah": 8100,
+            "selected_c": 10.7,
+            "required_c": 7.9,
+            "energy_wh": 175,
+            "estimated_mass_kg": 0.76
+          },
+          "aircraft": {
+            "frame_mm": 1300,
+            "total_weight_kg": 4,
+            "hover_time_min": 25,
+            "payload_margin_kg": 1.2,
+            "max_forward_speed_m_s": 8.7
+          },
+          "performance": {
+            "hover_total_current_a": 16.5,
+            "hover_current_per_motor_a": 3.98,
+            "thrust_weight_ratio": 2.83,
+            "hover_efficiency_g_w": 11.22
+          },
+          "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 29X9.9CF(3PCS)|8100|liion"
+        },
+        {
+          "uid": "b739a81fa1278939cd86bd2b6d1a9194",
+          "full_match": true,
+          "endurance_ratio": 1.0004297781409,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 KV135",
+            "kv": 135,
+            "voltage_s": 6,
+            "max_current_a": 30,
+            "single_max_thrust_kg": 3.03,
+            "max_thrust_efficiency_g_w": 18.72,
+            "powertrain_unit_mass_kg": 0.32,
+            "unit_price_cny": 1650,
+            "set_price_cny": 6600,
+            "price_known": true,
+            "sale_status": "available",
+            "price_source_name": "淘宝-拉普达模型",
+            "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+            "price_kind": "observed",
+            "display_unit_price_cny": 1650,
+            "display_set_price_cny": 6600,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR AIR 40A"
+          },
+          "propeller": {
+            "model": "T-MOTOR 29X9.5CF",
+            "diameter_inch": 29
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 6S-21.6V-10.7C-8100mAh",
+            "cells": 6,
+            "nominal_voltage_v": 21.6,
+            "capacity_mah": 8100,
+            "selected_c": 10.7,
+            "required_c": 8.2,
+            "energy_wh": 175,
+            "estimated_mass_kg": 0.76
+          },
+          "aircraft": {
+            "frame_mm": 1300,
+            "total_weight_kg": 4,
+            "hover_time_min": 25,
+            "payload_margin_kg": 1.3,
+            "max_forward_speed_m_s": 9.1
+          },
+          "performance": {
+            "hover_total_current_a": 16.52,
+            "hover_current_per_motor_a": 3.98,
+            "thrust_weight_ratio": 2.91,
+            "hover_efficiency_g_w": 11.21
+          },
+          "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 29X9.5CF|8100|liion"
+        },
+        {
+          "uid": "d6fa949857534b1fe8eecbcb5a5d6968",
+          "full_match": true,
+          "endurance_ratio": 0.99966331821077,
+          "motor": {
+            "brand": "SunnySky",
+            "model": "M8 KV100",
+            "kv": 100,
+            "voltage_s": 7,
+            "max_current_a": 25,
+            "single_max_thrust_kg": 2.57,
+            "max_thrust_efficiency_g_w": 20,
+            "powertrain_unit_mass_kg": 0.375,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "Hobbywing XRotor PRO 40A"
+          },
+          "propeller": {
+            "model": "29X9.5",
+            "diameter_inch": 29
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 7S-25.2V-10.7C-8000mAh",
+            "cells": 7,
+            "nominal_voltage_v": 25.2,
+            "capacity_mah": 8000,
+            "selected_c": 10.7,
+            "required_c": 6.5,
+            "energy_wh": 201.6,
+            "estimated_mass_kg": 0.88
+          },
+          "aircraft": {
+            "frame_mm": 1300,
+            "total_weight_kg": 4,
+            "hover_time_min": 25,
+            "payload_margin_kg": 0.9,
+            "max_forward_speed_m_s": 8.4
+          },
+          "performance": {
+            "hover_total_current_a": 16.33,
+            "hover_current_per_motor_a": 3.93,
+            "thrust_weight_ratio": 2.57,
+            "hover_efficiency_g_w": 9.72
+          },
+          "combo": "SunnySky|M8 KV100|7|29X9.5|8000|liion"
+        },
+        {
+          "uid": "6df34ff48a748cbca3d068f34e22d1cd",
+          "full_match": true,
+          "endurance_ratio": 0.99966331821077,
+          "motor": {
+            "brand": "SunnySky",
+            "model": "M8 Pro KV100",
+            "kv": 100,
+            "voltage_s": 7,
+            "max_current_a": 25,
+            "single_max_thrust_kg": 2.57,
+            "max_thrust_efficiency_g_w": 20,
+            "powertrain_unit_mass_kg": 0.392,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "Hobbywing XRotor PRO 40A"
+          },
+          "propeller": {
+            "model": "29X9.5",
+            "diameter_inch": 29
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 7S-25.2V-10.7C-8000mAh",
+            "cells": 7,
+            "nominal_voltage_v": 25.2,
+            "capacity_mah": 8000,
+            "selected_c": 10.7,
+            "required_c": 6.5,
+            "energy_wh": 201.6,
+            "estimated_mass_kg": 0.88
+          },
+          "aircraft": {
+            "frame_mm": 1300,
+            "total_weight_kg": 4,
+            "hover_time_min": 25,
+            "payload_margin_kg": 0.8,
+            "max_forward_speed_m_s": 8.4
+          },
+          "performance": {
+            "hover_total_current_a": 16.33,
+            "hover_current_per_motor_a": 3.93,
+            "thrust_weight_ratio": 2.57,
+            "hover_efficiency_g_w": 9.72
+          },
+          "combo": "SunnySky|M8 Pro KV100|7|29X9.5|8000|liion"
+        },
+        {
+          "uid": "b36b810028813e65933394291d6314d2",
+          "full_match": true,
+          "endurance_ratio": 1.0000015097246,
+          "motor": {
+            "brand": "SunnySky",
+            "model": "M8 KV100",
+            "kv": 100,
+            "voltage_s": 8,
+            "max_current_a": 25,
+            "single_max_thrust_kg": 2.38,
+            "max_thrust_efficiency_g_w": 17.24,
+            "powertrain_unit_mass_kg": 0.394,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "Hobbywing Xrotor Pro HV 80A"
+          },
+          "propeller": {
+            "model": "26X8.5",
+            "diameter_inch": 26
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 8S-28.8V-10.7C-7700mAh",
+            "cells": 8,
+            "nominal_voltage_v": 28.8,
+            "capacity_mah": 7700,
+            "selected_c": 10.7,
+            "required_c": 5.8,
+            "energy_wh": 221.8,
+            "estimated_mass_kg": 0.96
+          },
+          "aircraft": {
+            "frame_mm": 1200,
+            "total_weight_kg": 4,
+            "hover_time_min": 25,
+            "payload_margin_kg": 0.7,
+            "max_forward_speed_m_s": 8.4
+          },
+          "performance": {
+            "hover_total_current_a": 15.71,
+            "hover_current_per_motor_a": 3.78,
+            "thrust_weight_ratio": 2.38,
+            "hover_efficiency_g_w": 8.84
+          },
+          "combo": "SunnySky|M8 KV100|8|26X8.5|7700|liion"
+        },
+        {
+          "uid": "7b056301ba1c622c7cdf3a436ea93406",
+          "full_match": true,
+          "endurance_ratio": 0.99968449053018,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 PRO KV100",
+            "kv": 100,
+            "voltage_s": 6,
+            "max_current_a": 15,
+            "single_max_thrust_kg": 2.84,
+            "max_thrust_efficiency_g_w": 18.7,
+            "powertrain_unit_mass_kg": 0.374,
+            "unit_price_cny": 1999,
+            "set_price_cny": 7996,
+            "price_known": true,
+            "sale_status": "available",
+            "price_source_name": "T-MOTOR Official Store",
+            "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+            "price_kind": "observed",
+            "display_unit_price_cny": 1999,
+            "display_set_price_cny": 7996,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR FLAME 25A"
+          },
+          "propeller": {
+            "model": "T-MOTOR 30X10.5CF",
+            "diameter_inch": 30
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 6S-21.6V-10.7C-8200mAh",
+            "cells": 6,
+            "nominal_voltage_v": 21.6,
+            "capacity_mah": 8200,
+            "selected_c": 10.7,
+            "required_c": 7.1,
+            "energy_wh": 177.1,
+            "estimated_mass_kg": 0.77
+          },
+          "aircraft": {
+            "frame_mm": 1400,
+            "total_weight_kg": 4,
+            "hover_time_min": 25,
+            "payload_margin_kg": 1,
+            "max_forward_speed_m_s": 7.9
+          },
+          "performance": {
+            "hover_total_current_a": 16.73,
+            "hover_current_per_motor_a": 4.03,
+            "thrust_weight_ratio": 2.73,
+            "hover_efficiency_g_w": 11.07
+          },
+          "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 30X10.5CF|8200|liion"
+        },
+        {
+          "uid": "6e943e53fae7661df02a0b5958c7a2fd",
+          "full_match": true,
+          "endurance_ratio": 1.0004297781409,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 PRO KV135",
+            "kv": 135,
+            "voltage_s": 6,
+            "max_current_a": 20,
+            "single_max_thrust_kg": 3.03,
+            "max_thrust_efficiency_g_w": 18.72,
+            "powertrain_unit_mass_kg": 0.328,
+            "unit_price_cny": 1809,
+            "set_price_cny": 7236,
+            "price_known": true,
+            "sale_status": "available",
+            "price_source_name": "淘宝-SK航拍无人机专门店",
+            "price_source_url": "https://item.taobao.com/item.htm?id=38010539913&sku_properties=1627207%3A28341",
+            "price_kind": "observed",
+            "display_unit_price_cny": 1809,
+            "display_set_price_cny": 7236,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR FLAME 25A"
+          },
+          "propeller": {
+            "model": "T-MOTOR 29X9.5CF",
+            "diameter_inch": 29
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 6S-21.6V-10.7C-8100mAh",
+            "cells": 6,
+            "nominal_voltage_v": 21.6,
+            "capacity_mah": 8100,
+            "selected_c": 10.7,
+            "required_c": 8.2,
+            "energy_wh": 175,
+            "estimated_mass_kg": 0.76
+          },
+          "aircraft": {
+            "frame_mm": 1300,
+            "total_weight_kg": 4,
+            "hover_time_min": 25,
+            "payload_margin_kg": 1.2,
+            "max_forward_speed_m_s": 9.1
+          },
+          "performance": {
+            "hover_total_current_a": 16.52,
+            "hover_current_per_motor_a": 3.98,
+            "thrust_weight_ratio": 2.91,
+            "hover_efficiency_g_w": 11.21
+          },
+          "combo": "T-MOTOR|U8 PRO KV135|6|T-MOTOR 29X9.5CF|8100|liion"
+        },
+        {
+          "uid": "b57db1b0d495cfed8fdf7213abf6d6bf",
+          "full_match": true,
+          "endurance_ratio": 1.0026596682428,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 KV135",
+            "kv": 135,
+            "voltage_s": 6,
+            "max_current_a": 30,
+            "single_max_thrust_kg": 2.5,
+            "max_thrust_efficiency_g_w": 18.02,
+            "powertrain_unit_mass_kg": 0.331,
+            "unit_price_cny": 1650,
+            "set_price_cny": 6600,
+            "price_known": true,
+            "sale_status": "available",
+            "price_source_name": "淘宝-拉普达模型",
+            "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+            "price_kind": "observed",
+            "display_unit_price_cny": 1650,
+            "display_set_price_cny": 6600,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR AIR 40A"
+          },
+          "propeller": {
+            "model": "T-MOTOR 27X8.8CF",
+            "diameter_inch": 27
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 6S-21.6V-10.7C-8700mAh",
+            "cells": 6,
+            "nominal_voltage_v": 21.6,
+            "capacity_mah": 8700,
+            "selected_c": 10.7,
+            "required_c": 6.2,
+            "energy_wh": 187.9,
+            "estimated_mass_kg": 0.82
+          },
+          "aircraft": {
+            "frame_mm": 1200,
+            "total_weight_kg": 4,
+            "hover_time_min": 25.1,
+            "payload_margin_kg": 1.2,
+            "max_forward_speed_m_s": 8.5
+          },
+          "performance": {
+            "hover_total_current_a": 17.7,
+            "hover_current_per_motor_a": 4.28,
+            "thrust_weight_ratio": 2.4,
+            "hover_efficiency_g_w": 10.46
+          },
+          "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 27X8.8CF|8700|liion"
+        },
+        {
+          "uid": "29f50bc08e1d2feaf479e3688a9d9c32",
+          "full_match": true,
+          "endurance_ratio": 1.0026596682428,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 PRO KV135",
+            "kv": 135,
+            "voltage_s": 6,
+            "max_current_a": 20,
+            "single_max_thrust_kg": 2.5,
+            "max_thrust_efficiency_g_w": 18.02,
+            "powertrain_unit_mass_kg": 0.339,
+            "unit_price_cny": 1809,
+            "set_price_cny": 7236,
+            "price_known": true,
+            "sale_status": "available",
+            "price_source_name": "淘宝-SK航拍无人机专门店",
+            "price_source_url": "https://item.taobao.com/item.htm?id=38010539913&sku_properties=1627207%3A28341",
+            "price_kind": "observed",
+            "display_unit_price_cny": 1809,
+            "display_set_price_cny": 7236,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR FLAME 25A"
+          },
+          "propeller": {
+            "model": "T-MOTOR 27X8.8CF",
+            "diameter_inch": 27
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 6S-21.6V-10.7C-8700mAh",
+            "cells": 6,
+            "nominal_voltage_v": 21.6,
+            "capacity_mah": 8700,
+            "selected_c": 10.7,
+            "required_c": 6.2,
+            "energy_wh": 187.9,
+            "estimated_mass_kg": 0.82
+          },
+          "aircraft": {
+            "frame_mm": 1200,
+            "total_weight_kg": 4,
+            "hover_time_min": 25.1,
+            "payload_margin_kg": 1.1,
+            "max_forward_speed_m_s": 8.5
+          },
+          "performance": {
+            "hover_total_current_a": 17.7,
+            "hover_current_per_motor_a": 4.28,
+            "thrust_weight_ratio": 2.4,
+            "hover_efficiency_g_w": 10.46
+          },
+          "combo": "T-MOTOR|U8 PRO KV135|6|T-MOTOR 27X8.8CF|8700|liion"
+        },
+        {
+          "uid": "d79a4a903bdf04dff17744347cfd4c32",
+          "full_match": true,
+          "endurance_ratio": 0.99549462132742,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 KV135",
+            "kv": 135,
+            "voltage_s": 6,
+            "max_current_a": 30,
+            "single_max_thrust_kg": 2.3,
+            "max_thrust_efficiency_g_w": 19.19,
+            "powertrain_unit_mass_kg": 0.309,
+            "unit_price_cny": 1650,
+            "set_price_cny": 6600,
+            "price_known": true,
+            "sale_status": "available",
+            "price_source_name": "淘宝-拉普达模型",
+            "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+            "price_kind": "observed",
+            "display_unit_price_cny": 1650,
+            "display_set_price_cny": 6600,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR AIR 40A"
+          },
+          "propeller": {
+            "model": "T-MOTOR 26X8.5CF",
+            "diameter_inch": 26
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 6S-21.6V-10.7C-8600mAh",
+            "cells": 6,
+            "nominal_voltage_v": 21.6,
+            "capacity_mah": 8600,
+            "selected_c": 10.7,
+            "required_c": 5.7,
+            "energy_wh": 185.8,
+            "estimated_mass_kg": 0.81
+          },
+          "aircraft": {
+            "frame_mm": 1200,
+            "total_weight_kg": 4,
+            "hover_time_min": 24.9,
+            "payload_margin_kg": 1.3,
+            "max_forward_speed_m_s": 7.7
+          },
+          "performance": {
+            "hover_total_current_a": 17.62,
+            "hover_current_per_motor_a": 4.26,
+            "thrust_weight_ratio": 2.21,
+            "hover_efficiency_g_w": 10.51
+          },
+          "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 26X8.5CF|8600|liion"
+        },
+        {
+          "uid": "e28093633ef8060c58fffc1b7791b7ab",
+          "full_match": true,
+          "endurance_ratio": 0.99549462132742,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 PRO KV135",
+            "kv": 135,
+            "voltage_s": 6,
+            "max_current_a": 20,
+            "single_max_thrust_kg": 2.3,
+            "max_thrust_efficiency_g_w": 19.19,
+            "powertrain_unit_mass_kg": 0.317,
+            "unit_price_cny": 1809,
+            "set_price_cny": 7236,
+            "price_known": true,
+            "sale_status": "available",
+            "price_source_name": "淘宝-SK航拍无人机专门店",
+            "price_source_url": "https://item.taobao.com/item.htm?id=38010539913&sku_properties=1627207%3A28341",
+            "price_kind": "observed",
+            "display_unit_price_cny": 1809,
+            "display_set_price_cny": 7236,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR FLAME 25A"
+          },
+          "propeller": {
+            "model": "T-MOTOR 26X8.5CF",
+            "diameter_inch": 26
+          },
+          "battery": {
+            "type": "liion",
+            "label": "Li-ion 6S-21.6V-10.7C-8600mAh",
+            "cells": 6,
+            "nominal_voltage_v": 21.6,
+            "capacity_mah": 8600,
+            "selected_c": 10.7,
+            "required_c": 5.7,
+            "energy_wh": 185.8,
+            "estimated_mass_kg": 0.81
+          },
+          "aircraft": {
+            "frame_mm": 1200,
+            "total_weight_kg": 4,
+            "hover_time_min": 24.9,
+            "payload_margin_kg": 1.2,
+            "max_forward_speed_m_s": 7.7
+          },
+          "performance": {
+            "hover_total_current_a": 17.62,
+            "hover_current_per_motor_a": 4.26,
+            "thrust_weight_ratio": 2.21,
+            "hover_efficiency_g_w": 10.51
+          },
+          "combo": "T-MOTOR|U8 PRO KV135|6|T-MOTOR 26X8.5CF|8600|liion"
+        }
+      ]
+    },
+    "config": {
+      "brand": "T-MOTOR",
+      "model": "U8 PRO KV100",
+      "prop": "T-MOTOR 29X9.5CF",
+      "cells": 6,
+      "esc": "T-MOTOR FLAME 25A",
+      "battery_type": "liion",
+      "capacity_mah": 8000,
+      "frame_mm": 1300,
+      "unit_price_cny": 1999
+    },
+    "selection_elapsed_sec": 3.056095899955835,
+    "evaluation": {
+      "request": {
+        "action": "calculate",
+        "frame": "QUAD",
+        "weight_mode": 0,
+        "weight": 4.0,
+        "frame_size_mm": 1300.0,
+        "aero_shape": "2",
+        "aero_custom": 2.4,
+        "altitude": 2200.0,
+        "temperature": 25,
+        "aux_current": 0.6,
+        "battery_capacity": 8000.0,
+        "battery_type": "liion",
+        "battery_weight": "",
+        "brand": "T-MOTOR",
+        "model": "U8 PRO KV100",
+        "voltage": 6,
+        "prop": "T-MOTOR 29X9.5CF"
+      },
+      "raw": {
+        "success": true,
+        "result": {
+          "hover_time_min": 23.7,
+          "motor_brand": "T-MOTOR",
+          "motor_model": "U8 PRO KV100",
+          "prop_model": "T-MOTOR 29X9.5CF",
+          "esc": "T-MOTOR FLAME 25A",
+          "weight_mode_label": "整机重量（含全部部件）",
+          "implicit_frame_mass_kg": null,
+          "total_weight_kg": 4,
+          "hover_current_total_a": 17.24,
+          "hover_current_single_a": 4.16,
+          "battery_voltage_v": 21.6,
+          "battery_calc_voltage_v": 21.6,
+          "voltage_ratio": 0.9,
+          "battery_type": "liion",
+          "battery_type_label": "Li-ion（三元锂）",
+          "battery_capacity_mah": 8000,
+          "battery_cells": 6,
+          "usable_ratio_pct": 85,
+          "thrust_ratio": 2.01,
+          "current_usage_pct": 27.7,
+          "hover_throttle_pct": 80.3,
+          "hover_eff_gw": 10.74,
+          "estimated_battery_mass_kg": 0.75,
+          "battery_mass_kg": 0.75,
+          "battery_mass_source": "按能量密度估算",
+          "battery_energy_density_whkg": 230,
+          "power_combo_mass_kg": 1.38,
+          "power_combo_factor": 1.05,
+          "power_mass_kg": 2.13,
+          "basic_info": {
+            "hover_time_min": 23.66,
+            "hover_time_bar_pct": 53,
+            "remaining_load_kg": 0,
+            "remaining_load_bar_pct": 0,
+            "max_altitude_km": 4,
+            "max_altitude_bar_pct": 57.2,
+            "range_km": 7.74,
+            "range_bar_pct": 60.8,
+            "max_speed_ms": 6.4,
+            "max_speed_bar_pct": 39
+          },
+          "hover_perf": {
+            "time_min": 23.66,
+            "throttle_pct": 80.3,
+            "motor_current_a": 4.16,
+            "motor_rpm": 1684.6,
+            "motor_power_w": 64.7,
+            "battery_voltage_v": 20.7,
+            "battery_current_a": 17.2,
+            "efficiency_pct": 72.4
+          },
+          "max_perf": {
+            "time_min": 10.4,
+            "lift_n": 79,
+            "motor_current_a": 9.7,
+            "motor_rpm": 2391.1,
+            "motor_power_w": 182.9,
+            "battery_voltage_v": 23.2,
+            "battery_current_a": 39.3,
+            "efficiency_pct": 80.2
+          },
+          "overall_perf": {
+            "normal_time_min": 22.4,
+            "total_weight_kg": 4,
+            "remaining_load_kg": 0,
+            "max_altitude_km": 4,
+            "max_tilt_deg": 27.5,
+            "max_speed_ms": 6.4,
+            "forward_throttle_pct": 90,
+            "forward_available_thrust_kg": 4.51,
+            "forward_motor_current_a": 5.17,
+            "forward_battery_voltage_v": 20.53,
+            "forward_curve_source": "formula",
+            "range_km": 7.74,
+            "wind_level": 2
+          },
+          "math_model": {
+            "mass_kg": 4,
+            "g": 9.81,
+            "jxx": "3.810e-1",
+            "jyy": "3.810e-1",
+            "jzz": "7.050e-1",
+            "d_m": 0.65,
+            "ct": "3.151e-4",
+            "cm": "1.178e-5",
+            "cr": 208.67,
+            "wb": 8.93,
+            "jm": "6.03e-3",
+            "tm": 0.0048,
+            "cd": "4.301e-1",
+            "cmd": "5.891e-2"
+          },
+          "model_detail": {
+            "frame_mm": 1300,
+            "frame_mm_est": 1150,
+            "frame_mm_source": "input",
+            "aero_coef": 2.4,
+            "aero_shape_label": "一般",
+            "aero_shape_source": "preset",
+            "prop_weight_kg_est": 0.1579,
+            "motor_weight_kg_est": 0.1448,
+            "esc_weight_kg_est": 0.0263,
+            "motor_radius_m_est": 0.0271,
+            "motor_resistance_ohm_est": 0.14884,
+            "battery_pack_resistance_ohm_est": 0.0504,
+            "uavprop_points_matched": 0
+          },
+          "safety_warnings": [
+            "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+          ],
+          "notices": [
+            "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+            "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+            "partial_curve_estimated"
+          ],
+          "warnings": [
+            "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。",
+            "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+            "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+            "partial_curve_estimated"
+          ]
+        }
+      },
+      "calculated": true,
+      "battery_type_match": true,
+      "hover_time_min": 23.7,
+      "precise_hover_time_min": 23.66,
+      "hover_target_met": false,
+      "safety_warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "strict_pass": false,
+      "remaining_after_power_and_battery_kg": 1.87,
+      "mass_nonnegative": true,
+      "frame_mass_reserve_pass": true,
+      "strict_with_frame_reserve": false,
+      "initial_mass_metrics": {
+        "remaining_after_power_and_battery_kg": 1.12,
+        "mass_nonnegative": true,
+        "frame_mass_reserve_pass": true,
+        "strict_with_frame_reserve": false
+      }
+    }
+  },
+  "llm_catalog": {
+    "choice": {
+      "candidate_id": "C1553",
+      "battery_type": "liion",
+      "battery_capacity_mah": 12000,
+      "frame_mm": 800,
+      "reason": "选择 C1553：T-MOTOR MN5006 KV300 + T-MOTOR P18X6.1 CF + 6S + T-MOTOR FLAME 25A；单组动力质量0.16kg、最大拉力约2.996kg（按g/1000）、MaxThrustEff约13g/W，最大电流20A对25A电调为80%。按4.0kg、2200m空气密度约0.92修正，单桨悬停约等效1.09kg拉力，用给定二次曲线估算约4.3A/桨、总悬停约372W，加0.6A辅助约385W。设计6S 12Ah Li-ion，按230Wh/kg、0.85可用率约1.13kg电池、可用约220Wh，估算悬停约34min，满足25min并留海拔/风/电池老化余量；机架按18寸桨开放四旋翼取800mm，16%总重机架预留约0.64kg，动力装机约0.672kg，余量可分配给相机云台和航电，总重仍控制4.0kg。估算海拔修正后最大推重比约2.7，悬停电流利用率约17%，满足<=80%和>=1.2要求。",
+      "uncertainties": "海拔密度模型、给定曲线外推、电池压降/温升与Li-ion低温性能、实际相机云台/线缆/机架质量、18寸桨在800mm机架的间隙与振动、悬停功率和续航均为估计，需实测校核。"
+    },
+    "catalog_match": true,
+    "config": {
+      "candidate_id": "C1553",
+      "brand": "T-MOTOR",
+      "model": "MN5006 KV300",
+      "prop": "T-MOTOR P18X6.1 CF",
+      "cells": 6,
+      "esc": "T-MOTOR FLAME 25A",
+      "battery_type": "liion",
+      "capacity_mah": 12000,
+      "frame_mm": 800,
+      "unit_price_cny": null
+    },
+    "model": "deepseek-flash",
+    "response_id": "9ccd5c33-9d57-487c-abb1-90b50f6a1608",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "selection_elapsed_sec": 84.471,
+    "usage": {
+      "prompt_tokens": 176534,
+      "completion_tokens": 14074,
+      "total_tokens": 190608,
+      "prompt_tokens_details": {
+        "cached_tokens": 176000
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13693
+      },
+      "prompt_cache_hit_tokens": 176000,
+      "prompt_cache_miss_tokens": 534
+    },
+    "system_prompt_sha256": "e822ae212301d98a59ef7f5557068a8d1f609549224c1de69504e0c60c894923",
+    "evaluation": {
+      "request": {
+        "action": "calculate",
+        "frame": "QUAD",
+        "weight_mode": 0,
+        "weight": 4.0,
+        "frame_size_mm": 800.0,
+        "aero_shape": "2",
+        "aero_custom": 2.4,
+        "altitude": 2200.0,
+        "temperature": 25,
+        "aux_current": 0.6,
+        "battery_capacity": 12000.0,
+        "battery_type": "liion",
+        "battery_weight": "",
+        "brand": "T-MOTOR",
+        "model": "MN5006 KV300",
+        "voltage": 6,
+        "prop": "T-MOTOR P18X6.1 CF"
+      },
+      "raw": {
+        "success": true,
+        "result": {
+          "hover_time_min": 20.2,
+          "motor_brand": "T-MOTOR",
+          "motor_model": "MN5006 KV300",
+          "prop_model": "T-MOTOR P18X6.1 CF",
+          "esc": "T-MOTOR FLAME 25A",
+          "weight_mode_label": "整机重量（含全部部件）",
+          "implicit_frame_mass_kg": null,
+          "total_weight_kg": 4,
+          "hover_current_total_a": 30.27,
+          "hover_current_single_a": 7.42,
+          "battery_voltage_v": 21.6,
+          "battery_calc_voltage_v": 21.6,
+          "voltage_ratio": 0.9,
+          "battery_type": "liion",
+          "battery_type_label": "Li-ion（三元锂）",
+          "battery_capacity_mah": 12000,
+          "battery_cells": 6,
+          "usable_ratio_pct": 85,
+          "thrust_ratio": 2.28,
+          "current_usage_pct": 37.1,
+          "hover_throttle_pct": 76.2,
+          "hover_eff_gw": 6.12,
+          "estimated_battery_mass_kg": 1.13,
+          "battery_mass_kg": 1.13,
+          "battery_mass_source": "按能量密度估算",
+          "battery_energy_density_whkg": 230,
+          "power_combo_mass_kg": 0.67,
+          "power_combo_factor": 1.05,
+          "power_mass_kg": 1.8,
+          "basic_info": {
+            "hover_time_min": 20.22,
+            "hover_time_bar_pct": 49.1,
+            "remaining_load_kg": 0.4,
+            "remaining_load_bar_pct": 28.6,
+            "max_altitude_km": 4.81,
+            "max_altitude_bar_pct": 61.6,
+            "range_km": 10.74,
+            "range_bar_pct": 68.2,
+            "max_speed_ms": 11.7,
+            "max_speed_bar_pct": 53.8
+          },
+          "hover_perf": {
+            "time_min": 20.22,
+            "throttle_pct": 76.2,
+            "motor_current_a": 7.42,
+            "motor_rpm": 4954,
+            "motor_power_w": 115.4,
+            "battery_voltage_v": 20.6,
+            "battery_current_a": 30.3,
+            "efficiency_pct": 74.1
+          },
+          "max_perf": {
+            "time_min": 6.7,
+            "lift_n": 89.6,
+            "motor_current_a": 22.8,
+            "motor_rpm": 7486,
+            "motor_power_w": 431.7,
+            "battery_voltage_v": 22.1,
+            "battery_current_a": 92,
+            "efficiency_pct": 84.9
+          },
+          "overall_perf": {
+            "normal_time_min": 18.6,
+            "total_weight_kg": 4,
+            "remaining_load_kg": 0.4,
+            "max_altitude_km": 4.81,
+            "max_tilt_deg": 34.3,
+            "max_speed_ms": 11.7,
+            "forward_throttle_pct": 90,
+            "forward_available_thrust_kg": 4.84,
+            "forward_motor_current_a": 10.52,
+            "forward_battery_voltage_v": 20.17,
+            "forward_curve_source": "formula",
+            "range_km": 10.74,
+            "wind_level": 4
+          },
+          "math_model": {
+            "mass_kg": 4,
+            "g": 9.81,
+            "jxx": "8.296e-2",
+            "jyy": "8.296e-2",
+            "jzz": "1.398e-1",
+            "d_m": 0.4,
+            "ct": "3.644e-5",
+            "cm": "8.262e-7",
+            "cr": 653.28,
+            "wb": 21.15,
+            "jm": "1.13e-3",
+            "tm": 0.0035,
+            "cd": "1.629e-1",
+            "cmd": "2.231e-2"
+          },
+          "model_detail": {
+            "frame_mm": 800,
+            "frame_mm_est": 720,
+            "frame_mm_source": "input",
+            "aero_coef": 2.4,
+            "aero_shape_label": "一般",
+            "aero_shape_source": "preset",
+            "prop_weight_kg_est": 0.0768,
+            "motor_weight_kg_est": 0.0552,
+            "esc_weight_kg_est": 0.028,
+            "motor_radius_m_est": 0.0313,
+            "motor_resistance_ohm_est": 0.06304,
+            "battery_pack_resistance_ohm_est": 0.0336,
+            "uavprop_points_matched": 0
+          },
+          "safety_warnings": [],
+          "notices": [
+            "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+            "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+            "partial_curve_estimated"
+          ],
+          "warnings": [
+            "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+            "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+            "partial_curve_estimated"
+          ]
+        }
+      },
+      "calculated": true,
+      "battery_type_match": true,
+      "hover_time_min": 20.2,
+      "precise_hover_time_min": 20.22,
+      "hover_target_met": false,
+      "safety_warnings": [],
+      "strict_pass": false,
+      "remaining_after_power_and_battery_kg": 2.2,
+      "mass_nonnegative": true,
+      "frame_mass_reserve_pass": true,
+      "strict_with_frame_reserve": false,
+      "initial_mass_metrics": {
+        "remaining_after_power_and_battery_kg": 1.0700000000000003,
+        "mass_nonnegative": true,
+        "frame_mass_reserve_pass": true,
+        "strict_with_frame_reserve": false
+      }
+    }
+  },
+  "parser_all_fields_match": true,
+  "elapsed_sec": 95.016
+}

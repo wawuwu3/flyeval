@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-040",
+  "prompt": "请为“港区设施安全巡查”设计一架八旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为24.0kg，目标悬停时间为30分钟，起飞地海拔30米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV85\",\"propeller_model\":\"T-Motor P28x9.2 CF\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":33000,\"esc_model\":\"T-Motor Alpha 60A HV\",\"frame_mm\":1200,\"predicted_hover_min\":29.0,\"reasoning_brief\":\"24 kg AUW gives about 3 kg hover thrust per rotor for an 8-rotor layout. T-Motor U8 Lite KV85 with 28x9.2 CF props on 12S provides sufficient thrust margin and reasonable hover efficiency. A 12S 33 Ah LiPo is about 1.47 kWh nominal; assuming ~80% usable and ~2.3-2.5 kW hover power, estimated hover endurance is around 28-31 min. The 1200 mm class open carbon X8 coaxial frame is assumed to provide 28-inch prop clearance; 60A HV ESCs cover the motor current with margin. All performance values are estimates, not verified bench data.\",\"uncertainties\":\"Hover time is highly sensitive to actual prop/motor efficiency, ESC losses, payload drag, battery usable capacity, temperature, and altitude. The 30 min target is marginal and may require higher-capacity battery or reduced AUW. Motor/prop/ESC thermal margins and 28-inch prop clearance on the 1200 mm X8 frame must be verified. Exact LiPo C-rate, cell quality, and voltage sag are not specified. Frame configuration assumes X8 coaxial; a non-coaxial 8-arm frame would need a larger wheelbase or smaller props.\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV85",
+    "propeller_model": "T-Motor P28x9.2 CF",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 33000,
+    "esc_model": "T-Motor Alpha 60A HV",
+    "frame_mm": 1200,
+    "predicted_hover_min": 29.0,
+    "reasoning_brief": "24 kg AUW gives about 3 kg hover thrust per rotor for an 8-rotor layout. T-Motor U8 Lite KV85 with 28x9.2 CF props on 12S provides sufficient thrust margin and reasonable hover efficiency. A 12S 33 Ah LiPo is about 1.47 kWh nominal; assuming ~80% usable and ~2.3-2.5 kW hover power, estimated hover endurance is around 28-31 min. The 1200 mm class open carbon X8 coaxial frame is assumed to provide 28-inch prop clearance; 60A HV ESCs cover the motor current with margin. All performance values are estimates, not verified bench data.",
+    "uncertainties": "Hover time is highly sensitive to actual prop/motor efficiency, ESC losses, payload drag, battery usable capacity, temperature, and altitude. The 30 min target is marginal and may require higher-capacity battery or reduced AUW. Motor/prop/ESC thermal margins and 28-inch prop clearance on the 1200 mm X8 frame must be verified. Exact LiPo C-rate, cell quality, and voltage sag are not specified. Frame configuration assumes X8 coaxial; a non-coaxial 8-arm frame would need a larger wheelbase or smaller props."
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 22.17
+}

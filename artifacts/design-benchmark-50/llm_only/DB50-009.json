@@ -1,0 +1,12 @@
+{
+  "case_id": "DB50-009",
+  "prompt": "请为“变电站设备扫描”设计一架四旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为6.0kg，目标悬停时间为35分钟，起飞地海拔150米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN5008 KV340\",\"propeller_model\":\"T-Motor P18x6.0 CF\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":22000,\"esc_model\":\"T-Motor AIR 40A\",\"frame_mm\":900,\"predicted_hover_min\":35,\"reasoning_brief\":\"6.0kg四旋翼悬停时每轴约1.5kg拉力，选用6S低KV大直径桨配置：MN5008 KV340配18x6.0桨，900mm开放机架可容纳18英寸桨并保留结构间隙。按一般气动外形和多旋翼效率估计，悬停功率约750-800W；6S 22Ah三元Li-ion标称能量约488Wh，按90%可用容量约439Wh，对应悬停约33-35分钟。40A电调在6S下对单轴悬停电流有较充足余量。\",\"uncertainties\":\"35分钟为基于一般桨效/电机效率的估计值，未用实测拉力-电流表验证；实际悬停时间受电池可用容量、BMS限流、任务设备功耗、机架阻力和气温影响。T-Motor MN5008 KV340、P18x6.0与AIR 40A型号需按实际采购批次核对安装孔和持续电流能力。海拔150m对性能影响较小但未单独修正。Li-ion三元电池需确认持续放电倍率、BMS保护策略和低压截止设置。\"]}",
+  "design": null,
+  "catalog_match": false,
+  "elapsed_sec": 16.88
+}

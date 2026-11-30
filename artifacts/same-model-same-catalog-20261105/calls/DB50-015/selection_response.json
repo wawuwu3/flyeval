@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "http_status": 200,
+  "transport_error_code": 0,
+  "error": null,
+  "model_requested": "deepseek-v4-flash",
+  "model_returned": "deepseek-flash",
+  "response_id": "b7fbcf20-abcc-4524-bd8b-a8d9eb08c845",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "prompt_tokens": 176551,
+    "completion_tokens": 15095,
+    "total_tokens": 191646,
+    "prompt_tokens_details": {
+      "cached_tokens": 176000
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 14619
+    },
+    "prompt_cache_hit_tokens": 176000,
+    "prompt_cache_miss_tokens": 551
+  },
+  "finish_reason": "stop",
+  "elapsed_sec": 87.278,
+  "content": "{\"candidate_id\":\"C2219\",\"battery_type\":\"lipo\",\"battery_capacity_mah\":23000,\"frame_mm\":2100,\"reason\":\"选用C2219（Xoar TA8015 KV100 + 29x9.5桨 + 13S + T-MOTOR AIR 40A电调）。8桨悬停时每桨约5kg，按该行曲线估算单桨电流约8.86A，总电流约71.5A（含0.6A辅助），按13S LiPo 46.8V估算悬停功率约3.35kW；250m海拔按密度修正约3.40kW，15min约需0.85kWh。设计23Ah 13S LiPo，按0.85可用率约可提供0.94kWh（按3.7V标称）或约0.915kWh（按3.6V计算），对15min目标有约8%余量。动力质量8×0.543×1.05≈4.56kg；机架按16%总重预留6.4kg；23Ah电池约6.1kg，剩余约22.9kg给任务设备/药箱，满足40kg总重约束。最大推力按该行12540g/桨、8桨及海拔修正后仍远大于40kg，推重比>1.2；悬停电流约8.9A/桨，对40A电调约22%，对48A峰值约19%，电流利用率低。机架2100mm按29in桨八旋翼开放机架并留相邻桨尖间隙设计。\",\"uncertainties\":\"悬停功率与续航为基于tKgiAp2曲线在5kg/桨附近的估算，未计实际风场、变量施肥装置功耗与电池电压 sag；250m海拔按ISA密度约0.971修正，实际温度/湿度会改变功率；2100mm机架和22.9kg任务设备质量为设计估算，需结构复核；该行推荐电调40A而数据库MaxCurrent为48A，峰值余量有限，但目标悬停和T/W=1.2所需电流远低于40A。\"}",
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "b7fbcf20-abcc-4524-bd8b-a8d9eb08c845",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 176551,
+        "completion_tokens": 15095,
+        "total_tokens": 191646,
+        "prompt_tokens_details": {
+          "cached_tokens": 176000
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 14619
+        },
+        "prompt_cache_hit_tokens": 176000,
+        "prompt_cache_miss_tokens": 551
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 87.278,
+      "content": "{\"candidate_id\":\"C2219\",\"battery_type\":\"lipo\",\"battery_capacity_mah\":23000,\"frame_mm\":2100,\"reason\":\"选用C2219（Xoar TA8015 KV100 + 29x9.5桨 + 13S + T-MOTOR AIR 40A电调）。8桨悬停时每桨约5kg，按该行曲线估算单桨电流约8.86A，总电流约71.5A（含0.6A辅助），按13S LiPo 46.8V估算悬停功率约3.35kW；250m海拔按密度修正约3.40kW，15min约需0.85kWh。设计23Ah 13S LiPo，按0.85可用率约可提供0.94kWh（按3.7V标称）或约0.915kWh（按3.6V计算），对15min目标有约8%余量。动力质量8×0.543×1.05≈4.56kg；机架按16%总重预留6.4kg；23Ah电池约6.1kg，剩余约22.9kg给任务设备/药箱，满足40kg总重约束。最大推力按该行12540g/桨、8桨及海拔修正后仍远大于40kg，推重比>1.2；悬停电流约8.9A/桨，对40A电调约22%，对48A峰值约19%，电流利用率低。机架2100mm按29in桨八旋翼开放机架并留相邻桨尖间隙设计。\",\"uncertainties\":\"悬停功率与续航为基于tKgiAp2曲线在5kg/桨附近的估算，未计实际风场、变量施肥装置功耗与电池电压 sag；250m海拔按ISA密度约0.971修正，实际温度/湿度会改变功率；2100mm机架和22.9kg任务设备质量为设计估算，需结构复核；该行推荐电调40A而数据库MaxCurrent为48A，峰值余量有限，但目标悬停和T/W=1.2所需电流远低于40A。\"}"
+    }
+  ]
+}

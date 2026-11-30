@@ -1,0 +1,75 @@
+{
+  "case_id": "DB50-015",
+  "prompt": "请为“农田变量施肥”设计一架八旋翼无人机，用途为植保作业。包含电池和任务设备的整机起飞总重为40.0kg，目标悬停时间为15分钟，起飞地海拔250米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "selector_key": "8:1,0,40.0,15,250,5,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "candidate": {
+    "uid": "68f9fc0c572558afd05ac111ef2fdfe8",
+    "full_match": true,
+    "endurance_ratio": 0.99689069229307,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "MN801S KV120",
+      "kv": 120,
+      "voltage_s": 13,
+      "max_current_a": 45,
+      "single_max_thrust_kg": 11.65,
+      "max_thrust_efficiency_g_w": 12.44,
+      "powertrain_unit_mass_kg": 0.604,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "T-MOTOR G29X9.5",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 13S-48.1V-25C-29000mAh",
+      "cells": 13,
+      "nominal_voltage_v": 48.1,
+      "capacity_mah": 29000,
+      "selected_c": 25,
+      "required_c": 15.9,
+      "energy_wh": 1394.9,
+      "estimated_mass_kg": 7.66
+    },
+    "aircraft": {
+      "frame_mm": 2300,
+      "total_weight_kg": 40,
+      "hover_time_min": 15,
+      "payload_margin_kg": 20.9,
+      "max_forward_speed_m_s": 12.6
+    },
+    "performance": {
+      "hover_total_current_a": 98.91,
+      "hover_current_per_motor_a": 12.29,
+      "thrust_weight_ratio": 2.24,
+      "hover_efficiency_g_w": 8.64
+    },
+    "combo": "T-MOTOR|MN801S KV120|13|T-MOTOR G29X9.5|29000|lipo"
+  },
+  "engine_sha256": "1e034bfda4bc53cf9a97451dff93e38a0316fa942c7d716fba8f534e1110d444",
+  "forward": {
+    "success": true,
+    "hover_time_min": 14.8,
+    "thrust_ratio": 2.23,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 29000
+  },
+  "elapsed_sec": 2.7
+}

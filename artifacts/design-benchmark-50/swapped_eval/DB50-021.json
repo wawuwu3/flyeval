@@ -1,0 +1,259 @@
+{
+  "case_id": "DB50-021",
+  "domain": "应急救援",
+  "scenario": "洪水灾区空中搜索",
+  "task": {
+    "airframe": "4:1",
+    "allup_weight_kg": 5.0,
+    "target_hover_min": 28.0,
+    "altitude_m": 120.0
+  },
+  "substitution": {
+    "propeller_model": "T-MOTOR P18X6.1 CF",
+    "battery_type": "liion",
+    "battery_cells": 6,
+    "battery_capacity_mah": 16000
+  },
+  "flyeval_design": {
+    "uid": "603bfd5495ccfe6a736a0deccad9d93f",
+    "full_match": true,
+    "endurance_ratio": 1.0084447433727,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "MN5006 KV300",
+      "kv": 300,
+      "voltage_s": 6,
+      "max_current_a": 20,
+      "single_max_thrust_kg": 3.01,
+      "max_thrust_efficiency_g_w": 13,
+      "powertrain_unit_mass_kg": 0.16,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR FLAME 25A"
+    },
+    "propeller": {
+      "model": "T-MOTOR P18X6.1 CF",
+      "diameter_inch": 18
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 6S-21.6V-10.7C-16000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 21.6,
+      "capacity_mah": 16000,
+      "selected_c": 10.7,
+      "required_c": 5.5,
+      "energy_wh": 345.6,
+      "estimated_mass_kg": 1.5
+    },
+    "aircraft": {
+      "frame_mm": 800,
+      "total_weight_kg": 5,
+      "hover_time_min": 28.2,
+      "payload_margin_kg": 2,
+      "max_forward_speed_m_s": 12.2
+    },
+    "performance": {
+      "hover_total_current_a": 28.9,
+      "hover_current_per_motor_a": 7.07,
+      "thrust_weight_ratio": 2.31,
+      "hover_efficiency_g_w": 8.01
+    },
+    "combo": "T-MOTOR|MN5006 KV300|6|T-MOTOR P18X6.1 CF|16000|liion"
+  },
+  "flyeval_forward": {
+    "request": {
+      "action": "calculate",
+      "frame": "QUAD",
+      "weight_mode": 0,
+      "weight": 5.0,
+      "frame_size_mm": 800,
+      "aero_shape": "2",
+      "aero_custom": 2.4,
+      "altitude": 120.0,
+      "temperature": 25,
+      "aux_current": 0.6,
+      "battery_capacity": 16000,
+      "battery_type": "liion",
+      "battery_weight": "",
+      "brand": "T-MOTOR",
+      "model": "MN5006 KV300",
+      "voltage": 6,
+      "prop": "T-MOTOR P18X6.1 CF"
+    },
+    "response": {
+      "success": true,
+      "result": {
+        "hover_time_min": 28.1,
+        "motor_brand": "T-MOTOR",
+        "motor_model": "MN5006 KV300",
+        "prop_model": "T-MOTOR P18X6.1 CF",
+        "esc": "T-MOTOR FLAME 25A",
+        "weight_mode_label": "整机重量（含全部部件）",
+        "implicit_frame_mass_kg": null,
+        "total_weight_kg": 5,
+        "hover_current_total_a": 29,
+        "hover_current_single_a": 7.1,
+        "battery_voltage_v": 21.6,
+        "battery_calc_voltage_v": 21.6,
+        "voltage_ratio": 0.9,
+        "battery_type": "liion",
+        "battery_type_label": "Li-ion（三元锂）",
+        "battery_capacity_mah": 16000,
+        "battery_cells": 6,
+        "usable_ratio_pct": 85,
+        "thrust_ratio": 2.3,
+        "current_usage_pct": 35.5,
+        "hover_throttle_pct": 75.6,
+        "hover_eff_gw": 7.98,
+        "estimated_battery_mass_kg": 1.5,
+        "battery_mass_kg": 1.5,
+        "battery_mass_source": "按能量密度估算",
+        "battery_energy_density_whkg": 230,
+        "power_combo_mass_kg": 0.67,
+        "power_combo_factor": 1.05,
+        "power_mass_kg": 2.17,
+        "basic_info": {
+          "hover_time_min": 28.14,
+          "hover_time_bar_pct": 57.3,
+          "remaining_load_kg": 0.58,
+          "remaining_load_bar_pct": 36.8,
+          "max_altitude_km": 3,
+          "max_altitude_bar_pct": 50,
+          "range_km": 14.74,
+          "range_bar_pct": 74.7,
+          "max_speed_ms": 12.2,
+          "max_speed_bar_pct": 54.9
+        },
+        "hover_perf": {
+          "time_min": 28.14,
+          "throttle_pct": 75.6,
+          "motor_current_a": 7.1,
+          "motor_rpm": 4879.5,
+          "motor_power_w": 110.4,
+          "battery_voltage_v": 20.9,
+          "battery_current_a": 29,
+          "efficiency_pct": 73
+        },
+        "max_perf": {
+          "time_min": 9.2,
+          "lift_n": 112.9,
+          "motor_current_a": 22,
+          "motor_rpm": 7405.7,
+          "motor_power_w": 416.7,
+          "battery_voltage_v": 23,
+          "battery_current_a": 88.8,
+          "efficiency_pct": 81.8
+        },
+        "overall_perf": {
+          "normal_time_min": 25.3,
+          "total_weight_kg": 5,
+          "remaining_load_kg": 0.58,
+          "max_altitude_km": 3,
+          "max_tilt_deg": 38,
+          "max_speed_ms": 12.2,
+          "forward_throttle_pct": 90,
+          "forward_available_thrust_kg": 6.34,
+          "forward_motor_current_a": 10.61,
+          "forward_battery_voltage_v": 20.51,
+          "forward_curve_source": "formula",
+          "range_km": 14.74,
+          "wind_level": 4
+        },
+        "math_model": {
+          "mass_kg": 5,
+          "g": 9.81,
+          "jxx": "8.916e-2",
+          "jyy": "8.916e-2",
+          "jzz": "1.447e-1",
+          "d_m": 0.4,
+          "ct": "4.695e-5",
+          "cm": "8.275e-7",
+          "cr": 646.27,
+          "wb": 22.63,
+          "jm": "1.13e-3",
+          "tm": 0.0036,
+          "cd": "2.098e-1",
+          "cmd": "2.875e-2"
+        },
+        "model_detail": {
+          "frame_mm": 800,
+          "frame_mm_est": 720,
+          "frame_mm_source": "input",
+          "aero_coef": 2.4,
+          "aero_shape_label": "一般",
+          "aero_shape_source": "preset",
+          "prop_weight_kg_est": 0.0768,
+          "motor_weight_kg_est": 0.0552,
+          "esc_weight_kg_est": 0.028,
+          "motor_radius_m_est": 0.0313,
+          "motor_resistance_ohm_est": 0.06532,
+          "battery_pack_resistance_ohm_est": 0.0252,
+          "uavprop_points_matched": 0
+        },
+        "safety_warnings": [],
+        "notices": [
+          "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+          "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+          "partial_curve_estimated"
+        ],
+        "warnings": [
+          "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+          "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+          "partial_curve_estimated"
+        ]
+      }
+    },
+    "elapsed_sec": 0.16
+  },
+  "flyeval_metrics": {
+    "evaluated": true,
+    "hover_time_min": 28.1,
+    "normal_time_min": 25.3,
+    "hover_current_a": 29,
+    "hover_throttle_pct": 75.6,
+    "thrust_ratio": 2.3,
+    "remaining_load_kg": 0.58,
+    "curve_points": 0,
+    "warnings": [],
+    "hover_target_met": true,
+    "strict_predicted_pass": true
+  },
+  "llm_original_design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN4010 KV370",
+    "propeller_model": "T-Motor P18x6.0",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 18000,
+    "esc_model": "T-Motor Alpha 40A",
+    "frame_mm": 650,
+    "predicted_hover_min": 28.0,
+    "reasoning_brief": "5.0kg四旋翼单轴悬停升力约1.25kg；选6S MN4010 KV370配18x6.0桨，悬停约50%-60%油门；650mm开放机架可容纳18寸桨；6S 18Ah Li-ion约400Wh，按80%可用和约650-700W悬停功率估算约27-30min。",
+    "uncertainties": [
+      "悬停功率、Li-ion可用容量和整机效率未通过实测，28分钟为基于经验效率的估计",
+      "MN4010 KV370与18x6.0桨在6S下的匹配需台架验证",
+      "电池组具体电芯和PACK工艺会影响重量、内阻与放电能力",
+      "任务设备功耗未单独建模，仅按整机5.0kg含任务设备处理"
+    ]
+  },
+  "llm_motor_kept": {
+    "brand": "T-Motor",
+    "model": "MN4010 KV370"
+  },
+  "llm_esc_kept": "T-Motor Alpha 40A",
+  "llm_frame_mm_kept": 650,
+  "llm_match_status": "swapped_prop_not_tested_with_motor",
+  "llm_swapped_forward": null,
+  "llm_swapped_metrics": null
+}

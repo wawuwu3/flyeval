@@ -1,0 +1,27 @@
+{
+  "case_id": "DB50-033",
+  "prompt": "请为“野生动物远距观察”设计一架四旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为6.0kg，目标悬停时间为38分钟，起飞地海拔1600米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"type\":\"json_object\",\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN5212 KV340\",\"propeller_model\":\"T-Motor P18x6.1 CF\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":29400,\"esc_model\":\"T-Motor Alpha 40A 6S\",\"frame_mm\":900,\"predicted_hover_min\":38,\"reasoning_brief\":\"针对6.0kg四旋翼、1600m海拔和38min悬停目标，选用900mm开放碳纤维机架以容纳18英寸桨并降低盘载荷；T-Motor MN5212 KV340配P18x6.1在6S下可提供约1.5kg/轴悬停推力且效率较高；电池采用6S7P Molicel P42A三元Li-ion，约29.4Ah/652Wh，按90%可用容量和海拔带来的约8-12%功率增加估算，悬停功率约0.82-0.88kW，对应约38min量级。\",\"uncertainties\":\"电机-桨实际效率、Li-ion pack内阻与可用容量、1600m环境温度和密度、整机6.0kg重心/气动干扰均未实测；38min为估计值，实际可能落在34-41min。ESC与电机持续电流余量需按试飞温升复核。\"}",
+  "design": {
+    "type": "json_object",
+    "motor_brand": "T-Motor",
+    "motor_model": "MN5212 KV340",
+    "propeller_model": "T-Motor P18x6.1 CF",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 29400,
+    "esc_model": "T-Motor Alpha 40A 6S",
+    "frame_mm": 900,
+    "predicted_hover_min": 38,
+    "reasoning_brief": "针对6.0kg四旋翼、1600m海拔和38min悬停目标，选用900mm开放碳纤维机架以容纳18英寸桨并降低盘载荷；T-Motor MN5212 KV340配P18x6.1在6S下可提供约1.5kg/轴悬停推力且效率较高；电池采用6S7P Molicel P42A三元Li-ion，约29.4Ah/652Wh，按90%可用容量和海拔带来的约8-12%功率增加估算，悬停功率约0.82-0.88kW，对应约38min量级。",
+    "uncertainties": "电机-桨实际效率、Li-ion pack内阻与可用容量、1600m环境温度和密度、整机6.0kg重心/气动干扰均未实测；38min为估计值，实际可能落在34-41min。ESC与电机持续电流余量需按试飞温升复核。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 18.64
+}

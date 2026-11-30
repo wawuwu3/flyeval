@@ -1,0 +1,75 @@
+{
+  "case_id": "DB50-050",
+  "prompt": "请为“长时悬停环境观测试验”设计一架八旋翼无人机，用途为悬停续航。包含电池和任务设备的整机起飞总重为26.0kg，目标悬停时间为45分钟，起飞地海拔300米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "selector_key": "8:1,0,26.0,45,300,0,2,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "candidate": {
+    "uid": "d4863dd6d1726947c4fb83b910919555",
+    "full_match": true,
+    "endurance_ratio": 0.99544357796704,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 lite L KV95",
+      "kv": 95,
+      "voltage_s": 13,
+      "max_current_a": 38,
+      "single_max_thrust_kg": 8.47,
+      "max_thrust_efficiency_g_w": 13.89,
+      "powertrain_unit_mass_kg": 0.28,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "G29X9.5",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 13S-46.8V-10.7C-63000mAh",
+      "cells": 13,
+      "nominal_voltage_v": 46.8,
+      "capacity_mah": 63000,
+      "selected_c": 10.7,
+      "required_c": 3.9,
+      "energy_wh": 2948.4,
+      "estimated_mass_kg": 12.82
+    },
+    "aircraft": {
+      "frame_mm": 2300,
+      "total_weight_kg": 26,
+      "hover_time_min": 44.8,
+      "payload_margin_kg": 6.7,
+      "max_forward_speed_m_s": 11.2
+    },
+    "performance": {
+      "hover_total_current_a": 71.73,
+      "hover_current_per_motor_a": 8.89,
+      "thrust_weight_ratio": 2.5,
+      "hover_efficiency_g_w": 7.75
+    },
+    "combo": "T-MOTOR|U8 lite L KV95|13|G29X9.5|63000|liion"
+  },
+  "engine_sha256": "1e034bfda4bc53cf9a97451dff93e38a0316fa942c7d716fba8f534e1110d444",
+  "forward": {
+    "success": true,
+    "hover_time_min": 44.4,
+    "thrust_ratio": 2.49,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 63000
+  },
+  "elapsed_sec": 2.92
+}

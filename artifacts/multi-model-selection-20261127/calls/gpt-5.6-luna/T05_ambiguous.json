@@ -1,0 +1,229 @@
+{
+  "initial": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 4.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": null,
+      "altitude_m": 100,
+      "battery": "liion"
+    },
+    "clarify_fields": [
+      "endurance_basis"
+    ],
+    "priorities": [
+      "safety",
+      "payload"
+    ]
+  },
+  "final": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 4.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 100,
+      "battery": "liion"
+    },
+    "clarify_fields": [],
+    "priorities": [
+      "safety",
+      "payload"
+    ]
+  },
+  "response": {
+    "success": true,
+    "model_requested": "gpt-5.6-luna",
+    "model_returned": "gpt-5.6-luna",
+    "response_id": "resp_004be5473d90dda6016b092286cfc887d1983c59e4e2b064d3",
+    "usage": {
+      "input_tokens": 5040,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 71,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 5111,
+      "attribution": {
+        "items": {
+          "msg_004be5473d90dda6016b092286d00087d1a22fd7fdd74f66fd": {
+            "input_tokens": 82,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 82,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_004be5473d90dda6016b092286d00087d1b96830c9c45ec124": {
+            "input_tokens": 290,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 290,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_004be5473d90dda6016b09228727a887d1bb492290b69fb155": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 71,
+            "content": [
+              {
+                "input_tokens": 2,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 71
+              }
+            ]
+          }
+        },
+        "request_fields": {
+          "instructions": {
+            "input_tokens": 4666,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      }
+    },
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":4.5,\"mass_basis\":\"all_up\",\"endurance_min\":25,\"endurance_basis\":null,\"altitude_m\":100,\"battery\":\"liion\"},\"clarify_fields\":[\"endurance_basis\"],\"priorities\":[\"safety\",\"payload\"]}",
+    "finish_reason": "completed",
+    "elapsed_sec": 2.718
+  },
+  "clarification_reply": "补充确认。要求悬停至少25分钟。",
+  "followup": {
+    "success": true,
+    "model_requested": "gpt-5.6-luna",
+    "model_returned": "gpt-5.6-luna",
+    "response_id": "resp_09ce23705d3a1181016b09228b280c87d19b8be2753eab7af6",
+    "usage": {
+      "input_tokens": 5126,
+      "input_tokens_details": {
+        "cached_tokens": 4864,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 89,
+      "output_tokens_details": {
+        "reasoning_tokens": 20
+      },
+      "total_tokens": 5215,
+      "attribution": {
+        "items": {
+          "msg_09ce23705d3a1181016b09228b285087d19598c5d07c1b8407": {
+            "input_tokens": 82,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 82,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_09ce23705d3a1181016b09228b285087d1a59af94784844f4a": {
+            "input_tokens": 70,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 70,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_09ce23705d3a1181016b09228b285087d1a6d391f6ff676917": {
+            "input_tokens": 290,
+            "cached_tokens": 198,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 290,
+                "cached_tokens": 198,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_09ce23705d3a1181016b09228b285087d1ad87c38a358563f3": {
+            "input_tokens": 16,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 16,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_09ce23705d3a1181016b09228ccda887d1882169982c4d4205": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 69,
+            "content": [
+              {
+                "input_tokens": 0,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 69
+              }
+            ]
+          },
+          "rs_09ce23705d3a1181016b09228ca43887d1913ce6cadec9d914": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 20
+          }
+        },
+        "request_fields": {
+          "instructions": {
+            "input_tokens": 4666,
+            "cached_tokens": 4666,
+            "cache_write_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      }
+    },
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":4.5,\"mass_basis\":\"all_up\",\"endurance_min\":25,\"endurance_basis\":\"hover\",\"altitude_m\":100,\"battery\":\"liion\"},\"clarify_fields\":[],\"priorities\":[\"safety\",\"payload\"]}",
+    "finish_reason": "completed",
+    "elapsed_sec": 5.898
+  }
+}

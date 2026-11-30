@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-010",
+  "prompt": "请为“山区长时间定点观测”设计一架六旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为14.0kg，目标悬停时间为40分钟，起飞地海拔2400米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8II KV85\",\"propeller_model\":\"T-Motor CF 28×9.2\",\"voltage_s\":12,\"battery_type\":\"liion\",\"battery_capacity_mah\":24000,\"esc_model\":\"T-Motor ALPHA 60A 12S ESC\",\"frame_mm\":1500,\"predicted_hover_min\":38,\"reasoning_brief\":\"按14.0kg六旋翼、海拔2400m空气密度约0.79倍海平面估算，单桨悬停拉力约2.33kg。选用T-Motor U8II KV85配28英寸桨，降低盘载并匹配12S Li-ion三元电池；12S 24Ah约1.07kWh，按80%~85%可用容量估算可支撑约38分钟悬停并留少量余量。1500mm轴距开放机架可容纳28英寸桨并保持基本桨间距。悬停时间与功率为估算值，不是实测数据。\",\"uncertainties\":\"未使用外部数据库核对T-Motor U8II KV85与28×9.2桨在2400m海拔的实测拉力/效率曲线；12S 24Ah三元Li-ion包的实际能量密度、内阻、电压 sag、C-rate和BMS限流会影响可用容量；整机14.0kg的配重分布、任务设备功耗、线损、电调效率、桨间距与气动干扰均未实测；predicted_hover_min为保守估计，需地面拉力测试和悬停试飞验证，建议预留20%以上电量并控制最大电流。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8II KV85",
+    "propeller_model": "T-Motor CF 28×9.2",
+    "voltage_s": 12,
+    "battery_type": "liion",
+    "battery_capacity_mah": 24000,
+    "esc_model": "T-Motor ALPHA 60A 12S ESC",
+    "frame_mm": 1500,
+    "predicted_hover_min": 38,
+    "reasoning_brief": "按14.0kg六旋翼、海拔2400m空气密度约0.79倍海平面估算，单桨悬停拉力约2.33kg。选用T-Motor U8II KV85配28英寸桨，降低盘载并匹配12S Li-ion三元电池；12S 24Ah约1.07kWh，按80%~85%可用容量估算可支撑约38分钟悬停并留少量余量。1500mm轴距开放机架可容纳28英寸桨并保持基本桨间距。悬停时间与功率为估算值，不是实测数据。",
+    "uncertainties": "未使用外部数据库核对T-Motor U8II KV85与28×9.2桨在2400m海拔的实测拉力/效率曲线；12S 24Ah三元Li-ion包的实际能量密度、内阻、电压 sag、C-rate和BMS限流会影响可用容量；整机14.0kg的配重分布、任务设备功耗、线损、电调效率、桨间距与气动干扰均未实测；predicted_hover_min为保守估计，需地面拉力测试和悬停试飞验证，建议预留20%以上电量并控制最大电流。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 19.84
+}

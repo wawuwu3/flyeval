@@ -1,0 +1,1091 @@
+{
+  "request": {
+    "key": "6:1,1,5.6,32,1700,8,2,9"
+  },
+  "response": {
+    "success": true,
+    "warning": "",
+    "mission": {
+      "axes": 6,
+      "props_per_axis": 1,
+      "weight_mode": 1,
+      "total_weight": 5.6,
+      "hover_time": 32,
+      "altitude": 1700,
+      "design_purpose": 8,
+      "battery_type": 2,
+      "data_select": 9,
+      "aero_shape": "2",
+      "aero_coef": 2.4,
+      "battery_type_key": "liion"
+    },
+    "preference": {
+      "profile": "reconnaissance",
+      "source": "profile",
+      "ranking": "weighted",
+      "weights": {
+        "endurance": 0.3,
+        "payload": 0.08,
+        "efficiency": 0.15,
+        "current_margin": 0.17,
+        "thrust_margin": 0.12,
+        "lightweight": 0.1,
+        "voltage_conservative": 0,
+        "speed": 0.08,
+        "cost_effectiveness": 0
+      }
+    },
+    "search": {
+      "exhaustive": false,
+      "fetched_count": 100,
+      "evaluated_count": 100
+    },
+    "candidates": [
+      {
+        "uid": "d4863dd6d1726947c4fb83b910919555",
+        "full_match": true,
+        "endurance_ratio": 1.0856456785473,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "U8 lite L KV95",
+          "kv": 95,
+          "voltage_s": 13,
+          "max_current_a": 38,
+          "single_max_thrust_kg": 7.54,
+          "max_thrust_efficiency_g_w": 13.89,
+          "powertrain_unit_mass_kg": 0.28,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 505.1,
+          "display_set_price_cny": 3030.6,
+          "prediction": {
+            "unit_price_cny": 505.1,
+            "set_price_cny": 3030.6,
+            "reference_lower_cny": 338.97,
+            "reference_upper_cny": 752.42,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "G29X9.5",
+          "diameter_inch": 29
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 13S-46.8V-10.7C-49000mAh",
+          "cells": 13,
+          "nominal_voltage_v": 46.8,
+          "capacity_mah": 49000,
+          "selected_c": 10.7,
+          "required_c": 3.9,
+          "energy_wh": 2293.2,
+          "estimated_mass_kg": 9.97
+        },
+        "aircraft": {
+          "frame_mm": 1800,
+          "estimated_price_cny": 18318.76,
+          "price_breakdown": {
+            "motor_set_cny": 3030.6,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 1568.34,
+            "battery_cny": 3972.13,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 20.67,
+          "hover_time_min": 34.7,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 11.2
+        },
+        "performance": {
+          "hover_total_current_a": 71.93,
+          "hover_current_per_motor_a": 11.89,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 6.14
+        },
+        "combo": "T-MOTOR|U8 lite L KV95|13|G29X9.5|49000|liion"
+      },
+      {
+        "uid": "fb0ed7b28ccfa98ee367e7bcca274e08",
+        "full_match": true,
+        "endurance_ratio": 1.1000243727531,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "U8 lite L KV110",
+          "kv": 110,
+          "voltage_s": 13,
+          "max_current_a": 45.8,
+          "single_max_thrust_kg": 9.7,
+          "max_thrust_efficiency_g_w": 11.58,
+          "powertrain_unit_mass_kg": 0.282,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 505.03,
+          "display_set_price_cny": 3030.18,
+          "prediction": {
+            "unit_price_cny": 505.03,
+            "set_price_cny": 3030.18,
+            "reference_lower_cny": 338.92,
+            "reference_upper_cny": 752.32,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "G29X9.5",
+          "diameter_inch": 29
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 13S-46.8V-10.7C-74000mAh",
+          "cells": 13,
+          "nominal_voltage_v": 46.8,
+          "capacity_mah": 74000,
+          "selected_c": 10.7,
+          "required_c": 4,
+          "energy_wh": 3463.2,
+          "estimated_mass_kg": 15.06
+        },
+        "aircraft": {
+          "frame_mm": 1800,
+          "estimated_price_cny": 20867.45,
+          "price_breakdown": {
+            "motor_set_cny": 3030.18,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 1568.34,
+            "battery_cny": 5388.49,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 26.6,
+          "hover_time_min": 35.2,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 12.8
+        },
+        "performance": {
+          "hover_total_current_a": 107.21,
+          "hover_current_per_motor_a": 17.77,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 5.3
+        },
+        "combo": "T-MOTOR|U8 lite L KV110|13|G29X9.5|74000|liion"
+      },
+      {
+        "uid": "4f547107d1fd495ae949f55db8a6fdaa",
+        "full_match": true,
+        "endurance_ratio": 1.2151962226244,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN1005 V2.0 KV100",
+          "kv": 100,
+          "voltage_s": 13,
+          "max_current_a": 47,
+          "single_max_thrust_kg": 10.71,
+          "max_thrust_efficiency_g_w": 11.65,
+          "powertrain_unit_mass_kg": 0.425,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 504.95,
+          "display_set_price_cny": 3029.7,
+          "prediction": {
+            "unit_price_cny": 504.95,
+            "set_price_cny": 3029.7,
+            "reference_lower_cny": 338.87,
+            "reference_upper_cny": 752.2,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "T-MOTOR G32X11",
+          "diameter_inch": 32
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 13S-46.8V-10.7C-81000mAh",
+          "cells": 13,
+          "nominal_voltage_v": 46.8,
+          "capacity_mah": 81000,
+          "selected_c": 10.7,
+          "required_c": 4.3,
+          "energy_wh": 3790.8,
+          "estimated_mass_kg": 16.48
+        },
+        "aircraft": {
+          "frame_mm": 2000,
+          "estimated_price_cny": 32903.75,
+          "price_breakdown": {
+            "motor_set_cny": 3029.7,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 7883.04,
+            "battery_cny": 5761.1,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 29.39,
+          "hover_time_min": 38.9,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 12.1
+        },
+        "performance": {
+          "hover_total_current_a": 106.23,
+          "hover_current_per_motor_a": 17.61,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 5.91
+        },
+        "combo": "T-MOTOR|MN1005 V2.0 KV100|13|T-MOTOR G32X11|81000|liion"
+      },
+      {
+        "uid": "e152844ef669e99642f38caf30028fdb",
+        "full_match": true,
+        "endurance_ratio": 1.079160049134,
+        "motor": {
+          "brand": "HobbyWing",
+          "model": "M8108 UL Light KV85",
+          "kv": 85,
+          "voltage_s": 12,
+          "max_current_a": 20.8,
+          "single_max_thrust_kg": 6.34,
+          "max_thrust_efficiency_g_w": 17.1,
+          "powertrain_unit_mass_kg": 0.424,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 427.71,
+          "display_set_price_cny": 2566.26,
+          "prediction": {
+            "unit_price_cny": 427.71,
+            "set_price_cny": 2566.26,
+            "reference_lower_cny": 286.98,
+            "reference_upper_cny": 637.22,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing Xrotor Pro HV 80A"
+        },
+        "propeller": {
+          "model": "ML 30X9.8",
+          "diameter_inch": 30
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 12S-43.2V-10.7C-37000mAh",
+          "cells": 12,
+          "nominal_voltage_v": 43.2,
+          "capacity_mah": 37000,
+          "selected_c": 10.7,
+          "required_c": 4,
+          "energy_wh": 1598.4,
+          "estimated_mass_kg": 6.95
+        },
+        "aircraft": {
+          "frame_mm": 1900,
+          "estimated_price_cny": 17010.94,
+          "price_breakdown": {
+            "motor_set_cny": 2566.26,
+            "esc_set_cny": 2190,
+            "propeller_set_cny": 1652.94,
+            "battery_cny": 3041.32,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 18.11,
+          "hover_time_min": 34.5,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 9.7
+        },
+        "performance": {
+          "hover_total_current_a": 54.64,
+          "hover_current_per_motor_a": 9.01,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 7.67
+        },
+        "combo": "HobbyWing|M8108 UL Light KV85|12|ML 30X9.8|37000|liion"
+      },
+      {
+        "uid": "1be0b32adc39aebc939c7e0674efa52b",
+        "full_match": true,
+        "endurance_ratio": 1.1454130827933,
+        "motor": {
+          "brand": "HobbyWing",
+          "model": "M8108 UL Light KV100",
+          "kv": 100,
+          "voltage_s": 12,
+          "max_current_a": 33.8,
+          "single_max_thrust_kg": 8.02,
+          "max_thrust_efficiency_g_w": 14.5,
+          "powertrain_unit_mass_kg": 0.449,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 429.51,
+          "display_set_price_cny": 2577.06,
+          "prediction": {
+            "unit_price_cny": 429.51,
+            "set_price_cny": 2577.06,
+            "reference_lower_cny": 288.19,
+            "reference_upper_cny": 639.89,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing Xrotor Pro HV 80A"
+        },
+        "propeller": {
+          "model": "GP 29X9.5",
+          "diameter_inch": 29
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 12S-43.2V-10.7C-58000mAh",
+          "cells": 12,
+          "nominal_voltage_v": 43.2,
+          "capacity_mah": 58000,
+          "selected_c": 10.7,
+          "required_c": 4.1,
+          "energy_wh": 2505.6,
+          "estimated_mass_kg": 10.89
+        },
+        "aircraft": {
+          "frame_mm": 1800,
+          "estimated_price_cny": 19037.75,
+          "price_breakdown": {
+            "motor_set_cny": 2577.06,
+            "esc_set_cny": 2190,
+            "propeller_set_cny": 1568.34,
+            "battery_cny": 4241.13,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 22.93,
+          "hover_time_min": 36.7,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 11.6
+        },
+        "performance": {
+          "hover_total_current_a": 80.7,
+          "hover_current_per_motor_a": 13.35,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 6.58
+        },
+        "combo": "HobbyWing|M8108 UL Light KV100|12|GP 29X9.5|58000|liion"
+      },
+      {
+        "uid": "6ed00d28f7fab50567b7c1f5dec2d61b",
+        "full_match": true,
+        "endurance_ratio": 1.1756223436743,
+        "motor": {
+          "brand": "HobbyWing",
+          "model": "M8110 Light KV110",
+          "kv": 110,
+          "voltage_s": 12,
+          "max_current_a": 39.2,
+          "single_max_thrust_kg": 9.65,
+          "max_thrust_efficiency_g_w": 13.7,
+          "powertrain_unit_mass_kg": 0.488,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 428.72,
+          "display_set_price_cny": 2572.32,
+          "prediction": {
+            "unit_price_cny": 428.72,
+            "set_price_cny": 2572.32,
+            "reference_lower_cny": 287.66,
+            "reference_upper_cny": 638.71,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing Xrotor Pro HV 80A"
+        },
+        "propeller": {
+          "model": "ML 30X9.8",
+          "diameter_inch": 30
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 12S-43.2V-10.7C-77000mAh",
+          "cells": 12,
+          "nominal_voltage_v": 43.2,
+          "capacity_mah": 77000,
+          "selected_c": 10.7,
+          "required_c": 3.6,
+          "energy_wh": 3326.4,
+          "estimated_mass_kg": 14.46
+        },
+        "aircraft": {
+          "frame_mm": 1900,
+          "estimated_price_cny": 20961.85,
+          "price_breakdown": {
+            "motor_set_cny": 2572.32,
+            "esc_set_cny": 2190,
+            "propeller_set_cny": 1652.94,
+            "battery_cny": 5230.21,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 27.58,
+          "hover_time_min": 37.6,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 12.1
+        },
+        "performance": {
+          "hover_total_current_a": 104.39,
+          "hover_current_per_motor_a": 17.3,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 6.12
+        },
+        "combo": "HobbyWing|M8110 Light KV110|12|ML 30X9.8|77000|liion"
+      },
+      {
+        "uid": "367af8eba634324cc9eb09ba7f980219",
+        "full_match": true,
+        "endurance_ratio": 0.99178130862265,
+        "motor": {
+          "brand": "Xoar",
+          "model": "TA6015 KV250",
+          "kv": 250,
+          "voltage_s": 6,
+          "max_current_a": 49,
+          "single_max_thrust_kg": 6.23,
+          "max_thrust_efficiency_g_w": 18.1,
+          "powertrain_unit_mass_kg": 0.381,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 416.13,
+          "display_set_price_cny": 2496.78,
+          "prediction": {
+            "unit_price_cny": 416.13,
+            "set_price_cny": 2496.78,
+            "reference_lower_cny": 279.2,
+            "reference_upper_cny": 619.96,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "Xoar PJP-T-L 26X9.2",
+          "diameter_inch": 26
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 6S-21.6V-10.7C-68000mAh",
+          "cells": 6,
+          "nominal_voltage_v": 21.6,
+          "capacity_mah": 68000,
+          "selected_c": 10.7,
+          "required_c": 5,
+          "energy_wh": 1468.8,
+          "estimated_mass_kg": 6.39
+        },
+        "aircraft": {
+          "frame_mm": 1600,
+          "estimated_price_cny": 16771.86,
+          "price_breakdown": {
+            "motor_set_cny": 2496.78,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 2358,
+            "battery_cny": 2856.9,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 17.08,
+          "hover_time_min": 31.7,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 10.9
+        },
+        "performance": {
+          "hover_total_current_a": 109.27,
+          "hover_current_per_motor_a": 18.11,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 7.24
+        },
+        "combo": "Xoar|TA6015 KV250|6|Xoar PJP-T-L 26X9.2|68000|liion"
+      },
+      {
+        "uid": "7231e916b75c8d005c8632b7b748d8bf",
+        "full_match": true,
+        "endurance_ratio": 1.2564400662353,
+        "motor": {
+          "brand": "Xoar",
+          "model": "TA8015 KV100",
+          "kv": 100,
+          "voltage_s": 13,
+          "max_current_a": 48,
+          "single_max_thrust_kg": 11.08,
+          "max_thrust_efficiency_g_w": 18.97,
+          "powertrain_unit_mass_kg": 0.543,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 430.39,
+          "display_set_price_cny": 2582.34,
+          "prediction": {
+            "unit_price_cny": 430.39,
+            "set_price_cny": 2582.34,
+            "reference_lower_cny": 288.78,
+            "reference_upper_cny": 641.2,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "Xoar PJP-T-L 29X9.5",
+          "diameter_inch": 29
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 13S-46.8V-10.7C-81000mAh",
+          "cells": 13,
+          "nominal_voltage_v": 46.8,
+          "capacity_mah": 81000,
+          "selected_c": 10.7,
+          "required_c": 4.5,
+          "energy_wh": 3790.8,
+          "estimated_mass_kg": 16.48
+        },
+        "aircraft": {
+          "frame_mm": 1800,
+          "estimated_price_cny": 23115.28,
+          "price_breakdown": {
+            "motor_set_cny": 2582.34,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 2892.36,
+            "battery_cny": 5761.1,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 30.39,
+          "hover_time_min": 40.2,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 13.7
+        },
+        "performance": {
+          "hover_total_current_a": 102.75,
+          "hover_current_per_motor_a": 17.02,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 6.32
+        },
+        "combo": "Xoar|TA8015 KV100|13|Xoar PJP-T-L 29X9.5|81000|liion"
+      },
+      {
+        "uid": "f59826e84881c67f18b17ab1859c8c43",
+        "full_match": true,
+        "endurance_ratio": 1.0216156259323,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "U8 II lite- KV100",
+          "kv": 100,
+          "voltage_s": 13,
+          "max_current_a": 31,
+          "single_max_thrust_kg": 7.49,
+          "max_thrust_efficiency_g_w": 12.33,
+          "powertrain_unit_mass_kg": 0.324,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 504.44,
+          "display_set_price_cny": 3026.64,
+          "prediction": {
+            "unit_price_cny": 504.44,
+            "set_price_cny": 3026.64,
+            "reference_lower_cny": 338.53,
+            "reference_upper_cny": 751.44,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "G27X8.8",
+          "diameter_inch": 27
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 13S-46.8V-10.7C-47000mAh",
+          "cells": 13,
+          "nominal_voltage_v": 46.8,
+          "capacity_mah": 47000,
+          "selected_c": 10.7,
+          "required_c": 4.2,
+          "energy_wh": 2199.6,
+          "estimated_mass_kg": 9.56
+        },
+        "aircraft": {
+          "frame_mm": 1700,
+          "estimated_price_cny": 17930.32,
+          "price_breakdown": {
+            "motor_set_cny": 3026.64,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 1477.08,
+            "battery_cny": 3851.55,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 20.54,
+          "hover_time_min": 32.7,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 11.8
+        },
+        "performance": {
+          "hover_total_current_a": 73.32,
+          "hover_current_per_motor_a": 12.12,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 5.98
+        },
+        "combo": "T-MOTOR|U8 II lite- KV100|13|G27X8.8|47000|liion"
+      },
+      {
+        "uid": "28389dcbfd33c706daf3503fb94444d8",
+        "full_match": true,
+        "endurance_ratio": 1.0227767412485,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "U8 lite KV100",
+          "kv": 100,
+          "voltage_s": 13,
+          "max_current_a": 29.3,
+          "single_max_thrust_kg": 7.21,
+          "max_thrust_efficiency_g_w": 13.28,
+          "powertrain_unit_mass_kg": 0.329,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 504.44,
+          "display_set_price_cny": 3026.64,
+          "prediction": {
+            "unit_price_cny": 504.44,
+            "set_price_cny": 3026.64,
+            "reference_lower_cny": 338.53,
+            "reference_upper_cny": 751.44,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "T-MOTOR G27X8.8CF",
+          "diameter_inch": 27
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 13S-46.8V-10.7C-44000mAh",
+          "cells": 13,
+          "nominal_voltage_v": 46.8,
+          "capacity_mah": 44000,
+          "selected_c": 10.7,
+          "required_c": 4.2,
+          "energy_wh": 2059.2,
+          "estimated_mass_kg": 8.95
+        },
+        "aircraft": {
+          "frame_mm": 1700,
+          "estimated_price_cny": 43261.18,
+          "price_breakdown": {
+            "motor_set_cny": 3026.64,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 15733.2,
+            "battery_cny": 3668.13,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 19.78,
+          "hover_time_min": 32.7,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 11.5
+        },
+        "performance": {
+          "hover_total_current_a": 68.56,
+          "hover_current_per_motor_a": 11.33,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 6.17
+        },
+        "combo": "T-MOTOR|U8 lite KV100|13|T-MOTOR G27X8.8CF|44000|liion"
+      },
+      {
+        "uid": "68f9fc0c572558afd05ac111ef2fdfe8",
+        "full_match": true,
+        "endurance_ratio": 1.3202895640044,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN801S KV120",
+          "kv": 120,
+          "voltage_s": 13,
+          "max_current_a": 45,
+          "single_max_thrust_kg": 10.33,
+          "max_thrust_efficiency_g_w": 12.44,
+          "powertrain_unit_mass_kg": 0.604,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 502.13,
+          "display_set_price_cny": 3012.78,
+          "prediction": {
+            "unit_price_cny": 502.13,
+            "set_price_cny": 3012.78,
+            "reference_lower_cny": 336.97,
+            "reference_upper_cny": 747.99,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "T-MOTOR G29X9.5",
+          "diameter_inch": 29
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 13S-46.8V-10.7C-71000mAh",
+          "cells": 13,
+          "nominal_voltage_v": 46.8,
+          "capacity_mah": 71000,
+          "selected_c": 10.7,
+          "required_c": 5.2,
+          "energy_wh": 3322.8,
+          "estimated_mass_kg": 14.45
+        },
+        "aircraft": {
+          "frame_mm": 1800,
+          "estimated_price_cny": 29902.1,
+          "price_breakdown": {
+            "motor_set_cny": 3012.78,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 6767.46,
+            "battery_cny": 5226.02,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 28.32,
+          "hover_time_min": 42.2,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 13.2
+        },
+        "performance": {
+          "hover_total_current_a": 85.71,
+          "hover_current_per_motor_a": 14.18,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 7.06
+        },
+        "combo": "T-MOTOR|MN801S KV120|13|T-MOTOR G29X9.5|71000|liion"
+      },
+      {
+        "uid": "ac2d94fdda55c9132416826d94468eb6",
+        "full_match": true,
+        "endurance_ratio": 1.1398140271819,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN1005 V2.0 KV100",
+          "kv": 100,
+          "voltage_s": 13,
+          "max_current_a": 47,
+          "single_max_thrust_kg": 9.99,
+          "max_thrust_efficiency_g_w": 11.89,
+          "powertrain_unit_mass_kg": 0.426,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 504.95,
+          "display_set_price_cny": 3029.7,
+          "prediction": {
+            "unit_price_cny": 504.95,
+            "set_price_cny": 3029.7,
+            "reference_lower_cny": 338.87,
+            "reference_upper_cny": 752.2,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "T-MOTOR G30X10.5",
+          "diameter_inch": 30
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 13S-46.8V-10.7C-72000mAh",
+          "cells": 13,
+          "nominal_voltage_v": 46.8,
+          "capacity_mah": 72000,
+          "selected_c": 10.7,
+          "required_c": 4,
+          "energy_wh": 3369.6,
+          "estimated_mass_kg": 14.65
+        },
+        "aircraft": {
+          "frame_mm": 1900,
+          "estimated_price_cny": 30687.68,
+          "price_breakdown": {
+            "motor_set_cny": 3029.7,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 7132.62,
+            "battery_cny": 5280.37,
+            "size_factor": 1.8,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 27.39,
+          "hover_time_min": 36.5,
+          "payload_margin_kg": 5.6,
+          "max_forward_speed_m_s": 12.3
+        },
+        "performance": {
+          "hover_total_current_a": 100.67,
+          "hover_current_per_motor_a": 16.68,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 5.81
+        },
+        "combo": "T-MOTOR|MN1005 V2.0 KV100|13|T-MOTOR G30X10.5|72000|liion"
+      }
+    ]
+  },
+  "elapsed_sec": 13.169141700025648
+}

@@ -1,0 +1,52 @@
+{
+  "frozen_utc": "2026-11-16T08:51:20.379034+00:00",
+  "source_sha256": "d0f83f64a57806b1f9db8f90e9416e88a0574c60cb783f8bfaa7b6869bd16b48",
+  "frozen_scorer_sha256": "343c01d943b4545e1f880242654b5af4f950369c99838a574d4e5bf625cffe22",
+  "benchmark_sha256": "95ece6af9d727afd2b27677b7ae7a451773db16e9e9aa2602ebb7c0ac2f36c90",
+  "parent_manifest_sha256": "ae41984590057ff2d7477713b937f89f514ed96fecda5ee962372992930da027",
+  "prompt_sha256": {
+    "full": "53285ef373e4ade9fbfeea01fb83a81723794db29783f41fad0e8c830cbd7734",
+    "no_semantics": "cbfde13d5c2a26ac76b0a14944ab14ebfbd341085277159b8fcbdf2432b3471c",
+    "no_units": "173a8559c4ef6385b3ef58f7c313e04fca83208f610ce6a5c1a174baaa9dd4b6",
+    "no_policy": "50f8b06bbd79e568a03e59fdbd54ebb9e196c37809154b27e2d0345d2281d363"
+  },
+  "arms": [
+    "full",
+    "no_semantics",
+    "no_units",
+    "no_policy"
+  ],
+  "removed_rule_numbers": {
+    "full": [],
+    "no_semantics": [
+      2,
+      4,
+      5,
+      6
+    ],
+    "no_units": [
+      3
+    ],
+    "no_policy": [
+      1,
+      7,
+      8,
+      9
+    ]
+  },
+  "tasks": 80,
+  "semantic_groups": 16,
+  "repeats_per_arm": 1,
+  "temperature": 0.1,
+  "model": {
+    "success": true,
+    "model": "deepseek-v4-flash",
+    "endpoint_host": "api.deepseek.com"
+  },
+  "primary": "strict pass after same unchanged generic validator",
+  "secondary": "raw output, per-category pass, field accuracy, overclarification, false-ready",
+  "comparison": "full method rerun interleaved with all ablation arms",
+  "retry": "one retry only for transport/API failure; malformed JSON is a failure",
+  "interpretation": "follow-up explanatory analysis on an already inspected synthetic benchmark",
+  "clarification": "old fixed-answer results retained separately; no causal ablation claim"
+}

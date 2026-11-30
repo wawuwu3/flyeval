@@ -1,0 +1,106 @@
+{
+  "case_id": "DB50-019",
+  "prompt": "请为“仓储园区短程搬运”设计一架八旋翼无人机，用途为货运运输。包含电池和任务设备的整机起飞总重为30.0kg，目标悬停时间为18分钟，起飞地海拔80米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "8:1",
+    "weight_sign": 0,
+    "total_weight": 30,
+    "hover_time": 18,
+    "altitude": 80,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 6,
+    "battery_type": "lipo",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "medium",
+      "payload": "high",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "low",
+      "cost_effectiveness": "off"
+    },
+    "total_weight_min": 28,
+    "total_weight_max": 32,
+    "reasoning_brief": "按用户明确给定的八旋翼仓储园区货运任务，整机起飞总重30kg（含电池与任务设备）、悬停18min、起飞海拔80m、普通开放机架与一般气动外形、LiPo电池；短程搬运按0.5km单程估计，离地飞行高度未给出取null。",
+    "flight_distance_km": 0.5,
+    "flight_distance_kind": "one_way"
+  },
+  "candidate": {
+    "uid": "e152844ef669e99642f38caf30028fdb",
+    "full_match": true,
+    "endurance_ratio": 1.0087798397434,
+    "motor": {
+      "brand": "HobbyWing",
+      "model": "M8108 UL Light KV85",
+      "kv": 85,
+      "voltage_s": 12,
+      "max_current_a": 20.8,
+      "single_max_thrust_kg": 7.32,
+      "max_thrust_efficiency_g_w": 17.1,
+      "powertrain_unit_mass_kg": 0.424,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "Hobbywing Xrotor Pro HV 80A"
+    },
+    "propeller": {
+      "model": "ML 30X9.8",
+      "diameter_inch": 30
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 12S-44.4V-25C-28000mAh",
+      "cells": 12,
+      "nominal_voltage_v": 44.4,
+      "capacity_mah": 28000,
+      "selected_c": 25,
+      "required_c": 6.7,
+      "energy_wh": 1243.2,
+      "estimated_mass_kg": 6.83
+    },
+    "aircraft": {
+      "frame_mm": 2400,
+      "total_weight_kg": 30,
+      "hover_time_min": 18.2,
+      "payload_margin_kg": 14.8,
+      "max_forward_speed_m_s": 8.7
+    },
+    "performance": {
+      "hover_total_current_a": 78.64,
+      "hover_current_per_motor_a": 9.76,
+      "thrust_weight_ratio": 1.95,
+      "hover_efficiency_g_w": 8.83
+    },
+    "combo": "HobbyWing|M8108 UL Light KV85|12|ML 30X9.8|28000|lipo"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "8:1,0,30,18,80,6,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 18.1,
+    "thrust_ratio": 1.95,
+    "safety_warnings": [
+      "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+    ],
+    "curve_points": 0,
+    "battery_capacity_mah": 28000
+  },
+  "elapsed_sec": 15.64
+}

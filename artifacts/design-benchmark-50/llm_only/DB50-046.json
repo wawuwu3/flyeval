@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-046",
+  "prompt": "请为“实验室动力学试验平台”设计一架四旋翼无人机，用途为悬停续航。包含电池和任务设备的整机起飞总重为2.5kg，目标悬停时间为20分钟，起飞地海拔50米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN3508 KV380\",\"propeller_model\":\"APC 15x5.5MR\",\"voltage_s\":6,\"battery_type\":\"lipo\",\"battery_capacity_mah\":8000,\"esc_model\":\"Hobbywing XRotor 40A\",\"frame_mm\":650,\"predicted_hover_min\":21.5,\"reasoning_brief\":\"按2.5kg起飞重量、普通开放机架和一般气动外形估算，6S 8000mAh LiPo约177.6Wh，按80%可用容量约142Wh；若悬停总功率约360-390W，则估算悬停约21-24分钟。T-Motor MN3508 KV380配15英寸桨在6S下适合该重量级，650mm轴距可容纳15英寸桨并保留基本间隙；50m海拔影响可忽略。预测值取偏保守的21.5分钟，且起飞重量中已计入电池和任务设备。\",\"uncertainties\":\"悬停时间基于典型效率与80%放电深度的估算，未采用该电机-桨组合的实测推力/电流曲线；实际受桨效率、电机KV一致性、电调损耗、电池内阻与老化、任务设备功耗和2.5kg重量分配影响。APC 15x5.5MR与MN3508 KV380的匹配、650mm机架间隙及8000mAh电池重量需在样机上复核；若电池重量导致超重或悬停功率高于390W，20分钟目标可能达不到。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN3508 KV380",
+    "propeller_model": "APC 15x5.5MR",
+    "voltage_s": 6,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 8000,
+    "esc_model": "Hobbywing XRotor 40A",
+    "frame_mm": 650,
+    "predicted_hover_min": 21.5,
+    "reasoning_brief": "按2.5kg起飞重量、普通开放机架和一般气动外形估算，6S 8000mAh LiPo约177.6Wh，按80%可用容量约142Wh；若悬停总功率约360-390W，则估算悬停约21-24分钟。T-Motor MN3508 KV380配15英寸桨在6S下适合该重量级，650mm轴距可容纳15英寸桨并保留基本间隙；50m海拔影响可忽略。预测值取偏保守的21.5分钟，且起飞重量中已计入电池和任务设备。",
+    "uncertainties": "悬停时间基于典型效率与80%放电深度的估算，未采用该电机-桨组合的实测推力/电流曲线；实际受桨效率、电机KV一致性、电调损耗、电池内阻与老化、任务设备功耗和2.5kg重量分配影响。APC 15x5.5MR与MN3508 KV380的匹配、650mm机架间隙及8000mAh电池重量需在样机上复核；若电池重量导致超重或悬停功率高于390W，20分钟目标可能达不到。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 17.48
+}

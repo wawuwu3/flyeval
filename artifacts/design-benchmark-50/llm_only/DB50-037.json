@@ -1,0 +1,32 @@
+{
+  "case_id": "DB50-037",
+  "prompt": "请为“大型活动上空观察”设计一架六旋翼无人机，用途为悬停续航。包含电池和任务设备的整机起飞总重为9.0kg，目标悬停时间为35分钟，起飞地海拔120米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN5008 KV340\",\"propeller_model\":\"T-Motor P18×6.1\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":35000,\"esc_model\":\"T-Motor AIR 40A\",\"frame_mm\":1050,\"predicted_hover_min\":34,\"reasoning_brief\":\"按9.0kg总重、六旋翼、18英寸桨估算，总盘面积约0.98m²，悬停电功率约1.05-1.20kW；6S7P三元NMC 21700约35Ah/777Wh，按约85%可用容量估算，悬停时间约32-35min，取34min为估计值。MN5008 KV340配18寸桨和40A电调在6S下每轴悬停电流余量较合理；1050mm轴距可容纳18寸桨并保留基本间距。\",\"uncertainties\":[\"悬停时间对实际桨效、电机效率、电调损耗和电池可用DoD敏感，34min为估算而非实测。\",\"T-Motor MN5008 KV340与P18×6.1的具体批次参数、最高拉力/电流需以厂家数据表核对。\",\"35Ah 6S7P三元Li-ion电池包的持续/峰值放电能力、BMS限流和重量需按实际电芯与封装确认。\",\"9.0kg总重中任务设备与机架重量分配未知，若电池包超过约3.3kg或气动/结构效率偏低，续航会下降。\",\"120m海拔对悬停功率影响较小，但风场、飞控增益和悬停控制裕度未计入。\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN5008 KV340",
+    "propeller_model": "T-Motor P18×6.1",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 35000,
+    "esc_model": "T-Motor AIR 40A",
+    "frame_mm": 1050,
+    "predicted_hover_min": 34,
+    "reasoning_brief": "按9.0kg总重、六旋翼、18英寸桨估算，总盘面积约0.98m²，悬停电功率约1.05-1.20kW；6S7P三元NMC 21700约35Ah/777Wh，按约85%可用容量估算，悬停时间约32-35min，取34min为估计值。MN5008 KV340配18寸桨和40A电调在6S下每轴悬停电流余量较合理；1050mm轴距可容纳18寸桨并保留基本间距。",
+    "uncertainties": [
+      "悬停时间对实际桨效、电机效率、电调损耗和电池可用DoD敏感，34min为估算而非实测。",
+      "T-Motor MN5008 KV340与P18×6.1的具体批次参数、最高拉力/电流需以厂家数据表核对。",
+      "35Ah 6S7P三元Li-ion电池包的持续/峰值放电能力、BMS限流和重量需按实际电芯与封装确认。",
+      "9.0kg总重中任务设备与机架重量分配未知，若电池包超过约3.3kg或气动/结构效率偏低，续航会下降。",
+      "120m海拔对悬停功率影响较小，但风场、飞控增益和悬停控制裕度未计入。"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 29.28
+}

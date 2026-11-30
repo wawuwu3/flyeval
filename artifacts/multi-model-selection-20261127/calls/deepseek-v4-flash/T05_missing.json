@@ -1,0 +1,90 @@
+{
+  "initial": {
+    "fields": {
+      "airframe": null,
+      "mass_kg": 4.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 100,
+      "battery": null
+    },
+    "clarify_fields": [
+      "airframe",
+      "battery"
+    ],
+    "priorities": [
+      "safety",
+      "payload"
+    ]
+  },
+  "final": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 4.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 100,
+      "battery": "liion"
+    },
+    "clarify_fields": [],
+    "priorities": [
+      "safety",
+      "payload"
+    ]
+  },
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "86de2e87-4fc8-43a8-808b-5bf034552789",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 363,
+      "completion_tokens": 323,
+      "total_tokens": 686,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 252
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 235
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 4.331,
+    "content": "{\"fields\":{\"airframe\":null,\"mass_kg\":4.5,\"mass_basis\":\"all_up\",\"endurance_min\":25,\"endurance_basis\":\"hover\",\"altitude_m\":100,\"battery\":null},\"clarify_fields\":[\"airframe\",\"battery\"],\"priorities\":[\"safety\",\"payload\"]}"
+  },
+  "clarification_reply": "补充确认。采用四旋翼构型。使用liion电池。",
+  "followup": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "09a64daa-8f50-49ae-8052-60fc7d6cdafa",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 452,
+      "completion_tokens": 119,
+      "total_tokens": 571,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 53
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 196
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 1.744,
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":4.5,\"mass_basis\":\"all_up\",\"endurance_min\":25,\"endurance_basis\":\"hover\",\"altitude_m\":100,\"battery\":\"liion\"},\"clarify_fields\":[],\"priorities\":[\"safety\",\"payload\"]}"
+  }
+}

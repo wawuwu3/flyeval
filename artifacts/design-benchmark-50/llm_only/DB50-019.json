@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-019",
+  "prompt": "请为“仓储园区短程搬运”设计一架八旋翼无人机，用途为货运运输。包含电池和任务设备的整机起飞总重为30.0kg，目标悬停时间为18分钟，起飞地海拔80米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV85\",\"propeller_model\":\"T-Motor P30x10.5\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":30000,\"esc_model\":\"T-Motor Alpha 60A HV\",\"frame_mm\":1800,\"predicted_hover_min\":18.0,\"reasoning_brief\":\"30kg八旋翼按每轴约3.75kg悬停拉力配置；U8 Lite KV85配30英寸桨在12S下适合该拉力区间。12S 30000mAh LiPo标称能量约1332Wh，按80%可用容量和约3.5kW悬停功率估算，悬停约18分钟；开放机架轴距取1800mm以容纳30英寸桨并留出间隙。\",\"uncertainties\":\"predicted_hover_min为基于假设的估计，未通过实测或外部数据库验证；实际悬停功率受桨效、电调设置、电池放电能力、机架重量与气动干扰影响，电池可用容量和电机桨型号供货/匹配需复核；80m海拔影响较小但未单独修正。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV85",
+    "propeller_model": "T-Motor P30x10.5",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 30000,
+    "esc_model": "T-Motor Alpha 60A HV",
+    "frame_mm": 1800,
+    "predicted_hover_min": 18.0,
+    "reasoning_brief": "30kg八旋翼按每轴约3.75kg悬停拉力配置；U8 Lite KV85配30英寸桨在12S下适合该拉力区间。12S 30000mAh LiPo标称能量约1332Wh，按80%可用容量和约3.5kW悬停功率估算，悬停约18分钟；开放机架轴距取1800mm以容纳30英寸桨并留出间隙。",
+    "uncertainties": "predicted_hover_min为基于假设的估计，未通过实测或外部数据库验证；实际悬停功率受桨效、电调设置、电池放电能力、机架重量与气动干扰影响，电池可用容量和电机桨型号供货/匹配需复核；80m海拔影响较小但未单独修正。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 15.75
+}

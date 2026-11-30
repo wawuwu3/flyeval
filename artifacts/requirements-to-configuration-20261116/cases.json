@@ -1,0 +1,1852 @@
+[
+  {
+    "case_id": "T01_explicit",
+    "group_id": "T01",
+    "domain": "航拍影视",
+    "scenario": "轻型城市短片航拍",
+    "seed_id": "DB50-001",
+    "purpose": 3,
+    "variant": "explicit",
+    "text": "为“轻型城市短片航拍”选型。采用四旋翼构型；整机起飞总重2200克，含电池和设备；要求悬停至少1320秒；起飞处相对平均海平面的高程0.05千米；使用lipo电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 2.2,
+      "mass_basis": "all_up",
+      "endurance_min": 22.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重2.2kg，含电池和设备",
+      "mass_basis": "整机起飞总重2.2kg，含电池和设备",
+      "endurance_min": "要求悬停至少22分钟",
+      "endurance_basis": "要求悬停至少22分钟",
+      "altitude_m": "起飞处海拔50米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T01_missing",
+    "group_id": "T01",
+    "domain": "航拍影视",
+    "scenario": "轻型城市短片航拍",
+    "seed_id": "DB50-001",
+    "purpose": 3,
+    "variant": "missing",
+    "text": "为“轻型城市短片航拍”选型。整机起飞总重2.2kg，含电池和设备；要求悬停至少22分钟；起飞处海拔50米。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 2.2,
+      "mass_basis": "all_up",
+      "endurance_min": 22.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "airframe",
+      "battery"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重2.2kg，含电池和设备",
+      "mass_basis": "整机起飞总重2.2kg，含电池和设备",
+      "endurance_min": "要求悬停至少22分钟",
+      "endurance_basis": "要求悬停至少22分钟",
+      "altitude_m": "起飞处海拔50米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T01_ambiguous",
+    "group_id": "T01",
+    "domain": "航拍影视",
+    "scenario": "轻型城市短片航拍",
+    "seed_id": "DB50-001",
+    "purpose": 3,
+    "variant": "ambiguous",
+    "text": "为“轻型城市短片航拍”选型。采用四旋翼构型；重量2.2kg，尚未说明是整机还是载荷；要求悬停至少22分钟；起飞处海拔50米；使用lipo电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 2.2,
+      "mass_basis": "all_up",
+      "endurance_min": 22.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "mass_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重2.2kg，含电池和设备",
+      "mass_basis": "整机起飞总重2.2kg，含电池和设备",
+      "endurance_min": "要求悬停至少22分钟",
+      "endurance_basis": "要求悬停至少22分钟",
+      "altitude_m": "起飞处海拔50米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T02_explicit",
+    "group_id": "T02",
+    "domain": "航拍影视",
+    "scenario": "电影稳定镜头拍摄",
+    "seed_id": "DB50-002",
+    "purpose": 3,
+    "variant": "explicit",
+    "text": "为“电影稳定镜头拍摄”选型。采用六旋翼构型；任务载荷质量2.625kg，仅指任务设备；要求悬停至少24分钟；起飞处海拔200米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 2.625,
+      "mass_basis": "payload",
+      "endurance_min": 24.0,
+      "endurance_basis": "hover",
+      "altitude_m": 200.0,
+      "battery": "lipo"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量2.625kg，仅指任务设备",
+      "mass_basis": "任务载荷质量2.625kg，仅指任务设备",
+      "endurance_min": "要求悬停至少24分钟",
+      "endurance_basis": "要求悬停至少24分钟",
+      "altitude_m": "起飞处海拔200米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T02_missing",
+    "group_id": "T02",
+    "domain": "航拍影视",
+    "scenario": "电影稳定镜头拍摄",
+    "seed_id": "DB50-002",
+    "purpose": 3,
+    "variant": "missing",
+    "text": "为“电影稳定镜头拍摄”选型。采用六旋翼构型；起飞处海拔200米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 2.625,
+      "mass_basis": "payload",
+      "endurance_min": 24.0,
+      "endurance_basis": "hover",
+      "altitude_m": 200.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "mass_kg",
+      "mass_basis",
+      "endurance_min",
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量2.625kg，仅指任务设备",
+      "mass_basis": "任务载荷质量2.625kg，仅指任务设备",
+      "endurance_min": "要求悬停至少24分钟",
+      "endurance_basis": "要求悬停至少24分钟",
+      "altitude_m": "起飞处海拔200米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T02_ambiguous",
+    "group_id": "T02",
+    "domain": "航拍影视",
+    "scenario": "电影稳定镜头拍摄",
+    "seed_id": "DB50-002",
+    "purpose": 3,
+    "variant": "ambiguous",
+    "text": "为“电影稳定镜头拍摄”选型。采用六旋翼构型；任务载荷质量2.625kg，仅指任务设备；希望飞行24分钟，尚未说明是否指悬停；起飞处海拔200米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 2.625,
+      "mass_basis": "payload",
+      "endurance_min": 24.0,
+      "endurance_basis": "hover",
+      "altitude_m": 200.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量2.625kg，仅指任务设备",
+      "mass_basis": "任务载荷质量2.625kg，仅指任务设备",
+      "endurance_min": "要求悬停至少24分钟",
+      "endurance_basis": "要求悬停至少24分钟",
+      "altitude_m": "起飞处海拔200米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T03_explicit",
+    "group_id": "T03",
+    "domain": "电力巡检",
+    "scenario": "配电线路近距巡检",
+    "seed_id": "DB50-006",
+    "purpose": 7,
+    "variant": "explicit",
+    "text": "为“配电线路近距巡检”选型。采用四旋翼构型；整机起飞总重5.5kg，含电池和设备；要求悬停至少25分钟；起飞处海拔300米；使用lipo电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少25分钟",
+      "endurance_basis": "要求悬停至少25分钟",
+      "altitude_m": "起飞处海拔300米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T03_missing",
+    "group_id": "T03",
+    "domain": "电力巡检",
+    "scenario": "配电线路近距巡检",
+    "seed_id": "DB50-006",
+    "purpose": 7,
+    "variant": "missing",
+    "text": "为“配电线路近距巡检”选型。采用四旋翼构型；整机起飞总重5.5kg，含电池和设备；要求悬停至少25分钟。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "altitude_m",
+      "battery"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少25分钟",
+      "endurance_basis": "要求悬停至少25分钟",
+      "altitude_m": "起飞处海拔300米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T03_ambiguous",
+    "group_id": "T03",
+    "domain": "电力巡检",
+    "scenario": "配电线路近距巡检",
+    "seed_id": "DB50-006",
+    "purpose": 7,
+    "variant": "ambiguous",
+    "text": "为“配电线路近距巡检”选型。采用四旋翼构型；整机起飞总重5.5kg，含电池和设备；要求悬停至少25分钟；离地飞行高度120米，起飞地海拔未说明；使用lipo电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "altitude_m"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少25分钟",
+      "endurance_basis": "要求悬停至少25分钟",
+      "altitude_m": "起飞处海拔300米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T04_explicit",
+    "group_id": "T04",
+    "domain": "电力巡检",
+    "scenario": "输电走廊热成像巡检",
+    "seed_id": "DB50-007",
+    "purpose": 7,
+    "variant": "explicit",
+    "text": "为“输电走廊热成像巡检”选型。采用六旋翼构型；任务载荷质量4.2kg，仅指任务设备；要求悬停至少30分钟；起飞处海拔700米；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 4.2,
+      "mass_basis": "payload",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 700.0,
+      "battery": "liion"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量4.2kg，仅指任务设备",
+      "mass_basis": "任务载荷质量4.2kg，仅指任务设备",
+      "endurance_min": "要求悬停至少30分钟",
+      "endurance_basis": "要求悬停至少30分钟",
+      "altitude_m": "起飞处海拔700米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T04_missing",
+    "group_id": "T04",
+    "domain": "电力巡检",
+    "scenario": "输电走廊热成像巡检",
+    "seed_id": "DB50-007",
+    "purpose": 7,
+    "variant": "missing",
+    "text": "为“输电走廊热成像巡检”选型。任务载荷质量4.2kg，仅指任务设备；要求悬停至少30分钟；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 4.2,
+      "mass_basis": "payload",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 700.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "airframe",
+      "altitude_m"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量4.2kg，仅指任务设备",
+      "mass_basis": "任务载荷质量4.2kg，仅指任务设备",
+      "endurance_min": "要求悬停至少30分钟",
+      "endurance_basis": "要求悬停至少30分钟",
+      "altitude_m": "起飞处海拔700米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T04_ambiguous",
+    "group_id": "T04",
+    "domain": "电力巡检",
+    "scenario": "输电走廊热成像巡检",
+    "seed_id": "DB50-007",
+    "purpose": 7,
+    "variant": "ambiguous",
+    "text": "为“输电走廊热成像巡检”选型。采用六旋翼构型；重量4.2kg，尚未说明是整机还是载荷；要求悬停至少30分钟；起飞处海拔700米；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 4.2,
+      "mass_basis": "payload",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 700.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "mass_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量4.2kg，仅指任务设备",
+      "mass_basis": "任务载荷质量4.2kg，仅指任务设备",
+      "endurance_min": "要求悬停至少30分钟",
+      "endurance_basis": "要求悬停至少30分钟",
+      "altitude_m": "起飞处海拔700米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T05_explicit",
+    "group_id": "T05",
+    "domain": "农业作业",
+    "scenario": "小地块农田观察",
+    "seed_id": "DB50-011",
+    "purpose": 5,
+    "variant": "explicit",
+    "text": "为“小地块农田观察”选型。采用四旋翼构型；整机起飞总重4500克，含电池和设备；要求悬停至少1500秒；起飞处相对平均海平面的高程0.1千米；使用liion电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 4.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 100.0,
+      "battery": "liion"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重4.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重4.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少25分钟",
+      "endurance_basis": "要求悬停至少25分钟",
+      "altitude_m": "起飞处海拔100米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T05_missing",
+    "group_id": "T05",
+    "domain": "农业作业",
+    "scenario": "小地块农田观察",
+    "seed_id": "DB50-011",
+    "purpose": 5,
+    "variant": "missing",
+    "text": "为“小地块农田观察”选型。整机起飞总重4.5kg，含电池和设备；要求悬停至少25分钟；起飞处海拔100米。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 4.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 100.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "airframe",
+      "battery"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重4.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重4.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少25分钟",
+      "endurance_basis": "要求悬停至少25分钟",
+      "altitude_m": "起飞处海拔100米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T05_ambiguous",
+    "group_id": "T05",
+    "domain": "农业作业",
+    "scenario": "小地块农田观察",
+    "seed_id": "DB50-011",
+    "purpose": 5,
+    "variant": "ambiguous",
+    "text": "为“小地块农田观察”选型。采用四旋翼构型；整机起飞总重4.5kg，含电池和设备；希望飞行25分钟，尚未说明是否指悬停；起飞处海拔100米；使用liion电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 4.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 100.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重4.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重4.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少25分钟",
+      "endurance_basis": "要求悬停至少25分钟",
+      "altitude_m": "起飞处海拔100米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T06_explicit",
+    "group_id": "T06",
+    "domain": "农业作业",
+    "scenario": "果园精准喷洒",
+    "seed_id": "DB50-012",
+    "purpose": 5,
+    "variant": "explicit",
+    "text": "为“果园精准喷洒”选型。采用六旋翼构型；任务载荷质量6.3kg，仅指任务设备；要求悬停至少18分钟；起飞处海拔400米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 6.3,
+      "mass_basis": "payload",
+      "endurance_min": 18.0,
+      "endurance_basis": "hover",
+      "altitude_m": 400.0,
+      "battery": "lipo"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量6.3kg，仅指任务设备",
+      "mass_basis": "任务载荷质量6.3kg，仅指任务设备",
+      "endurance_min": "要求悬停至少18分钟",
+      "endurance_basis": "要求悬停至少18分钟",
+      "altitude_m": "起飞处海拔400米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T06_missing",
+    "group_id": "T06",
+    "domain": "农业作业",
+    "scenario": "果园精准喷洒",
+    "seed_id": "DB50-012",
+    "purpose": 5,
+    "variant": "missing",
+    "text": "为“果园精准喷洒”选型。采用六旋翼构型；起飞处海拔400米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 6.3,
+      "mass_basis": "payload",
+      "endurance_min": 18.0,
+      "endurance_basis": "hover",
+      "altitude_m": 400.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "mass_kg",
+      "mass_basis",
+      "endurance_min",
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量6.3kg，仅指任务设备",
+      "mass_basis": "任务载荷质量6.3kg，仅指任务设备",
+      "endurance_min": "要求悬停至少18分钟",
+      "endurance_basis": "要求悬停至少18分钟",
+      "altitude_m": "起飞处海拔400米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T06_ambiguous",
+    "group_id": "T06",
+    "domain": "农业作业",
+    "scenario": "果园精准喷洒",
+    "seed_id": "DB50-012",
+    "purpose": 5,
+    "variant": "ambiguous",
+    "text": "为“果园精准喷洒”选型。采用六旋翼构型；任务载荷质量6.3kg，仅指任务设备；要求悬停至少18分钟；离地飞行高度120米，起飞地海拔未说明；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 6.3,
+      "mass_basis": "payload",
+      "endurance_min": 18.0,
+      "endurance_basis": "hover",
+      "altitude_m": 400.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "altitude_m"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量6.3kg，仅指任务设备",
+      "mass_basis": "任务载荷质量6.3kg，仅指任务设备",
+      "endurance_min": "要求悬停至少18分钟",
+      "endurance_basis": "要求悬停至少18分钟",
+      "altitude_m": "起飞处海拔400米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T07_explicit",
+    "group_id": "T07",
+    "domain": "物流配送",
+    "scenario": "校园小件配送",
+    "seed_id": "DB50-016",
+    "purpose": 6,
+    "variant": "explicit",
+    "text": "为“校园小件配送”选型。采用四旋翼构型；整机起飞总重6kg，含电池和设备；要求悬停至少22分钟；起飞处海拔50米；使用lipo电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 6.0,
+      "mass_basis": "all_up",
+      "endurance_min": 22.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重6kg，含电池和设备",
+      "mass_basis": "整机起飞总重6kg，含电池和设备",
+      "endurance_min": "要求悬停至少22分钟",
+      "endurance_basis": "要求悬停至少22分钟",
+      "altitude_m": "起飞处海拔50米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T07_missing",
+    "group_id": "T07",
+    "domain": "物流配送",
+    "scenario": "校园小件配送",
+    "seed_id": "DB50-016",
+    "purpose": 6,
+    "variant": "missing",
+    "text": "为“校园小件配送”选型。采用四旋翼构型；整机起飞总重6kg，含电池和设备；要求悬停至少22分钟。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 6.0,
+      "mass_basis": "all_up",
+      "endurance_min": 22.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "altitude_m",
+      "battery"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重6kg，含电池和设备",
+      "mass_basis": "整机起飞总重6kg，含电池和设备",
+      "endurance_min": "要求悬停至少22分钟",
+      "endurance_basis": "要求悬停至少22分钟",
+      "altitude_m": "起飞处海拔50米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T07_ambiguous",
+    "group_id": "T07",
+    "domain": "物流配送",
+    "scenario": "校园小件配送",
+    "seed_id": "DB50-016",
+    "purpose": 6,
+    "variant": "ambiguous",
+    "text": "为“校园小件配送”选型。采用四旋翼构型；重量6kg，尚未说明是整机还是载荷；要求悬停至少22分钟；起飞处海拔50米；使用lipo电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 6.0,
+      "mass_basis": "all_up",
+      "endurance_min": 22.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "mass_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重6kg，含电池和设备",
+      "mass_basis": "整机起飞总重6kg，含电池和设备",
+      "endurance_min": "要求悬停至少22分钟",
+      "endurance_basis": "要求悬停至少22分钟",
+      "altitude_m": "起飞处海拔50米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T08_explicit",
+    "group_id": "T08",
+    "domain": "物流配送",
+    "scenario": "乡村药品配送",
+    "seed_id": "DB50-017",
+    "purpose": 6,
+    "variant": "explicit",
+    "text": "为“乡村药品配送”选型。采用六旋翼构型；任务载荷质量4.2kg，仅指任务设备；要求悬停至少28分钟；起飞处海拔550米；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 4.2,
+      "mass_basis": "payload",
+      "endurance_min": 28.0,
+      "endurance_basis": "hover",
+      "altitude_m": 550.0,
+      "battery": "liion"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量4.2kg，仅指任务设备",
+      "mass_basis": "任务载荷质量4.2kg，仅指任务设备",
+      "endurance_min": "要求悬停至少28分钟",
+      "endurance_basis": "要求悬停至少28分钟",
+      "altitude_m": "起飞处海拔550米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T08_missing",
+    "group_id": "T08",
+    "domain": "物流配送",
+    "scenario": "乡村药品配送",
+    "seed_id": "DB50-017",
+    "purpose": 6,
+    "variant": "missing",
+    "text": "为“乡村药品配送”选型。任务载荷质量4.2kg，仅指任务设备；要求悬停至少28分钟；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 4.2,
+      "mass_basis": "payload",
+      "endurance_min": 28.0,
+      "endurance_basis": "hover",
+      "altitude_m": 550.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "airframe",
+      "altitude_m"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量4.2kg，仅指任务设备",
+      "mass_basis": "任务载荷质量4.2kg，仅指任务设备",
+      "endurance_min": "要求悬停至少28分钟",
+      "endurance_basis": "要求悬停至少28分钟",
+      "altitude_m": "起飞处海拔550米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T08_ambiguous",
+    "group_id": "T08",
+    "domain": "物流配送",
+    "scenario": "乡村药品配送",
+    "seed_id": "DB50-017",
+    "purpose": 6,
+    "variant": "ambiguous",
+    "text": "为“乡村药品配送”选型。采用六旋翼构型；任务载荷质量4.2kg，仅指任务设备；希望飞行28分钟，尚未说明是否指悬停；起飞处海拔550米；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 4.2,
+      "mass_basis": "payload",
+      "endurance_min": 28.0,
+      "endurance_basis": "hover",
+      "altitude_m": 550.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量4.2kg，仅指任务设备",
+      "mass_basis": "任务载荷质量4.2kg，仅指任务设备",
+      "endurance_min": "要求悬停至少28分钟",
+      "endurance_basis": "要求悬停至少28分钟",
+      "altitude_m": "起飞处海拔550米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T09_explicit",
+    "group_id": "T09",
+    "domain": "应急救援",
+    "scenario": "洪水灾区空中搜索",
+    "seed_id": "DB50-021",
+    "purpose": 8,
+    "variant": "explicit",
+    "text": "为“洪水灾区空中搜索”选型。采用四旋翼构型；整机起飞总重5000克，含电池和设备；要求悬停至少1680秒；起飞处相对平均海平面的高程0.12千米；使用liion电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.0,
+      "mass_basis": "all_up",
+      "endurance_min": 28.0,
+      "endurance_basis": "hover",
+      "altitude_m": 120.0,
+      "battery": "liion"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5kg，含电池和设备",
+      "endurance_min": "要求悬停至少28分钟",
+      "endurance_basis": "要求悬停至少28分钟",
+      "altitude_m": "起飞处海拔120米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T09_missing",
+    "group_id": "T09",
+    "domain": "应急救援",
+    "scenario": "洪水灾区空中搜索",
+    "seed_id": "DB50-021",
+    "purpose": 8,
+    "variant": "missing",
+    "text": "为“洪水灾区空中搜索”选型。整机起飞总重5kg，含电池和设备；要求悬停至少28分钟；起飞处海拔120米。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.0,
+      "mass_basis": "all_up",
+      "endurance_min": 28.0,
+      "endurance_basis": "hover",
+      "altitude_m": 120.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "airframe",
+      "battery"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5kg，含电池和设备",
+      "endurance_min": "要求悬停至少28分钟",
+      "endurance_basis": "要求悬停至少28分钟",
+      "altitude_m": "起飞处海拔120米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T09_ambiguous",
+    "group_id": "T09",
+    "domain": "应急救援",
+    "scenario": "洪水灾区空中搜索",
+    "seed_id": "DB50-021",
+    "purpose": 8,
+    "variant": "ambiguous",
+    "text": "为“洪水灾区空中搜索”选型。采用四旋翼构型；整机起飞总重5kg，含电池和设备；要求悬停至少28分钟；离地飞行高度120米，起飞地海拔未说明；使用liion电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.0,
+      "mass_basis": "all_up",
+      "endurance_min": 28.0,
+      "endurance_basis": "hover",
+      "altitude_m": 120.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "altitude_m"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5kg，含电池和设备",
+      "endurance_min": "要求悬停至少28分钟",
+      "endurance_basis": "要求悬停至少28分钟",
+      "altitude_m": "起飞处海拔120米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T10_explicit",
+    "group_id": "T10",
+    "domain": "应急救援",
+    "scenario": "山地热成像搜救",
+    "seed_id": "DB50-022",
+    "purpose": 8,
+    "variant": "explicit",
+    "text": "为“山地热成像搜救”选型。采用六旋翼构型；任务载荷质量3.5kg，仅指任务设备；要求悬停至少30分钟；起飞处海拔2800米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 2800.0,
+      "battery": "lipo"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量3.5kg，仅指任务设备",
+      "mass_basis": "任务载荷质量3.5kg，仅指任务设备",
+      "endurance_min": "要求悬停至少30分钟",
+      "endurance_basis": "要求悬停至少30分钟",
+      "altitude_m": "起飞处海拔2800米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T10_missing",
+    "group_id": "T10",
+    "domain": "应急救援",
+    "scenario": "山地热成像搜救",
+    "seed_id": "DB50-022",
+    "purpose": 8,
+    "variant": "missing",
+    "text": "为“山地热成像搜救”选型。采用六旋翼构型；起飞处海拔2800米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 2800.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "mass_kg",
+      "mass_basis",
+      "endurance_min",
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量3.5kg，仅指任务设备",
+      "mass_basis": "任务载荷质量3.5kg，仅指任务设备",
+      "endurance_min": "要求悬停至少30分钟",
+      "endurance_basis": "要求悬停至少30分钟",
+      "altitude_m": "起飞处海拔2800米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T10_ambiguous",
+    "group_id": "T10",
+    "domain": "应急救援",
+    "scenario": "山地热成像搜救",
+    "seed_id": "DB50-022",
+    "purpose": 8,
+    "variant": "ambiguous",
+    "text": "为“山地热成像搜救”选型。采用六旋翼构型；重量3.5kg，尚未说明是整机还是载荷；要求悬停至少30分钟；起飞处海拔2800米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 2800.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "mass_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量3.5kg，仅指任务设备",
+      "mass_basis": "任务载荷质量3.5kg，仅指任务设备",
+      "endurance_min": "要求悬停至少30分钟",
+      "endurance_basis": "要求悬停至少30分钟",
+      "altitude_m": "起飞处海拔2800米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T11_explicit",
+    "group_id": "T11",
+    "domain": "测绘勘探",
+    "scenario": "建筑工地地形测绘",
+    "seed_id": "DB50-026",
+    "purpose": 7,
+    "variant": "explicit",
+    "text": "为“建筑工地地形测绘”选型。采用四旋翼构型；整机起飞总重5.5kg，含电池和设备；要求悬停至少28分钟；起飞处海拔100米；使用liion电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 28.0,
+      "endurance_basis": "hover",
+      "altitude_m": 100.0,
+      "battery": "liion"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少28分钟",
+      "endurance_basis": "要求悬停至少28分钟",
+      "altitude_m": "起飞处海拔100米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T11_missing",
+    "group_id": "T11",
+    "domain": "测绘勘探",
+    "scenario": "建筑工地地形测绘",
+    "seed_id": "DB50-026",
+    "purpose": 7,
+    "variant": "missing",
+    "text": "为“建筑工地地形测绘”选型。采用四旋翼构型；整机起飞总重5.5kg，含电池和设备；要求悬停至少28分钟。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 28.0,
+      "endurance_basis": "hover",
+      "altitude_m": 100.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "altitude_m",
+      "battery"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少28分钟",
+      "endurance_basis": "要求悬停至少28分钟",
+      "altitude_m": "起飞处海拔100米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T11_ambiguous",
+    "group_id": "T11",
+    "domain": "测绘勘探",
+    "scenario": "建筑工地地形测绘",
+    "seed_id": "DB50-026",
+    "purpose": 7,
+    "variant": "ambiguous",
+    "text": "为“建筑工地地形测绘”选型。采用四旋翼构型；整机起飞总重5.5kg，含电池和设备；希望飞行28分钟，尚未说明是否指悬停；起飞处海拔100米；使用liion电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 28.0,
+      "endurance_basis": "hover",
+      "altitude_m": 100.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少28分钟",
+      "endurance_basis": "要求悬停至少28分钟",
+      "altitude_m": "起飞处海拔100米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T12_explicit",
+    "group_id": "T12",
+    "domain": "测绘勘探",
+    "scenario": "矿区三维建模",
+    "seed_id": "DB50-027",
+    "purpose": 8,
+    "variant": "explicit",
+    "text": "为“矿区三维建模”选型。采用六旋翼构型；任务载荷质量5.6kg，仅指任务设备；要求悬停至少32分钟；起飞处海拔1700米；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 5.6,
+      "mass_basis": "payload",
+      "endurance_min": 32.0,
+      "endurance_basis": "hover",
+      "altitude_m": 1700.0,
+      "battery": "liion"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量5.6kg，仅指任务设备",
+      "mass_basis": "任务载荷质量5.6kg，仅指任务设备",
+      "endurance_min": "要求悬停至少32分钟",
+      "endurance_basis": "要求悬停至少32分钟",
+      "altitude_m": "起飞处海拔1700米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T12_missing",
+    "group_id": "T12",
+    "domain": "测绘勘探",
+    "scenario": "矿区三维建模",
+    "seed_id": "DB50-027",
+    "purpose": 8,
+    "variant": "missing",
+    "text": "为“矿区三维建模”选型。任务载荷质量5.6kg，仅指任务设备；要求悬停至少32分钟；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 5.6,
+      "mass_basis": "payload",
+      "endurance_min": 32.0,
+      "endurance_basis": "hover",
+      "altitude_m": 1700.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "airframe",
+      "altitude_m"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量5.6kg，仅指任务设备",
+      "mass_basis": "任务载荷质量5.6kg，仅指任务设备",
+      "endurance_min": "要求悬停至少32分钟",
+      "endurance_basis": "要求悬停至少32分钟",
+      "altitude_m": "起飞处海拔1700米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T12_ambiguous",
+    "group_id": "T12",
+    "domain": "测绘勘探",
+    "scenario": "矿区三维建模",
+    "seed_id": "DB50-027",
+    "purpose": 8,
+    "variant": "ambiguous",
+    "text": "为“矿区三维建模”选型。采用六旋翼构型；任务载荷质量5.6kg，仅指任务设备；要求悬停至少32分钟；离地飞行高度120米，起飞地海拔未说明；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 5.6,
+      "mass_basis": "payload",
+      "endurance_min": 32.0,
+      "endurance_basis": "hover",
+      "altitude_m": 1700.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "altitude_m"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量5.6kg，仅指任务设备",
+      "mass_basis": "任务载荷质量5.6kg，仅指任务设备",
+      "endurance_min": "要求悬停至少32分钟",
+      "endurance_basis": "要求悬停至少32分钟",
+      "altitude_m": "起飞处海拔1700米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T13_explicit",
+    "group_id": "T13",
+    "domain": "生态环境",
+    "scenario": "城市空气质量采样",
+    "seed_id": "DB50-031",
+    "purpose": 0,
+    "variant": "explicit",
+    "text": "为“城市空气质量采样”选型。采用四旋翼构型；整机起飞总重3000克，含电池和设备；要求悬停至少2100秒；起飞处相对平均海平面的高程0.1千米；使用liion电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 3.0,
+      "mass_basis": "all_up",
+      "endurance_min": 35.0,
+      "endurance_basis": "hover",
+      "altitude_m": 100.0,
+      "battery": "liion"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重3kg，含电池和设备",
+      "mass_basis": "整机起飞总重3kg，含电池和设备",
+      "endurance_min": "要求悬停至少35分钟",
+      "endurance_basis": "要求悬停至少35分钟",
+      "altitude_m": "起飞处海拔100米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T13_missing",
+    "group_id": "T13",
+    "domain": "生态环境",
+    "scenario": "城市空气质量采样",
+    "seed_id": "DB50-031",
+    "purpose": 0,
+    "variant": "missing",
+    "text": "为“城市空气质量采样”选型。整机起飞总重3kg，含电池和设备；要求悬停至少35分钟；起飞处海拔100米。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 3.0,
+      "mass_basis": "all_up",
+      "endurance_min": 35.0,
+      "endurance_basis": "hover",
+      "altitude_m": 100.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "airframe",
+      "battery"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重3kg，含电池和设备",
+      "mass_basis": "整机起飞总重3kg，含电池和设备",
+      "endurance_min": "要求悬停至少35分钟",
+      "endurance_basis": "要求悬停至少35分钟",
+      "altitude_m": "起飞处海拔100米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T13_ambiguous",
+    "group_id": "T13",
+    "domain": "生态环境",
+    "scenario": "城市空气质量采样",
+    "seed_id": "DB50-031",
+    "purpose": 0,
+    "variant": "ambiguous",
+    "text": "为“城市空气质量采样”选型。采用四旋翼构型；重量3kg，尚未说明是整机还是载荷；要求悬停至少35分钟；起飞处海拔100米；使用liion电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 3.0,
+      "mass_basis": "all_up",
+      "endurance_min": 35.0,
+      "endurance_basis": "hover",
+      "altitude_m": 100.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "mass_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重3kg，含电池和设备",
+      "mass_basis": "整机起飞总重3kg，含电池和设备",
+      "endurance_min": "要求悬停至少35分钟",
+      "endurance_basis": "要求悬停至少35分钟",
+      "altitude_m": "起飞处海拔100米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T14_explicit",
+    "group_id": "T14",
+    "domain": "生态环境",
+    "scenario": "湖泊水质取样",
+    "seed_id": "DB50-032",
+    "purpose": 1,
+    "variant": "explicit",
+    "text": "为“湖泊水质取样”选型。采用六旋翼构型；任务载荷质量5.25kg，仅指任务设备；要求悬停至少20分钟；起飞处海拔400米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 5.25,
+      "mass_basis": "payload",
+      "endurance_min": 20.0,
+      "endurance_basis": "hover",
+      "altitude_m": 400.0,
+      "battery": "lipo"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量5.25kg，仅指任务设备",
+      "mass_basis": "任务载荷质量5.25kg，仅指任务设备",
+      "endurance_min": "要求悬停至少20分钟",
+      "endurance_basis": "要求悬停至少20分钟",
+      "altitude_m": "起飞处海拔400米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T14_missing",
+    "group_id": "T14",
+    "domain": "生态环境",
+    "scenario": "湖泊水质取样",
+    "seed_id": "DB50-032",
+    "purpose": 1,
+    "variant": "missing",
+    "text": "为“湖泊水质取样”选型。采用六旋翼构型；起飞处海拔400米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 5.25,
+      "mass_basis": "payload",
+      "endurance_min": 20.0,
+      "endurance_basis": "hover",
+      "altitude_m": 400.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "mass_kg",
+      "mass_basis",
+      "endurance_min",
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量5.25kg，仅指任务设备",
+      "mass_basis": "任务载荷质量5.25kg，仅指任务设备",
+      "endurance_min": "要求悬停至少20分钟",
+      "endurance_basis": "要求悬停至少20分钟",
+      "altitude_m": "起飞处海拔400米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T14_ambiguous",
+    "group_id": "T14",
+    "domain": "生态环境",
+    "scenario": "湖泊水质取样",
+    "seed_id": "DB50-032",
+    "purpose": 1,
+    "variant": "ambiguous",
+    "text": "为“湖泊水质取样”选型。采用六旋翼构型；任务载荷质量5.25kg，仅指任务设备；希望飞行20分钟，尚未说明是否指悬停；起飞处海拔400米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 5.25,
+      "mass_basis": "payload",
+      "endurance_min": 20.0,
+      "endurance_basis": "hover",
+      "altitude_m": 400.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量5.25kg，仅指任务设备",
+      "mass_basis": "任务载荷质量5.25kg，仅指任务设备",
+      "endurance_min": "要求悬停至少20分钟",
+      "endurance_basis": "要求悬停至少20分钟",
+      "altitude_m": "起飞处海拔400米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T15_explicit",
+    "group_id": "T15",
+    "domain": "公共安全",
+    "scenario": "城市道路交通观察",
+    "seed_id": "DB50-036",
+    "purpose": 7,
+    "variant": "explicit",
+    "text": "为“城市道路交通观察”选型。采用四旋翼构型；整机起飞总重5kg，含电池和设备；要求悬停至少30分钟；起飞处海拔80米；使用liion电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.0,
+      "mass_basis": "all_up",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 80.0,
+      "battery": "liion"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5kg，含电池和设备",
+      "endurance_min": "要求悬停至少30分钟",
+      "endurance_basis": "要求悬停至少30分钟",
+      "altitude_m": "起飞处海拔80米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T15_missing",
+    "group_id": "T15",
+    "domain": "公共安全",
+    "scenario": "城市道路交通观察",
+    "seed_id": "DB50-036",
+    "purpose": 7,
+    "variant": "missing",
+    "text": "为“城市道路交通观察”选型。采用四旋翼构型；整机起飞总重5kg，含电池和设备；要求悬停至少30分钟。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.0,
+      "mass_basis": "all_up",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 80.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "altitude_m",
+      "battery"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5kg，含电池和设备",
+      "endurance_min": "要求悬停至少30分钟",
+      "endurance_basis": "要求悬停至少30分钟",
+      "altitude_m": "起飞处海拔80米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T15_ambiguous",
+    "group_id": "T15",
+    "domain": "公共安全",
+    "scenario": "城市道路交通观察",
+    "seed_id": "DB50-036",
+    "purpose": 7,
+    "variant": "ambiguous",
+    "text": "为“城市道路交通观察”选型。采用四旋翼构型；整机起飞总重5kg，含电池和设备；要求悬停至少30分钟；离地飞行高度120米，起飞地海拔未说明；使用liion电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 5.0,
+      "mass_basis": "all_up",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 80.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "altitude_m"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重5kg，含电池和设备",
+      "mass_basis": "整机起飞总重5kg，含电池和设备",
+      "endurance_min": "要求悬停至少30分钟",
+      "endurance_basis": "要求悬停至少30分钟",
+      "altitude_m": "起飞处海拔80米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T16_explicit",
+    "group_id": "T16",
+    "domain": "公共安全",
+    "scenario": "大型活动上空观察",
+    "seed_id": "DB50-037",
+    "purpose": 0,
+    "variant": "explicit",
+    "text": "为“大型活动上空观察”选型。采用六旋翼构型；任务载荷质量3.15kg，仅指任务设备；要求悬停至少35分钟；起飞处海拔120米；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 3.15,
+      "mass_basis": "payload",
+      "endurance_min": 35.0,
+      "endurance_basis": "hover",
+      "altitude_m": 120.0,
+      "battery": "liion"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量3.15kg，仅指任务设备",
+      "mass_basis": "任务载荷质量3.15kg，仅指任务设备",
+      "endurance_min": "要求悬停至少35分钟",
+      "endurance_basis": "要求悬停至少35分钟",
+      "altitude_m": "起飞处海拔120米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T16_missing",
+    "group_id": "T16",
+    "domain": "公共安全",
+    "scenario": "大型活动上空观察",
+    "seed_id": "DB50-037",
+    "purpose": 0,
+    "variant": "missing",
+    "text": "为“大型活动上空观察”选型。任务载荷质量3.15kg，仅指任务设备；要求悬停至少35分钟；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 3.15,
+      "mass_basis": "payload",
+      "endurance_min": 35.0,
+      "endurance_basis": "hover",
+      "altitude_m": 120.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "airframe",
+      "altitude_m"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量3.15kg，仅指任务设备",
+      "mass_basis": "任务载荷质量3.15kg，仅指任务设备",
+      "endurance_min": "要求悬停至少35分钟",
+      "endurance_basis": "要求悬停至少35分钟",
+      "altitude_m": "起飞处海拔120米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T16_ambiguous",
+    "group_id": "T16",
+    "domain": "公共安全",
+    "scenario": "大型活动上空观察",
+    "seed_id": "DB50-037",
+    "purpose": 0,
+    "variant": "ambiguous",
+    "text": "为“大型活动上空观察”选型。采用六旋翼构型；重量3.15kg，尚未说明是整机还是载荷；要求悬停至少35分钟；起飞处海拔120米；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 3.15,
+      "mass_basis": "payload",
+      "endurance_min": 35.0,
+      "endurance_basis": "hover",
+      "altitude_m": 120.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "mass_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量3.15kg，仅指任务设备",
+      "mass_basis": "任务载荷质量3.15kg，仅指任务设备",
+      "endurance_min": "要求悬停至少35分钟",
+      "endurance_basis": "要求悬停至少35分钟",
+      "altitude_m": "起飞处海拔120米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T17_explicit",
+    "group_id": "T17",
+    "domain": "工业维护",
+    "scenario": "桥梁底部结构检查",
+    "seed_id": "DB50-041",
+    "purpose": 7,
+    "variant": "explicit",
+    "text": "为“桥梁底部结构检查”选型。采用六旋翼构型；整机起飞总重11000克，含电池和设备；要求悬停至少1500秒；起飞处相对平均海平面的高程0.3千米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 11.0,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "整机起飞总重11kg，含电池和设备",
+      "mass_basis": "整机起飞总重11kg，含电池和设备",
+      "endurance_min": "要求悬停至少25分钟",
+      "endurance_basis": "要求悬停至少25分钟",
+      "altitude_m": "起飞处海拔300米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T17_missing",
+    "group_id": "T17",
+    "domain": "工业维护",
+    "scenario": "桥梁底部结构检查",
+    "seed_id": "DB50-041",
+    "purpose": 7,
+    "variant": "missing",
+    "text": "为“桥梁底部结构检查”选型。整机起飞总重11kg，含电池和设备；要求悬停至少25分钟；起飞处海拔300米。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 11.0,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "airframe",
+      "battery"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "整机起飞总重11kg，含电池和设备",
+      "mass_basis": "整机起飞总重11kg，含电池和设备",
+      "endurance_min": "要求悬停至少25分钟",
+      "endurance_basis": "要求悬停至少25分钟",
+      "altitude_m": "起飞处海拔300米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T17_ambiguous",
+    "group_id": "T17",
+    "domain": "工业维护",
+    "scenario": "桥梁底部结构检查",
+    "seed_id": "DB50-041",
+    "purpose": 7,
+    "variant": "ambiguous",
+    "text": "为“桥梁底部结构检查”选型。采用六旋翼构型；整机起飞总重11kg，含电池和设备；希望飞行25分钟，尚未说明是否指悬停；起飞处海拔300米；使用lipo电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 11.0,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "整机起飞总重11kg，含电池和设备",
+      "mass_basis": "整机起飞总重11kg，含电池和设备",
+      "endurance_min": "要求悬停至少25分钟",
+      "endurance_basis": "要求悬停至少25分钟",
+      "altitude_m": "起飞处海拔300米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T18_explicit",
+    "group_id": "T18",
+    "domain": "工业维护",
+    "scenario": "高烟囱外壁检测",
+    "seed_id": "DB50-042",
+    "purpose": 7,
+    "variant": "explicit",
+    "text": "为“高烟囱外壁检测”选型。采用四旋翼构型；任务载荷质量2.275kg，仅指任务设备；要求悬停至少24分钟；起飞处海拔500米；使用lipo电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 2.275,
+      "mass_basis": "payload",
+      "endurance_min": 24.0,
+      "endurance_basis": "hover",
+      "altitude_m": 500.0,
+      "battery": "lipo"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "任务载荷质量2.275kg，仅指任务设备",
+      "mass_basis": "任务载荷质量2.275kg，仅指任务设备",
+      "endurance_min": "要求悬停至少24分钟",
+      "endurance_basis": "要求悬停至少24分钟",
+      "altitude_m": "起飞处海拔500米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T18_missing",
+    "group_id": "T18",
+    "domain": "工业维护",
+    "scenario": "高烟囱外壁检测",
+    "seed_id": "DB50-042",
+    "purpose": 7,
+    "variant": "missing",
+    "text": "为“高烟囱外壁检测”选型。采用四旋翼构型；起飞处海拔500米；使用lipo电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 2.275,
+      "mass_basis": "payload",
+      "endurance_min": 24.0,
+      "endurance_basis": "hover",
+      "altitude_m": 500.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "mass_kg",
+      "mass_basis",
+      "endurance_min",
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "任务载荷质量2.275kg，仅指任务设备",
+      "mass_basis": "任务载荷质量2.275kg，仅指任务设备",
+      "endurance_min": "要求悬停至少24分钟",
+      "endurance_basis": "要求悬停至少24分钟",
+      "altitude_m": "起飞处海拔500米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T18_ambiguous",
+    "group_id": "T18",
+    "domain": "工业维护",
+    "scenario": "高烟囱外壁检测",
+    "seed_id": "DB50-042",
+    "purpose": 7,
+    "variant": "ambiguous",
+    "text": "为“高烟囱外壁检测”选型。采用四旋翼构型；任务载荷质量2.275kg，仅指任务设备；要求悬停至少24分钟；离地飞行高度120米，起飞地海拔未说明；使用lipo电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 2.275,
+      "mass_basis": "payload",
+      "endurance_min": 24.0,
+      "endurance_basis": "hover",
+      "altitude_m": 500.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "altitude_m"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "任务载荷质量2.275kg，仅指任务设备",
+      "mass_basis": "任务载荷质量2.275kg，仅指任务设备",
+      "endurance_min": "要求悬停至少24分钟",
+      "endurance_basis": "要求悬停至少24分钟",
+      "altitude_m": "起飞处海拔500米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T19_explicit",
+    "group_id": "T19",
+    "domain": "科研教育",
+    "scenario": "实验室动力学试验平台",
+    "seed_id": "DB50-046",
+    "purpose": 0,
+    "variant": "explicit",
+    "text": "为“实验室动力学试验平台”选型。采用四旋翼构型；整机起飞总重2.5kg，含电池和设备；要求悬停至少20分钟；起飞处海拔50米；使用lipo电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 2.5,
+      "mass_basis": "all_up",
+      "endurance_min": 20.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重2.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重2.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少20分钟",
+      "endurance_basis": "要求悬停至少20分钟",
+      "altitude_m": "起飞处海拔50米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T19_missing",
+    "group_id": "T19",
+    "domain": "科研教育",
+    "scenario": "实验室动力学试验平台",
+    "seed_id": "DB50-046",
+    "purpose": 0,
+    "variant": "missing",
+    "text": "为“实验室动力学试验平台”选型。采用四旋翼构型；整机起飞总重2.5kg，含电池和设备；要求悬停至少20分钟。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 2.5,
+      "mass_basis": "all_up",
+      "endurance_min": 20.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "altitude_m",
+      "battery"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重2.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重2.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少20分钟",
+      "endurance_basis": "要求悬停至少20分钟",
+      "altitude_m": "起飞处海拔50米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T19_ambiguous",
+    "group_id": "T19",
+    "domain": "科研教育",
+    "scenario": "实验室动力学试验平台",
+    "seed_id": "DB50-046",
+    "purpose": 0,
+    "variant": "ambiguous",
+    "text": "为“实验室动力学试验平台”选型。采用四旋翼构型；重量2.5kg，尚未说明是整机还是载荷；要求悬停至少20分钟；起飞处海拔50米；使用lipo电池。",
+    "gold": {
+      "airframe": "quad",
+      "mass_kg": 2.5,
+      "mass_basis": "all_up",
+      "endurance_min": 20.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "unknown": [
+      "mass_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "整机起飞总重2.5kg，含电池和设备",
+      "mass_basis": "整机起飞总重2.5kg，含电池和设备",
+      "endurance_min": "要求悬停至少20分钟",
+      "endurance_basis": "要求悬停至少20分钟",
+      "altitude_m": "起飞处海拔50米",
+      "battery": "使用lipo电池"
+    }
+  },
+  {
+    "case_id": "T20_explicit",
+    "group_id": "T20",
+    "domain": "科研教育",
+    "scenario": "大气传感器低空测量",
+    "seed_id": "DB50-047",
+    "purpose": 0,
+    "variant": "explicit",
+    "text": "为“大气传感器低空测量”选型。采用六旋翼构型；任务载荷质量3.5kg，仅指任务设备；要求悬停至少32分钟；起飞处海拔1000米；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 32.0,
+      "endurance_basis": "hover",
+      "altitude_m": 1000.0,
+      "battery": "liion"
+    },
+    "unknown": [],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量3.5kg，仅指任务设备",
+      "mass_basis": "任务载荷质量3.5kg，仅指任务设备",
+      "endurance_min": "要求悬停至少32分钟",
+      "endurance_basis": "要求悬停至少32分钟",
+      "altitude_m": "起飞处海拔1000米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T20_missing",
+    "group_id": "T20",
+    "domain": "科研教育",
+    "scenario": "大气传感器低空测量",
+    "seed_id": "DB50-047",
+    "purpose": 0,
+    "variant": "missing",
+    "text": "为“大气传感器低空测量”选型。任务载荷质量3.5kg，仅指任务设备；要求悬停至少32分钟；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 32.0,
+      "endurance_basis": "hover",
+      "altitude_m": 1000.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "airframe",
+      "altitude_m"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量3.5kg，仅指任务设备",
+      "mass_basis": "任务载荷质量3.5kg，仅指任务设备",
+      "endurance_min": "要求悬停至少32分钟",
+      "endurance_basis": "要求悬停至少32分钟",
+      "altitude_m": "起飞处海拔1000米",
+      "battery": "使用liion电池"
+    }
+  },
+  {
+    "case_id": "T20_ambiguous",
+    "group_id": "T20",
+    "domain": "科研教育",
+    "scenario": "大气传感器低空测量",
+    "seed_id": "DB50-047",
+    "purpose": 0,
+    "variant": "ambiguous",
+    "text": "为“大气传感器低空测量”选型。采用六旋翼构型；任务载荷质量3.5kg，仅指任务设备；希望飞行32分钟，尚未说明是否指悬停；起飞处海拔1000米；使用liion电池。",
+    "gold": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 32.0,
+      "endurance_basis": "hover",
+      "altitude_m": 1000.0,
+      "battery": "liion"
+    },
+    "unknown": [
+      "endurance_basis"
+    ],
+    "respondent_answers": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "任务载荷质量3.5kg，仅指任务设备",
+      "mass_basis": "任务载荷质量3.5kg，仅指任务设备",
+      "endurance_min": "要求悬停至少32分钟",
+      "endurance_basis": "要求悬停至少32分钟",
+      "altitude_m": "起飞处海拔1000米",
+      "battery": "使用liion电池"
+    }
+  }
+]

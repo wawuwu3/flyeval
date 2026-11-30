@@ -1,0 +1,547 @@
+[
+  {
+    "case_id": "T01_ambiguous",
+    "group_id": "T01",
+    "variant": "ambiguous",
+    "arm": "rule",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 22.0,
+      "mass_basis": "all_up",
+      "endurance_min": 22.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "input_correct": false,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "7231e916b75c8d005c8632b7b748d8bf",
+      "full_match": true,
+      "endurance_ratio": 1.0190845015811,
+      "motor": {
+        "brand": "Xoar",
+        "model": "TA8015 KV100",
+        "kv": 100,
+        "voltage_s": 13,
+        "max_current_a": 48,
+        "single_max_thrust_kg": 12.71,
+        "max_thrust_efficiency_g_w": 18.97,
+        "powertrain_unit_mass_kg": 0.543,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 430.39,
+        "display_set_price_cny": 1721.56,
+        "prediction": {
+          "unit_price_cny": 430.39,
+          "set_price_cny": 1721.56,
+          "reference_lower_cny": 288.78,
+          "reference_upper_cny": 641.2,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "Xoar PJP-T-L 29X9.5",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 13S-48.1V-25C-26000mAh",
+        "cells": 13,
+        "nominal_voltage_v": 48.1,
+        "capacity_mah": 26000,
+        "selected_c": 25,
+        "required_c": 8.9,
+        "energy_wh": 1250.6,
+        "estimated_mass_kg": 6.87
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 14231.63,
+        "price_breakdown": {
+          "motor_set_cny": 1721.56,
+          "esc_set_cny": 1070.68,
+          "propeller_set_cny": 1928.24,
+          "battery_cny": 3185.98,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 22,
+        "hover_time_min": 22.4,
+        "payload_margin_kg": 9.3,
+        "max_forward_speed_m_s": 16.5
+      },
+      "performance": {
+        "hover_total_current_a": 59.14,
+        "hover_current_per_motor_a": 14.64,
+        "thrust_weight_ratio": 2.22,
+        "hover_efficiency_g_w": 7.95
+      },
+      "combo": "Xoar|TA8015 KV100|13|Xoar PJP-T-L 29X9.5|26000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 144.89,
+      "warnings": [
+        "整机重量小于或接近估算动力系统总重，输入重量可能不完整。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "5e771232516d98561b118f6ffb365487eb448bed8266ac2e3c1ae02c53a11fa6",
+      "elapsed_sec": 0.1998407999635674,
+      "message": null,
+      "thrust_ratio": 22.16,
+      "current_usage_pct": 4.5
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 22.38,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "2fb09222b9bd076a437287fb96bbb76c97240e6009142a0869a0d8de2e98cde5",
+      "elapsed_sec": 0.14491329999873415,
+      "message": null,
+      "thrust_ratio": 2.22,
+      "current_usage_pct": 30.5
+    },
+    "pass_true": false,
+    "self_only": true,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "4eb8ab435fb6704a3e18fff486606ad67f67e831ba6fc86545478f9b7e87584b",
+    "engine_error": null,
+    "engine_elapsed_sec": 3.07686620001914
+  },
+  {
+    "case_id": "T01_ambiguous",
+    "group_id": "T01",
+    "variant": "ambiguous",
+    "arm": "llm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 2.2,
+      "mass_basis": "payload",
+      "endurance_min": 22,
+      "endurance_basis": "hover",
+      "altitude_m": 50,
+      "battery": "lipo"
+    },
+    "input_correct": false,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b57db1b0d495cfed8fdf7213abf6d6bf",
+      "full_match": true,
+      "endurance_ratio": 1.2061800762618,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 KV135",
+        "kv": 135,
+        "voltage_s": 6,
+        "max_current_a": 30,
+        "single_max_thrust_kg": 3,
+        "max_thrust_efficiency_g_w": 18.02,
+        "powertrain_unit_mass_kg": 0.331,
+        "unit_price_cny": 1650,
+        "set_price_cny": 6600,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-拉普达模型",
+        "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1650,
+        "display_set_price_cny": 6600,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 27X8.8CF",
+        "diameter_inch": 27
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-15C-12000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 12000,
+        "selected_c": 15,
+        "required_c": 4.3,
+        "energy_wh": 266.4,
+        "estimated_mass_kg": 1.46
+      },
+      "aircraft": {
+        "frame_mm": 1200,
+        "estimated_price_cny": 41579.01,
+        "price_breakdown": {
+          "motor_set_cny": 6600,
+          "esc_set_cny": 1070.68,
+          "propeller_set_cny": 14601.6,
+          "battery_cny": 827.17,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 6.06,
+        "hover_time_min": 26.5,
+        "payload_margin_kg": 2.2,
+        "max_forward_speed_m_s": 7.8
+      },
+      "performance": {
+        "hover_total_current_a": 23.06,
+        "hover_current_per_motor_a": 5.62,
+        "thrust_weight_ratio": 1.9,
+        "hover_efficiency_g_w": 12.17
+      },
+      "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 27X8.8CF|12000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 87.61,
+      "warnings": [
+        "整机重量小于或接近估算动力系统总重，输入重量可能不完整。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "0405b976c6e246659af64474f66b19262dd1c614a4d1238fce5793ca36603306",
+      "elapsed_sec": 0.1756601000088267,
+      "message": null,
+      "thrust_ratio": 5.23,
+      "current_usage_pct": 5.3
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 26.78,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "d7f8126442f4088e2433018fe3adaefc50aa655d1fa8dbb6da0b71c67fa066ed",
+      "elapsed_sec": 0.14359649998368695,
+      "message": null,
+      "thrust_ratio": 1.91,
+      "current_usage_pct": 18.5
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "3e7c5e58ce3837c7ed15eba4563f4d124dd0bffac1c81ba0936517721c33268b",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.795750899997074
+  },
+  {
+    "case_id": "T01_ambiguous",
+    "group_id": "T01",
+    "variant": "ambiguous",
+    "arm": "rule_confirm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 2.2,
+      "mass_basis": "all_up",
+      "endurance_min": 22.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b2cf3230ffdc56e75c2c3274f49d43bf",
+      "full_match": true,
+      "endurance_ratio": 1.0057186746888,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "MN4004 KV300",
+        "kv": 300,
+        "voltage_s": 6,
+        "max_current_a": 9,
+        "single_max_thrust_kg": 1.32,
+        "max_thrust_efficiency_g_w": 14.11,
+        "powertrain_unit_mass_kg": 0.089,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 472.81,
+        "display_set_price_cny": 1891.24,
+        "prediction": {
+          "unit_price_cny": 472.81,
+          "set_price_cny": 1891.24,
+          "reference_lower_cny": 317.28,
+          "reference_upper_cny": 704.35,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 80,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "T-MOTOR FLAME 15A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 15X5CF",
+        "diameter_inch": 15
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-4500mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 4500,
+        "selected_c": 25,
+        "required_c": 7.7,
+        "energy_wh": 99.9,
+        "estimated_mass_kg": 0.55
+      },
+      "aircraft": {
+        "frame_mm": 670,
+        "estimated_price_cny": 9983.93,
+        "price_breakdown": {
+          "motor_set_cny": 1891.24,
+          "esc_set_cny": 420.24,
+          "propeller_set_cny": 3853.2,
+          "battery_cny": 491.27,
+          "size_factor": 1.5,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 2.2,
+        "hover_time_min": 22.1,
+        "payload_margin_kg": 0.9,
+        "max_forward_speed_m_s": 10.2
+      },
+      "performance": {
+        "hover_total_current_a": 10.37,
+        "hover_current_per_motor_a": 2.44,
+        "thrust_weight_ratio": 2.31,
+        "hover_efficiency_g_w": 9.82
+      },
+      "combo": "T-MOTOR|MN4004 KV300|6|T-MOTOR 15X5CF|4500|lipo"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 22.09,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "1d985bfc3441f6b293e9aae9767ed77707a93438cd23a7858b36dc39a8b7ce7d",
+      "elapsed_sec": 0.15869230002863333,
+      "message": null,
+      "thrust_ratio": 2.3,
+      "current_usage_pct": 27.2
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 22.09,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "1d985bfc3441f6b293e9aae9767ed77707a93438cd23a7858b36dc39a8b7ce7d",
+      "elapsed_sec": 0.15869230002863333,
+      "message": null,
+      "thrust_ratio": 2.3,
+      "current_usage_pct": 27.2
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 1,
+    "rounds": 1,
+    "unresolved": [],
+    "selection_digest": "8fb9fd7d57ec9ee36112698bcccae4f9fbf47b0b4e40386d3cc6e11610659bfa",
+    "engine_error": null,
+    "engine_elapsed_sec": 7.130594899994321
+  },
+  {
+    "case_id": "T01_ambiguous",
+    "group_id": "T01",
+    "variant": "ambiguous",
+    "arm": "llm_confirm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 2.2,
+      "mass_basis": "all_up",
+      "endurance_min": 22,
+      "endurance_basis": "hover",
+      "altitude_m": 50,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b2cf3230ffdc56e75c2c3274f49d43bf",
+      "full_match": true,
+      "endurance_ratio": 1.0057186746888,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "MN4004 KV300",
+        "kv": 300,
+        "voltage_s": 6,
+        "max_current_a": 9,
+        "single_max_thrust_kg": 1.32,
+        "max_thrust_efficiency_g_w": 14.11,
+        "powertrain_unit_mass_kg": 0.089,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 472.81,
+        "display_set_price_cny": 1891.24,
+        "prediction": {
+          "unit_price_cny": 472.81,
+          "set_price_cny": 1891.24,
+          "reference_lower_cny": 317.28,
+          "reference_upper_cny": 704.35,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 80,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "T-MOTOR FLAME 15A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 15X5CF",
+        "diameter_inch": 15
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-4500mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 4500,
+        "selected_c": 25,
+        "required_c": 7.7,
+        "energy_wh": 99.9,
+        "estimated_mass_kg": 0.55
+      },
+      "aircraft": {
+        "frame_mm": 670,
+        "estimated_price_cny": 9983.93,
+        "price_breakdown": {
+          "motor_set_cny": 1891.24,
+          "esc_set_cny": 420.24,
+          "propeller_set_cny": 3853.2,
+          "battery_cny": 491.27,
+          "size_factor": 1.5,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 2.2,
+        "hover_time_min": 22.1,
+        "payload_margin_kg": 0.9,
+        "max_forward_speed_m_s": 10.2
+      },
+      "performance": {
+        "hover_total_current_a": 10.37,
+        "hover_current_per_motor_a": 2.44,
+        "thrust_weight_ratio": 2.31,
+        "hover_efficiency_g_w": 9.82
+      },
+      "combo": "T-MOTOR|MN4004 KV300|6|T-MOTOR 15X5CF|4500|lipo"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 22.09,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "1d985bfc3441f6b293e9aae9767ed77707a93438cd23a7858b36dc39a8b7ce7d",
+      "elapsed_sec": 0.15869230002863333,
+      "message": null,
+      "thrust_ratio": 2.3,
+      "current_usage_pct": 27.2
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 22.09,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "82d07ebc63ff012399c409f27ac2c642e56a2db8a76f24c84a65b6cf35500df5",
+      "elapsed_sec": 0.14753379998728633,
+      "message": null,
+      "thrust_ratio": 2.3,
+      "current_usage_pct": 27.2
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 1,
+    "rounds": 1,
+    "unresolved": [],
+    "selection_digest": "8fb9fd7d57ec9ee36112698bcccae4f9fbf47b0b4e40386d3cc6e11610659bfa",
+    "engine_error": null,
+    "engine_elapsed_sec": 7.130594899994321
+  }
+]

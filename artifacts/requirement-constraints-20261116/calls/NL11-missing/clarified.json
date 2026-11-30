@@ -1,0 +1,87 @@
+{
+  "prediction": {
+    "fields": {
+      "airframe": "hexa",
+      "mass_kg": 5.65,
+      "mass_basis": "all_up",
+      "endurance_min": 27,
+      "endurance_basis": "hover",
+      "altitude_m": 430,
+      "battery": "lfp",
+      "budget_cny": 7500,
+      "budget_scope": "aircraft",
+      "priority": "lightweight"
+    },
+    "evidence": {
+      "airframe": "采用六旋翼构型",
+      "mass_kg": "起飞总质量为5.65 kg",
+      "mass_basis": "包含电池和任务设备的起飞总质量",
+      "endurance_min": "目标悬停时间至少27分钟",
+      "endurance_basis": "悬停时间",
+      "altitude_m": "起飞地点海拔430米",
+      "battery": "磷酸铁锂电池",
+      "budget_cny": "预算上限为7500元",
+      "budget_scope": "整机购置预算上限",
+      "priority": "优先减轻整机质量"
+    },
+    "clarify_fields": [],
+    "conflict_fields": [],
+    "decision": "ready",
+    "gate_removed_fields": []
+  },
+  "rounds": 1,
+  "trace": [
+    {
+      "turn": 1,
+      "requested_fields": [
+        "airframe",
+        "altitude_m",
+        "endurance_basis",
+        "endurance_min"
+      ],
+      "user_response": "用户补充确认：采用六旋翼构型；起飞地点海拔430米；目标悬停时间至少27分钟。其他明确要求保持不变。",
+      "answered_fields": [
+        "airframe",
+        "altitude_m",
+        "endurance_basis",
+        "endurance_min"
+      ],
+      "prediction": {
+        "fields": {
+          "airframe": "hexa",
+          "mass_kg": 5.65,
+          "mass_basis": "all_up",
+          "endurance_min": 27,
+          "endurance_basis": "hover",
+          "altitude_m": 430,
+          "battery": "lfp",
+          "budget_cny": 7500,
+          "budget_scope": "aircraft",
+          "priority": "lightweight"
+        },
+        "evidence": {
+          "airframe": "采用六旋翼构型",
+          "mass_kg": "起飞总质量为5.65 kg",
+          "mass_basis": "包含电池和任务设备的起飞总质量",
+          "endurance_min": "目标悬停时间至少27分钟",
+          "endurance_basis": "悬停时间",
+          "altitude_m": "起飞地点海拔430米",
+          "battery": "磷酸铁锂电池",
+          "budget_cny": "预算上限为7500元",
+          "budget_scope": "整机购置预算上限",
+          "priority": "优先减轻整机质量"
+        },
+        "clarify_fields": [],
+        "conflict_fields": [],
+        "decision": "ready",
+        "gate_removed_fields": []
+      }
+    }
+  ],
+  "answered_fields": [
+    "airframe",
+    "altitude_m",
+    "endurance_basis",
+    "endurance_min"
+  ]
+}

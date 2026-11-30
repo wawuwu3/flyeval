@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-047",
+  "prompt": "请为“大气传感器低空测量”设计一架六旋翼无人机，用途为悬停续航。包含电池和任务设备的整机起飞总重为10.0kg，目标悬停时间为32分钟，起飞地海拔1000米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN501-S KV300\",\"propeller_model\":\"T-Motor P22x7.2\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":21000,\"esc_model\":\"T-Motor Alpha 40A 6S ESC\",\"frame_mm\":1100,\"predicted_hover_min\":31.5,\"reasoning_brief\":\"六旋翼总重10.0kg，单轴悬停拉力约1.67kg；采用22英寸桨降低盘载荷，配6S 21Ah三元Li-ion电池（约466Wh）。按悬停电功率约760W、可用容量约85%估算，悬停时间约31-32min。1100mm轴距可容纳22英寸桨并保留间距，40A电调对悬停电流留有余量。\",\"uncertainties\":\"未获得电机-桨实测拉力/电流曲线，悬停功率估计约740-820W，续航估计误差约±10-15%；Li-ion按85%DOD估算，实际受电芯型号、BMS、温度和放电倍率影响；海拔1000m空气密度约1.11kg/m3已粗略考虑；任务设备功耗、电池Pack重量和开放机架振动对大气传感器影响未细化；电机与电调兼容性及桨型号供货状态需核对。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN501-S KV300",
+    "propeller_model": "T-Motor P22x7.2",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 21000,
+    "esc_model": "T-Motor Alpha 40A 6S ESC",
+    "frame_mm": 1100,
+    "predicted_hover_min": 31.5,
+    "reasoning_brief": "六旋翼总重10.0kg，单轴悬停拉力约1.67kg；采用22英寸桨降低盘载荷，配6S 21Ah三元Li-ion电池（约466Wh）。按悬停电功率约760W、可用容量约85%估算，悬停时间约31-32min。1100mm轴距可容纳22英寸桨并保留间距，40A电调对悬停电流留有余量。",
+    "uncertainties": "未获得电机-桨实测拉力/电流曲线，悬停功率估计约740-820W，续航估计误差约±10-15%；Li-ion按85%DOD估算，实际受电芯型号、BMS、温度和放电倍率影响；海拔1000m空气密度约1.11kg/m3已粗略考虑；任务设备功耗、电池Pack重量和开放机架振动对大气传感器影响未细化；电机与电调兼容性及桨型号供货状态需核对。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 26.06
+}

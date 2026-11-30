@@ -1,0 +1,32 @@
+{
+  "case_id": "DB50-048",
+  "prompt": "请为“视觉导航算法试验”设计一架四旋翼无人机，用途为航拍摄影。包含电池和任务设备的整机起飞总重为4.5kg，目标悬停时间为27分钟，起飞地海拔250米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN4014 KV400\",\"propeller_model\":\"T-Motor P18x6.1CF\",\"voltage_s\":6,\"battery_type\":\"lipo\",\"battery_capacity_mah\":12000,\"esc_model\":\"T-Motor AIR 40A\",\"frame_mm\":900,\"predicted_hover_min\":27.0,\"reasoning_brief\":\"针对4.5kg四旋翼航拍/视觉导航试验平台，采用900mm普通开放机架、6S 12000mAh LiPo、MN4014 KV400电机配18x6.1英寸桨。按一般气动效率估算，悬停总功率约在420-500W量级，LiPo按80%可用容量计，悬停时间约25-30分钟，取27分钟作为工程估计；海拔250m对悬停功率影响较小。\",\"uncertainties\":[\"predicted_hover_min为基于一般气动效率和电池可用容量的工程估计，未通过拉力台/飞行实测验证。\",\"MN4014 KV400与P18x6.1CF的匹配需按实际KV、桨距、电调时序和油门曲线核对，不同批次可能不同。\",\"4.5kg起飞总重中电池、任务设备、机架和线缆的实际重量分布会显著影响悬停功耗。\",\"LiPo实际可用容量、放电截止电压、环境温度和电池老化会造成悬停时间±15%以上偏差。\",\"T-Motor AIR 40A电调与所选电机/桨的持续电流余量需在实测电流下复核。\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN4014 KV400",
+    "propeller_model": "T-Motor P18x6.1CF",
+    "voltage_s": 6,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 12000,
+    "esc_model": "T-Motor AIR 40A",
+    "frame_mm": 900,
+    "predicted_hover_min": 27.0,
+    "reasoning_brief": "针对4.5kg四旋翼航拍/视觉导航试验平台，采用900mm普通开放机架、6S 12000mAh LiPo、MN4014 KV400电机配18x6.1英寸桨。按一般气动效率估算，悬停总功率约在420-500W量级，LiPo按80%可用容量计，悬停时间约25-30分钟，取27分钟作为工程估计；海拔250m对悬停功率影响较小。",
+    "uncertainties": [
+      "predicted_hover_min为基于一般气动效率和电池可用容量的工程估计，未通过拉力台/飞行实测验证。",
+      "MN4014 KV400与P18x6.1CF的匹配需按实际KV、桨距、电调时序和油门曲线核对，不同批次可能不同。",
+      "4.5kg起飞总重中电池、任务设备、机架和线缆的实际重量分布会显著影响悬停功耗。",
+      "LiPo实际可用容量、放电截止电压、环境温度和电池老化会造成悬停时间±15%以上偏差。",
+      "T-Motor AIR 40A电调与所选电机/桨的持续电流余量需在实测电流下复核。"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 18.36
+}

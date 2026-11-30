@@ -1,0 +1,523 @@
+[
+  {
+    "case_id": "T04_missing",
+    "group_id": "T04",
+    "variant": "missing",
+    "arm": "rule",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 4.2,
+      "mass_basis": "payload",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 120.0,
+      "battery": "liion"
+    },
+    "input_correct": false,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "65384d50bff461857ae864dfe525ba6e",
+      "full_match": true,
+      "endurance_ratio": 1.1430768728849,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 PRO KV100",
+        "kv": 100,
+        "voltage_s": 6,
+        "max_current_a": 15,
+        "single_max_thrust_kg": 3.6,
+        "max_thrust_efficiency_g_w": 18.03,
+        "powertrain_unit_mass_kg": 0.329,
+        "unit_price_cny": 1999,
+        "set_price_cny": 11994,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "T-MOTOR Official Store",
+        "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1999,
+        "display_set_price_cny": 11994,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR FLAME 25A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 29X9.9CF(3PCS)",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "liion",
+        "label": "Li-ion 6S-21.6V-10.7C-26000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 21.6,
+        "capacity_mah": 26000,
+        "selected_c": 10.7,
+        "required_c": 3.6,
+        "energy_wh": 561.6,
+        "estimated_mass_kg": 2.44
+      },
+      "aircraft": {
+        "frame_mm": 1800,
+        "estimated_price_cny": 76908.67,
+        "price_breakdown": {
+          "motor_set_cny": 11994,
+          "esc_set_cny": 660,
+          "propeller_set_cny": 28670.16,
+          "battery_cny": 1402.88,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+        },
+        "total_weight_kg": 10.37,
+        "hover_time_min": 34.3,
+        "payload_margin_kg": 4.2,
+        "max_forward_speed_m_s": 6.5
+      },
+      "performance": {
+        "hover_total_current_a": 38.67,
+        "hover_current_per_motor_a": 6.34,
+        "thrust_weight_ratio": 2,
+        "hover_efficiency_g_w": 12.41
+      },
+      "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 29X9.9CF(3PCS)|26000|liion"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 30.93,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "98fa4f93d3d1eb488fcd1393d95a95731b5dc5540e82ad5abb8e649295535399",
+      "elapsed_sec": 0.1369503000169061,
+      "message": null,
+      "thrust_ratio": 1.87,
+      "current_usage_pct": 47
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 34.14,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "f5451d263c75b21a02a74b5507b96a921f69cd2494b0766a076c7db0633eaf85",
+      "elapsed_sec": 0.13812289998168126,
+      "message": null,
+      "thrust_ratio": 1.99,
+      "current_usage_pct": 42.5
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "40ab2635b819ea52572c4199131452be30fd240f2daa9539f5037ab414258819",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.10702830000082
+  },
+  {
+    "case_id": "T04_missing",
+    "group_id": "T04",
+    "variant": "missing",
+    "arm": "llm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 4.2,
+      "mass_basis": "payload",
+      "endurance_min": 30,
+      "endurance_basis": "hover",
+      "altitude_m": 50,
+      "battery": "liion"
+    },
+    "input_correct": false,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "e0344e47627eba8ecca1ff89965af12e",
+      "full_match": true,
+      "endurance_ratio": 1.2672834864469,
+      "motor": {
+        "brand": "HobbyWing",
+        "model": "M8108 UL Light KV150",
+        "kv": 150,
+        "voltage_s": 6,
+        "max_current_a": 27.8,
+        "single_max_thrust_kg": 5.58,
+        "max_thrust_efficiency_g_w": 18.9,
+        "powertrain_unit_mass_kg": 0.388,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 425.05,
+        "display_set_price_cny": 1700.2,
+        "prediction": {
+          "unit_price_cny": 425.05,
+          "set_price_cny": 1700.2,
+          "reference_lower_cny": 285.2,
+          "reference_upper_cny": 633.25,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "Hobbywing XRotor PRO 40A"
+      },
+      "propeller": {
+        "model": "GP 29X9.5",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "liion",
+        "label": "Li-ion 6S-21.6V-10C-38000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 21.6,
+        "capacity_mah": 38000,
+        "selected_c": 10,
+        "required_c": 3.2,
+        "energy_wh": 820.8,
+        "estimated_mass_kg": 3.57
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 9060.57,
+        "price_breakdown": {
+          "motor_set_cny": 1700.2,
+          "esc_set_cny": 480,
+          "propeller_set_cny": 1045.56,
+          "battery_cny": 1807.89,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+        },
+        "total_weight_kg": 11.16,
+        "hover_time_min": 38,
+        "payload_margin_kg": 4.2,
+        "max_forward_speed_m_s": 9.8
+      },
+      "performance": {
+        "hover_total_current_a": 50.98,
+        "hover_current_per_motor_a": 12.59,
+        "thrust_weight_ratio": 2,
+        "hover_efficiency_g_w": 10.13
+      },
+      "combo": "HobbyWing|M8108 UL Light KV150|6|GP 29X9.5|38000|liion"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 33.81,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": false,
+      "battery_ok": true,
+      "request_digest": "880899d168b0c7932ccee2f5d88fa1d7c0f61bfdc196bedefcbacd3a753af2b8",
+      "elapsed_sec": 0.14080310001736507,
+      "message": null,
+      "thrust_ratio": 1.86,
+      "current_usage_pct": 51
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 37.8,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "5ea56278c34e1740d430e54618aaafbc24f6abd32b68d95f006c3c346f5955b6",
+      "elapsed_sec": 0.14035130001138896,
+      "message": null,
+      "thrust_ratio": 1.99,
+      "current_usage_pct": 45.6
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "177d47a878d00abe35453cbcecbba83b80ebe4693c7b1f05b95c5cec362367fa",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.155360399978235
+  },
+  {
+    "case_id": "T04_missing",
+    "group_id": "T04",
+    "variant": "missing",
+    "arm": "rule_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 4.2,
+      "mass_basis": "payload",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 700.0,
+      "battery": "liion"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "0b2a1a30fbc262c715b104e0a72fd2ec",
+      "full_match": true,
+      "endurance_ratio": 1.2809286864968,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 KV170",
+        "kv": 170,
+        "voltage_s": 6,
+        "max_current_a": 35,
+        "single_max_thrust_kg": 4.41,
+        "max_thrust_efficiency_g_w": 14.91,
+        "powertrain_unit_mass_kg": 0.353,
+        "unit_price_cny": 1650,
+        "set_price_cny": 9900,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-拉普达模型",
+        "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1650,
+        "display_set_price_cny": 9900,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 28X9.2CF",
+        "diameter_inch": 28
+      },
+      "battery": {
+        "type": "liion",
+        "label": "Li-ion 6S-21.6V-10C-45000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 21.6,
+        "capacity_mah": 45000,
+        "selected_c": 10,
+        "required_c": 3.3,
+        "energy_wh": 972,
+        "estimated_mass_kg": 4.23
+      },
+      "aircraft": {
+        "frame_mm": 1800,
+        "estimated_price_cny": 68705.41,
+        "price_breakdown": {
+          "motor_set_cny": 9900,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 24614.88,
+          "battery_cny": 2048.77,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+        },
+        "total_weight_kg": 12.7,
+        "hover_time_min": 38.4,
+        "payload_margin_kg": 4.2,
+        "max_forward_speed_m_s": 7.9
+      },
+      "performance": {
+        "hover_total_current_a": 59.72,
+        "hover_current_per_motor_a": 9.85,
+        "thrust_weight_ratio": 2,
+        "hover_efficiency_g_w": 9.85
+      },
+      "combo": "T-MOTOR|U8 KV170|6|T-MOTOR 28X9.2CF|45000|liion"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 37.77,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "ed9704d384f6a4df259eac06592ebf8ec387e062bf1669802a290290cbe888cc",
+      "elapsed_sec": 0.15334779996192083,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 28.6
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 37.77,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "ed9704d384f6a4df259eac06592ebf8ec387e062bf1669802a290290cbe888cc",
+      "elapsed_sec": 0.15334779996192083,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 28.6
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 2,
+    "rounds": 1,
+    "unresolved": [],
+    "selection_digest": "78c50995259cb42d82c8099824d7a8a509ec2296a1e82866336ac673ce6bb801",
+    "engine_error": null,
+    "engine_elapsed_sec": 15.709478600008879
+  },
+  {
+    "case_id": "T04_missing",
+    "group_id": "T04",
+    "variant": "missing",
+    "arm": "llm_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 4.2,
+      "mass_basis": "payload",
+      "endurance_min": 30,
+      "endurance_basis": "hover",
+      "altitude_m": 700,
+      "battery": "liion"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "0b2a1a30fbc262c715b104e0a72fd2ec",
+      "full_match": true,
+      "endurance_ratio": 1.2809286864968,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 KV170",
+        "kv": 170,
+        "voltage_s": 6,
+        "max_current_a": 35,
+        "single_max_thrust_kg": 4.41,
+        "max_thrust_efficiency_g_w": 14.91,
+        "powertrain_unit_mass_kg": 0.353,
+        "unit_price_cny": 1650,
+        "set_price_cny": 9900,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-拉普达模型",
+        "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1650,
+        "display_set_price_cny": 9900,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 28X9.2CF",
+        "diameter_inch": 28
+      },
+      "battery": {
+        "type": "liion",
+        "label": "Li-ion 6S-21.6V-10C-45000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 21.6,
+        "capacity_mah": 45000,
+        "selected_c": 10,
+        "required_c": 3.3,
+        "energy_wh": 972,
+        "estimated_mass_kg": 4.23
+      },
+      "aircraft": {
+        "frame_mm": 1800,
+        "estimated_price_cny": 68705.41,
+        "price_breakdown": {
+          "motor_set_cny": 9900,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 24614.88,
+          "battery_cny": 2048.77,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+        },
+        "total_weight_kg": 12.7,
+        "hover_time_min": 38.4,
+        "payload_margin_kg": 4.2,
+        "max_forward_speed_m_s": 7.9
+      },
+      "performance": {
+        "hover_total_current_a": 59.72,
+        "hover_current_per_motor_a": 9.85,
+        "thrust_weight_ratio": 2,
+        "hover_efficiency_g_w": 9.85
+      },
+      "combo": "T-MOTOR|U8 KV170|6|T-MOTOR 28X9.2CF|45000|liion"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 37.77,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "ed9704d384f6a4df259eac06592ebf8ec387e062bf1669802a290290cbe888cc",
+      "elapsed_sec": 0.15334779996192083,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 28.6
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 37.77,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "1f9c3a5844c0d4bccaf079a7ee6be37a482393b31ee0c2b67a4120686eb49959",
+      "elapsed_sec": 0.1406521000317298,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 28.6
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 2,
+    "rounds": 1,
+    "unresolved": [],
+    "selection_digest": "78c50995259cb42d82c8099824d7a8a509ec2296a1e82866336ac673ce6bb801",
+    "engine_error": null,
+    "engine_elapsed_sec": 15.709478600008879
+  }
+]

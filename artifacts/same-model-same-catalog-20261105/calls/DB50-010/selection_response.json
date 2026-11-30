@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "http_status": 200,
+  "transport_error_code": 0,
+  "error": null,
+  "model_requested": "deepseek-v4-flash",
+  "model_returned": "deepseek-flash",
+  "response_id": "f55a9969-68b7-428a-8341-eaa6bacd39ca",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "prompt_tokens": 176810,
+    "completion_tokens": 11040,
+    "total_tokens": 187850,
+    "prompt_tokens_details": {
+      "cached_tokens": 176000
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 10427
+    },
+    "prompt_cache_hit_tokens": 176000,
+    "prompt_cache_miss_tokens": 810
+  },
+  "finish_reason": "stop",
+  "elapsed_sec": 67.063,
+  "content": "{\"candidate_id\":\"C0358\",\"battery_type\":\"liion\",\"battery_capacity_mah\":56000,\"frame_mm\":1600,\"reason\":\"选择C0358：HobbyWing M8108 UL Light KV150 + GP 29X9.5 + 6S + Hobbywing XRotor PRO 40A（电机/桨/电压/电调均按该行绑定）。按2400m空气密度约0.789修正，悬停单轴实际拉力14/6=2.333kg，对应海平面等效拉力约2.96kg；用该行电流曲线估计单轴悬停电流约10.8A、电压6S Li-ion按21.6V估算，六轴加0.6A辅助负载悬停功率约1.41kW，计入约5%电调/线路损耗后约1.49kW。设计6S 56Ah Li-ion，标称能量约1.210kWh、可用约1.028kWh，估算悬停时间约41–44min，可覆盖40min目标并留工程余量。电池质量约56×21.6/230=5.26kg；机架预留16%总重=2.24kg；动力装机质量约6×0.388×1.05=2.44kg；剩余设备质量约4.06kg，总重不超过14kg。2400m下最大推力估计约6×5.517×0.789×0.96≈25.1kg，推重比约1.79，满足>=1.2；悬停单轴电流约10.8A，低于MaxCurrent 27.8A和40A电调的80%利用率要求，电池约1.17C也远低于Li-ion连续10.7C。1600mm轴距/对角尺寸为29英寸桨六旋翼开放机架的估计值。\",\"uncertainties\":[\"悬停功率由数据库电流曲线按海平面参考和密度修正估算，未完整计入电压下降、ESC效率、电机温升、风扰和机动余量，实际续航可能低于估算。\",\"电池质量按Li-ion profile的230Wh/kg和0.85可用容量比估算，未计入BMS、封装、低温/高原降容和老化，实际可交付能量可能偏低。\",\"任务设备质量未明确；本方案假设设备及航电总质量不超过约4.06kg，若设备更重则需降低电池容量，40min续航目标可能无法满足。\",\"1600mm机架为按29英寸桨和六旋翼间距估算，实际臂长、折叠桨重叠、局部整流和结构质量会改变总重与气动效率。\",\"该候选行无价格且未验证实际供货状态；所有性能均为基于表内曲线的估计，需拉力台和飞行试验确认。\"]}",
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "f55a9969-68b7-428a-8341-eaa6bacd39ca",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 176810,
+        "completion_tokens": 11040,
+        "total_tokens": 187850,
+        "prompt_tokens_details": {
+          "cached_tokens": 176000
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 10427
+        },
+        "prompt_cache_hit_tokens": 176000,
+        "prompt_cache_miss_tokens": 810
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 67.063,
+      "content": "{\"candidate_id\":\"C0358\",\"battery_type\":\"liion\",\"battery_capacity_mah\":56000,\"frame_mm\":1600,\"reason\":\"选择C0358：HobbyWing M8108 UL Light KV150 + GP 29X9.5 + 6S + Hobbywing XRotor PRO 40A（电机/桨/电压/电调均按该行绑定）。按2400m空气密度约0.789修正，悬停单轴实际拉力14/6=2.333kg，对应海平面等效拉力约2.96kg；用该行电流曲线估计单轴悬停电流约10.8A、电压6S Li-ion按21.6V估算，六轴加0.6A辅助负载悬停功率约1.41kW，计入约5%电调/线路损耗后约1.49kW。设计6S 56Ah Li-ion，标称能量约1.210kWh、可用约1.028kWh，估算悬停时间约41–44min，可覆盖40min目标并留工程余量。电池质量约56×21.6/230=5.26kg；机架预留16%总重=2.24kg；动力装机质量约6×0.388×1.05=2.44kg；剩余设备质量约4.06kg，总重不超过14kg。2400m下最大推力估计约6×5.517×0.789×0.96≈25.1kg，推重比约1.79，满足>=1.2；悬停单轴电流约10.8A，低于MaxCurrent 27.8A和40A电调的80%利用率要求，电池约1.17C也远低于Li-ion连续10.7C。1600mm轴距/对角尺寸为29英寸桨六旋翼开放机架的估计值。\",\"uncertainties\":[\"悬停功率由数据库电流曲线按海平面参考和密度修正估算，未完整计入电压下降、ESC效率、电机温升、风扰和机动余量，实际续航可能低于估算。\",\"电池质量按Li-ion profile的230Wh/kg和0.85可用容量比估算，未计入BMS、封装、低温/高原降容和老化，实际可交付能量可能偏低。\",\"任务设备质量未明确；本方案假设设备及航电总质量不超过约4.06kg，若设备更重则需降低电池容量，40min续航目标可能无法满足。\",\"1600mm机架为按29英寸桨和六旋翼间距估算，实际臂长、折叠桨重叠、局部整流和结构质量会改变总重与气动效率。\",\"该候选行无价格且未验证实际供货状态；所有性能均为基于表内曲线的估计，需拉力台和飞行试验确认。\"]}"
+    }
+  ]
+}

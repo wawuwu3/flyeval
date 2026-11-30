@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-042",
+  "prompt": "请为“高烟囱外壁检测”设计一架四旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为6.5kg，目标悬停时间为24分钟，起飞地海拔500米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN5212 KV340\",\"propeller_model\":\"T-Motor P20x6.0\",\"voltage_s\":6,\"battery_type\":\"lipo\",\"battery_capacity_mah\":20000,\"esc_model\":\"Hobbywing XRotor Pro 40A\",\"frame_mm\":1000,\"predicted_hover_min\":24.0,\"reasoning_brief\":\"针对6.5kg四旋翼行业巡检，采用约1000mm开放机架、20英寸低KV动力组合以降低悬停功率；6S 20000mAh LiPo提供约444Wh标称能量，按500m海拔轻微气动损失、80%可用电量和约750-850W悬停功率估算，悬停时间约24分钟。40A电调覆盖该电机在6S下的巡检悬停和适度机动电流。\",\"uncertainties\":\"predicted_hover_min为估计值，受整机实际重量分配、桨效、电机效率、电调损耗、电池内阻/电压 sag、500m海拔和悬停策略影响；T-Motor P20x6.0桨型与MN5212 KV340的匹配需以厂家拉力电流表和实机悬停测试核对；6S 20000mAh LiPo重量较大，需确认其已计入6.5kg总重并复核重心与机架刚度。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN5212 KV340",
+    "propeller_model": "T-Motor P20x6.0",
+    "voltage_s": 6,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 20000,
+    "esc_model": "Hobbywing XRotor Pro 40A",
+    "frame_mm": 1000,
+    "predicted_hover_min": 24.0,
+    "reasoning_brief": "针对6.5kg四旋翼行业巡检，采用约1000mm开放机架、20英寸低KV动力组合以降低悬停功率；6S 20000mAh LiPo提供约444Wh标称能量，按500m海拔轻微气动损失、80%可用电量和约750-850W悬停功率估算，悬停时间约24分钟。40A电调覆盖该电机在6S下的巡检悬停和适度机动电流。",
+    "uncertainties": "predicted_hover_min为估计值，受整机实际重量分配、桨效、电机效率、电调损耗、电池内阻/电压 sag、500m海拔和悬停策略影响；T-Motor P20x6.0桨型与MN5212 KV340的匹配需以厂家拉力电流表和实机悬停测试核对；6S 20000mAh LiPo重量较大，需确认其已计入6.5kg总重并复核重心与机架刚度。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 19.52
+}

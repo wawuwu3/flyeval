@@ -1,0 +1,122 @@
+{
+  "group": "T06",
+  "model": "gpt-6.2-sol",
+  "response": {
+    "success": true,
+    "model_requested": "gpt-6.2-sol",
+    "model_returned": "gpt-6.2-sol",
+    "response_id": "resp_0333aa2eef96dd2c016b09279b519487d1a09080cee47b8503",
+    "usage": {
+      "input_tokens": 144187,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 649,
+      "output_tokens_details": {
+        "reasoning_tokens": 410
+      },
+      "total_tokens": 144836,
+      "attribution": {
+        "items": {
+          "msg_0333aa2eef96dd2c016b09279b51e887d19a04b5666a02d18c": {
+            "input_tokens": 463,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 463,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_0333aa2eef96dd2c016b09279b51e887d1b75be6b00ab752e4": {
+            "input_tokens": 137849,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 137849,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_0333aa2eef96dd2c016b0927a9714887d197a4056e877eccee": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 239,
+            "content": [
+              {
+                "input_tokens": 0,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 239
+              }
+            ]
+          },
+          "rs_0333aa2eef96dd2c016b0927a914c487d1bb3534e036e42850": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 410
+          }
+        },
+        "request_fields": {
+          "instructions": {
+            "input_tokens": 5873,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      }
+    },
+    "content": "{\"candidate_id\":341,\"battery_capacity_mah\":13000,\"frame_mm\":1200,\"battery_type\":\"lipo\",\"reason\":\"选用 HobbyWing M6208 UL KV155，搭配 22 英寸 ML 22×7.8 桨和 12S LiPo。按 6.3 kg 负载计入六套动力约 1.90 kg、电池约 3.17 kg，以及占整机质量 16% 的机架，估算起飞质量为 13.54 kg。按海拔 400 m、悬停电压 3.6 V/节和 85% 可用容量估算，悬停约 19.3 分钟，油门约 64%，单电机悬停电流约 5.6 A，占上限约 20%，推重比约 2.44。推力余量满足机动性偏好。1200 mm 为正六边形对角电机中心距，相邻桨尖静态间隙约 41 mm。\"}",
+    "finish_reason": "completed",
+    "elapsed_sec": 23.394
+  },
+  "choice": {
+    "candidate_id": 341,
+    "battery_capacity_mah": 13000.0,
+    "frame_mm": 1200.0,
+    "battery_type": "lipo",
+    "reason": "选用 HobbyWing M6208 UL KV155，搭配 22 英寸 ML 22×7.8 桨和 12S LiPo。按 6.3 kg 负载计入六套动力约 1.90 kg、电池约 3.17 kg，以及占整机质量 16% 的机架，估算起飞质量为 13.54 kg。按海拔 400 m、悬停电压 3.6 V/节和 85% 可用容量估算，悬停约 19.3 分钟，油门约 64%，单电机悬停电流约 5.6 A，占上限约 20%，推重比约 2.44。推力余量满足机动性偏好。1200 mm 为正六边形对角电机中心距，相邻桨尖静态间隙约 41 mm。"
+  },
+  "validation": {
+    "hover": 16.77,
+    "throttle": 65,
+    "current_usage": 22.8,
+    "thrust_ratio": 3.04,
+    "all_up": 13.65,
+    "budget_ok": true,
+    "warnings": [],
+    "pass_strict": false,
+    "input": {
+      "action": "calculate",
+      "frame": "HEXA",
+      "brand": "HobbyWing",
+      "model": "M6208 UL KV155",
+      "voltage": "12",
+      "prop": "ML 22X7.8",
+      "battery_type": "lipo",
+      "battery_capacity": 13000.0,
+      "frame_size_mm": 1200.0,
+      "weight_mode": 1,
+      "weight": 6.3,
+      "altitude": 400.0,
+      "temperature": 22.6,
+      "aux_current": 0.6
+    }
+  }
+}

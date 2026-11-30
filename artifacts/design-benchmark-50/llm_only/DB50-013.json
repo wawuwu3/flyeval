@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-013",
+  "prompt": "请为“稻田病虫害喷洒”设计一架八旋翼无人机，用途为植保作业。包含电池和任务设备的整机起飞总重为32.0kg，目标悬停时间为16分钟，起飞地海拔50米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8II KV100\",\"propeller_model\":\"T-Motor 28×9.2 CF\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":30000,\"esc_model\":\"Hobbywing XRotor Pro 80A 12S\",\"frame_mm\":2000,\"predicted_hover_min\":16.0,\"reasoning_brief\":\"八旋翼整机32kg时单旋翼悬停拉力约4kg；选用28英寸桨和12S动力，估算悬停总功率约3.5-4.0kW。12S 30000mAh LiPo约1.33kWh，按可用80%和3.8kW估算悬停约16-17分钟，因此取16分钟为设计估计。2000mm轴距开放式机架可容纳8套28英寸桨并留出植保设备空间。\",\"uncertainties\":\"悬停时间、功率和效率均为估计，未用厂商实测曲线校核；实际受整机重量分布、电池可用容量与温度、电机/电调效率、桨叶一致性和风况影响。喷洒泵与飞控任务设备若在悬停中工作会增加功耗并缩短时间。电机与桨的具体匹配和电调参数需地面测试确认。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8II KV100",
+    "propeller_model": "T-Motor 28×9.2 CF",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 30000,
+    "esc_model": "Hobbywing XRotor Pro 80A 12S",
+    "frame_mm": 2000,
+    "predicted_hover_min": 16.0,
+    "reasoning_brief": "八旋翼整机32kg时单旋翼悬停拉力约4kg；选用28英寸桨和12S动力，估算悬停总功率约3.5-4.0kW。12S 30000mAh LiPo约1.33kWh，按可用80%和3.8kW估算悬停约16-17分钟，因此取16分钟为设计估计。2000mm轴距开放式机架可容纳8套28英寸桨并留出植保设备空间。",
+    "uncertainties": "悬停时间、功率和效率均为估计，未用厂商实测曲线校核；实际受整机重量分布、电池可用容量与温度、电机/电调效率、桨叶一致性和风况影响。喷洒泵与飞控任务设备若在悬停中工作会增加功耗并缩短时间。电机与桨的具体匹配和电调参数需地面测试确认。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 18.56
+}

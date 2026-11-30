@@ -1,0 +1,224 @@
+{
+  "initial": {
+    "fields": {
+      "airframe": null,
+      "mass_kg": 4.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 100,
+      "battery": null
+    },
+    "clarify_fields": [
+      "airframe",
+      "battery"
+    ],
+    "priorities": [
+      "safety",
+      "payload"
+    ]
+  },
+  "final": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 4.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 100,
+      "battery": "liion"
+    },
+    "clarify_fields": [],
+    "priorities": [
+      "safety",
+      "payload"
+    ]
+  },
+  "response": {
+    "success": true,
+    "model_requested": "gpt-5.6-luna",
+    "model_returned": "gpt-5.6-luna",
+    "response_id": "resp_074fa6a43e311aa4016b0922863e9087d29e9f23cb7790578f",
+    "usage": {
+      "input_tokens": 5020,
+      "input_tokens_details": {
+        "cached_tokens": 4480,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 5090,
+      "attribution": {
+        "items": {
+          "msg_074fa6a43e311aa4016b0922863ee887d285ac3a5889af5664": {
+            "input_tokens": 62,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 62,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_074fa6a43e311aa4016b0922863ee887d2af878f5fb9022e47": {
+            "input_tokens": 290,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 290,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_074fa6a43e311aa4016b092286cd3c87d28380a24e6f53dd77": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 70,
+            "content": [
+              {
+                "input_tokens": 2,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 70
+              }
+            ]
+          }
+        },
+        "request_fields": {
+          "instructions": {
+            "input_tokens": 4666,
+            "cached_tokens": 4480,
+            "cache_write_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      }
+    },
+    "content": "{\"fields\":{\"airframe\":null,\"mass_kg\":4.5,\"mass_basis\":\"all_up\",\"endurance_min\":25,\"endurance_basis\":\"hover\",\"altitude_m\":100,\"battery\":null},\"clarify_fields\":[\"airframe\",\"battery\"],\"priorities\":[\"safety\",\"payload\"]}",
+    "finish_reason": "completed",
+    "elapsed_sec": 4.82
+  },
+  "clarification_reply": "补充确认。采用四旋翼构型。使用liion电池。",
+  "followup": {
+    "success": true,
+    "model_requested": "gpt-5.6-luna",
+    "model_returned": "gpt-5.6-luna",
+    "response_id": "resp_08d746c4652b0e5e016b09228d91f887d287ba0c5b3791284a",
+    "usage": {
+      "input_tokens": 5110,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 67,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 5177,
+      "attribution": {
+        "items": {
+          "msg_08d746c4652b0e5e016b09228d923c87d28ab5b9888208fc59": {
+            "input_tokens": 62,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 62,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_08d746c4652b0e5e016b09228d923c87d299357f51de86a02f": {
+            "input_tokens": 21,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 21,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_08d746c4652b0e5e016b09228d923c87d29954c83ad070f8b2": {
+            "input_tokens": 69,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 69,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_08d746c4652b0e5e016b09228d923c87d2b64910788cce4ab1": {
+            "input_tokens": 290,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 290,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_08d746c4652b0e5e016b09228e2b7c87d2a93681a3216f8050": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 67,
+            "content": [
+              {
+                "input_tokens": 2,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 67
+              }
+            ]
+          }
+        },
+        "request_fields": {
+          "instructions": {
+            "input_tokens": 4666,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      }
+    },
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":4.5,\"mass_basis\":\"all_up\",\"endurance_min\":25,\"endurance_basis\":\"hover\",\"altitude_m\":100,\"battery\":\"liion\"},\"clarify_fields\":[],\"priorities\":[\"safety\",\"payload\"]}",
+    "finish_reason": "completed",
+    "elapsed_sec": 5.811
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "prediction": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 7.8,
+      "mass_basis": "payload",
+      "endurance_min": 32,
+      "endurance_basis": "hover",
+      "altitude_m": 3100,
+      "battery": "lihv",
+      "budget_cny": 9350,
+      "budget_scope": "aircraft",
+      "priority": "safety"
+    },
+    "evidence": {
+      "airframe": "采用四旋翼构型",
+      "mass_kg": "任务设备质量为7.8 kg",
+      "mass_basis": "此数值仅指载荷",
+      "endurance_min": "目标悬停时间至少32分钟",
+      "endurance_basis": "悬停时间",
+      "altitude_m": "起飞地点海拔3100米",
+      "battery": "使用LiHV高压锂电池",
+      "budget_cny": "整机购置预算上限为9350元",
+      "budget_scope": "整机购置预算上限为9350元",
+      "priority": "优先增加安全余量"
+    },
+    "clarify_fields": [],
+    "conflict_fields": [],
+    "decision": "ready",
+    "gate_removed_fields": []
+  },
+  "rounds": 1,
+  "trace": [
+    {
+      "turn": 1,
+      "requested_fields": [
+        "budget_scope"
+      ],
+      "user_response": "用户补充确认：整机购置预算上限为9350元。其他明确要求保持不变。",
+      "answered_fields": [
+        "budget_scope"
+      ],
+      "prediction": {
+        "fields": {
+          "airframe": "quad",
+          "mass_kg": 7.8,
+          "mass_basis": "payload",
+          "endurance_min": 32,
+          "endurance_basis": "hover",
+          "altitude_m": 3100,
+          "battery": "lihv",
+          "budget_cny": 9350,
+          "budget_scope": "aircraft",
+          "priority": "safety"
+        },
+        "evidence": {
+          "airframe": "采用四旋翼构型",
+          "mass_kg": "任务设备质量为7.8 kg",
+          "mass_basis": "此数值仅指载荷",
+          "endurance_min": "目标悬停时间至少32分钟",
+          "endurance_basis": "悬停时间",
+          "altitude_m": "起飞地点海拔3100米",
+          "battery": "使用LiHV高压锂电池",
+          "budget_cny": "整机购置预算上限为9350元",
+          "budget_scope": "整机购置预算上限为9350元",
+          "priority": "优先增加安全余量"
+        },
+        "clarify_fields": [],
+        "conflict_fields": [],
+        "decision": "ready",
+        "gate_removed_fields": []
+      }
+    }
+  ],
+  "answered_fields": [
+    "budget_scope"
+  ]
+}

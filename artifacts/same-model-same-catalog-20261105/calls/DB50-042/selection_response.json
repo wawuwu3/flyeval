@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "http_status": 200,
+  "transport_error_code": 0,
+  "error": null,
+  "model_requested": "deepseek-v4-flash",
+  "model_returned": "deepseek-flash",
+  "response_id": "3ac5b6cf-6a44-4e0c-8919-07a6bb2dd138",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "prompt_tokens": 176550,
+    "completion_tokens": 11011,
+    "total_tokens": 187561,
+    "prompt_tokens_details": {
+      "cached_tokens": 176000
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 10487
+    },
+    "prompt_cache_hit_tokens": 176000,
+    "prompt_cache_miss_tokens": 550
+  },
+  "finish_reason": "stop",
+  "elapsed_sec": 66.032,
+  "content": "{\n  \"candidate_id\": \"C0323\",\n  \"battery_type\": \"lipo\",\n  \"battery_capacity_mah\": 13200,\n  \"frame_mm\": 1050,\n  \"reason\": \"选择 C0323：HLY W60-35B KV250 电机 + Carbon 22x5.5 螺旋桨 + Hobbywing XRotor PRO 40A 电调，6S LiPo。按500m海拔密度比约0.953折算，6.5kg四旋翼单桨等效悬停推力约1.705kg；用该行曲线 I=0.8927T^2+2.526T-0.1756 估算单桨约6.72A，总电流约4*6.72+0.6=27.5A，悬停功率约27.5*6*3.6≈594W。24min需约27.5*0.4/0.85≈12.94Ah，设计13.2Ah 6S LiPo约留2%容量余量。电池估计约1.61kg；动力装机4*0.4723*1.05≈1.98kg；机架按16%总重预留1.04kg；剩余任务设备约1.87kg。最大推力海平面约4*4.078=16.31kg，500m约15.55kg，推重比约2.39，悬停电流约6.72A对MaxCurrent 25A约26.9%，满足<=80%和推重比>=1.2。1050mm机架可为22英寸桨提供合理间距并兼顾巡检稳定性。\",\n  \"uncertainties\": [\n    \"悬停电流、电池质量和续航为基于数据库参考曲线与密度比0.953的估算，未考虑实际电池压降、电调效率、桨叶差异、风场和爬升/机动耗能。\",\n    \"任务设备可用重量约1.87kg为估算；若实际相机云台、外壳与线缆等超过该余量，则6.5kg总重下无法同时保证24min悬停。\",\n    \"13.2Ah 6S LiPo 的质量与可用容量按普通LiPo能量密度和0.85可用率估算，实际SKU可能不同；高烟囱近壁面风扰会降低续航和安全余量。\"\n  ]\n}",
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "3ac5b6cf-6a44-4e0c-8919-07a6bb2dd138",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 176550,
+        "completion_tokens": 11011,
+        "total_tokens": 187561,
+        "prompt_tokens_details": {
+          "cached_tokens": 176000
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 10487
+        },
+        "prompt_cache_hit_tokens": 176000,
+        "prompt_cache_miss_tokens": 550
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 66.032,
+      "content": "{\n  \"candidate_id\": \"C0323\",\n  \"battery_type\": \"lipo\",\n  \"battery_capacity_mah\": 13200,\n  \"frame_mm\": 1050,\n  \"reason\": \"选择 C0323：HLY W60-35B KV250 电机 + Carbon 22x5.5 螺旋桨 + Hobbywing XRotor PRO 40A 电调，6S LiPo。按500m海拔密度比约0.953折算，6.5kg四旋翼单桨等效悬停推力约1.705kg；用该行曲线 I=0.8927T^2+2.526T-0.1756 估算单桨约6.72A，总电流约4*6.72+0.6=27.5A，悬停功率约27.5*6*3.6≈594W。24min需约27.5*0.4/0.85≈12.94Ah，设计13.2Ah 6S LiPo约留2%容量余量。电池估计约1.61kg；动力装机4*0.4723*1.05≈1.98kg；机架按16%总重预留1.04kg；剩余任务设备约1.87kg。最大推力海平面约4*4.078=16.31kg，500m约15.55kg，推重比约2.39，悬停电流约6.72A对MaxCurrent 25A约26.9%，满足<=80%和推重比>=1.2。1050mm机架可为22英寸桨提供合理间距并兼顾巡检稳定性。\",\n  \"uncertainties\": [\n    \"悬停电流、电池质量和续航为基于数据库参考曲线与密度比0.953的估算，未考虑实际电池压降、电调效率、桨叶差异、风场和爬升/机动耗能。\",\n    \"任务设备可用重量约1.87kg为估算；若实际相机云台、外壳与线缆等超过该余量，则6.5kg总重下无法同时保证24min悬停。\",\n    \"13.2Ah 6S LiPo 的质量与可用容量按普通LiPo能量密度和0.85可用率估算，实际SKU可能不同；高烟囱近壁面风扰会降低续航和安全余量。\"\n  ]\n}"
+    }
+  ]
+}

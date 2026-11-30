@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-024",
+  "prompt": "请为“应急通信设备投送”设计一架八旋翼无人机，用途为货运运输。包含电池和任务设备的整机起飞总重为25.0kg，目标悬停时间为20分钟，起飞地海拔600米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV100\",\"propeller_model\":\"T-Motor P28×9.2 CF\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":30000,\"esc_model\":\"T-Motor Alpha 60A HV\",\"frame_mm\":1800,\"predicted_hover_min\":18.5,\"reasoning_brief\":\"按25kg整机、八旋翼、600m海拔和普通开放机架估算，悬停总功率约3.3-3.6kW；12S 30Ah LiPo按约80%可用容量估算，悬停时间约18-20分钟。U8 Lite KV100配28×9.2桨在12S下对单轴约3.1kg悬停拉力留有余量，60A HV电调可覆盖峰值电流；1800mm轴距用于保证28英寸桨相邻桨盘不重叠。\",\"uncertainties\":\"悬停时间为估计值，未经过实测；实际结果会受桨效、电机效率、电池压降与老化、飞控限流、600m海拔修正及任务设备功耗影响。12S 30Ah LiPo重量约8kg级，若电池或任务设备实际超重，需要降低载荷或调整容量；电机、桨和电调的具体参数应以厂家规格书核对。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV100",
+    "propeller_model": "T-Motor P28×9.2 CF",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 30000,
+    "esc_model": "T-Motor Alpha 60A HV",
+    "frame_mm": 1800,
+    "predicted_hover_min": 18.5,
+    "reasoning_brief": "按25kg整机、八旋翼、600m海拔和普通开放机架估算，悬停总功率约3.3-3.6kW；12S 30Ah LiPo按约80%可用容量估算，悬停时间约18-20分钟。U8 Lite KV100配28×9.2桨在12S下对单轴约3.1kg悬停拉力留有余量，60A HV电调可覆盖峰值电流；1800mm轴距用于保证28英寸桨相邻桨盘不重叠。",
+    "uncertainties": "悬停时间为估计值，未经过实测；实际结果会受桨效、电机效率、电池压降与老化、飞控限流、600m海拔修正及任务设备功耗影响。12S 30Ah LiPo重量约8kg级，若电池或任务设备实际超重，需要降低载荷或调整容量；电机、桨和电调的具体参数应以厂家规格书核对。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 21.76
+}

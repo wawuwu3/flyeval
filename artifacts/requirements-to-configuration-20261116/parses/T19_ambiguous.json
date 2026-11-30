@@ -1,0 +1,169 @@
+{
+  "case_id": "T19_ambiguous",
+  "rule": {
+    "airframe": "quad",
+    "mass_kg": 20.0,
+    "mass_basis": "all_up",
+    "endurance_min": 20.0,
+    "endurance_basis": "hover",
+    "altitude_m": 50.0,
+    "battery": "lipo"
+  },
+  "rule_confirm": {
+    "airframe": "quad",
+    "mass_kg": 2.5,
+    "mass_basis": "all_up",
+    "endurance_min": 20.0,
+    "endurance_basis": "hover",
+    "altitude_m": 50.0,
+    "battery": "lipo"
+  },
+  "rule_trace": [
+    {
+      "requested_fields": [
+        "mass_basis"
+      ],
+      "reply": "补充确认：整机起飞总重2.5kg，含电池和设备。其他不变。",
+      "parsed": {
+        "airframe": "quad",
+        "mass_kg": 2.5,
+        "mass_basis": "all_up",
+        "endurance_min": 20.0,
+        "endurance_basis": "hover",
+        "altitude_m": 50.0,
+        "battery": "lipo"
+      },
+      "remaining": []
+    }
+  ],
+  "rule_unresolved": [],
+  "llm": {
+    "airframe": "quad",
+    "mass_kg": 0.5,
+    "mass_basis": "payload",
+    "endurance_min": 20,
+    "endurance_basis": "hover",
+    "altitude_m": 50,
+    "battery": "lipo"
+  },
+  "llm_confirm": {
+    "airframe": "quad",
+    "mass_kg": 2.5,
+    "mass_basis": "all_up",
+    "endurance_min": 20,
+    "endurance_basis": "hover",
+    "altitude_m": 50,
+    "battery": "lipo"
+  },
+  "llm_initial": {
+    "fields": {
+      "airframe": "quad",
+      "endurance_min": 20,
+      "endurance_basis": "hover",
+      "altitude_m": 50,
+      "battery": "lipo"
+    },
+    "questions": [
+      "mass_basis",
+      "mass_kg"
+    ],
+    "raw": {
+      "fields": {
+        "airframe": "quad",
+        "mass_kg": null,
+        "mass_basis": null,
+        "endurance_min": 20,
+        "endurance_basis": "hover",
+        "altitude_m": 50,
+        "battery": "lipo"
+      },
+      "evidence": {
+        "airframe": "采用四旋翼构型",
+        "endurance_min": "悬停至少20分钟",
+        "endurance_basis": "悬停至少20分钟",
+        "altitude_m": "起飞处海拔50米",
+        "battery": "使用lipo电池"
+      },
+      "clarify_fields": [
+        "mass_kg",
+        "mass_basis"
+      ]
+    }
+  },
+  "llm_final": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 2.5,
+      "mass_basis": "all_up",
+      "endurance_min": 20,
+      "endurance_basis": "hover",
+      "altitude_m": 50,
+      "battery": "lipo"
+    },
+    "questions": [],
+    "raw": {
+      "fields": {
+        "airframe": "quad",
+        "mass_kg": 2.5,
+        "mass_basis": "all_up",
+        "endurance_min": 20,
+        "endurance_basis": "hover",
+        "altitude_m": 50,
+        "battery": "lipo"
+      },
+      "evidence": {
+        "airframe": "采用四旋翼构型",
+        "mass_kg": "整机起飞总重2.5kg，含电池和设备",
+        "mass_basis": "整机起飞总重2.5kg，含电池和设备",
+        "endurance_min": "悬停至少20分钟",
+        "endurance_basis": "悬停至少20分钟",
+        "altitude_m": "起飞处海拔50米",
+        "battery": "使用lipo电池"
+      },
+      "clarify_fields": []
+    }
+  },
+  "llm_trace": [
+    {
+      "requested_fields": [
+        "mass_basis",
+        "mass_kg"
+      ],
+      "reply": "补充确认：整机起飞总重2.5kg，含电池和设备。其他不变。",
+      "prediction": {
+        "fields": {
+          "airframe": "quad",
+          "mass_kg": 2.5,
+          "mass_basis": "all_up",
+          "endurance_min": 20,
+          "endurance_basis": "hover",
+          "altitude_m": 50,
+          "battery": "lipo"
+        },
+        "questions": [],
+        "raw": {
+          "fields": {
+            "airframe": "quad",
+            "mass_kg": 2.5,
+            "mass_basis": "all_up",
+            "endurance_min": 20,
+            "endurance_basis": "hover",
+            "altitude_m": 50,
+            "battery": "lipo"
+          },
+          "evidence": {
+            "airframe": "采用四旋翼构型",
+            "mass_kg": "整机起飞总重2.5kg，含电池和设备",
+            "mass_basis": "整机起飞总重2.5kg，含电池和设备",
+            "endurance_min": "悬停至少20分钟",
+            "endurance_basis": "悬停至少20分钟",
+            "altitude_m": "起飞处海拔50米",
+            "battery": "使用lipo电池"
+          },
+          "clarify_fields": []
+        }
+      }
+    }
+  ],
+  "llm_unresolved": []
+}

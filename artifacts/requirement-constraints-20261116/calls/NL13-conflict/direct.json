@@ -1,0 +1,57 @@
+{
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "c1986ce6-14b7-47d5-94ad-ce1e0179a629",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 463,
+      "completion_tokens": 868,
+      "total_tokens": 1331,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 670
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 207
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 5.995,
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_basis\":\"all_up\",\"endurance_min\":29,\"endurance_basis\":\"hover\",\"altitude_m\":1250,\"battery\":\"lipo\",\"budget_cny\":8240,\"budget_scope\":\"aircraft\",\"priority\":\"endurance\"},\"evidence\":{\"airframe\":\"四旋翼构型\",\"mass_basis\":\"包含电池和任务设备的起飞总质量\",\"endurance_min\":\"至少29分钟\",\"endurance_basis\":\"悬停时间\",\"altitude_m\":\"海拔1250米\",\"battery\":\"普通LiPo电池\",\"budget_cny\":\"上限为8240元\",\"budget_scope\":\"整机购置预算\",\"priority\":\"优先考虑续航\",\"mass_kg\":\"起飞总质量为6.51 kg；同时要求同一质量口径下质量必须恰好为7.51 kg\"},\"clarify_fields\":[],\"conflict_fields\":[\"mass_kg\"],\"decision\":\"conflict\"}"
+  },
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "c1986ce6-14b7-47d5-94ad-ce1e0179a629",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 463,
+        "completion_tokens": 868,
+        "total_tokens": 1331,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 670
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 207
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 5.995,
+      "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_basis\":\"all_up\",\"endurance_min\":29,\"endurance_basis\":\"hover\",\"altitude_m\":1250,\"battery\":\"lipo\",\"budget_cny\":8240,\"budget_scope\":\"aircraft\",\"priority\":\"endurance\"},\"evidence\":{\"airframe\":\"四旋翼构型\",\"mass_basis\":\"包含电池和任务设备的起飞总质量\",\"endurance_min\":\"至少29分钟\",\"endurance_basis\":\"悬停时间\",\"altitude_m\":\"海拔1250米\",\"battery\":\"普通LiPo电池\",\"budget_cny\":\"上限为8240元\",\"budget_scope\":\"整机购置预算\",\"priority\":\"优先考虑续航\",\"mass_kg\":\"起飞总质量为6.51 kg；同时要求同一质量口径下质量必须恰好为7.51 kg\"},\"clarify_fields\":[],\"conflict_fields\":[\"mass_kg\"],\"decision\":\"conflict\"}"
+    }
+  ],
+  "recorded_utc": "2026-11-16T08:27:22.051348+00:00"
+}

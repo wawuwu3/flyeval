@@ -1,0 +1,542 @@
+[
+  {
+    "case_id": "T02_missing",
+    "group_id": "T02",
+    "variant": "missing",
+    "arm": "rule",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 0.5,
+      "mass_basis": "payload",
+      "endurance_min": 17.0,
+      "endurance_basis": "hover",
+      "altitude_m": 200.0,
+      "battery": "lipo"
+    },
+    "input_correct": false,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "13e632309fd01149e2e1151384c810c9",
+      "full_match": true,
+      "endurance_ratio": 1.8818209196924,
+      "motor": {
+        "brand": "SunnySky",
+        "model": "V4004 KV300",
+        "kv": 300,
+        "voltage_s": 4,
+        "max_current_a": 10,
+        "single_max_thrust_kg": 0.66,
+        "max_thrust_efficiency_g_w": 20.83,
+        "powertrain_unit_mass_kg": 0.101,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 248.7,
+        "display_set_price_cny": 1492.2,
+        "prediction": {
+          "unit_price_cny": 248.7,
+          "set_price_cny": 1492.2,
+          "reference_lower_cny": 166.73,
+          "reference_upper_cny": 370.72,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 66,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "Hobbywing XRotor 40A"
+      },
+      "propeller": {
+        "model": "EOLO CN15X5.5",
+        "diameter_inch": 15
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 4S-14.8V-15C-7600mAh",
+        "cells": 4,
+        "nominal_voltage_v": 14.8,
+        "capacity_mah": 7600,
+        "selected_c": 15,
+        "required_c": 3.4,
+        "energy_wh": 112.5,
+        "estimated_mass_kg": 0.62
+      },
+      "aircraft": {
+        "frame_mm": 920,
+        "estimated_price_cny": 4282.05,
+        "price_breakdown": {
+          "motor_set_cny": 1492.2,
+          "esc_set_cny": 390,
+          "propeller_set_cny": 275.88,
+          "battery_cny": 437.1,
+          "size_factor": 1.65,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 2.09,
+        "hover_time_min": 32,
+        "payload_margin_kg": 0.5,
+        "max_forward_speed_m_s": 5.9
+      },
+      "performance": {
+        "hover_total_current_a": 12.12,
+        "hover_current_per_motor_a": 1.92,
+        "thrust_weight_ratio": 1.9,
+        "hover_efficiency_g_w": 11.99
+      },
+      "combo": "SunnySky|V4004 KV300|4|EOLO CN15X5.5|7600|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 10.37,
+      "warnings": [
+        "推力余量低于 1.2，建议减重或更换更大推力组合。",
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "f56a022c69c7debcac0b5e5a0b9e5ca2e5d6d666caee09822b5b799865520e91",
+      "elapsed_sec": 0.1087927000480704,
+      "message": null,
+      "thrust_ratio": 0.86,
+      "current_usage_pct": 61.3
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 31.89,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "0a602d87845f1090150ca94b61b84f24231915c642668cdc2a15563e5aba77c3",
+      "elapsed_sec": 0.13451400003395975,
+      "message": null,
+      "thrust_ratio": 1.9,
+      "current_usage_pct": 19.3
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "b193cf4108ade218eac0cf2b49f1bc78cade6c9e58378da4b68599c0617d89e2",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.671177799988072
+  },
+  {
+    "case_id": "T02_missing",
+    "group_id": "T02",
+    "variant": "missing",
+    "arm": "llm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 0.5,
+      "mass_basis": "payload",
+      "endurance_min": 17,
+      "endurance_basis": "hover",
+      "altitude_m": 200,
+      "battery": "lipo"
+    },
+    "input_correct": false,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "13e632309fd01149e2e1151384c810c9",
+      "full_match": true,
+      "endurance_ratio": 1.8818209196924,
+      "motor": {
+        "brand": "SunnySky",
+        "model": "V4004 KV300",
+        "kv": 300,
+        "voltage_s": 4,
+        "max_current_a": 10,
+        "single_max_thrust_kg": 0.66,
+        "max_thrust_efficiency_g_w": 20.83,
+        "powertrain_unit_mass_kg": 0.101,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 248.7,
+        "display_set_price_cny": 1492.2,
+        "prediction": {
+          "unit_price_cny": 248.7,
+          "set_price_cny": 1492.2,
+          "reference_lower_cny": 166.73,
+          "reference_upper_cny": 370.72,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 66,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "Hobbywing XRotor 40A"
+      },
+      "propeller": {
+        "model": "EOLO CN15X5.5",
+        "diameter_inch": 15
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 4S-14.8V-15C-7600mAh",
+        "cells": 4,
+        "nominal_voltage_v": 14.8,
+        "capacity_mah": 7600,
+        "selected_c": 15,
+        "required_c": 3.4,
+        "energy_wh": 112.5,
+        "estimated_mass_kg": 0.62
+      },
+      "aircraft": {
+        "frame_mm": 920,
+        "estimated_price_cny": 4282.05,
+        "price_breakdown": {
+          "motor_set_cny": 1492.2,
+          "esc_set_cny": 390,
+          "propeller_set_cny": 275.88,
+          "battery_cny": 437.1,
+          "size_factor": 1.65,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 2.09,
+        "hover_time_min": 32,
+        "payload_margin_kg": 0.5,
+        "max_forward_speed_m_s": 5.9
+      },
+      "performance": {
+        "hover_total_current_a": 12.12,
+        "hover_current_per_motor_a": 1.92,
+        "thrust_weight_ratio": 1.9,
+        "hover_efficiency_g_w": 11.99
+      },
+      "combo": "SunnySky|V4004 KV300|4|EOLO CN15X5.5|7600|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 10.37,
+      "warnings": [
+        "推力余量低于 1.2，建议减重或更换更大推力组合。",
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "f56a022c69c7debcac0b5e5a0b9e5ca2e5d6d666caee09822b5b799865520e91",
+      "elapsed_sec": 0.1087927000480704,
+      "message": null,
+      "thrust_ratio": 0.86,
+      "current_usage_pct": 61.3
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 31.89,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "615f98bdd61dca2af215622f314e10ca643d9d6f0d9138a8df5caed3222f84d9",
+      "elapsed_sec": 0.1406375000369735,
+      "message": null,
+      "thrust_ratio": 1.9,
+      "current_usage_pct": 19.3
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "b193cf4108ade218eac0cf2b49f1bc78cade6c9e58378da4b68599c0617d89e2",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.671177799988072
+  },
+  {
+    "case_id": "T02_missing",
+    "group_id": "T02",
+    "variant": "missing",
+    "arm": "rule_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 2.625,
+      "mass_basis": "payload",
+      "endurance_min": 24.0,
+      "endurance_basis": "hover",
+      "altitude_m": 200.0,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "d79a4a903bdf04dff17744347cfd4c32",
+      "full_match": true,
+      "endurance_ratio": 1.3099498974846,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 KV135",
+        "kv": 135,
+        "voltage_s": 6,
+        "max_current_a": 30,
+        "single_max_thrust_kg": 2.72,
+        "max_thrust_efficiency_g_w": 19.19,
+        "powertrain_unit_mass_kg": 0.309,
+        "unit_price_cny": 1650,
+        "set_price_cny": 9900,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-拉普达模型",
+        "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1650,
+        "display_set_price_cny": 9900,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 26X8.5CF",
+        "diameter_inch": 26
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-15C-19000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 19000,
+        "selected_c": 15,
+        "required_c": 3.7,
+        "energy_wh": 421.8,
+        "estimated_mass_kg": 2.32
+      },
+      "aircraft": {
+        "frame_mm": 1600,
+        "estimated_price_cny": 57663.86,
+        "price_breakdown": {
+          "motor_set_cny": 9900,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 19367.4,
+          "battery_cny": 1162.06,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 8.26,
+        "hover_time_min": 31.4,
+        "payload_margin_kg": 2.6,
+        "max_forward_speed_m_s": 6.9
+      },
+      "performance": {
+        "hover_total_current_a": 30.82,
+        "hover_current_per_motor_a": 5.04,
+        "thrust_weight_ratio": 1.9,
+        "hover_efficiency_g_w": 12.4
+      },
+      "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 26X8.5CF|19000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 31.56,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "54a8c7342d936c210214c98db4a6804aaa9f5e16fa931e228e12f1f89bea41b7",
+      "elapsed_sec": 0.14195369998924434,
+      "message": null,
+      "thrust_ratio": 1.91,
+      "current_usage_pct": 16.7
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 31.56,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "54a8c7342d936c210214c98db4a6804aaa9f5e16fa931e228e12f1f89bea41b7",
+      "elapsed_sec": 0.14195369998924434,
+      "message": null,
+      "thrust_ratio": 1.91,
+      "current_usage_pct": 16.7
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 4,
+    "rounds": 1,
+    "unresolved": [],
+    "selection_digest": "6786aa086b11b81289c68fb068105d3a791c92ac2ff80a5b911567971ce3e7da",
+    "engine_error": null,
+    "engine_elapsed_sec": 13.820676600036677
+  },
+  {
+    "case_id": "T02_missing",
+    "group_id": "T02",
+    "variant": "missing",
+    "arm": "llm_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 2.625,
+      "mass_basis": "payload",
+      "endurance_min": 24,
+      "endurance_basis": "hover",
+      "altitude_m": 200,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "d79a4a903bdf04dff17744347cfd4c32",
+      "full_match": true,
+      "endurance_ratio": 1.3099498974846,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 KV135",
+        "kv": 135,
+        "voltage_s": 6,
+        "max_current_a": 30,
+        "single_max_thrust_kg": 2.72,
+        "max_thrust_efficiency_g_w": 19.19,
+        "powertrain_unit_mass_kg": 0.309,
+        "unit_price_cny": 1650,
+        "set_price_cny": 9900,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-拉普达模型",
+        "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1650,
+        "display_set_price_cny": 9900,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 26X8.5CF",
+        "diameter_inch": 26
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-15C-19000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 19000,
+        "selected_c": 15,
+        "required_c": 3.7,
+        "energy_wh": 421.8,
+        "estimated_mass_kg": 2.32
+      },
+      "aircraft": {
+        "frame_mm": 1600,
+        "estimated_price_cny": 57663.86,
+        "price_breakdown": {
+          "motor_set_cny": 9900,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 19367.4,
+          "battery_cny": 1162.06,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 8.26,
+        "hover_time_min": 31.4,
+        "payload_margin_kg": 2.6,
+        "max_forward_speed_m_s": 6.9
+      },
+      "performance": {
+        "hover_total_current_a": 30.82,
+        "hover_current_per_motor_a": 5.04,
+        "thrust_weight_ratio": 1.9,
+        "hover_efficiency_g_w": 12.4
+      },
+      "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 26X8.5CF|19000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 31.56,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "54a8c7342d936c210214c98db4a6804aaa9f5e16fa931e228e12f1f89bea41b7",
+      "elapsed_sec": 0.14195369998924434,
+      "message": null,
+      "thrust_ratio": 1.91,
+      "current_usage_pct": 16.7
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 31.56,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "8c94b4bc6a0e601fe0a503bd031421c6a083e8e94d319a65b53bfec67dffea50",
+      "elapsed_sec": 0.13629289995878935,
+      "message": null,
+      "thrust_ratio": 1.91,
+      "current_usage_pct": 16.7
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 4,
+    "rounds": 1,
+    "unresolved": [],
+    "selection_digest": "6786aa086b11b81289c68fb068105d3a791c92ac2ff80a5b911567971ce3e7da",
+    "engine_error": null,
+    "engine_elapsed_sec": 13.820676600036677
+  }
+]

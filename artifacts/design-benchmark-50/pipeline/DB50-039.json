@@ -1,0 +1,100 @@
+{
+  "case_id": "DB50-039",
+  "prompt": "请为“园区夜间安防巡逻”设计一架四旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为5.5kg，目标悬停时间为38分钟，起飞地海拔200米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "4:1",
+    "weight_sign": 0,
+    "total_weight": 5.5,
+    "hover_time": 38,
+    "altitude": 200,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 8,
+    "battery_type": "liion",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "high",
+      "payload": "low",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "medium",
+      "cost_effectiveness": "off"
+    },
+    "reasoning_brief": "按用户明确给出的4:1四旋翼、整机起飞总重5.5kg、悬停38min、起飞海拔200m、Li-ion三元锂电池、普通开放机架与一般气动外形，并按园区夜间安防侦察巡逻任务定位进行选型；未给出航线距离和离地高度，暂按未知处理。"
+  },
+  "candidate": {
+    "uid": "b73788c10805f6d6592246a6d2b8903b",
+    "full_match": true,
+    "endurance_ratio": 1.006473395257,
+    "motor": {
+      "brand": "DJI",
+      "model": "E1200-4216 KV310",
+      "kv": 310,
+      "voltage_s": 6,
+      "max_current_a": 27,
+      "single_max_thrust_kg": 3.91,
+      "max_thrust_efficiency_g_w": 6,
+      "powertrain_unit_mass_kg": 0.28,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "DJI E1200-40A"
+    },
+    "propeller": {
+      "model": "DJI 17x6",
+      "diameter_inch": 17
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 6S-21.6V-10.7C-16000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 21.6,
+      "capacity_mah": 16000,
+      "selected_c": 10.7,
+      "required_c": 8,
+      "energy_wh": 345.6,
+      "estimated_mass_kg": 1.5
+    },
+    "aircraft": {
+      "frame_mm": 750,
+      "total_weight_kg": 5.5,
+      "hover_time_min": 38.2,
+      "payload_margin_kg": 1.9,
+      "max_forward_speed_m_s": 17.2
+    },
+    "performance": {
+      "hover_total_current_a": 21.34,
+      "hover_current_per_motor_a": 5.18,
+      "thrust_weight_ratio": 2.85,
+      "hover_efficiency_g_w": 11.93
+    },
+    "combo": "DJI|E1200-4216 KV310|6|DJI 17x6|16000|liion"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "4:1,0,5.5,38,200,8,2,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 38,
+    "thrust_ratio": 2.84,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 16000
+  },
+  "elapsed_sec": 32.88
+}

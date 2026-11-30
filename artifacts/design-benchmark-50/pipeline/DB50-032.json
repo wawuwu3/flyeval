@@ -1,0 +1,104 @@
+{
+  "case_id": "DB50-032",
+  "prompt": "请为“湖泊水质取样”设计一架六旋翼无人机，用途为最大载重。包含电池和任务设备的整机起飞总重为15.0kg，目标悬停时间为20分钟，起飞地海拔400米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "6:1",
+    "weight_sign": 0,
+    "total_weight": 15,
+    "hover_time": 20,
+    "altitude": 400,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 1,
+    "battery_type": "lipo",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "low",
+      "payload": "priority",
+      "efficiency": "low",
+      "safety": "high",
+      "lightweight": "low",
+      "cost_effectiveness": "off"
+    },
+    "total_weight_min": 15,
+    "total_weight_max": 15,
+    "reasoning_brief": "用户明确给出六旋翼、整机起飞总重15.0kg、悬停20分钟、起飞海拔400m、LiPo电池、普通开放机架和一般气动外形，且用途为最大载重，故按整机重量口径和重载非运输任务选型；飞行距离与离地高度未提供，保持null。"
+  },
+  "candidate": {
+    "uid": "65152f43b69395c2868929067f251d6d",
+    "full_match": true,
+    "endurance_ratio": 1.0106707056987,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 KV170",
+      "kv": 170,
+      "voltage_s": 6,
+      "max_current_a": 35,
+      "single_max_thrust_kg": 4.85,
+      "max_thrust_efficiency_g_w": 14.49,
+      "powertrain_unit_mass_kg": 0.32,
+      "unit_price_cny": 1650,
+      "set_price_cny": 9900,
+      "price_known": true,
+      "sale_status": "available",
+      "price_source_name": "淘宝-拉普达模型",
+      "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+      "price_kind": "observed",
+      "display_unit_price_cny": 1650,
+      "display_set_price_cny": 9900,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "T-MOTOR 29X9.5CF",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 6S-22.2V-20C-29000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 22.2,
+      "capacity_mah": 29000,
+      "selected_c": 20,
+      "required_c": 5.6,
+      "energy_wh": 643.8,
+      "estimated_mass_kg": 3.54
+    },
+    "aircraft": {
+      "frame_mm": 1800,
+      "total_weight_kg": 15,
+      "hover_time_min": 20.2,
+      "payload_margin_kg": 7,
+      "max_forward_speed_m_s": 7.9
+    },
+    "performance": {
+      "hover_total_current_a": 73.17,
+      "hover_current_per_motor_a": 12.09,
+      "thrust_weight_ratio": 1.86,
+      "hover_efficiency_g_w": 9.49
+    },
+    "combo": "T-MOTOR|U8 KV170|6|T-MOTOR 29X9.5CF|29000|lipo"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "6:1,0,15,20,400,1,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 20,
+    "thrust_ratio": 1.85,
+    "safety_warnings": [
+      "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+    ],
+    "curve_points": 0,
+    "battery_capacity_mah": 29000
+  },
+  "elapsed_sec": 44.7
+}

@@ -1,0 +1,524 @@
+[
+  {
+    "case_id": "T03_ambiguous",
+    "group_id": "T03",
+    "variant": "ambiguous",
+    "arm": "rule",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "input_correct": false,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b739a81fa1278939cd86bd2b6d1a9194",
+      "full_match": true,
+      "endurance_ratio": 1.0003880083031,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 KV135",
+        "kv": 135,
+        "voltage_s": 6,
+        "max_current_a": 30,
+        "single_max_thrust_kg": 3.63,
+        "max_thrust_efficiency_g_w": 18.72,
+        "powertrain_unit_mass_kg": 0.32,
+        "unit_price_cny": 1650,
+        "set_price_cny": 6600,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-拉普达模型",
+        "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1650,
+        "display_set_price_cny": 6600,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 29X9.5CF",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-20C-9500mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 9500,
+        "selected_c": 20,
+        "required_c": 6.6,
+        "energy_wh": 210.9,
+        "estimated_mass_kg": 1.16
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 46910.39,
+        "price_breakdown": {
+          "motor_set_cny": 6600,
+          "esc_set_cny": 1070.68,
+          "propeller_set_cny": 17609.8,
+          "battery_cny": 780.85,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 5.5,
+        "hover_time_min": 25,
+        "payload_margin_kg": 2.1,
+        "max_forward_speed_m_s": 9.4
+      },
+      "performance": {
+        "hover_total_current_a": 19.37,
+        "hover_current_per_motor_a": 4.69,
+        "thrust_weight_ratio": 2.53,
+        "hover_efficiency_g_w": 13.14
+      },
+      "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 29X9.5CF|9500|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 23.85,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "7d42585f0394f0a841fce0552d2ae3badb726396f2c98ef286122233ad33e030",
+      "elapsed_sec": 0.15773000003537163,
+      "message": null,
+      "thrust_ratio": 2.47,
+      "current_usage_pct": 16.4
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.97,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "d758056d34a2d4d2e824caa6fc6dc8463a6639b06123541a9cfdab379b54d39e",
+      "elapsed_sec": 0.15301370003726333,
+      "message": null,
+      "thrust_ratio": 2.53,
+      "current_usage_pct": 15.7
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "10eedb80ce699f846aa1493f39f52535838d851dd2f20e5e187a9853f604cf99",
+    "engine_error": null,
+    "engine_elapsed_sec": 5.021379399986472
+  },
+  {
+    "case_id": "T03_ambiguous",
+    "group_id": "T03",
+    "variant": "ambiguous",
+    "arm": "llm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 50,
+      "battery": "lipo"
+    },
+    "input_correct": false,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b739a81fa1278939cd86bd2b6d1a9194",
+      "full_match": true,
+      "endurance_ratio": 1.0003880083031,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 KV135",
+        "kv": 135,
+        "voltage_s": 6,
+        "max_current_a": 30,
+        "single_max_thrust_kg": 3.63,
+        "max_thrust_efficiency_g_w": 18.72,
+        "powertrain_unit_mass_kg": 0.32,
+        "unit_price_cny": 1650,
+        "set_price_cny": 6600,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-拉普达模型",
+        "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1650,
+        "display_set_price_cny": 6600,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 29X9.5CF",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-20C-9500mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 9500,
+        "selected_c": 20,
+        "required_c": 6.6,
+        "energy_wh": 210.9,
+        "estimated_mass_kg": 1.16
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 46910.39,
+        "price_breakdown": {
+          "motor_set_cny": 6600,
+          "esc_set_cny": 1070.68,
+          "propeller_set_cny": 17609.8,
+          "battery_cny": 780.85,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 5.5,
+        "hover_time_min": 25,
+        "payload_margin_kg": 2.1,
+        "max_forward_speed_m_s": 9.4
+      },
+      "performance": {
+        "hover_total_current_a": 19.37,
+        "hover_current_per_motor_a": 4.69,
+        "thrust_weight_ratio": 2.53,
+        "hover_efficiency_g_w": 13.14
+      },
+      "combo": "T-MOTOR|U8 KV135|6|T-MOTOR 29X9.5CF|9500|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 23.85,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "7d42585f0394f0a841fce0552d2ae3badb726396f2c98ef286122233ad33e030",
+      "elapsed_sec": 0.15773000003537163,
+      "message": null,
+      "thrust_ratio": 2.47,
+      "current_usage_pct": 16.4
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.97,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "28365085657f60955784f580ef2b7d5a4af32a2dd487db1f9a59997eead5e1df",
+      "elapsed_sec": 0.15457660000538453,
+      "message": null,
+      "thrust_ratio": 2.53,
+      "current_usage_pct": 15.7
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "10eedb80ce699f846aa1493f39f52535838d851dd2f20e5e187a9853f604cf99",
+    "engine_error": null,
+    "engine_elapsed_sec": 5.021379399986472
+  },
+  {
+    "case_id": "T03_ambiguous",
+    "group_id": "T03",
+    "variant": "ambiguous",
+    "arm": "rule_confirm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b73788c10805f6d6592246a6d2b8903b",
+      "full_match": true,
+      "endurance_ratio": 1.0342378244463,
+      "motor": {
+        "brand": "DJI",
+        "model": "E1200-4216 KV310",
+        "kv": 310,
+        "voltage_s": 6,
+        "max_current_a": 27,
+        "single_max_thrust_kg": 3.88,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.28,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 399.17,
+        "display_set_price_cny": 1596.68,
+        "prediction": {
+          "unit_price_cny": 399.17,
+          "set_price_cny": 1596.68,
+          "reference_lower_cny": 267.81,
+          "reference_upper_cny": 594.72,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E1200-40A"
+      },
+      "propeller": {
+        "model": "DJI 17x6",
+        "diameter_inch": 17
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-11000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.7,
+        "energy_wh": 244.2,
+        "estimated_mass_kg": 1.34
+      },
+      "aircraft": {
+        "frame_mm": 750,
+        "estimated_price_cny": 6456.73,
+        "price_breakdown": {
+          "motor_set_cny": 1596.68,
+          "esc_set_cny": 976,
+          "propeller_set_cny": 388.84,
+          "battery_cny": 951.65,
+          "size_factor": 1.65,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 5.5,
+        "hover_time_min": 25.9,
+        "payload_margin_kg": 2.1,
+        "max_forward_speed_m_s": 18.1
+      },
+      "performance": {
+        "hover_total_current_a": 21.7,
+        "hover_current_per_motor_a": 5.27,
+        "thrust_weight_ratio": 2.82,
+        "hover_efficiency_g_w": 11.74
+      },
+      "combo": "DJI|E1200-4216 KV310|6|DJI 17x6|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "45229f5fa6557cf502fe0639ac6e2228c9b1fc1cd34874b0b8f52d0269abc141",
+      "elapsed_sec": 0.16016180004226044,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "45229f5fa6557cf502fe0639ac6e2228c9b1fc1cd34874b0b8f52d0269abc141",
+      "elapsed_sec": 0.16016180004226044,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 1,
+    "rounds": 1,
+    "unresolved": [],
+    "selection_digest": "0067208bfbcc72e9b72a7c35b058a93bdbe818f6488cd2233726bd1bb1a9d5e6",
+    "engine_error": null,
+    "engine_elapsed_sec": 5.847048300027382
+  },
+  {
+    "case_id": "T03_ambiguous",
+    "group_id": "T03",
+    "variant": "ambiguous",
+    "arm": "llm_confirm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 5.5,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 300,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b73788c10805f6d6592246a6d2b8903b",
+      "full_match": true,
+      "endurance_ratio": 1.0342378244463,
+      "motor": {
+        "brand": "DJI",
+        "model": "E1200-4216 KV310",
+        "kv": 310,
+        "voltage_s": 6,
+        "max_current_a": 27,
+        "single_max_thrust_kg": 3.88,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.28,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 399.17,
+        "display_set_price_cny": 1596.68,
+        "prediction": {
+          "unit_price_cny": 399.17,
+          "set_price_cny": 1596.68,
+          "reference_lower_cny": 267.81,
+          "reference_upper_cny": 594.72,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E1200-40A"
+      },
+      "propeller": {
+        "model": "DJI 17x6",
+        "diameter_inch": 17
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-11000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.7,
+        "energy_wh": 244.2,
+        "estimated_mass_kg": 1.34
+      },
+      "aircraft": {
+        "frame_mm": 750,
+        "estimated_price_cny": 6456.73,
+        "price_breakdown": {
+          "motor_set_cny": 1596.68,
+          "esc_set_cny": 976,
+          "propeller_set_cny": 388.84,
+          "battery_cny": 951.65,
+          "size_factor": 1.65,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 5.5,
+        "hover_time_min": 25.9,
+        "payload_margin_kg": 2.1,
+        "max_forward_speed_m_s": 18.1
+      },
+      "performance": {
+        "hover_total_current_a": 21.7,
+        "hover_current_per_motor_a": 5.27,
+        "thrust_weight_ratio": 2.82,
+        "hover_efficiency_g_w": 11.74
+      },
+      "combo": "DJI|E1200-4216 KV310|6|DJI 17x6|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "45229f5fa6557cf502fe0639ac6e2228c9b1fc1cd34874b0b8f52d0269abc141",
+      "elapsed_sec": 0.16016180004226044,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "own_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 25.59,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "9694315dcc045d19192a4de32c36d7d37a430b8889867a55d6bfdf20b0ca3fd4",
+      "elapsed_sec": 0.14997630001744255,
+      "message": null,
+      "thrust_ratio": 2.81,
+      "current_usage_pct": 19.7
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 1,
+    "rounds": 1,
+    "unresolved": [],
+    "selection_digest": "0067208bfbcc72e9b72a7c35b058a93bdbe818f6488cd2233726bd1bb1a9d5e6",
+    "engine_error": null,
+    "engine_elapsed_sec": 5.847048300027382
+  }
+]

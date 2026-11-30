@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-035",
+  "prompt": "请为“高原冰川气象测量”设计一架六旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为12.0kg，目标悬停时间为24分钟，起飞地海拔3500米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV170\",\"propeller_model\":\"T-Motor G24x8.0\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":12000,\"esc_model\":\"Hobbywing XRotor Pro 80A HV\",\"frame_mm\":1300,\"predicted_hover_min\":23.0,\"reasoning_brief\":\"按12 kg六旋翼、3500 m海拔和普通开放机架估算，单桨悬停拉力约2 kg；选用12S高压动力、24英寸桨和80A HV电调以降低电流并保留高原推力余量。12S 12000mAh LiPo约533Wh，按80%可用和约1.0–1.1kW悬停功率估算，悬停时间约23分钟。\",\"uncertainties\":\"悬停功率和续航为估计值，未做电机-桨台架/高原实测；U8 Lite KV170与G24x8.0的匹配、12S下电流和温升需核对；1300mm机架装24英寸桨的间距需确认；12kg起飞重量中电池和任务设备的具体重量分配会影响结果；LiPo可用容量按80%保守估计，低温/高原风况会降低续航。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV170",
+    "propeller_model": "T-Motor G24x8.0",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 12000,
+    "esc_model": "Hobbywing XRotor Pro 80A HV",
+    "frame_mm": 1300,
+    "predicted_hover_min": 23.0,
+    "reasoning_brief": "按12 kg六旋翼、3500 m海拔和普通开放机架估算，单桨悬停拉力约2 kg；选用12S高压动力、24英寸桨和80A HV电调以降低电流并保留高原推力余量。12S 12000mAh LiPo约533Wh，按80%可用和约1.0–1.1kW悬停功率估算，悬停时间约23分钟。",
+    "uncertainties": "悬停功率和续航为估计值，未做电机-桨台架/高原实测；U8 Lite KV170与G24x8.0的匹配、12S下电流和温升需核对；1300mm机架装24英寸桨的间距需确认；12kg起飞重量中电池和任务设备的具体重量分配会影响结果；LiPo可用容量按80%保守估计，低温/高原风况会降低续航。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 30.14
+}

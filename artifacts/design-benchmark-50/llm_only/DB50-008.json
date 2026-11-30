@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-008",
+  "prompt": "请为“高海拔铁塔巡检”设计一架六旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为9.0kg，目标悬停时间为22分钟，起飞地海拔3000米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN701S KV170\",\"propeller_model\":\"T-Motor 24x7.2 CF\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":18000,\"esc_model\":\"T-Motor ALPHA 60A 12S\",\"frame_mm\":1300,\"predicted_hover_min\":20,\"reasoning_brief\":\"9 kg六旋翼在3000 m海拔约需每桨1.4-1.6 kgf悬停推力；12S配24 in桨可降低悬停电流。18000 mAh 12S LiPo约799 Wh，按可用80%、悬停功率约1.9-2.1 kW估算悬停约20 min；22 min为目标值，需实测确认。\",\"uncertainties\":\"电机/桨推力与效率、3000 m实际空气密度、电池可用容量、整机重量分配及1300 mm机架对24 in桨的间隙均未实测；若悬停功率超过2.0 kW或电池可用容量低于80%，22 min可能达不到。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN701S KV170",
+    "propeller_model": "T-Motor 24x7.2 CF",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 18000,
+    "esc_model": "T-Motor ALPHA 60A 12S",
+    "frame_mm": 1300,
+    "predicted_hover_min": 20,
+    "reasoning_brief": "9 kg六旋翼在3000 m海拔约需每桨1.4-1.6 kgf悬停推力；12S配24 in桨可降低悬停电流。18000 mAh 12S LiPo约799 Wh，按可用80%、悬停功率约1.9-2.1 kW估算悬停约20 min；22 min为目标值，需实测确认。",
+    "uncertainties": "电机/桨推力与效率、3000 m实际空气密度、电池可用容量、整机重量分配及1300 mm机架对24 in桨的间隙均未实测；若悬停功率超过2.0 kW或电池可用容量低于80%，22 min可能达不到。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 26.42
+}

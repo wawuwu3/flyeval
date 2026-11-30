@@ -1,0 +1,541 @@
+[
+  {
+    "case_id": "T17_explicit",
+    "group_id": "T17",
+    "variant": "explicit",
+    "arm": "rule",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 11.0,
+      "mass_basis": "all_up",
+      "endurance_min": 1500.0,
+      "endurance_basis": "hover",
+      "altitude_m": 50.0,
+      "battery": "lipo"
+    },
+    "input_correct": false,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "1b9db770ad60811fdc531890e15d507c",
+      "full_match": false,
+      "endurance_ratio": 0.14507185915185,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "MN1018 KV72",
+        "kv": 72,
+        "voltage_s": 24,
+        "max_current_a": 79,
+        "single_max_thrust_kg": 31.23,
+        "max_thrust_efficiency_g_w": 7.96,
+        "powertrain_unit_mass_kg": 1.239,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 524.64,
+        "display_set_price_cny": 3147.84,
+        "prediction": {
+          "unit_price_cny": 524.64,
+          "set_price_cny": 3147.84,
+          "reference_lower_cny": 352.09,
+          "reference_upper_cny": 781.51,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 80,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "G36X11.5",
+        "diameter_inch": 36
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 24S-88.8V-25C-2900mAh",
+        "cells": 24,
+        "nominal_voltage_v": 88.8,
+        "capacity_mah": 2900,
+        "selected_c": 25,
+        "required_c": 183.8,
+        "energy_wh": 257.5,
+        "estimated_mass_kg": 1.41
+      },
+      "aircraft": {
+        "frame_mm": 2200,
+        "estimated_price_cny": 14253.01,
+        "price_breakdown": {
+          "motor_set_cny": 3147.84,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 2174.7,
+          "battery_cny": 989.78,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 11,
+        "hover_time_min": 217.6,
+        "payload_margin_kg": 0,
+        "max_forward_speed_m_s": 25.8
+      },
+      "performance": {
+        "hover_total_current_a": 0.68,
+        "hover_current_per_motor_a": 0.01,
+        "thrust_weight_ratio": 16.36,
+        "hover_efficiency_g_w": 187.32
+      },
+      "combo": "T-MOTOR|MN1018 KV72|24|G36X11.5|2900|lipo"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 109.89,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "6fbe2a400edf060f751936d41e044341baa9f7338c0034ceba093369a4acf177",
+      "elapsed_sec": 0.21012890001293272,
+      "message": null,
+      "thrust_ratio": 15.95,
+      "current_usage_pct": 0.2
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 210.95,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "0218cc7f3f17b2a902be2ce7118586f745a8cde63cb2edb32c78cfcc419b0c08",
+      "elapsed_sec": 0.18220539996400476,
+      "message": null,
+      "thrust_ratio": 16.34,
+      "current_usage_pct": 0
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "14622955b464df31e335f21ccabf10456d18fda0e15039ecb46da2b481a342f6",
+    "engine_error": null,
+    "engine_elapsed_sec": 37.63742759998422
+  },
+  {
+    "case_id": "T17_explicit",
+    "group_id": "T17",
+    "variant": "explicit",
+    "arm": "llm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 11,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 300,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b1a633d197738c4365d8a7944dbe4a00",
+      "full_match": true,
+      "endurance_ratio": 0.9984152253306,
+      "motor": {
+        "brand": "DJI",
+        "model": "E2000-6010 Pro KV130",
+        "kv": 130,
+        "voltage_s": 12,
+        "max_current_a": 18,
+        "single_max_thrust_kg": 5.26,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.3,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 424.34,
+        "display_set_price_cny": 2546.04,
+        "prediction": {
+          "unit_price_cny": 424.34,
+          "set_price_cny": 2546.04,
+          "reference_lower_cny": 284.71,
+          "reference_upper_cny": 632.19,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E2000-25A"
+      },
+      "propeller": {
+        "model": "DJI 21x7",
+        "diameter_inch": 21
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 12S-44.4V-25C-11000mAh",
+        "cells": 12,
+        "nominal_voltage_v": 44.4,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.8,
+        "energy_wh": 488.4,
+        "estimated_mass_kg": 2.68
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 10972.37,
+        "price_breakdown": {
+          "motor_set_cny": 2546.04,
+          "esc_set_cny": 1151.22,
+          "propeller_set_cny": 809.34,
+          "battery_cny": 1589.16,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 11,
+        "hover_time_min": 25,
+        "payload_margin_kg": 4.7,
+        "max_forward_speed_m_s": 15.3
+      },
+      "performance": {
+        "hover_total_current_a": 22.48,
+        "hover_current_per_motor_a": 3.65,
+        "thrust_weight_ratio": 2.87,
+        "hover_efficiency_g_w": 11.33
+      },
+      "combo": "DJI|E2000-6010 Pro KV130|12|DJI 21x7|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "8b1ea5f397f040b79588dae39fff3c08e7960257001b3e9fa799694e777747ad",
+      "elapsed_sec": 0.18128199997590855,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "73e5d83987da0617534f44011fb77673873f359769b5bdb315955d87ad3c85e0",
+      "elapsed_sec": 0.17059900000458583,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "4af6fe4c3554ac991aa22b551dbc3ba99103ad4b13b68f91b44e541b4d4798ba",
+    "engine_error": null,
+    "engine_elapsed_sec": 4.6220570000004955
+  },
+  {
+    "case_id": "T17_explicit",
+    "group_id": "T17",
+    "variant": "explicit",
+    "arm": "rule_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 11.0,
+      "mass_basis": "all_up",
+      "endurance_min": 1500.0,
+      "endurance_basis": "hover",
+      "altitude_m": 300.0,
+      "battery": "lipo"
+    },
+    "input_correct": false,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "2afb00914a51e758b836d802e1b52663",
+      "full_match": false,
+      "endurance_ratio": 0.09461525237668,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U11 KV120",
+        "kv": 120,
+        "voltage_s": 14,
+        "max_current_a": 80,
+        "single_max_thrust_kg": 12.37,
+        "max_thrust_efficiency_g_w": 9.09,
+        "powertrain_unit_mass_kg": 0.859,
+        "unit_price_cny": 2209,
+        "set_price_cny": 13254,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "淘宝-Mango Model 智創科技",
+        "price_source_url": "https://item.taobao.com/item.htm?id=534202482923&skuId=3651066063340",
+        "price_kind": "observed",
+        "display_unit_price_cny": 2209,
+        "display_set_price_cny": 13254,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 26X8.5CF",
+        "diameter_inch": 26
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 14S-51.8V-25C-13000mAh",
+        "cells": 14,
+        "nominal_voltage_v": 51.8,
+        "capacity_mah": 13000,
+        "selected_c": 25,
+        "required_c": 24.7,
+        "energy_wh": 673.4,
+        "estimated_mass_kg": 3.7
+      },
+      "aircraft": {
+        "frame_mm": 1600,
+        "estimated_price_cny": 65237.08,
+        "price_breakdown": {
+          "motor_set_cny": 13254,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 19367.4,
+          "battery_cny": 2015.4,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "observed",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 11,
+        "hover_time_min": 141.9,
+        "payload_margin_kg": 0.1,
+        "max_forward_speed_m_s": 21.6
+      },
+      "performance": {
+        "hover_total_current_a": 4.67,
+        "hover_current_per_motor_a": 0.68,
+        "thrust_weight_ratio": 6.48,
+        "hover_efficiency_g_w": 46.72
+      },
+      "combo": "T-MOTOR|U11 KV120|14|T-MOTOR 26X8.5CF|13000|lipo"
+    },
+    "true_forward": {
+      "pass_true": true,
+      "success": true,
+      "hover_min": 133.17,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "0e8b8c22c593e1d8c64405771790b7ea4653ad68dad68c3ec583b2903ab6e5c5",
+      "elapsed_sec": 0.16704440000467002,
+      "message": null,
+      "thrust_ratio": 6.45,
+      "current_usage_pct": 0.9
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 133.17,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "0e8b8c22c593e1d8c64405771790b7ea4653ad68dad68c3ec583b2903ab6e5c5",
+      "elapsed_sec": 0.16704440000467002,
+      "message": null,
+      "thrust_ratio": 6.45,
+      "current_usage_pct": 0.9
+    },
+    "pass_true": true,
+    "self_only": false,
+    "questions": 1,
+    "rounds": 1,
+    "unresolved": [],
+    "selection_digest": "9225adc596d3124b385f990f7dea59dd8669f13d238e6aba9d93d83e030385aa",
+    "engine_error": null,
+    "engine_elapsed_sec": 37.86735630000476
+  },
+  {
+    "case_id": "T17_explicit",
+    "group_id": "T17",
+    "variant": "explicit",
+    "arm": "llm_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 11,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 300,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "b1a633d197738c4365d8a7944dbe4a00",
+      "full_match": true,
+      "endurance_ratio": 0.9984152253306,
+      "motor": {
+        "brand": "DJI",
+        "model": "E2000-6010 Pro KV130",
+        "kv": 130,
+        "voltage_s": 12,
+        "max_current_a": 18,
+        "single_max_thrust_kg": 5.26,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.3,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 424.34,
+        "display_set_price_cny": 2546.04,
+        "prediction": {
+          "unit_price_cny": 424.34,
+          "set_price_cny": 2546.04,
+          "reference_lower_cny": 284.71,
+          "reference_upper_cny": 632.19,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E2000-25A"
+      },
+      "propeller": {
+        "model": "DJI 21x7",
+        "diameter_inch": 21
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 12S-44.4V-25C-11000mAh",
+        "cells": 12,
+        "nominal_voltage_v": 44.4,
+        "capacity_mah": 11000,
+        "selected_c": 25,
+        "required_c": 11.8,
+        "energy_wh": 488.4,
+        "estimated_mass_kg": 2.68
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 10972.37,
+        "price_breakdown": {
+          "motor_set_cny": 2546.04,
+          "esc_set_cny": 1151.22,
+          "propeller_set_cny": 809.34,
+          "battery_cny": 1589.16,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 11,
+        "hover_time_min": 25,
+        "payload_margin_kg": 4.7,
+        "max_forward_speed_m_s": 15.3
+      },
+      "performance": {
+        "hover_total_current_a": 22.48,
+        "hover_current_per_motor_a": 3.65,
+        "thrust_weight_ratio": 2.87,
+        "hover_efficiency_g_w": 11.33
+      },
+      "combo": "DJI|E2000-6010 Pro KV130|12|DJI 21x7|11000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "8b1ea5f397f040b79588dae39fff3c08e7960257001b3e9fa799694e777747ad",
+      "elapsed_sec": 0.18128199997590855,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 24.72,
+      "warnings": [],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "73e5d83987da0617534f44011fb77673873f359769b5bdb315955d87ad3c85e0",
+      "elapsed_sec": 0.17059900000458583,
+      "message": null,
+      "thrust_ratio": 2.86,
+      "current_usage_pct": 20.5
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "4af6fe4c3554ac991aa22b551dbc3ba99103ad4b13b68f91b44e541b4d4798ba",
+    "engine_error": null,
+    "engine_elapsed_sec": 4.6220570000004955
+  }
+]

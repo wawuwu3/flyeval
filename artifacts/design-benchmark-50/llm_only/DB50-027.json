@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-027",
+  "prompt": "请为“矿区三维建模”设计一架六旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为16.0kg，目标悬停时间为32分钟，起飞地海拔1700米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN701S KV100\",\"propeller_model\":\"T-Motor P24x7.2\",\"voltage_s\":12,\"battery_type\":\"liion\",\"battery_capacity_mah\":30000,\"esc_model\":\"Hobbywing XRotor Pro 80A 12S\",\"frame_mm\":1200,\"predicted_hover_min\":32.0,\"reasoning_brief\":\"16kg六旋翼悬停时每轴约2.67kg拉力；选用12S、100KV大桨电机配24x7.2碳桨，在1700m海拔仍有足够拉力余量。30Ah 12S三元Li-ion约1.33kWh，按可用85%和约2.0-2.1kW悬停功率估算，悬停约32分钟。1200mm开放机架可容纳24英寸桨并留出设备空间，80A 12S电调覆盖单轴电流余量。\",\"uncertainties\":\"悬停时间32分钟为估算，实际受电机/桨效率、电池可用容量与压降、1700m海拔密度与温度、整机气动阻力、任务设备功耗及飞行策略影响，预计偏差±3-5分钟；MN701S KV100与P24x7.2的匹配、ESC持续电流余量和30Ah三元Li-ion包实际重量/能量密度未通过外部数据库核验；机架尺寸和结构刚度需按实机振动与载荷复核。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN701S KV100",
+    "propeller_model": "T-Motor P24x7.2",
+    "voltage_s": 12,
+    "battery_type": "liion",
+    "battery_capacity_mah": 30000,
+    "esc_model": "Hobbywing XRotor Pro 80A 12S",
+    "frame_mm": 1200,
+    "predicted_hover_min": 32.0,
+    "reasoning_brief": "16kg六旋翼悬停时每轴约2.67kg拉力；选用12S、100KV大桨电机配24x7.2碳桨，在1700m海拔仍有足够拉力余量。30Ah 12S三元Li-ion约1.33kWh，按可用85%和约2.0-2.1kW悬停功率估算，悬停约32分钟。1200mm开放机架可容纳24英寸桨并留出设备空间，80A 12S电调覆盖单轴电流余量。",
+    "uncertainties": "悬停时间32分钟为估算，实际受电机/桨效率、电池可用容量与压降、1700m海拔密度与温度、整机气动阻力、任务设备功耗及飞行策略影响，预计偏差±3-5分钟；MN701S KV100与P24x7.2的匹配、ESC持续电流余量和30Ah三元Li-ion包实际重量/能量密度未通过外部数据库核验；机架尺寸和结构刚度需按实机振动与载荷复核。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 24.73
+}

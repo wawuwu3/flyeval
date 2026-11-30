@@ -1,0 +1,32 @@
+{
+  "case_id": "DB50-028",
+  "prompt": "请为“森林激光雷达测绘”设计一架六旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为13.0kg，目标悬停时间为35分钟，起飞地海拔800米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV130\",\"propeller_model\":\"T-Motor P24×7.2\",\"voltage_s\":12,\"battery_type\":\"liion\",\"battery_capacity_mah\":30000,\"esc_model\":\"T-Motor ALPHA 60A 12S\",\"frame_mm\":1300,\"predicted_hover_min\":36,\"reasoning_brief\":\"按13kg六旋翼、800m海拔和24寸桨估算：12S三元Li-ion 30Ah约1.33kWh，六轴悬停功率估计约1.8-2.0kW，可用电量按80%计，悬停时间约32-38min，取36min为估计值。U8 Lite KV130配24×7.2桨在12S下单轴拉力余量可覆盖约2.17kg悬停拉力；1300mm六轴机架为24寸桨留出基本间距。\",\"uncertainties\":[\"悬停时间36min为估算，取决于实际整机重量、电池可用容量、桨效、电调效率和悬停油门。\",\"T-Motor P24×7.2与U8 Lite KV130的匹配及12S下效率需以厂家拉力-电流表复核。\",\"800m海拔会降低螺旋桨拉力和电机余量，但本配置按一般气动外形估算仍有余量。\",\"Li-ion三元电池30Ah 12S的重量、持续放电倍率和BMS限流会显著影响实际悬停时间。\",\"1300mm机架与24寸桨的桨尖间隙需按具体机架电机座尺寸复核。\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV130",
+    "propeller_model": "T-Motor P24×7.2",
+    "voltage_s": 12,
+    "battery_type": "liion",
+    "battery_capacity_mah": 30000,
+    "esc_model": "T-Motor ALPHA 60A 12S",
+    "frame_mm": 1300,
+    "predicted_hover_min": 36,
+    "reasoning_brief": "按13kg六旋翼、800m海拔和24寸桨估算：12S三元Li-ion 30Ah约1.33kWh，六轴悬停功率估计约1.8-2.0kW，可用电量按80%计，悬停时间约32-38min，取36min为估计值。U8 Lite KV130配24×7.2桨在12S下单轴拉力余量可覆盖约2.17kg悬停拉力；1300mm六轴机架为24寸桨留出基本间距。",
+    "uncertainties": [
+      "悬停时间36min为估算，取决于实际整机重量、电池可用容量、桨效、电调效率和悬停油门。",
+      "T-Motor P24×7.2与U8 Lite KV130的匹配及12S下效率需以厂家拉力-电流表复核。",
+      "800m海拔会降低螺旋桨拉力和电机余量，但本配置按一般气动外形估算仍有余量。",
+      "Li-ion三元电池30Ah 12S的重量、持续放电倍率和BMS限流会显著影响实际悬停时间。",
+      "1300mm机架与24寸桨的桨尖间隙需按具体机架电机座尺寸复核。"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 28.19
+}

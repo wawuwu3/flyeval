@@ -1,0 +1,262 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	
+<title>flyeval - 多旋翼性能评估|多旋翼测试|性能评测|Flying Evaluation|Test performance of UAV</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="keywords" content="flyeval,multicopter,UAV,flying,evaluation,performance,test,motor,propeller,calculation,calc,esc,weight,speed,KV,current,voltage,Capacity,Frame,Load,Mathematical,Model" />   
+<meta name="description" id="descShare" content="A performance evaluation website for multicopters . Users can obtain the detail evaluations after providing the body frame parameters, the environment and propulsion system parameters." />
+    <!-- Always force latest IE rendering engine (even in intranet) & Chrome Frame -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" id="descShare" content="" />
+<link href="css/style.css" rel="stylesheet" type="text/css" />
+<link rel="icon" href="images/logo1.png" type=" image/png" />
+<link rel="stylesheet" href="css/chosen.css"  type="text/css"/>
+<link rel="stylesheet" href="css/share.min.css"  type="text/css"/>
+
+
+
+</head>
+<body>
+	
+		
+<div class="main">
+  <div class="header">
+    <div class="block_header">
+    	<a href="index.html">
+      <div class="logo"><img id="logo_head" src="images/logo1.png" height="60" border="0" alt="logo" /></div>
+      <div class="LabName"><span id="uiLabNameText"> </span></div></a>
+      <div class="clr"></div>
+      <div class="menu1">
+        <ul id="nav">
+          <li class="mainlevel"><a href="index.html"><span id="uiHomeText"></span></a></li>  
+          <li class="mainlevel"><a href="recalc.html"><span id="uiDesignText"></span></a></li>  
+          <li class="mainlevel"><a href="contact.html"><span id="uiContactText"></span></a></li>      
+          <li class="mainlevel"><a target="_blank" href="http://rfly.buaa.edu.cn/"><span id="uiAboutText"></span></a></li>                           	
+          <li class="mainlevel"  ><a ><span id="uiLangText"></span></a>
+          	<ul> 
+          		<li ><a href="javascript:applyItemLang('en');" onclick="javascript:rollUp(this);"><span id="uiLang0Text">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;English&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></a></li>
+          		<li ><a href="javascript:applyItemLang('zh');" onclick="javascript:rollUp(this);"><span id="uiLang1Text">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Chinese&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></a></li>        
+          	</ul>          	
+          </li>
+        </ul>
+      </div>       
+        
+  	</div>
+	</div>
+    
+  <div class="clr"></div> 
+  
+   <div class="slider">
+  
+		 <div class="flyEvrmt" style="padding:15px 0px;;">
+				<table cellpadding="3" cellspacing="0" width="100%" >   					
+						
+						<td width="30px;">&nbsp;</td>
+						<td>
+							<span id="reCopterTypeText" ></span><br>
+					  	  <select name="select" title="" id="reCopterType" onchange="reCalcPaid()">
+			                <option value="3:1" id="reCopterTypeOp0Text"></option>
+			                <option value="4:1" id="reCopterTypeOp1Text" selected=""></option>
+			                <option value="6:1" id="reCopterTypeOp2Text"></option>
+			                <option value="8:1" id="reCopterTypeOp3Text"></option>
+			                <option value="3:2" id="reCopterTypeOp5Text"></option>
+			                <option value="4:2" id="reCopterTypeOp6Text"></option>
+			                <option value="8" id="reCopterTypeOpOtherText"></option>	                             
+			          </select>
+						  <br>						  						
+						</td>
+						
+		
+						<td>					  	  
+							<select name="select" title="" id="inTWeightOp" style="width:103px;">
+			                <option value="0" id="inTWeightOp0Text" selected=""></option>
+			                <option value="1" id="inTWeightOp1Text"></option>
+			                <option value="2" id="inTWeightOp2Text"></option>             
+			        </select>							
+							<br>
+						  <input id="reTotWei" size="10" value="1.5" onchange="javascript:isPosNum(this,1.5,0,150);"><span id="reTotWeiUnit">kg</span>
+						</td>	
+
+						<td><span id="reHovTimeText"></span><br>
+						  <input id="reHovTime" size="6" value="15" onchange="javascript:isPosNum(this,15,0,200);"><span id="reHovTimeUnit">min.</span>
+						</td>	
+
+						<td><span id="reAltText"></span><br>
+						  <input id="reAlt" size="6" value="50"  onchange="javascript:isPosNum(this,50,-1500,10000);" disabled="disabled"><span id="reAltUnit">m</span>
+						</td>	
+						
+						<td><span id="reDesignText"></span><br>
+							<select name="select" title="" id="reDesignOp">
+			                <option value="0" id="reDesignOp0Text"></option>
+			                <option value="1" id="reDesignOp1Text"></option>
+			                <option value="2" id="reDesignOp2Text"></option>
+			                <option value="3" id="reDesignOp3Text" selected=""></option> 
+			                <option value="4" id="reDesignOp4Text"></option>
+			                <option value="5" id="reDesignOp5Text"></option>  
+			                <option value="6" id="reDesignOp6Text"></option> 
+			                <option value="7" id="reDesignOp7Text"></option>    
+			                <option value="8" id="reDesignOp8Text"></option>			                         
+			        </select>								
+							
+						</td>	
+
+						<td ><span id="reBatDensText"></span><span id="inChoNotText" style="color:#a10"></span><br>
+							<input id="reBatDens" size="8" value="" onchange="javascript:isPosNum(this,130,0,500,1);" disabled="disabled">&nbsp;<span id="reBatDensUnit">Wh/kg</span>
+						</td>													
+				</table>	
+		 </div>	
+		 
+			<div class="clr" style="width:950px;margin:10px 10px;"></div>	
+		
+			 <div style="float:right;">				 		
+				 	<button type="button" style="width:180px;height:40px;background:#fff;margin:5px 0px;font-size:18px;" onclick="ReCalc()"><span id="reCalcText"></span></button>
+			 </div>					 
+		 <div><h2><br><span id="reItemOutText"></span></h2></div>
+			<div style="float:left;margin:10px 0px;width:500px;"><span id="outStrShow" style="color:#f00;"></span></div>
+			<div style="float:left;margin:10px 0px;width:500px;display:none;"><span id="outStrShow1" style="color:#f00;"></span></div>			 
+			<div class="clr" style="width:950px;margin:10px 10px;"></div>	
+					 			
+			 <div class="flyEvrmt">	
+		 			<div style="padding:10px 0px;">	
+					 	 <table width="100%">
+								<tr align="center" height="40px">
+									<th width="5%"><span id="reTabNumText"></span></th>
+									<th width="14%"><span id="reTabMotText"></span></th>
+									<th width="14%"><span id="reTabEscText"></span></th>
+									<th width="14%"><span id="reTabPropText"></span></th>
+									<th width="14%"><span id="reTabBattText"></span></th>
+									<th width="8%"><span id="reTabFrSzText"></span></th>
+									<th width="8%"><span id="reTabHvTmText"></span></th>
+									<th width="8%"><span id="reTabRmLdText"></span></th>
+									<th width="8%"><span id="reTotWeiText"></span></th>
+								</tr>
+
+								<tr align="center"  height="40px" class="reShowInfo">
+									<td><span>1</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>								
+
+								<tr align="center" height="35px" class="reShowInfo"> 
+									<td><span>2</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>	
+								
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>3</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>																	
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>4</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>									
+
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>5</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>		
+
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>6</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>	
+
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>7</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>	
+								<tr align="center" height="35px" class="reShowInfo">
+									<td><span>8</span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+									<td><span></span></td>
+								</tr>	
+								
+						</table> 													
+				 	
+				</div>	
+				 	
+			 </div>						 			 
+		 
+		 
+		 
+		 
+		 
+	 </div>
+	
+</div>
+    
+  <div class="footer">
+    <div class="resize">
+      <div >
+        <p class="footer_logo"><a href="/home"><img id="logo_foot" src="images/logo3.png" width="auto" height="50" border="0" /></a></p>
+        <p>Copyright © rfly.buaa.edu.cn All Rights Reserved.<br />
+          <a href="index.html">Home</a> | <a target="_blank" href="contact.html">Contact</a> | <a href="http://rfly.buaa.edu.cn/">RSS</a></p>
+      </div>
+    </div>
+    <p class="clr"></p>
+  </div>
+<script language="javascript" type="text/javascript" src="js/jquery-1.11.3.min.js"></script>
+<script language="javascript" type="text/javascript" src="js/jquery.cookie.js"></script>
+<script language="javascript" type="text/javascript" src="js/preLoad.js" ></script>
+<script language="javascript" type="text/javascript" src="js/langData.js" ></script>
+<script language="javascript" type="text/javascript" src="js/langs.js" ></script>
+<script language="javascript" type="text/javascript" src="js/ajaxReCalc.js" ></script>
+<script language="javascript" type="text/javascript" src="js/errMsg.js"></script>
+
+</body>
+</html>

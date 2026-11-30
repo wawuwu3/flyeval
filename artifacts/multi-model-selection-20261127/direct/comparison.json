@@ -1,0 +1,1719 @@
+[
+  {
+    "group": "T01",
+    "model": "deepseek-v4-flash",
+    "response": {
+      "success": false,
+      "http_status": 200,
+      "transport_error_code": 28,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": null,
+      "response_id": null,
+      "system_fingerprint": null,
+      "usage": null,
+      "finish_reason": null,
+      "elapsed_sec": 180.005,
+      "content": null
+    },
+    "choice": null,
+    "validation": null
+  },
+  {
+    "group": "T01",
+    "model": "gpt-5.6-luna",
+    "response": {
+      "success": true,
+      "model_requested": "gpt-5.6-luna",
+      "model_returned": "gpt-5.6-luna",
+      "response_id": "resp_0a0d6bb38bf220e7016b09276c228087d2bd429b5277bdafa4",
+      "usage": {
+        "input_tokens": 143156,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 926,
+        "output_tokens_details": {
+          "reasoning_tokens": 720
+        },
+        "total_tokens": 144082,
+        "attribution": {
+          "items": {
+            "msg_0a0d6bb38bf220e7016b09276c22cc87d28f0471a0ace786d4": {
+              "input_tokens": 463,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 463,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0a0d6bb38bf220e7016b09276c22cc87d2b4e5a3b7aec10d1e": {
+              "input_tokens": 137852,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 137852,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0a0d6bb38bf220e7016b09277abca887d29f2dfd85883655e5": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 206,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 206
+                }
+              ]
+            },
+            "rs_0a0d6bb38bf220e7016b092776e26087d2971cce3d994aa63e": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_0a0d6bb38bf220e7016b09277a8e7c87d2a24a49b5fc68caef": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 204
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 4839,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        }
+      },
+      "content": "{\"candidate_id\":332,\"battery_capacity_mah\":3200,\"frame_mm\":650,\"battery_type\":\"lipo\",\"reason\":\"选用HobbyWing M4006 HighProt KV330，6S、16英寸桨。按2.2kg全重估算悬停单电机推力约0.55kg，悬停总功率约152W（含0.6A辅助电流），22分钟所需标称电量约3,040mAh，按85%可用容量取3200mAh。最大总推力约8.62kg，推重比约3.92；悬停油门约25.5%，单电机悬停电流约1.9A，约为最大电流的12%，满足全部硬约束。16英寸桨按约40mm间隙估算，建议轴距约650mm。\"}",
+      "finish_reason": "completed",
+      "elapsed_sec": 21.342
+    },
+    "choice": {
+      "candidate_id": 332,
+      "battery_capacity_mah": 3200.0,
+      "frame_mm": 650.0,
+      "battery_type": "lipo",
+      "reason": "选用HobbyWing M4006 HighProt KV330，6S、16英寸桨。按2.2kg全重估算悬停单电机推力约0.55kg，悬停总功率约152W（含0.6A辅助电流），22分钟所需标称电量约3,040mAh，按85%可用容量取3200mAh。最大总推力约8.62kg，推重比约3.92；悬停油门约25.5%，单电机悬停电流约1.9A，约为最大电流的12%，满足全部硬约束。16英寸桨按约40mm间隙估算，建议轴距约650mm。"
+    },
+    "validation": {
+      "hover": 16.68,
+      "throttle": 56.7,
+      "current_usage": 14.5,
+      "thrust_ratio": 3.96,
+      "all_up": 2.2,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "QUAD",
+        "brand": "HobbyWing",
+        "model": "M4006 HighProt KV330",
+        "voltage": "6",
+        "prop": "MP 16X5.4",
+        "battery_type": "lipo",
+        "battery_capacity": 3200.0,
+        "frame_size_mm": 650.0,
+        "weight_mode": 0,
+        "weight": 2.2,
+        "altitude": 50.0,
+        "temperature": 24.7,
+        "aux_current": 0.6
+      }
+    }
+  },
+  {
+    "group": "T01",
+    "model": "gpt-6.2-sol",
+    "response": {
+      "success": true,
+      "model_requested": "gpt-6.2-sol",
+      "model_returned": "gpt-6.2-sol",
+      "response_id": "resp_0a69279d76366b87016b09276c36d087d28c6521db5b534998",
+      "usage": {
+        "input_tokens": 144190,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 503,
+        "output_tokens_details": {
+          "reasoning_tokens": 177
+        },
+        "total_tokens": 144693,
+        "attribution": {
+          "items": {
+            "msg_0a69279d76366b87016b09276c371887d28b186d5986f326a0": {
+              "input_tokens": 137852,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 137852,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0a69279d76366b87016b09276c371887d2a59c98a49553aa7a": {
+              "input_tokens": 463,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 463,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0a69279d76366b87016b092773493087d289170cc22a9e4d96": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 326,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 326
+                }
+              ]
+            },
+            "rs_0a69279d76366b87016b092772f22887d2b3a37db791f7a1f4": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 177
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 5873,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        }
+      },
+      "content": "{\n  \"candidate_id\": 1446,\n  \"battery_capacity_mah\": 10000,\n  \"frame_mm\": 600,\n  \"battery_type\": \"lipo\",\n  \"reason\": \"选用 T-MOTOR MN4004 KV300、15×5 碳桨和 6S LiPo。按 2.2 kg 整机重量和 50 m 海拔估算，单桨悬停需 550 g 推力。最大推力按表中修正系数、空气密度及电压平方折算，整机推重比约 1.84，悬停油门约 74%。按电流拟合并以等功率折算到悬停电压 21.6 V，单电机约 2.1 A，约占表列最大电流的 24%。计入 0.6 A 辅助电流和 85% 可用容量，预计悬停约 56 分钟，超过 22 分钟目标。电池估重约 1.22 kg，四套动力共 0.356 kg，机架按 0.352 kg 估算，其余部件约有 0.27 kg 预算。600 mm 为对角电机轴距，相邻桨尖静态净距约 43 mm。续航取决于实装重量和悬停电流，需以实测复核。\"\n}",
+      "finish_reason": "completed",
+      "elapsed_sec": 15.467
+    },
+    "choice": {
+      "candidate_id": 1446,
+      "battery_capacity_mah": 10000.0,
+      "frame_mm": 600.0,
+      "battery_type": "lipo",
+      "reason": "选用 T-MOTOR MN4004 KV300、15×5 碳桨和 6S LiPo。按 2.2 kg 整机重量和 50 m 海拔估算，单桨悬停需 550 g 推力。最大推力按表中修正系数、空气密度及电压平方折算，整机推重比约 1.84，悬停油门约 74%。按电流拟合并以等功率折算到悬停电压 21.6 V，单电机约 2.1 A，约占表列最大电流的 24%。计入 0.6 A 辅助电流和 85% 可用容量，预计悬停约 56 分钟，超过 22 分钟目标。电池估重约 1.22 kg，四套动力共 0.356 kg，机架按 0.352 kg 估算，其余部件约有 0.27 kg 预算。600 mm 为对角电机轴距，相邻桨尖静态净距约 43 mm。续航取决于实装重量和悬停电流，需以实测复核。"
+    },
+    "validation": {
+      "hover": 49.17,
+      "throttle": 76.1,
+      "current_usage": 27.1,
+      "thrust_ratio": 2.31,
+      "all_up": 2.2,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": true,
+      "input": {
+        "action": "calculate",
+        "frame": "QUAD",
+        "brand": "T-MOTOR",
+        "model": "MN4004 KV300",
+        "voltage": "6",
+        "prop": "T-MOTOR 15X5CF",
+        "battery_type": "lipo",
+        "battery_capacity": 10000.0,
+        "frame_size_mm": 600.0,
+        "weight_mode": 0,
+        "weight": 2.2,
+        "altitude": 50.0,
+        "temperature": 24.7,
+        "aux_current": 0.6
+      }
+    }
+  },
+  {
+    "group": "T02",
+    "model": "deepseek-v4-flash",
+    "response": {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "4b0bd39f-18ff-4d18-9d10-b0d0accbd34c",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 141072,
+        "completion_tokens": 26091,
+        "total_tokens": 167163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 25858
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 141072
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 172.13,
+      "content": "{\"candidate_id\":197,\"battery_capacity_mah\":19000,\"frame_mm\":800,\"battery_type\":\"lipo\",\"reason\":\"选HLY Q4 KV320（6S，DJI 15x5.5）。按负载2.625kg、六轴、动力质量6×0.1904kg，机架按总重16%配平，总重约7.2kg；悬停单桨推力约1.21kg，由I=2.256T²+2.613T+0.06743得单电机约6.5A，总电流约39.6A。24min悬停需容量约39.6×0.4/0.85≈18.6Ah，取19Ah。悬停油门约1.21/1.596≈76%<80%，单电机电流利用率约65%<80%，最大推重比约6×1.596/7.2≈1.32>1.2。15寸六轴建议轴距约800mm；该行单价未收录。\"}"
+    },
+    "choice": {
+      "candidate_id": 197,
+      "battery_capacity_mah": 19000.0,
+      "frame_mm": 800.0,
+      "battery_type": "lipo",
+      "reason": "选HLY Q4 KV320（6S，DJI 15x5.5）。按负载2.625kg、六轴、动力质量6×0.1904kg，机架按总重16%配平，总重约7.2kg；悬停单桨推力约1.21kg，由I=2.256T²+2.613T+0.06743得单电机约6.5A，总电流约39.6A。24min悬停需容量约39.6×0.4/0.85≈18.6Ah，取19Ah。悬停油门约1.21/1.596≈76%<80%，单电机电流利用率约65%<80%，最大推重比约6×1.596/7.2≈1.32>1.2。15寸六轴建议轴距约800mm；该行单价未收录。"
+    },
+    "validation": {
+      "hover": 18.52,
+      "throttle": 87.4,
+      "current_usage": 86.2,
+      "thrust_ratio": 1.31,
+      "all_up": 7.31,
+      "budget_ok": true,
+      "warnings": [
+        "单电机悬停电流超过最大电流的 80%，电流余量偏低。",
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "HEXA",
+        "brand": "HLY",
+        "model": "Q4 KV320",
+        "voltage": "6",
+        "prop": "DJI 15x5.5",
+        "battery_type": "lipo",
+        "battery_capacity": 19000.0,
+        "frame_size_mm": 800.0,
+        "weight_mode": 1,
+        "weight": 2.625,
+        "altitude": 200.0,
+        "temperature": 23.8,
+        "aux_current": 0.6
+      }
+    }
+  },
+  {
+    "group": "T02",
+    "model": "gpt-5.6-luna",
+    "response": {
+      "success": true,
+      "model_requested": "gpt-5.6-luna",
+      "model_returned": "gpt-5.6-luna",
+      "response_id": "resp_06c3924fcb92dc61016b09276c0e6c87d29a641030f7618892",
+      "usage": {
+        "input_tokens": 143152,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1698,
+        "output_tokens_details": {
+          "reasoning_tokens": 1498
+        },
+        "total_tokens": 144850,
+        "attribution": {
+          "items": {
+            "msg_06c3924fcb92dc61016b09276c0eb887d28d300ab3fa9d2c85": {
+              "input_tokens": 463,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 463,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_06c3924fcb92dc61016b09276c0eb887d2baf228ac8420de6c": {
+              "input_tokens": 137848,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 137848,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_06c3924fcb92dc61016b092787fd9487d2b3824e9e0fe246f1": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 200,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 200
+                }
+              ]
+            },
+            "rs_06c3924fcb92dc61016b092776227887d28edf8cd845f4ae11": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_06c3924fcb92dc61016b09277f757487d289edf55ed2219805": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 518
+            },
+            "rs_06c3924fcb92dc61016b092787d41087d28d85143d98a52147": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 464
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 4839,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        }
+      },
+      "content": "{\"candidate_id\":1047,\"battery_capacity_mah\":19000,\"frame_mm\":600,\"battery_type\":\"lipo\",\"reason\":\"六旋翼、6S动力，按负载2.625kg并计入动力、电池及机架16%估算，整机约6.9kg；悬停单电机推力约1.15kg，最大总推力约11.16kg，推重比约1.62，悬停油门约78.6%，满足不超过80%；拟合悬停电流约6.9A，约占单电机最大电流8.6A的80%以内；24分钟悬停按0.6A辅助电流及85%可用容量折算，需约19Ah LiPo。该方案单位电机价格已收录为80元，按value偏好选择。\"}",
+      "finish_reason": "completed",
+      "elapsed_sec": 34.383
+    },
+    "choice": {
+      "candidate_id": 1047,
+      "battery_capacity_mah": 19000.0,
+      "frame_mm": 600.0,
+      "battery_type": "lipo",
+      "reason": "六旋翼、6S动力，按负载2.625kg并计入动力、电池及机架16%估算，整机约6.9kg；悬停单电机推力约1.15kg，最大总推力约11.16kg，推重比约1.62，悬停油门约78.6%，满足不超过80%；拟合悬停电流约6.9A，约占单电机最大电流8.6A的80%以内；24分钟悬停按0.6A辅助电流及85%可用容量折算，需约19Ah LiPo。该方案单位电机价格已收录为80元，按value偏好选择。"
+    },
+    "validation": {
+      "hover": 14.92,
+      "throttle": 100,
+      "current_usage": 124.7,
+      "thrust_ratio": 1.06,
+      "all_up": 6.95,
+      "budget_ok": true,
+      "warnings": [
+        "推力余量低于 1.2，建议减重或更换更大推力组合。",
+        "单电机悬停电流超过最大电流的 80%，电流余量偏低。",
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "HEXA",
+        "brand": "SunnySky",
+        "model": "X3508S-380KV",
+        "voltage": "6",
+        "prop": "APC 11x4.7",
+        "battery_type": "lipo",
+        "battery_capacity": 19000.0,
+        "frame_size_mm": 600.0,
+        "weight_mode": 1,
+        "weight": 2.625,
+        "altitude": 200.0,
+        "temperature": 23.8,
+        "aux_current": 0.6
+      }
+    }
+  },
+  {
+    "group": "T02",
+    "model": "gpt-6.2-sol",
+    "response": {
+      "success": true,
+      "model_requested": "gpt-6.2-sol",
+      "model_returned": "gpt-6.2-sol",
+      "response_id": "resp_04c5a418be324e04016b09276c422487d29a9d2913653f0578",
+      "usage": {
+        "input_tokens": 144186,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 697,
+        "output_tokens_details": {
+          "reasoning_tokens": 408
+        },
+        "total_tokens": 144883,
+        "attribution": {
+          "items": {
+            "msg_04c5a418be324e04016b09276c426c87d281af956cd82520a6": {
+              "input_tokens": 137848,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 137848,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_04c5a418be324e04016b09276c426c87d288547d1323d9f927": {
+              "input_tokens": 463,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 463,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_04c5a418be324e04016b092779e87c87d2a0103f7204f9aab2": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 289,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 289
+                }
+              ]
+            },
+            "rs_04c5a418be324e04016b092779724087d2af040fbadfa02f17": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 408
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 5873,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        }
+      },
+      "content": "{\n  \"candidate_id\": 333,\n  \"battery_capacity_mah\": 15000,\n  \"frame_mm\": 920,\n  \"battery_type\": \"lipo\",\n  \"reason\": \"选用 HobbyWing M4006 HighProt KV330，搭配 MP 17×5.8 桨和 6S LiPo。按 2.625 kg 净载荷、0.78 kg 动力、1.83 kg 电池和约 1.00 kg 机架配平，估算起飞重量为 6.23 kg。在海拔 200 m、悬停电压 3.6 V/节下，按拟合电流及电压折算，含辅助设备的总电流约 30.1 A。按 85% 可用容量估算，悬停约 25.4 分钟，悬停油门约 75%，单电机电流利用率约 31%，最大推重比约 1.78，均满足约束。正六边形布局下，920 mm 对角轴距可为相邻桨尖留约 28 mm 间隙。单电机价格未收录，性价比以满足任务的同时控制动力重量和电池容量估评。\"\n}",
+      "finish_reason": "completed",
+      "elapsed_sec": 22.241
+    },
+    "choice": {
+      "candidate_id": 333,
+      "battery_capacity_mah": 15000.0,
+      "frame_mm": 920.0,
+      "battery_type": "lipo",
+      "reason": "选用 HobbyWing M4006 HighProt KV330，搭配 MP 17×5.8 桨和 6S LiPo。按 2.625 kg 净载荷、0.78 kg 动力、1.83 kg 电池和约 1.00 kg 机架配平，估算起飞重量为 6.23 kg。在海拔 200 m、悬停电压 3.6 V/节下，按拟合电流及电压折算，含辅助设备的总电流约 30.1 A。按 85% 可用容量估算，悬停约 25.4 分钟，悬停油门约 75%，单电机电流利用率约 31%，最大推重比约 1.78，均满足约束。正六边形布局下，920 mm 对角轴距可为相邻桨尖留约 28 mm 间隙。单电机价格未收录，性价比以满足任务的同时控制动力重量和电池容量估评。"
+    },
+    "validation": {
+      "hover": 22.08,
+      "throttle": 76.5,
+      "current_usage": 35.9,
+      "thrust_ratio": 2.22,
+      "all_up": 6.28,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "HEXA",
+        "brand": "HobbyWing",
+        "model": "M4006 HighProt KV330",
+        "voltage": "6",
+        "prop": "MP 17X5.8",
+        "battery_type": "lipo",
+        "battery_capacity": 15000.0,
+        "frame_size_mm": 920.0,
+        "weight_mode": 1,
+        "weight": 2.625,
+        "altitude": 200.0,
+        "temperature": 23.8,
+        "aux_current": 0.6
+      }
+    }
+  },
+  {
+    "group": "T05",
+    "model": "deepseek-v4-flash",
+    "response": {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "12ebcf00-12a7-49d3-8ab9-d07ac7fd60d5",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 141076,
+        "completion_tokens": 19657,
+        "total_tokens": 160733,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 19415
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 140820
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 95.264,
+      "content": "{\"candidate_id\":214,\"battery_capacity_mah\":12000,\"frame_mm\":550,\"battery_type\":\"liion\",\"reason\":\"选择 HLY Q4XL KV390（6S，Carbon 14x4.7）。4.5kg 四旋翼悬停单桨推力1.125kg；该动力最大单桨推力2.738kg，推重比约2.43，悬停推力约41%最大推力，安全裕度较好。由 I=2.006T^2+2.958T-0.1493 得悬停单电机电流约5.72A，为23A最大电流的24.9%。含0.6A辅助电流的悬停总功耗约507W；25min需Li-ion 6S标称约248Wh，取12Ah/6S（可用85%）后约可悬停26min。机架按16%总重约0.72kg，动力约0.94kg，电池约1.13kg，仍保留约1.7kg载荷余量。14寸桨建议550mm轴距。\"}"
+    },
+    "choice": {
+      "candidate_id": 214,
+      "battery_capacity_mah": 12000.0,
+      "frame_mm": 550.0,
+      "battery_type": "liion",
+      "reason": "选择 HLY Q4XL KV390（6S，Carbon 14x4.7）。4.5kg 四旋翼悬停单桨推力1.125kg；该动力最大单桨推力2.738kg，推重比约2.43，悬停推力约41%最大推力，安全裕度较好。由 I=2.006T^2+2.958T-0.1493 得悬停单电机电流约5.72A，为23A最大电流的24.9%。含0.6A辅助电流的悬停总功耗约507W；25min需Li-ion 6S标称约248Wh，取12Ah/6S（可用85%）后约可悬停26min。机架按16%总重约0.72kg，动力约0.94kg，电池约1.13kg，仍保留约1.7kg载荷余量。14寸桨建议550mm轴距。"
+    },
+    "validation": {
+      "hover": 20.44,
+      "throttle": 71.1,
+      "current_usage": 31.9,
+      "thrust_ratio": 2.46,
+      "all_up": 4.5,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "QUAD",
+        "brand": "HLY",
+        "model": "Q4XL KV390",
+        "voltage": "6",
+        "prop": "Carbon 14x4.7",
+        "battery_type": "liion",
+        "battery_capacity": 12000.0,
+        "frame_size_mm": 550.0,
+        "weight_mode": 0,
+        "weight": 4.5,
+        "altitude": 100.0,
+        "temperature": 24.4,
+        "aux_current": 0.6
+      }
+    }
+  },
+  {
+    "group": "T05",
+    "model": "gpt-5.6-luna",
+    "response": {
+      "success": true,
+      "model_requested": "gpt-5.6-luna",
+      "model_returned": "gpt-5.6-luna",
+      "response_id": "resp_001a2124fa024f8a016b09278186dc87d283594234c40b3e85",
+      "usage": {
+        "input_tokens": 143156,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1062,
+        "output_tokens_details": {
+          "reasoning_tokens": 824
+        },
+        "total_tokens": 144218,
+        "attribution": {
+          "items": {
+            "msg_001a2124fa024f8a016b092781872887d29b637d6c11b8234f": {
+              "input_tokens": 463,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 463,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_001a2124fa024f8a016b092781872887d2b74406fc15a2b8ff": {
+              "input_tokens": 137852,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 137852,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_001a2124fa024f8a016b092792c0e887d296ae05ad76e86829": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 238,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 238
+                }
+              ]
+            },
+            "rs_001a2124fa024f8a016b09278d078487d2bf8bc7d11aa26ae9": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_001a2124fa024f8a016b09279292e887d28b8a362e208b1618": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 308
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 4839,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        }
+      },
+      "content": "{\"candidate_id\":341,\"battery_capacity_mah\":4200,\"frame_mm\":900,\"battery_type\":\"liion\",\"reason\":\"采用12S HobbyWing M6208 UL KV155配22X7.8桨，按4.5kg全重计算，悬停单电机推力约1.125kg，最大总推力约28.25kg，推重比约6.28，满足至少1.2；按拟合电流I=0.399477T²+1.20887T+0.053289，悬停单电机电流约1.77A，约为最大28.5A的6.2%，满足不超过80%；按13.3g/W及12S辅助电流0.6A估算悬停功率约364W，25分钟需约152Wh，按Li-ion可用容量85%配置约4200mAh。22英寸桨建议约900mm轴距，具体需结合桨尖间隙和机臂布局复核。\"}",
+      "finish_reason": "completed",
+      "elapsed_sec": 24.162
+    },
+    "choice": {
+      "candidate_id": 341,
+      "battery_capacity_mah": 4200.0,
+      "frame_mm": 900.0,
+      "battery_type": "liion",
+      "reason": "采用12S HobbyWing M6208 UL KV155配22X7.8桨，按4.5kg全重计算，悬停单电机推力约1.125kg，最大总推力约28.25kg，推重比约6.28，满足至少1.2；按拟合电流I=0.399477T²+1.20887T+0.053289，悬停单电机电流约1.77A，约为最大28.5A的6.2%，满足不超过80%；按13.3g/W及12S辅助电流0.6A估算悬停功率约364W，25分钟需约152Wh，按Li-ion可用容量85%配置约4200mAh。22英寸桨建议约900mm轴距，具体需结合桨尖间隙和机臂布局复核。"
+    },
+    "validation": {
+      "hover": 20.94,
+      "throttle": 44.5,
+      "current_usage": 8.4,
+      "thrust_ratio": 6.32,
+      "all_up": 4.5,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "QUAD",
+        "brand": "HobbyWing",
+        "model": "M6208 UL KV155",
+        "voltage": "12",
+        "prop": "ML 22X7.8",
+        "battery_type": "liion",
+        "battery_capacity": 4200.0,
+        "frame_size_mm": 900.0,
+        "weight_mode": 0,
+        "weight": 4.5,
+        "altitude": 100.0,
+        "temperature": 24.4,
+        "aux_current": 0.6
+      }
+    }
+  },
+  {
+    "group": "T05",
+    "model": "gpt-6.2-sol",
+    "response": {
+      "success": true,
+      "model_requested": "gpt-6.2-sol",
+      "model_returned": "gpt-6.2-sol",
+      "response_id": "resp_0822079fbf77715c016b092781f83087d1a33f8251b0d1f0c9",
+      "usage": {
+        "input_tokens": 144190,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 499,
+        "output_tokens_details": {
+          "reasoning_tokens": 152
+        },
+        "total_tokens": 144689,
+        "attribution": {
+          "items": {
+            "msg_0822079fbf77715c016b092781f87087d1acd96885e81a816c": {
+              "input_tokens": 463,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 463,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0822079fbf77715c016b092781f87487d18f4fd2c71b68a2fc": {
+              "input_tokens": 137852,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 137852,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0822079fbf77715c016b0927885f6487d1a08066c6f1b6ef13": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 347,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 347
+                }
+              ]
+            },
+            "rs_0822079fbf77715c016b092787ffbc87d1bd4d045d20f99dba": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 152
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 5873,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        }
+      },
+      "content": "{\n  \"candidate_id\": 1603,\n  \"battery_capacity_mah\": 10000,\n  \"frame_mm\": 850,\n  \"battery_type\": \"liion\",\n  \"reason\": \"选用 T-MOTOR MN6007 II KV320、P22X6.6 桨及 7S Li-ion 电池。按含电池的 4.5 kg 整机重量和 100 m 海拔估算，单桨悬停需约 1.125 kgf。按电压平方和空气密度修正最大推力后，推重比约 4.0，按推力与转速平方关系估算悬停油门约 50%。按电流拟合并近似折算至 25.2 V，悬停单电机电流约 4.2 A，占表列上限的约 9%，整机含辅助设备约 17.3 A。按 85% 可用容量估算可悬停约 29.5 分钟，满足四项约束。四套动力约 0.93 kg，电池约 1.10 kg，机架按 0.72 kg 初估，整机预算内还余约 1.75 kg 分配给其他部件和载荷。850 mm 为对角电机轴距，正方形布局下相邻桨尖静态间距约 42 mm。续航和油门为估算值，受电池压降和实装气动影响。\"\n}",
+      "finish_reason": "completed",
+      "elapsed_sec": 16.249
+    },
+    "choice": {
+      "candidate_id": 1603,
+      "battery_capacity_mah": 10000.0,
+      "frame_mm": 850.0,
+      "battery_type": "liion",
+      "reason": "选用 T-MOTOR MN6007 II KV320、P22X6.6 桨及 7S Li-ion 电池。按含电池的 4.5 kg 整机重量和 100 m 海拔估算，单桨悬停需约 1.125 kgf。按电压平方和空气密度修正最大推力后，推重比约 4.0，按推力与转速平方关系估算悬停油门约 50%。按电流拟合并近似折算至 25.2 V，悬停单电机电流约 4.2 A，占表列上限的约 9%，整机含辅助设备约 17.3 A。按 85% 可用容量估算可悬停约 29.5 分钟，满足四项约束。四套动力约 0.93 kg，电池约 1.10 kg，机架按 0.72 kg 初估，整机预算内还余约 1.75 kg 分配给其他部件和载荷。850 mm 为对角电机轴距，正方形布局下相邻桨尖静态间距约 42 mm。续航和油门为估算值，受电池压降和实装气动影响。"
+    },
+    "validation": {
+      "hover": 26.26,
+      "throttle": 47.2,
+      "current_usage": 10.6,
+      "thrust_ratio": 5.09,
+      "all_up": 4.5,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": true,
+      "input": {
+        "action": "calculate",
+        "frame": "QUAD",
+        "brand": "T-MOTOR",
+        "model": "MN6007 II KV320",
+        "voltage": "7",
+        "prop": "P22X6.6",
+        "battery_type": "liion",
+        "battery_capacity": 10000.0,
+        "frame_size_mm": 850.0,
+        "weight_mode": 0,
+        "weight": 4.5,
+        "altitude": 100.0,
+        "temperature": 24.4,
+        "aux_current": 0.6
+      }
+    }
+  },
+  {
+    "group": "T06",
+    "model": "deepseek-v4-flash",
+    "response": {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "0b02b59f-a095-4985-a611-ff120674d44a",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 141073,
+        "completion_tokens": 17882,
+        "total_tokens": 158955,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 17734
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 140817
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 89.417,
+      "content": "{\"candidate_id\":330,\"battery_capacity_mah\":19000,\"frame_mm\":3000,\"battery_type\":\"lipo\",\"reason\":\"按负载6.3kg、六轴、机架约占总重16%及该动力质量迭代，整机约53.2kg；25S LiPo约19.0Ah可满足18min悬停。400m修正后悬停油门约29%，单电机悬停电流约9.1A、远低于278A的80%，最大推重比约11.7，满足硬约束。按58英寸桨估算六轴轴距约3m；agility偏好下选此高推重比方案。\"}"
+    },
+    "choice": {
+      "candidate_id": 330,
+      "battery_capacity_mah": 19000.0,
+      "frame_mm": 3000.0,
+      "battery_type": "lipo",
+      "reason": "按负载6.3kg、六轴、机架约占总重16%及该动力质量迭代，整机约53.2kg；25S LiPo约19.0Ah可满足18min悬停。400m修正后悬停油门约29%，单电机悬停电流约9.1A、远低于278A的80%，最大推重比约11.7，满足硬约束。按58英寸桨估算六轴轴距约3m；agility偏好下选此高推重比方案。"
+    },
+    "validation": {
+      "hover": 13.96,
+      "throttle": 31.7,
+      "current_usage": 4.1,
+      "thrust_ratio": 11.65,
+      "all_up": 54.84,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "HEXA",
+        "brand": "HobbyWing",
+        "model": "M13842 HighProt KV38",
+        "voltage": "25",
+        "prop": "58X24",
+        "battery_type": "lipo",
+        "battery_capacity": 19000.0,
+        "frame_size_mm": 3000.0,
+        "weight_mode": 1,
+        "weight": 6.3,
+        "altitude": 400.0,
+        "temperature": 22.6,
+        "aux_current": 0.6
+      }
+    }
+  },
+  {
+    "group": "T06",
+    "model": "gpt-5.6-luna",
+    "response": {
+      "success": true,
+      "model_requested": "gpt-5.6-luna",
+      "model_returned": "gpt-5.6-luna",
+      "response_id": "resp_07a2eb3274cb2356016b0927927d6887d29a118c3ba98f21f9",
+      "usage": {
+        "input_tokens": 143153,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 959,
+        "output_tokens_details": {
+          "reasoning_tokens": 695
+        },
+        "total_tokens": 144112,
+        "attribution": {
+          "items": {
+            "msg_07a2eb3274cb2356016b0927927da487d299f962755cc4653d": {
+              "input_tokens": 137849,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 137849,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_07a2eb3274cb2356016b0927927da487d2b38c1694da1c96ba": {
+              "input_tokens": 463,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 463,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_07a2eb3274cb2356016b09279ff5bc87d2a1012dd70e043ce9": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 264,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 264
+                }
+              ]
+            },
+            "rs_07a2eb3274cb2356016b09279c8eb087d2bbd72425af15245c": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_07a2eb3274cb2356016b09279fcc4c87d282c41d455a7014e6": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 179
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 4839,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        }
+      },
+      "content": "{\"candidate_id\":149,\"battery_capacity_mah\":4000,\"frame_mm\":650,\"battery_type\":\"lipo\",\"reason\":\"按六旋翼、载荷口径计算：载荷6.3kg，动力系统约1.32kg，6S 4000mAh LiPo约0.49kg，机架按整机重量16%估算，整机约9.65kg。400m海拔按推力95%修正后，悬停单电机推力约1.69kg，悬停油门约79.4%，满足不超过80%；拟合电流约10.7A，约为22.7A最大电流的47%，满足不超过80%；最大修正总推力约12.77kg，推重比约1.32，满足至少1.2。悬停功耗含0.6A辅助电流约244W，18分钟所需有效能量约73Wh，按LiPo可用容量85%估算，4000mAh可满足目标。选择15英寸桨和约650mm轴距以兼顾六旋翼布局与agility偏好。\"}",
+      "finish_reason": "completed",
+      "elapsed_sec": 20.502
+    },
+    "choice": {
+      "candidate_id": 149,
+      "battery_capacity_mah": 4000.0,
+      "frame_mm": 650.0,
+      "battery_type": "lipo",
+      "reason": "按六旋翼、载荷口径计算：载荷6.3kg，动力系统约1.32kg，6S 4000mAh LiPo约0.49kg，机架按整机重量16%估算，整机约9.65kg。400m海拔按推力95%修正后，悬停单电机推力约1.69kg，悬停油门约79.4%，满足不超过80%；拟合电流约10.7A，约为22.7A最大电流的47%，满足不超过80%；最大修正总推力约12.77kg，推重比约1.32，满足至少1.2。悬停功耗含0.6A辅助电流约244W，18分钟所需有效能量约73Wh，按LiPo可用容量85%估算，4000mAh可满足目标。选择15英寸桨和约650mm轴距以兼顾六旋翼布局与agility偏好。"
+    },
+    "validation": {
+      "hover": 2.34,
+      "throttle": 98.1,
+      "current_usage": 86.4,
+      "thrust_ratio": 1.33,
+      "all_up": 9.73,
+      "budget_ok": true,
+      "warnings": [
+        "单电机悬停电流超过最大电流的 80%，电流余量偏低。",
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "HEXA",
+        "brand": "EMAX",
+        "model": "MT4114-340KV",
+        "voltage": "6",
+        "prop": "Carbon 15x5.5",
+        "battery_type": "lipo",
+        "battery_capacity": 4000.0,
+        "frame_size_mm": 650.0,
+        "weight_mode": 1,
+        "weight": 6.3,
+        "altitude": 400.0,
+        "temperature": 22.6,
+        "aux_current": 0.6
+      }
+    }
+  },
+  {
+    "group": "T06",
+    "model": "gpt-6.2-sol",
+    "response": {
+      "success": true,
+      "model_requested": "gpt-6.2-sol",
+      "model_returned": "gpt-6.2-sol",
+      "response_id": "resp_0333aa2eef96dd2c016b09279b519487d1a09080cee47b8503",
+      "usage": {
+        "input_tokens": 144187,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 649,
+        "output_tokens_details": {
+          "reasoning_tokens": 410
+        },
+        "total_tokens": 144836,
+        "attribution": {
+          "items": {
+            "msg_0333aa2eef96dd2c016b09279b51e887d19a04b5666a02d18c": {
+              "input_tokens": 463,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 463,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0333aa2eef96dd2c016b09279b51e887d1b75be6b00ab752e4": {
+              "input_tokens": 137849,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 137849,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0333aa2eef96dd2c016b0927a9714887d197a4056e877eccee": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 239,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 239
+                }
+              ]
+            },
+            "rs_0333aa2eef96dd2c016b0927a914c487d1bb3534e036e42850": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 410
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 5873,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        }
+      },
+      "content": "{\"candidate_id\":341,\"battery_capacity_mah\":13000,\"frame_mm\":1200,\"battery_type\":\"lipo\",\"reason\":\"选用 HobbyWing M6208 UL KV155，搭配 22 英寸 ML 22×7.8 桨和 12S LiPo。按 6.3 kg 负载计入六套动力约 1.90 kg、电池约 3.17 kg，以及占整机质量 16% 的机架，估算起飞质量为 13.54 kg。按海拔 400 m、悬停电压 3.6 V/节和 85% 可用容量估算，悬停约 19.3 分钟，油门约 64%，单电机悬停电流约 5.6 A，占上限约 20%，推重比约 2.44。推力余量满足机动性偏好。1200 mm 为正六边形对角电机中心距，相邻桨尖静态间隙约 41 mm。\"}",
+      "finish_reason": "completed",
+      "elapsed_sec": 23.394
+    },
+    "choice": {
+      "candidate_id": 341,
+      "battery_capacity_mah": 13000.0,
+      "frame_mm": 1200.0,
+      "battery_type": "lipo",
+      "reason": "选用 HobbyWing M6208 UL KV155，搭配 22 英寸 ML 22×7.8 桨和 12S LiPo。按 6.3 kg 负载计入六套动力约 1.90 kg、电池约 3.17 kg，以及占整机质量 16% 的机架，估算起飞质量为 13.54 kg。按海拔 400 m、悬停电压 3.6 V/节和 85% 可用容量估算，悬停约 19.3 分钟，油门约 64%，单电机悬停电流约 5.6 A，占上限约 20%，推重比约 2.44。推力余量满足机动性偏好。1200 mm 为正六边形对角电机中心距，相邻桨尖静态间隙约 41 mm。"
+    },
+    "validation": {
+      "hover": 16.77,
+      "throttle": 65,
+      "current_usage": 22.8,
+      "thrust_ratio": 3.04,
+      "all_up": 13.65,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "HEXA",
+        "brand": "HobbyWing",
+        "model": "M6208 UL KV155",
+        "voltage": "12",
+        "prop": "ML 22X7.8",
+        "battery_type": "lipo",
+        "battery_capacity": 13000.0,
+        "frame_size_mm": 1200.0,
+        "weight_mode": 1,
+        "weight": 6.3,
+        "altitude": 400.0,
+        "temperature": 22.6,
+        "aux_current": 0.6
+      }
+    }
+  },
+  {
+    "group": "T01",
+    "model": "FlyEval",
+    "choice": {
+      "battery_type": "lipo",
+      "battery_capacity_mah": 3800,
+      "frame_mm": 580
+    },
+    "validation": {
+      "hover": 21.74,
+      "throttle": 58.9,
+      "current_usage": 13,
+      "thrust_ratio": 3.85,
+      "all_up": 2.2,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "QUAD",
+        "brand": "DJI",
+        "model": "E800-3510 KV350",
+        "voltage": 6,
+        "prop": "DJI 13x4.5",
+        "battery_type": "lipo",
+        "battery_capacity": 3800,
+        "frame_size_mm": 580,
+        "weight_mode": 0,
+        "weight": 2.2,
+        "altitude": 50.0,
+        "temperature": 24.7,
+        "aux_current": 0.6
+      }
+    },
+    "candidate": {
+      "uid": "b36658f831859891a8a9095c4e346deb",
+      "full_match": true,
+      "endurance_ratio": 0.98830859225629,
+      "motor": {
+        "brand": "DJI",
+        "model": "E800-3510 KV350",
+        "kv": 350,
+        "voltage_s": 6,
+        "max_current_a": 16,
+        "single_max_thrust_kg": 2.11,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.18,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 393.7,
+        "display_set_price_cny": 1574.8,
+        "prediction": {
+          "unit_price_cny": 393.7,
+          "set_price_cny": 1574.8,
+          "reference_lower_cny": 264.13,
+          "reference_upper_cny": 586.58,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E800-20A"
+      },
+      "propeller": {
+        "model": "DJI 13x4.5",
+        "diameter_inch": 13
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-3800mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 3800,
+        "selected_c": 25,
+        "required_c": 19.6,
+        "energy_wh": 84.4,
+        "estimated_mass_kg": 0.46
+      },
+      "aircraft": {
+        "frame_mm": 580,
+        "estimated_price_cny": 4055.09,
+        "price_breakdown": {
+          "motor_set_cny": 1574.8,
+          "esc_set_cny": 438.52,
+          "propeller_set_cny": 256.56,
+          "battery_cny": 433.51,
+          "size_factor": 1.5,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 2.2,
+        "hover_time_min": 21.7,
+        "hover_throttle_pct": 58.9,
+        "payload_margin_kg": 0.6,
+        "max_forward_speed_m_s": 18.1
+      },
+      "performance": {
+        "hover_total_current_a": 8.91,
+        "hover_current_per_motor_a": 2.08,
+        "thrust_weight_ratio": 3.85,
+        "hover_efficiency_g_w": 11.43
+      },
+      "combo": "DJI|E800-3510 KV350|6|DJI 13x4.5|3800|lipo"
+    }
+  },
+  {
+    "group": "T02",
+    "model": "FlyEval",
+    "choice": {
+      "battery_type": "lipo",
+      "battery_capacity_mah": 369000,
+      "frame_mm": 3600
+    },
+    "validation": {
+      "hover": 39.63,
+      "throttle": 80,
+      "current_usage": 32.8,
+      "thrust_ratio": 2,
+      "all_up": 261.89,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": true,
+      "input": {
+        "action": "calculate",
+        "frame": "HEXA",
+        "brand": "HobbyWing",
+        "model": "M13842 HighProt KV34",
+        "voltage": 25,
+        "prop": "58X24",
+        "battery_type": "lipo",
+        "battery_capacity": 369000,
+        "frame_size_mm": 3600,
+        "weight_mode": 1,
+        "weight": 2.625,
+        "altitude": 200.0,
+        "temperature": 23.8,
+        "aux_current": 0.6
+      }
+    },
+    "candidate": {
+      "uid": "98f1efb7a8202d82c42e16d335cd7633",
+      "full_match": true,
+      "endurance_ratio": 1.6512703928313,
+      "motor": {
+        "brand": "HobbyWing",
+        "model": "M13842 HighProt KV34",
+        "kv": 34,
+        "voltage_s": 25,
+        "max_current_a": 241,
+        "single_max_thrust_kg": 87.33,
+        "max_thrust_efficiency_g_w": 13.5,
+        "powertrain_unit_mass_kg": 4.75,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 455.62,
+        "display_set_price_cny": 2733.72,
+        "prediction": {
+          "unit_price_cny": 455.62,
+          "set_price_cny": 2733.72,
+          "reference_lower_cny": 305.73,
+          "reference_upper_cny": 678.76,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "Hobbywing Xrotor Pro HV 100A"
+      },
+      "propeller": {
+        "model": "58X24",
+        "diameter_inch": 58
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 25S-92.5V-15C-369000mAh",
+        "cells": 25,
+        "nominal_voltage_v": 92.5,
+        "capacity_mah": 369000,
+        "selected_c": 15,
+        "required_c": 3.4,
+        "energy_wh": 34132.5,
+        "estimated_mass_kg": 187.44
+      },
+      "aircraft": {
+        "frame_mm": 3600,
+        "estimated_price_cny": 36389.16,
+        "price_breakdown": {
+          "motor_set_cny": 2733.72,
+          "esc_set_cny": 2928,
+          "propeller_set_cny": 4554.48,
+          "battery_cny": 10000,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 261.9,
+        "hover_time_min": 39.6,
+        "hover_throttle_pct": 80,
+        "payload_margin_kg": 2.6,
+        "max_forward_speed_m_s": 18.8
+      },
+      "performance": {
+        "hover_total_current_a": 474.86,
+        "hover_current_per_motor_a": 79.04,
+        "thrust_weight_ratio": 2,
+        "hover_efficiency_g_w": 6.13
+      },
+      "combo": "HobbyWing|M13842 HighProt KV34|25|58X24|369000|lipo"
+    }
+  },
+  {
+    "group": "T05",
+    "model": "FlyEval",
+    "choice": {
+      "battery_type": "liion",
+      "battery_capacity_mah": 13000,
+      "frame_mm": 750
+    },
+    "validation": {
+      "hover": 25.9,
+      "throttle": 79.1,
+      "current_usage": 39.6,
+      "thrust_ratio": 2.09,
+      "all_up": 4.5,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": true,
+      "input": {
+        "action": "calculate",
+        "frame": "QUAD",
+        "brand": "HobbyWing",
+        "model": "M4006 HighProt KV330",
+        "voltage": 6,
+        "prop": "MP 17X5.8",
+        "battery_type": "liion",
+        "battery_capacity": 13000,
+        "frame_size_mm": 750,
+        "weight_mode": 0,
+        "weight": 4.5,
+        "altitude": 100.0,
+        "temperature": 24.4,
+        "aux_current": 0.6
+      }
+    },
+    "candidate": {
+      "uid": "8372d9c2fd97c56878ad6893bfcf7d97",
+      "full_match": true,
+      "endurance_ratio": 1.035977062964,
+      "motor": {
+        "brand": "HobbyWing",
+        "model": "M4006 HighProt KV330",
+        "kv": 330,
+        "voltage_s": 6,
+        "max_current_a": 15.8,
+        "single_max_thrust_kg": 2.35,
+        "max_thrust_efficiency_g_w": 16,
+        "powertrain_unit_mass_kg": 0.13,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 394.73,
+        "display_set_price_cny": 1578.92,
+        "prediction": {
+          "unit_price_cny": 394.73,
+          "set_price_cny": 1578.92,
+          "reference_lower_cny": 264.83,
+          "reference_upper_cny": 588.12,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "Hobbywing XRotor 40A"
+      },
+      "propeller": {
+        "model": "MP 17X5.8",
+        "diameter_inch": 17
+      },
+      "battery": {
+        "type": "liion",
+        "label": "Li-ion 6S-21.6V-10.7C-13000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 21.6,
+        "capacity_mah": 13000,
+        "selected_c": 10.7,
+        "required_c": 5.5,
+        "energy_wh": 280.8,
+        "estimated_mass_kg": 1.22
+      },
+      "aircraft": {
+        "frame_mm": 750,
+        "estimated_price_cny": 5158.66,
+        "price_breakdown": {
+          "motor_set_cny": 1578.92,
+          "esc_set_cny": 260,
+          "propeller_set_cny": 447.44,
+          "battery_cny": 840.1,
+          "size_factor": 1.65,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+        },
+        "total_weight_kg": 4.5,
+        "hover_time_min": 25.9,
+        "hover_throttle_pct": 79.1,
+        "payload_margin_kg": 2,
+        "max_forward_speed_m_s": 10.9
+      },
+      "performance": {
+        "hover_total_current_a": 25.6,
+        "hover_current_per_motor_a": 6.25,
+        "thrust_weight_ratio": 2.09,
+        "hover_efficiency_g_w": 8.14
+      },
+      "combo": "HobbyWing|M4006 HighProt KV330|6|MP 17X5.8|13000|liion"
+    }
+  },
+  {
+    "group": "T06",
+    "model": "FlyEval",
+    "choice": {
+      "battery_type": "lipo",
+      "battery_capacity_mah": 41000,
+      "frame_mm": 1100
+    },
+    "validation": {
+      "hover": 17.93,
+      "throttle": 79.8,
+      "current_usage": 43,
+      "thrust_ratio": 2.05,
+      "all_up": 15.3,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "HEXA",
+        "brand": "HobbyWing",
+        "model": "M5208 Light KV380",
+        "voltage": 6,
+        "prop": "MP 18X6.1",
+        "battery_type": "lipo",
+        "battery_capacity": 41000,
+        "frame_size_mm": 1100,
+        "weight_mode": 1,
+        "weight": 6.3,
+        "altitude": 400.0,
+        "temperature": 22.6,
+        "aux_current": 0.6
+      }
+    },
+    "candidate": {
+      "uid": "080d2ac7ddd9eedbed66dbef35c9cbdd",
+      "full_match": true,
+      "endurance_ratio": 0.99096940769121,
+      "motor": {
+        "brand": "HobbyWing",
+        "model": "M5208 Light KV380",
+        "kv": 380,
+        "voltage_s": 6,
+        "max_current_a": 45,
+        "single_max_thrust_kg": 5.23,
+        "max_thrust_efficiency_g_w": 11.4,
+        "powertrain_unit_mass_kg": 0.246,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 394.24,
+        "display_set_price_cny": 2365.44,
+        "prediction": {
+          "unit_price_cny": 394.24,
+          "set_price_cny": 2365.44,
+          "reference_lower_cny": 264.5,
+          "reference_upper_cny": 587.39,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "Hobbywing Platinum 60A PRO"
+      },
+      "propeller": {
+        "model": "MP 18X6.1",
+        "diameter_inch": 18
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-41000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 41000,
+        "selected_c": 25,
+        "required_c": 7.5,
+        "energy_wh": 910.2,
+        "estimated_mass_kg": 5
+      },
+      "aircraft": {
+        "frame_mm": 1100,
+        "estimated_price_cny": 13585.61,
+        "price_breakdown": {
+          "motor_set_cny": 2365.44,
+          "esc_set_cny": 2208,
+          "propeller_set_cny": 455.46,
+          "battery_cny": 2518.66,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 15.35,
+        "hover_time_min": 17.8,
+        "hover_throttle_pct": 80,
+        "payload_margin_kg": 6.3,
+        "max_forward_speed_m_s": 14.7
+      },
+      "performance": {
+        "hover_total_current_a": 117.23,
+        "hover_current_per_motor_a": 19.44,
+        "thrust_weight_ratio": 2.04,
+        "hover_efficiency_g_w": 6.06
+      },
+      "combo": "HobbyWing|M5208 Light KV380|6|MP 18X6.1|41000|lipo"
+    }
+  }
+]

@@ -1,0 +1,1417 @@
+{
+  "mission": "coaxial",
+  "factor": "agility",
+  "request": {
+    "key": "3:2,2,1.8,18,100,0,2,9",
+    "preference": {
+      "version": "1.0",
+      "source": "user",
+      "weights": {
+        "cost_effectiveness": 0,
+        "lightweight": 0,
+        "agility": 1,
+        "endurance": 0,
+        "payload": 0,
+        "safety": 0
+      },
+      "ranking": "weighted"
+    }
+  },
+  "result": {
+    "success": true,
+    "warning": "",
+    "mission": {
+      "axes": 3,
+      "props_per_axis": 2,
+      "weight_mode": 2,
+      "total_weight": 1.8,
+      "hover_time": 18,
+      "altitude": 100,
+      "design_purpose": 0,
+      "battery_type": 2,
+      "data_select": 9,
+      "aero_shape": "2",
+      "aero_coef": 2.4,
+      "battery_type_key": "liion"
+    },
+    "preference": {
+      "profile": "hover",
+      "source": "user",
+      "ranking": "weighted",
+      "weights": {
+        "endurance": 0,
+        "payload": 0,
+        "efficiency": 0,
+        "current_margin": 0,
+        "thrust_margin": 0,
+        "lightweight": 0,
+        "agility": 1,
+        "voltage_conservative": 0,
+        "speed": 0,
+        "cost_effectiveness": 0
+      }
+    },
+    "search": {
+      "exhaustive": false,
+      "fetched_count": 130,
+      "evaluated_count": 130
+    },
+    "candidates": [
+      {
+        "uid": "779c47d08c238b9f4e16972dadd5eddf",
+        "full_match": true,
+        "endurance_ratio": 1.2194563942565,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "X4108S-600KV",
+          "kv": 600,
+          "voltage_s": 4,
+          "max_current_a": 22.8,
+          "single_max_thrust_kg": 1.99,
+          "max_thrust_efficiency_g_w": 5.69,
+          "powertrain_unit_mass_kg": 0.15,
+          "unit_price_cny": 172.65,
+          "set_price_cny": 1035.9,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝-朗宇X4108S KV380 13寸多旋翼穿越机电机",
+          "price_source_url": "https://item.taobao.com/item.htm?id=677845810752",
+          "price_kind": "observed",
+          "display_unit_price_cny": 172.65,
+          "display_set_price_cny": 1035.9,
+          "prediction": null
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "DJ 11x5.5",
+          "diameter_inch": 11
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 4S-14.4V-10.7C-27000mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.4,
+          "capacity_mah": 27000,
+          "selected_c": 10.7,
+          "required_c": 6.1,
+          "energy_wh": 388.8,
+          "estimated_mass_kg": 1.69
+        },
+        "aircraft": {
+          "frame_mm": 410,
+          "estimated_price_cny": 4006.31,
+          "price_breakdown": {
+            "motor_set_cny": 1035.9,
+            "esc_set_cny": 720,
+            "propeller_set_cny": 142.98,
+            "battery_cny": 1068.76,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 4.55,
+          "hover_time_min": 22,
+          "hover_throttle_pct": 65.7,
+          "payload_margin_kg": 1.1,
+          "max_forward_speed_m_s": 24.6
+        },
+        "performance": {
+          "hover_total_current_a": 62.73,
+          "hover_current_per_motor_a": 10.36,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 5.04
+        },
+        "combo": "SunnySky|X4108S-600KV|4|DJ 11x5.5|27000|liion"
+      },
+      {
+        "uid": "c5155b3df08fbd6b08e90cf1556a8995",
+        "full_match": true,
+        "endurance_ratio": 1.1623416692123,
+        "motor": {
+          "brand": "JFRC",
+          "model": "U2820 KV650",
+          "kv": 650,
+          "voltage_s": 4,
+          "max_current_a": 23.7,
+          "single_max_thrust_kg": 2.02,
+          "max_thrust_efficiency_g_w": 5.77,
+          "powertrain_unit_mass_kg": 0.168,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 386.8,
+          "display_set_price_cny": 2320.8,
+          "prediction": {
+            "motor_num": 2355,
+            "unit_price_cny": 386.8,
+            "set_price_cny": 2320.8,
+            "reference_lower_cny": 259.5,
+            "reference_upper_cny": 576.31,
+            "risk_level": "high",
+            "risk_flags": [
+              "unknown_brand"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-02 15:56:19",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "APC 12x3.8",
+          "diameter_inch": 12
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 4S-14.4V-10.7C-26000mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.4,
+          "capacity_mah": 26000,
+          "selected_c": 10.7,
+          "required_c": 6.4,
+          "energy_wh": 374.4,
+          "estimated_mass_kg": 1.63
+        },
+        "aircraft": {
+          "frame_mm": 440,
+          "estimated_price_cny": 5793.38,
+          "price_breakdown": {
+            "motor_set_cny": 2320.8,
+            "esc_set_cny": 720,
+            "propeller_set_cny": 211.26,
+            "battery_cny": 1039.33,
+            "size_factor": 1.35,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 4.61,
+          "hover_time_min": 20.9,
+          "hover_throttle_pct": 72.4,
+          "payload_margin_kg": 1.1,
+          "max_forward_speed_m_s": 21.1
+        },
+        "performance": {
+          "hover_total_current_a": 63.38,
+          "hover_current_per_motor_a": 10.46,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 5.06
+        },
+        "combo": "JFRC|U2820 KV650|4|APC 12x3.8|26000|liion"
+      },
+      {
+        "uid": "b7a0bdd9dba6e9c1bcabccd3e959c433",
+        "full_match": true,
+        "endurance_ratio": 1.2855608222277,
+        "motor": {
+          "brand": "HLY",
+          "model": "W42-25 KV610",
+          "kv": 610,
+          "voltage_s": 4,
+          "max_current_a": 17,
+          "single_max_thrust_kg": 1.72,
+          "max_thrust_efficiency_g_w": 6.76,
+          "powertrain_unit_mass_kg": 0.133,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 325.92,
+          "display_set_price_cny": 1955.52,
+          "prediction": {
+            "motor_num": 1915,
+            "unit_price_cny": 325.92,
+            "set_price_cny": 1955.52,
+            "reference_lower_cny": 218.6,
+            "reference_upper_cny": 485.67,
+            "risk_level": "high",
+            "risk_flags": [
+              "unknown_brand"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-02 15:56:19",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "Carbon 12x3.8",
+          "diameter_inch": 12
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 4S-14.4V-10.7C-19000mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.4,
+          "capacity_mah": 19000,
+          "selected_c": 10.7,
+          "required_c": 6.1,
+          "energy_wh": 273.6,
+          "estimated_mass_kg": 1.19
+        },
+        "aircraft": {
+          "frame_mm": 440,
+          "estimated_price_cny": 10169.24,
+          "price_breakdown": {
+            "motor_set_cny": 1955.52,
+            "esc_set_cny": 720,
+            "propeller_set_cny": 4033.14,
+            "battery_cny": 824.11,
+            "size_factor": 1.35,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 3.94,
+          "hover_time_min": 23.1,
+          "hover_throttle_pct": 76.9,
+          "payload_margin_kg": 1.2,
+          "max_forward_speed_m_s": 18.2
+        },
+        "performance": {
+          "hover_total_current_a": 41.88,
+          "hover_current_per_motor_a": 6.88,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 6.53
+        },
+        "combo": "HLY|W42-25 KV610|4|Carbon 12x3.8|19000|liion"
+      },
+      {
+        "uid": "8bdb9aad774444f634a2d76414c06cb7",
+        "full_match": true,
+        "endurance_ratio": 1.0747242669715,
+        "motor": {
+          "brand": "JFRC",
+          "model": "U2814 KV900",
+          "kv": 900,
+          "voltage_s": 3,
+          "max_current_a": 27.5,
+          "single_max_thrust_kg": 1.82,
+          "max_thrust_efficiency_g_w": 7.44,
+          "powertrain_unit_mass_kg": 0.15,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 383.28,
+          "display_set_price_cny": 2299.68,
+          "prediction": {
+            "unit_price_cny": 383.28,
+            "set_price_cny": 2299.68,
+            "reference_lower_cny": 257.13,
+            "reference_upper_cny": 571.06,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "APC 13x5.5",
+          "diameter_inch": 13
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 3S-10.8V-10.7C-28000mAh",
+          "cells": 3,
+          "nominal_voltage_v": 10.8,
+          "capacity_mah": 28000,
+          "selected_c": 10.7,
+          "required_c": 7,
+          "energy_wh": 302.4,
+          "estimated_mass_kg": 1.31
+        },
+        "aircraft": {
+          "frame_mm": 480,
+          "estimated_price_cny": 6155.61,
+          "price_breakdown": {
+            "motor_set_cny": 2299.68,
+            "esc_set_cny": 720,
+            "propeller_set_cny": 196.62,
+            "battery_cny": 887.44,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 4.17,
+          "hover_time_min": 19.3,
+          "hover_throttle_pct": 70.8,
+          "payload_margin_kg": 1.2,
+          "max_forward_speed_m_s": 18.6
+        },
+        "performance": {
+          "hover_total_current_a": 73.82,
+          "hover_current_per_motor_a": 12.2,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 5.23
+        },
+        "combo": "JFRC|U2814 KV900|3|APC 13x5.5|28000|liion"
+      },
+      {
+        "uid": "331499f827f9e116117f0a020f84a2c3",
+        "full_match": true,
+        "endurance_ratio": 1.0630445458133,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "V4008 KV380",
+          "kv": 380,
+          "voltage_s": 7,
+          "max_current_a": 20,
+          "single_max_thrust_kg": 1.97,
+          "max_thrust_efficiency_g_w": 16,
+          "powertrain_unit_mass_kg": 0.179,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 243.99,
+          "display_set_price_cny": 1463.94,
+          "prediction": {
+            "unit_price_cny": 243.99,
+            "set_price_cny": 1463.94,
+            "reference_lower_cny": 163.57,
+            "reference_upper_cny": 363.71,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 66,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "EOLO CN13X5",
+          "diameter_inch": 13
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 7S-25.2V-10.7C-13000mAh",
+          "cells": 7,
+          "nominal_voltage_v": 25.2,
+          "capacity_mah": 13000,
+          "selected_c": 10.7,
+          "required_c": 6.9,
+          "energy_wh": 327.6,
+          "estimated_mass_kg": 1.42
+        },
+        "aircraft": {
+          "frame_mm": 480,
+          "estimated_price_cny": 4983.2,
+          "price_breakdown": {
+            "motor_set_cny": 1463.94,
+            "esc_set_cny": 720,
+            "propeller_set_cny": 196.62,
+            "battery_cny": 941.57,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 4.5,
+          "hover_time_min": 19.1,
+          "hover_throttle_pct": 77.3,
+          "payload_margin_kg": 1.1,
+          "max_forward_speed_m_s": 17.1
+        },
+        "performance": {
+          "hover_total_current_a": 34.65,
+          "hover_current_per_motor_a": 5.67,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 5.15
+        },
+        "combo": "SunnySky|V4008 KV380|7|EOLO CN13X5|13000|liion"
+      },
+      {
+        "uid": "8f571118fc8e00b327b2f672b421bfdb",
+        "full_match": true,
+        "endurance_ratio": 1.0667996108207,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "V4006 KV380",
+          "kv": 380,
+          "voltage_s": 7,
+          "max_current_a": 18,
+          "single_max_thrust_kg": 1.75,
+          "max_thrust_efficiency_g_w": 16,
+          "powertrain_unit_mass_kg": 0.14,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 243.99,
+          "display_set_price_cny": 1463.94,
+          "prediction": {
+            "unit_price_cny": 243.99,
+            "set_price_cny": 1463.94,
+            "reference_lower_cny": 163.57,
+            "reference_upper_cny": 363.71,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 66,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "EOLO CN13X5",
+          "diameter_inch": 13
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 7S-25.2V-10.7C-11000mAh",
+          "cells": 7,
+          "nominal_voltage_v": 25.2,
+          "capacity_mah": 11000,
+          "selected_c": 10.7,
+          "required_c": 7,
+          "energy_wh": 277.2,
+          "estimated_mass_kg": 1.21
+        },
+        "aircraft": {
+          "frame_mm": 480,
+          "estimated_price_cny": 4819.02,
+          "price_breakdown": {
+            "motor_set_cny": 1463.94,
+            "esc_set_cny": 720,
+            "propeller_set_cny": 196.62,
+            "battery_cny": 832.12,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 4,
+          "hover_time_min": 19.2,
+          "hover_throttle_pct": 77.3,
+          "payload_margin_kg": 1.2,
+          "max_forward_speed_m_s": 16.2
+        },
+        "performance": {
+          "hover_total_current_a": 29.22,
+          "hover_current_per_motor_a": 4.77,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 5.43
+        },
+        "combo": "SunnySky|V4006 KV380|7|EOLO CN13X5|11000|liion"
+      },
+      {
+        "uid": "4156966c3ec5146698be8d5f6519d45b",
+        "full_match": true,
+        "endurance_ratio": 1.3270551162475,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN4006 KV380",
+          "kv": 380,
+          "voltage_s": 6,
+          "max_current_a": 16,
+          "single_max_thrust_kg": 1.64,
+          "max_thrust_efficiency_g_w": 11.33,
+          "powertrain_unit_mass_kg": 0.102,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 468.41,
+          "display_set_price_cny": 2810.46,
+          "prediction": {
+            "unit_price_cny": 468.41,
+            "set_price_cny": 2810.46,
+            "reference_lower_cny": 314.32,
+            "reference_upper_cny": 697.8,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR FLAME 25A"
+        },
+        "propeller": {
+          "model": "T-MOTOR 13X4.4CF",
+          "diameter_inch": 13
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 6S-21.6V-10.7C-12000mAh",
+          "cells": 6,
+          "nominal_voltage_v": 21.6,
+          "capacity_mah": 12000,
+          "selected_c": 10.7,
+          "required_c": 5.4,
+          "energy_wh": 259.2,
+          "estimated_mass_kg": 1.13
+        },
+        "aircraft": {
+          "frame_mm": 480,
+          "estimated_price_cny": 12363.36,
+          "price_breakdown": {
+            "motor_set_cny": 2810.46,
+            "esc_set_cny": 660,
+            "propeller_set_cny": 3979.98,
+            "battery_cny": 791.8,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 3.59,
+          "hover_time_min": 23.9,
+          "hover_throttle_pct": 79.8,
+          "payload_margin_kg": 1.2,
+          "max_forward_speed_m_s": 14.8
+        },
+        "performance": {
+          "hover_total_current_a": 25.62,
+          "hover_current_per_motor_a": 4.17,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 6.5
+        },
+        "combo": "T-MOTOR|MN4006 KV380|6|T-MOTOR 13X4.4CF|12000|liion"
+      },
+      {
+        "uid": "b3a54394ce12d7ef8a25229afabc2c1b",
+        "full_match": true,
+        "endurance_ratio": 1.1061721217611,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN3508 KV380",
+          "kv": 380,
+          "voltage_s": 6,
+          "max_current_a": 11.5,
+          "single_max_thrust_kg": 1.77,
+          "max_thrust_efficiency_g_w": 6.78,
+          "powertrain_unit_mass_kg": 0.148,
+          "unit_price_cny": 399,
+          "set_price_cny": 2394,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "T-MOTOR official CN store",
+          "price_source_url": "https://store.tmotor.com/cn/product/mn3508-motor-navigator-type.html",
+          "price_kind": "observed",
+          "display_unit_price_cny": 399,
+          "display_set_price_cny": 2394,
+          "prediction": null
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "T-MOTOR 14*4.8CF",
+          "diameter_inch": 14
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 6S-21.6V-10.7C-11000mAh",
+          "cells": 6,
+          "nominal_voltage_v": 21.6,
+          "capacity_mah": 11000,
+          "selected_c": 10.7,
+          "required_c": 7.5,
+          "energy_wh": 237.6,
+          "estimated_mass_kg": 1.03
+        },
+        "aircraft": {
+          "frame_mm": 520,
+          "estimated_price_cny": 16186.86,
+          "price_breakdown": {
+            "motor_set_cny": 2394,
+            "esc_set_cny": 1606.02,
+            "propeller_set_cny": 6048.78,
+            "battery_cny": 742.44,
+            "size_factor": 1.5,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 3.88,
+          "hover_time_min": 19.9,
+          "hover_throttle_pct": 73,
+          "payload_margin_kg": 1.2,
+          "max_forward_speed_m_s": 16.1
+        },
+        "performance": {
+          "hover_total_current_a": 28.18,
+          "hover_current_per_motor_a": 4.6,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 6.38
+        },
+        "combo": "T-MOTOR|MN3508 KV380|6|T-MOTOR 14*4.8CF|11000|liion"
+      },
+      {
+        "uid": "a34a0835aa723859ce0d027af1c6b345",
+        "full_match": true,
+        "endurance_ratio": 1.7804277349912,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN4006 KV380",
+          "kv": 380,
+          "voltage_s": 6,
+          "max_current_a": 16,
+          "single_max_thrust_kg": 1.98,
+          "max_thrust_efficiency_g_w": 11.72,
+          "powertrain_unit_mass_kg": 0.103,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 468.41,
+          "display_set_price_cny": 2810.46,
+          "prediction": {
+            "unit_price_cny": 468.41,
+            "set_price_cny": 2810.46,
+            "reference_lower_cny": 314.32,
+            "reference_upper_cny": 697.8,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR FLAME 25A"
+        },
+        "propeller": {
+          "model": "T-MOTOR 14X4.8CF",
+          "diameter_inch": 14
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 6S-21.6V-10.7C-20000mAh",
+          "cells": 6,
+          "nominal_voltage_v": 21.6,
+          "capacity_mah": 20000,
+          "selected_c": 10.7,
+          "required_c": 4.1,
+          "energy_wh": 432,
+          "estimated_mass_kg": 1.88
+        },
+        "aircraft": {
+          "frame_mm": 520,
+          "estimated_price_cny": 14315.63,
+          "price_breakdown": {
+            "motor_set_cny": 2810.46,
+            "esc_set_cny": 660,
+            "propeller_set_cny": 4917.9,
+            "battery_cny": 1155.39,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 4.35,
+          "hover_time_min": 32,
+          "hover_throttle_pct": 79.8,
+          "payload_margin_kg": 1.1,
+          "max_forward_speed_m_s": 15.7
+        },
+        "performance": {
+          "hover_total_current_a": 31.83,
+          "hover_current_per_motor_a": 5.2,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 6.32
+        },
+        "combo": "T-MOTOR|MN4006 KV380|6|T-MOTOR 14X4.8CF|20000|liion"
+      },
+      {
+        "uid": "44df33a9109b3ff2a78b64b70ef6d1e6",
+        "full_match": true,
+        "endurance_ratio": 1.1415365684769,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "V4006 KV740",
+          "kv": 740,
+          "voltage_s": 4,
+          "max_current_a": 35,
+          "single_max_thrust_kg": 1.87,
+          "max_thrust_efficiency_g_w": 12.5,
+          "powertrain_unit_mass_kg": 0.143,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 234.82,
+          "display_set_price_cny": 1408.92,
+          "prediction": {
+            "unit_price_cny": 234.82,
+            "set_price_cny": 1408.92,
+            "reference_lower_cny": 157.41,
+            "reference_upper_cny": 350.06,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 66,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing Platinum 60A PRO"
+        },
+        "propeller": {
+          "model": "EOLO CN12X5",
+          "diameter_inch": 12
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 4S-14.4V-10.7C-24000mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.4,
+          "capacity_mah": 24000,
+          "selected_c": 10.7,
+          "required_c": 6.4,
+          "energy_wh": 345.6,
+          "estimated_mass_kg": 1.5
+        },
+        "aircraft": {
+          "frame_mm": 440,
+          "estimated_price_cny": 6420.9,
+          "price_breakdown": {
+            "motor_set_cny": 1408.92,
+            "esc_set_cny": 2208,
+            "propeller_set_cny": 159.72,
+            "battery_cny": 979.58,
+            "size_factor": 1.35,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 4.28,
+          "hover_time_min": 20.5,
+          "hover_throttle_pct": 79,
+          "payload_margin_kg": 1.1,
+          "max_forward_speed_m_s": 17.6
+        },
+        "performance": {
+          "hover_total_current_a": 59.57,
+          "hover_current_per_motor_a": 9.83,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 4.99
+        },
+        "combo": "SunnySky|V4006 KV740|4|EOLO CN12X5|24000|liion"
+      },
+      {
+        "uid": "1f82a44c37e1448a61cf69599791ab78",
+        "full_match": true,
+        "endurance_ratio": 1.1681951416836,
+        "motor": {
+          "brand": "JFRC",
+          "model": "U3508 KV700",
+          "kv": 700,
+          "voltage_s": 4,
+          "max_current_a": 21.6,
+          "single_max_thrust_kg": 1.85,
+          "max_thrust_efficiency_g_w": 5.63,
+          "powertrain_unit_mass_kg": 0.146,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 321.22,
+          "display_set_price_cny": 1927.32,
+          "prediction": {
+            "motor_num": 2353,
+            "unit_price_cny": 321.22,
+            "set_price_cny": 1927.32,
+            "reference_lower_cny": 215.45,
+            "reference_upper_cny": 478.69,
+            "risk_level": "high",
+            "risk_flags": [
+              "unknown_brand"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-02 15:56:19",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "APC 13x5.5",
+          "diameter_inch": 13
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 4S-14.4V-10.7C-23000mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.4,
+          "capacity_mah": 23000,
+          "selected_c": 10.7,
+          "required_c": 6.6,
+          "energy_wh": 331.2,
+          "estimated_mass_kg": 1.44
+        },
+        "aircraft": {
+          "frame_mm": 480,
+          "estimated_price_cny": 5689.74,
+          "price_breakdown": {
+            "motor_set_cny": 1927.32,
+            "esc_set_cny": 720,
+            "propeller_set_cny": 196.62,
+            "battery_cny": 949.22,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 4.24,
+          "hover_time_min": 21,
+          "hover_throttle_pct": 70.2,
+          "payload_margin_kg": 1.1,
+          "max_forward_speed_m_s": 19.1
+        },
+        "performance": {
+          "hover_total_current_a": 55.78,
+          "hover_current_per_motor_a": 9.2,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 5.27
+        },
+        "combo": "JFRC|U3508 KV700|4|APC 13x5.5|23000|liion"
+      },
+      {
+        "uid": "4f6fbe51f758abc1b4b0131b646af2ec",
+        "full_match": true,
+        "endurance_ratio": 1.4218325350156,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "V4006 KV740",
+          "kv": 740,
+          "voltage_s": 4,
+          "max_current_a": 35,
+          "single_max_thrust_kg": 2.23,
+          "max_thrust_efficiency_g_w": 13.51,
+          "powertrain_unit_mass_kg": 0.147,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 234.82,
+          "display_set_price_cny": 1408.92,
+          "prediction": {
+            "unit_price_cny": 234.82,
+            "set_price_cny": 1408.92,
+            "reference_lower_cny": 157.41,
+            "reference_upper_cny": 350.06,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 66,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing Platinum 60A PRO"
+        },
+        "propeller": {
+          "model": "EOLO CN13X5",
+          "diameter_inch": 13
+        },
+        "battery": {
+          "type": "liion",
+          "label": "Li-ion 4S-14.4V-10.7C-36000mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.4,
+          "capacity_mah": 36000,
+          "selected_c": 10.7,
+          "required_c": 5.5,
+          "energy_wh": 518.4,
+          "estimated_mass_kg": 2.25
+        },
+        "aircraft": {
+          "frame_mm": 480,
+          "estimated_price_cny": 7703.64,
+          "price_breakdown": {
+            "motor_set_cny": 1408.92,
+            "esc_set_cny": 2208,
+            "propeller_set_cny": 196.62,
+            "battery_cny": 1322.22,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+          },
+          "total_weight_kg": 5.1,
+          "hover_time_min": 25.6,
+          "hover_throttle_pct": 79,
+          "payload_margin_kg": 1,
+          "max_forward_speed_m_s": 18.2
+        },
+        "performance": {
+          "hover_total_current_a": 71.74,
+          "hover_current_per_motor_a": 11.86,
+          "thrust_weight_ratio": 2.1,
+          "hover_efficiency_g_w": 4.93
+        },
+        "combo": "SunnySky|V4006 KV740|4|EOLO CN13X5|36000|liion"
+      }
+    ]
+  },
+  "diagnostic": {
+    "candidate_limit": 130,
+    "fetched_count": 130,
+    "evaluated_count": 130,
+    "full_count": 89,
+    "partial_count": 34,
+    "sql_ms": 12968.87,
+    "calculation_ms": 3594.41,
+    "before_log_ms": 16812.27,
+    "selected": [
+      {
+        "uid": "779c47d08c238b9f4e16972dadd5eddf",
+        "motor": "SunnySky X4108S-600KV",
+        "prop": "DJ 11x5.5",
+        "coarse_rank": 98,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.9207,
+        "true_max_thrust": 1.9914,
+        "score": 0.44619,
+        "motor_total_price_cny": 1035.9,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 1.2195,
+        "max_speed_score": 0.7109,
+        "scores": {
+          "endurance": 0.52353198560478,
+          "payload": 0.50592977896153,
+          "efficiency": 0.41990304050462,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.55875911325643,
+          "agility": 0.44618816790607,
+          "voltage_conservative": 1,
+          "speed": 0.71087519413732,
+          "cost_effectiveness": 0.75399244267163
+        }
+      },
+      {
+        "uid": "c5155b3df08fbd6b08e90cf1556a8995",
+        "motor": "JFRC U2820 KV650",
+        "prop": "APC 12x3.8",
+        "coarse_rank": 130,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.9707,
+        "true_max_thrust": 2.0186,
+        "score": 0.42851,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.1623,
+        "max_speed_score": 0.6784,
+        "scores": {
+          "endurance": 0.51428899019908,
+          "payload": 0.50639547552516,
+          "efficiency": 0.42129137302598,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.54850302824973,
+          "agility": 0.42851303023903,
+          "voltage_conservative": 1,
+          "speed": 0.67837190093572,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "b7a0bdd9dba6e9c1bcabccd3e959c433",
+        "motor": "HLY W42-25 KV610",
+        "prop": "Carbon 12x3.8",
+        "coarse_rank": 46,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.7006,
+        "true_max_thrust": 1.7222,
+        "score": 0.41879,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.2856,
+        "max_speed_score": 0.6452,
+        "scores": {
+          "endurance": 0.55878027858328,
+          "payload": 0.50632417673574,
+          "efficiency": 0.54401889628752,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.56821138519438,
+          "agility": 0.41879056500579,
+          "voltage_conservative": 1,
+          "speed": 0.64515347805548,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "8bdb9aad774444f634a2d76414c06cb7",
+        "motor": "JFRC U2814 KV900",
+        "prop": "APC 13x5.5",
+        "coarse_rank": 69,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.7756,
+        "true_max_thrust": 1.8249,
+        "score": 0.41046,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.0747,
+        "max_speed_score": 0.6509,
+        "scores": {
+          "endurance": 0.50160996974203,
+          "payload": 0.50499431053925,
+          "efficiency": 0.43601688687415,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.550368544128,
+          "agility": 0.41045650157604,
+          "voltage_conservative": 1,
+          "speed": 0.65088346980186,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "331499f827f9e116117f0a020f84a2c3",
+        "motor": "SunnySky V4008 KV380",
+        "prop": "EOLO CN13X5",
+        "coarse_rank": 56,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.9457,
+        "true_max_thrust": 1.9677,
+        "score": 0.40486,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.063,
+        "max_speed_score": 0.6313,
+        "scores": {
+          "endurance": 0.49807402547294,
+          "payload": 0.50868220243695,
+          "efficiency": 0.42925215883492,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.54100130844092,
+          "agility": 0.40486233606338,
+          "voltage_conservative": 0.95,
+          "speed": 0.63130389050756,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "8f571118fc8e00b327b2f672b421bfdb",
+        "motor": "SunnySky V4006 KV380",
+        "prop": "EOLO CN13X5",
+        "coarse_rank": 31,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.7306,
+        "true_max_thrust": 1.7502,
+        "score": 0.40096,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.0668,
+        "max_speed_score": 0.6176,
+        "scores": {
+          "endurance": 0.5034911738295,
+          "payload": 0.50622500463179,
+          "efficiency": 0.45281524267266,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.55554124511764,
+          "agility": 0.40095713901295,
+          "voltage_conservative": 0.95,
+          "speed": 0.61763570083103,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "4156966c3ec5146698be8d5f6519d45b",
+        "motor": "T-MOTOR MN4006 KV380",
+        "prop": "T-MOTOR 13X4.4CF",
+        "coarse_rank": 75,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.6336,
+        "true_max_thrust": 1.6381,
+        "score": 0.39514,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.3271,
+        "max_speed_score": 0.5973,
+        "scores": {
+          "endurance": 0.56447008187415,
+          "payload": 0.49247723102899,
+          "efficiency": 0.54126113566684,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.56866335649832,
+          "agility": 0.39514193952933,
+          "voltage_conservative": 1,
+          "speed": 0.59728250263838,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "b3a54394ce12d7ef8a25229afabc2c1b",
+        "motor": "T-MOTOR MN3508 KV380",
+        "prop": "T-MOTOR 14*4.8CF",
+        "coarse_rank": 129,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.7306,
+        "true_max_thrust": 1.7702,
+        "score": 0.39141,
+        "motor_total_price_cny": 2394,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 1.1062,
+        "max_speed_score": 0.6168,
+        "scores": {
+          "endurance": 0.52654062688738,
+          "payload": 0.50630701500769,
+          "efficiency": 0.53188314858283,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.54925068215335,
+          "agility": 0.39140620124572,
+          "voltage_conservative": 1,
+          "speed": 0.61682460208286,
+          "cost_effectiveness": 0.59789853801526
+        }
+      },
+      {
+        "uid": "a34a0835aa723859ce0d027af1c6b345",
+        "motor": "T-MOTOR MN4006 KV380",
+        "prop": "T-MOTOR 14X4.8CF",
+        "coarse_rank": 49,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.9757,
+        "true_max_thrust": 1.9812,
+        "score": 0.38963,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.7804,
+        "max_speed_score": 0.6105,
+        "scores": {
+          "endurance": 0.61766569699834,
+          "payload": 0.49037219418422,
+          "efficiency": 0.52695605644798,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.5353160312568,
+          "agility": 0.38962763794945,
+          "voltage_conservative": 1,
+          "speed": 0.61045141693792,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "44df33a9109b3ff2a78b64b70ef6d1e6",
+        "motor": "SunnySky V4006 KV740",
+        "prop": "EOLO CN12X5",
+        "coarse_rank": 29,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.8607,
+        "true_max_thrust": 1.8715,
+        "score": 0.41671,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.1415,
+        "max_speed_score": 0.638,
+        "scores": {
+          "endurance": 0.50954964504139,
+          "payload": 0.49736811212683,
+          "efficiency": 0.4155659682609,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.55792702843027,
+          "agility": 0.41670667284907,
+          "voltage_conservative": 1,
+          "speed": 0.6380335131867,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "1f82a44c37e1448a61cf69599791ab78",
+        "motor": "JFRC U3508 KV700",
+        "prop": "APC 13x5.5",
+        "coarse_rank": 120,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.8006,
+        "true_max_thrust": 1.853,
+        "score": 0.41213,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.1682,
+        "max_speed_score": 0.6567,
+        "scores": {
+          "endurance": 0.51890501015461,
+          "payload": 0.49761697127421,
+          "efficiency": 0.43937744579046,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.54847611814031,
+          "agility": 0.41213180229932,
+          "voltage_conservative": 1,
+          "speed": 0.65674702233335,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "4f6fbe51f758abc1b4b0131b646af2ec",
+        "motor": "SunnySky V4006 KV740",
+        "prop": "EOLO CN13X5",
+        "coarse_rank": 32,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 2.2168,
+        "true_max_thrust": 2.2294,
+        "score": 0.40902,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.4218,
+        "max_speed_score": 0.6458,
+        "scores": {
+          "endurance": 0.55188687594446,
+          "payload": 0.50692324622205,
+          "efficiency": 0.41107624271931,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.5254039310355,
+          "agility": 0.40901508382299,
+          "voltage_conservative": 1,
+          "speed": 0.64583850766619,
+          "cost_effectiveness": 0
+        }
+      }
+    ]
+  }
+}

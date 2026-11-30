@@ -1,0 +1,75 @@
+{
+  "case_id": "DB50-029",
+  "prompt": "请为“考古遗址正射摄影”设计一架四旋翼无人机，用途为航拍摄影。包含电池和任务设备的整机起飞总重为4.0kg，目标悬停时间为30分钟，起飞地海拔500米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "selector_key": "4:1,0,4.0,30,500,3,2,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "candidate": {
+    "uid": "eb7b2af2f124f15414a0f47aba793924",
+    "full_match": true,
+    "endurance_ratio": 1.0043599722649,
+    "motor": {
+      "brand": "SunnySky",
+      "model": "M8 KV100",
+      "kv": 100,
+      "voltage_s": 6,
+      "max_current_a": 25,
+      "single_max_thrust_kg": 2.35,
+      "max_thrust_efficiency_g_w": 22.52,
+      "powertrain_unit_mass_kg": 0.375,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "Hobbywing XRotor PRO 40A"
+    },
+    "propeller": {
+      "model": "29X9.5",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 6S-21.6V-10.7C-8800mAh",
+      "cells": 6,
+      "nominal_voltage_v": 21.6,
+      "capacity_mah": 8800,
+      "selected_c": 10.7,
+      "required_c": 4.5,
+      "energy_wh": 190.1,
+      "estimated_mass_kg": 0.83
+    },
+    "aircraft": {
+      "frame_mm": 1300,
+      "total_weight_kg": 4,
+      "hover_time_min": 30.1,
+      "payload_margin_kg": 1,
+      "max_forward_speed_m_s": 7.2
+    },
+    "performance": {
+      "hover_total_current_a": 14.9,
+      "hover_current_per_motor_a": 3.57,
+      "thrust_weight_ratio": 2.35,
+      "hover_efficiency_g_w": 12.43
+    },
+    "combo": "SunnySky|M8 KV100|6|29X9.5|8800|liion"
+  },
+  "engine_sha256": "1e034bfda4bc53cf9a97451dff93e38a0316fa942c7d716fba8f534e1110d444",
+  "forward": {
+    "success": true,
+    "hover_time_min": 29.8,
+    "thrust_ratio": 2.33,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 8800
+  },
+  "elapsed_sec": 3.45
+}

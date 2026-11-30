@@ -1,0 +1,89 @@
+{
+  "initial": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 2.2,
+      "mass_basis": null,
+      "endurance_min": 22,
+      "endurance_basis": "hover",
+      "altitude_m": 50,
+      "battery": "lipo"
+    },
+    "clarify_fields": [
+      "mass_basis"
+    ],
+    "priorities": [
+      "endurance",
+      "size"
+    ]
+  },
+  "final": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 2.2,
+      "mass_basis": "all_up",
+      "endurance_min": 22,
+      "endurance_basis": "hover",
+      "altitude_m": 50,
+      "battery": "lipo"
+    },
+    "clarify_fields": [],
+    "priorities": [
+      "endurance",
+      "size"
+    ]
+  },
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "7420efed-e041-4ed0-9e8d-d87d154ccfea",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 373,
+      "completion_tokens": 445,
+      "total_tokens": 818,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 376
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 245
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 4.829,
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":2.2,\"mass_basis\":null,\"endurance_min\":22,\"endurance_basis\":\"hover\",\"altitude_m\":50,\"battery\":\"lipo\"},\"clarify_fields\":[\"mass_basis\"],\"priorities\":[\"endurance\",\"size\"]}"
+  },
+  "clarification_reply": "补充确认。整机起飞总重2.2kg，含电池和设备。",
+  "followup": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "847857d4-afb4-4b6e-a8eb-a1aba2a00362",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 462,
+      "completion_tokens": 101,
+      "total_tokens": 563,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 35
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 206
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 1.321,
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":2.2,\"mass_basis\":\"all_up\",\"endurance_min\":22,\"endurance_basis\":\"hover\",\"altitude_m\":50,\"battery\":\"lipo\"},\"clarify_fields\":[],\"priorities\":[\"endurance\",\"size\"]}"
+  }
+}

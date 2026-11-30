@@ -1,0 +1,254 @@
+{
+  "case_id": "DB50-047",
+  "domain": "科研教育",
+  "scenario": "大气传感器低空测量",
+  "task": {
+    "airframe": "6:1",
+    "allup_weight_kg": 10.0,
+    "target_hover_min": 32.0,
+    "altitude_m": 1000.0
+  },
+  "substitution": {
+    "propeller_model": "DJI 21x7",
+    "battery_type": "liion",
+    "battery_cells": 12,
+    "battery_capacity_mah": 14000
+  },
+  "flyeval_design": {
+    "uid": "b1a633d197738c4365d8a7944dbe4a00",
+    "full_match": true,
+    "endurance_ratio": 1.0333151481962,
+    "motor": {
+      "brand": "DJI",
+      "model": "E2000-6010 Pro KV130",
+      "kv": 130,
+      "voltage_s": 12,
+      "max_current_a": 18,
+      "single_max_thrust_kg": 5.01,
+      "max_thrust_efficiency_g_w": 6,
+      "powertrain_unit_mass_kg": 0.3,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "DJI E2000-25A"
+    },
+    "propeller": {
+      "model": "DJI 21x7",
+      "diameter_inch": 21
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 12S-43.2V-10.7C-14000mAh",
+      "cells": 12,
+      "nominal_voltage_v": 43.2,
+      "capacity_mah": 14000,
+      "selected_c": 10.7,
+      "required_c": 9.7,
+      "energy_wh": 604.8,
+      "estimated_mass_kg": 2.63
+    },
+    "aircraft": {
+      "frame_mm": 1300,
+      "total_weight_kg": 10,
+      "hover_time_min": 33.1,
+      "payload_margin_kg": 3.9,
+      "max_forward_speed_m_s": 14.5
+    },
+    "performance": {
+      "hover_total_current_a": 21.59,
+      "hover_current_per_motor_a": 3.5,
+      "thrust_weight_ratio": 3,
+      "hover_efficiency_g_w": 10.72
+    },
+    "combo": "DJI|E2000-6010 Pro KV130|12|DJI 21x7|14000|liion"
+  },
+  "flyeval_forward": {
+    "request": {
+      "action": "calculate",
+      "frame": "HEXA",
+      "weight_mode": 0,
+      "weight": 10.0,
+      "frame_size_mm": 1300,
+      "aero_shape": "2",
+      "aero_custom": 2.4,
+      "altitude": 1000.0,
+      "temperature": 25,
+      "aux_current": 0.6,
+      "battery_capacity": 14000,
+      "battery_type": "liion",
+      "battery_weight": "",
+      "brand": "DJI",
+      "model": "E2000-6010 Pro KV130",
+      "voltage": 12,
+      "prop": "DJI 21x7"
+    },
+    "response": {
+      "success": true,
+      "result": {
+        "hover_time_min": 32,
+        "motor_brand": "DJI",
+        "motor_model": "E2000-6010 Pro KV130",
+        "prop_model": "DJI 21x7",
+        "esc": "DJI E2000-25A",
+        "weight_mode_label": "整机重量（含全部部件）",
+        "implicit_frame_mass_kg": null,
+        "total_weight_kg": 10,
+        "hover_current_total_a": 22.3,
+        "hover_current_single_a": 3.62,
+        "battery_voltage_v": 43.2,
+        "battery_calc_voltage_v": 43.2,
+        "voltage_ratio": 0.9,
+        "battery_type": "liion",
+        "battery_type_label": "Li-ion（三元锂）",
+        "battery_capacity_mah": 14000,
+        "battery_cells": 12,
+        "usable_ratio_pct": 85,
+        "thrust_ratio": 2.96,
+        "current_usage_pct": 20.1,
+        "hover_throttle_pct": 63.1,
+        "hover_eff_gw": 10.38,
+        "estimated_battery_mass_kg": 2.63,
+        "battery_mass_kg": 2.63,
+        "battery_mass_source": "按能量密度估算",
+        "battery_energy_density_whkg": 230,
+        "power_combo_mass_kg": 1.89,
+        "power_combo_factor": 1.05,
+        "power_mass_kg": 4.52,
+        "basic_info": {
+          "hover_time_min": 32.02,
+          "hover_time_bar_pct": 60.4,
+          "remaining_load_kg": 5.32,
+          "remaining_load_bar_pct": 84.2,
+          "max_altitude_km": 6.85,
+          "max_altitude_bar_pct": 69.5,
+          "range_km": 14.91,
+          "range_bar_pct": 74.9,
+          "max_speed_ms": 14.5,
+          "max_speed_bar_pct": 59.1
+        },
+        "hover_perf": {
+          "time_min": 32.02,
+          "throttle_pct": 63.1,
+          "motor_current_a": 3.62,
+          "motor_rpm": 3269.3,
+          "motor_power_w": 112.5,
+          "battery_voltage_v": 41.9,
+          "battery_current_a": 22.3,
+          "efficiency_pct": 72.2
+        },
+        "max_perf": {
+          "time_min": 5.2,
+          "lift_n": 290.3,
+          "motor_current_a": 22.7,
+          "motor_rpm": 5625,
+          "motor_power_w": 859.2,
+          "battery_voltage_v": 42.5,
+          "battery_current_a": 137,
+          "efficiency_pct": 88.5
+        },
+        "overall_perf": {
+          "normal_time_min": 25.4,
+          "total_weight_kg": 10,
+          "remaining_load_kg": 5.32,
+          "max_altitude_km": 6.85,
+          "max_tilt_deg": 52.5,
+          "max_speed_ms": 14.5,
+          "forward_throttle_pct": 90,
+          "forward_available_thrust_kg": 16.43,
+          "forward_motor_current_a": 9.33,
+          "forward_battery_voltage_v": 39.94,
+          "forward_curve_source": "formula",
+          "range_km": 14.91,
+          "wind_level": 5
+        },
+        "math_model": {
+          "mass_kg": 10,
+          "g": 9.81,
+          "jxx": "6.247e-1",
+          "jyy": "6.247e-1",
+          "jzz": "1.015e+0",
+          "d_m": 0.65,
+          "ct": "1.394e-4",
+          "cm": "2.803e-6",
+          "cr": 490.88,
+          "wb": 32.82,
+          "jm": "2.88e-3",
+          "tm": 0.0033,
+          "cd": "4.985e-1",
+          "cmd": "6.829e-2"
+        },
+        "model_detail": {
+          "frame_mm": 1300,
+          "frame_mm_est": 1180,
+          "frame_mm_source": "input",
+          "aero_coef": 2.4,
+          "aero_shape_label": "一般",
+          "aero_shape_source": "preset",
+          "prop_weight_kg_est": 0.144,
+          "motor_weight_kg_est": 0.1184,
+          "esc_weight_kg_est": 0.0376,
+          "motor_radius_m_est": 0.0191,
+          "motor_resistance_ohm_est": 0.12671,
+          "battery_pack_resistance_ohm_est": 0.0576,
+          "uavprop_points_matched": 0
+        },
+        "safety_warnings": [],
+        "notices": [
+          "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+          "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+          "partial_curve_estimated"
+        ],
+        "warnings": [
+          "未填写电池重量，系统按Li-ion（三元锂） 约 230Wh/kg 估算电池重量。",
+          "当前电池类型会按单芯电压折算动力测试结果，最大推力、悬停电流和续航为等效估算。",
+          "partial_curve_estimated"
+        ]
+      }
+    },
+    "elapsed_sec": 0.17
+  },
+  "flyeval_metrics": {
+    "evaluated": true,
+    "hover_time_min": 32,
+    "normal_time_min": 25.4,
+    "hover_current_a": 22.3,
+    "hover_throttle_pct": 63.1,
+    "thrust_ratio": 2.96,
+    "remaining_load_kg": 5.32,
+    "curve_points": 0,
+    "warnings": [],
+    "hover_target_met": true,
+    "strict_predicted_pass": true
+  },
+  "llm_original_design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN501-S KV300",
+    "propeller_model": "T-Motor P22x7.2",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 21000,
+    "esc_model": "T-Motor Alpha 40A 6S ESC",
+    "frame_mm": 1100,
+    "predicted_hover_min": 31.5,
+    "reasoning_brief": "六旋翼总重10.0kg，单轴悬停拉力约1.67kg；采用22英寸桨降低盘载荷，配6S 21Ah三元Li-ion电池（约466Wh）。按悬停电功率约760W、可用容量约85%估算，悬停时间约31-32min。1100mm轴距可容纳22英寸桨并保留间距，40A电调对悬停电流留有余量。",
+    "uncertainties": "未获得电机-桨实测拉力/电流曲线，悬停功率估计约740-820W，续航估计误差约±10-15%；Li-ion按85%DOD估算，实际受电芯型号、BMS、温度和放电倍率影响；海拔1000m空气密度约1.11kg/m3已粗略考虑；任务设备功耗、电池Pack重量和开放机架振动对大气传感器影响未细化；电机与电调兼容性及桨型号供货状态需核对。"
+  },
+  "llm_motor_kept": {
+    "brand": "T-Motor",
+    "model": "MN501-S KV300"
+  },
+  "llm_esc_kept": "T-Motor Alpha 40A 6S ESC",
+  "llm_frame_mm_kept": 1100,
+  "llm_match_status": "swapped_prop_not_tested_with_motor",
+  "llm_swapped_forward": null,
+  "llm_swapped_metrics": null
+}

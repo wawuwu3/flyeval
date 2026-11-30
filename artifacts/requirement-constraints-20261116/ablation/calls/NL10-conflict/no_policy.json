@@ -1,0 +1,57 @@
+{
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "2a462fab-b6eb-48d5-b75c-2d056a43f244",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 642,
+      "completion_tokens": 1613,
+      "total_tokens": 2255,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1414
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 258
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 9.86,
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":5.22,\"mass_basis\":\"payload\",\"endurance_basis\":\"hover\",\"altitude_m\":150,\"battery\":\"liion\",\"budget_cny\":7130,\"budget_scope\":\"aircraft\",\"priority\":\"cost\"},\"evidence\":{\"airframe\":\"采用四旋翼构型\",\"mass_kg\":\"5.22 kg\",\"mass_basis\":\"此数值仅指载荷\",\"endurance_min\":\"目标悬停时间至少26分钟；同时要求悬停时间不得超过22分钟\",\"endurance_basis\":\"悬停时间\",\"altitude_m\":\"起飞地点海拔150米\",\"battery\":\"Li-ion锂离子电池\",\"budget_cny\":\"预算上限为7130元\",\"budget_scope\":\"整机购置预算上限\",\"priority\":\"优先降低成本\"},\"clarify_fields\":[\"flight_height_agl_m\"],\"conflict_fields\":[\"endurance_min\"],\"decision\":\"conflict\"}"
+  },
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "2a462fab-b6eb-48d5-b75c-2d056a43f244",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 642,
+        "completion_tokens": 1613,
+        "total_tokens": 2255,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1414
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 258
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 9.86,
+      "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":5.22,\"mass_basis\":\"payload\",\"endurance_basis\":\"hover\",\"altitude_m\":150,\"battery\":\"liion\",\"budget_cny\":7130,\"budget_scope\":\"aircraft\",\"priority\":\"cost\"},\"evidence\":{\"airframe\":\"采用四旋翼构型\",\"mass_kg\":\"5.22 kg\",\"mass_basis\":\"此数值仅指载荷\",\"endurance_min\":\"目标悬停时间至少26分钟；同时要求悬停时间不得超过22分钟\",\"endurance_basis\":\"悬停时间\",\"altitude_m\":\"起飞地点海拔150米\",\"battery\":\"Li-ion锂离子电池\",\"budget_cny\":\"预算上限为7130元\",\"budget_scope\":\"整机购置预算上限\",\"priority\":\"优先降低成本\"},\"clarify_fields\":[\"flight_height_agl_m\"],\"conflict_fields\":[\"endurance_min\"],\"decision\":\"conflict\"}"
+    }
+  ],
+  "recorded_utc": "2026-11-16T08:54:16.623282+00:00"
+}

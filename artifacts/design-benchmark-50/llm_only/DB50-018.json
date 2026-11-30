@@ -1,0 +1,31 @@
+{
+  "case_id": "DB50-018",
+  "prompt": "请为“山区医疗物资转运”设计一架六旋翼无人机，用途为货运运输。包含电池和任务设备的整机起飞总重为20.0kg，目标悬停时间为23分钟，起飞地海拔2600米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV100\",\"propeller_model\":\"T-Motor G28x9.2\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":30000,\"esc_model\":\"T-Motor Alpha 60A 12S\",\"frame_mm\":1600,\"predicted_hover_min\":23,\"reasoning_brief\":\"按20kg六旋翼、海拔2600m、普通LiPo和开放机架估算：每轴悬停推力约3.33kg，选用12S的T-Motor U8 Lite KV100配28英寸桨，单轴有较大推力余量以补偿高海拔空气密度下降；电池选12S 30000mAh LiPo，标称能量约1332Wh，按可用80%、悬停功率约2.6-2.8kW估算，悬停时间约23分钟；1600mm轴距用于保证28英寸桨的相邻桨叶间隙。以上为工程估计，不是实测数据。\",\"uncertainties\":[\"悬停时间对整机效率、电池可用容量、海拔温度和悬停功率假设敏感，预测值应视为估计。\",\"U8 Lite KV100、G28x9.2和Alpha 60A 12S需按实际推力曲线、持续电流和散热条件复核。\",\"20kg总重中电池重量占比较大，需确认12S 30000mAh LiPo实际重量后重新校核重心、载荷和悬停时间。\",\"2600m高海拔下电调、电机温升和桨尖马赫数影响需通过地面测试确认。\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV100",
+    "propeller_model": "T-Motor G28x9.2",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 30000,
+    "esc_model": "T-Motor Alpha 60A 12S",
+    "frame_mm": 1600,
+    "predicted_hover_min": 23,
+    "reasoning_brief": "按20kg六旋翼、海拔2600m、普通LiPo和开放机架估算：每轴悬停推力约3.33kg，选用12S的T-Motor U8 Lite KV100配28英寸桨，单轴有较大推力余量以补偿高海拔空气密度下降；电池选12S 30000mAh LiPo，标称能量约1332Wh，按可用80%、悬停功率约2.6-2.8kW估算，悬停时间约23分钟；1600mm轴距用于保证28英寸桨的相邻桨叶间隙。以上为工程估计，不是实测数据。",
+    "uncertainties": [
+      "悬停时间对整机效率、电池可用容量、海拔温度和悬停功率假设敏感，预测值应视为估计。",
+      "U8 Lite KV100、G28x9.2和Alpha 60A 12S需按实际推力曲线、持续电流和散热条件复核。",
+      "20kg总重中电池重量占比较大，需确认12S 30000mAh LiPo实际重量后重新校核重心、载荷和悬停时间。",
+      "2600m高海拔下电调、电机温升和桨尖马赫数影响需通过地面测试确认。"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 19.03
+}

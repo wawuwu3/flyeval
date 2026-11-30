@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "http_status": 200,
+  "transport_error_code": 0,
+  "error": null,
+  "model_requested": "deepseek-v4-flash",
+  "model_returned": "deepseek-flash",
+  "response_id": "f05eb101-0cf1-49a1-b648-f38404a39439",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "prompt_tokens": 176555,
+    "completion_tokens": 26590,
+    "total_tokens": 203145,
+    "prompt_tokens_details": {
+      "cached_tokens": 176000
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 26165
+    },
+    "prompt_cache_hit_tokens": 176000,
+    "prompt_cache_miss_tokens": 555
+  },
+  "finish_reason": "stop",
+  "elapsed_sec": 137.83,
+  "content": "{\"candidate_id\":\"C2137\",\"battery_type\":\"liion\",\"battery_capacity_mah\":9000,\"frame_mm\":1150,\"reason\":\"选择C2137（T-MOTOR U8 PRO KV100，配T-MOTOR 29X9.5CF，6S，T-MOTOR FLAME 25A，truCoef=0.96）。按5.5kg四旋翼、100m海拔、开放机架估算，悬停每桨有效推力约1.432kg，由该行tKgiAp曲线得单桨电流约3.56A，总电流约14.84A，悬停功率约321W；配6S 9Ah Li-ion（可用0.85）估算悬停约30.9min，满足28min并留约10%容量余量。9000mAh电池约0.845kg，动力装机约1.382kg，机架按16%总重约0.88kg，剩余约2.39kg给任务设备，未突破5.5kg总重。最大有效推力约9.9kg，推重比约1.80；悬停单桨电流约3.56A，仅为MaxCurrent 15A的约24%，电流利用率满足<=80%。29in桨需配约1150mm轴距机架并留桨尖间隙。\",\"uncertainties\":\"性能为基于数据库曲线和Li-ion profile的估算，未经实测或外部验证；悬停功率对truCoef、海拔密度、实际电压/内阻和线损敏感，若实测悬停功率明显高于约345W则28min余量会不足，需约10Ah或减重。任务设备质量未给定，当前按总重预算剩余约2.39kg；机架0.88kg和1150mm结构刚度/重量、BMS与电池包实际能量密度、29in桨的运输与工地安全风险均需复核。\"}",
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "f05eb101-0cf1-49a1-b648-f38404a39439",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 176555,
+        "completion_tokens": 26590,
+        "total_tokens": 203145,
+        "prompt_tokens_details": {
+          "cached_tokens": 176000
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 26165
+        },
+        "prompt_cache_hit_tokens": 176000,
+        "prompt_cache_miss_tokens": 555
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 137.83,
+      "content": "{\"candidate_id\":\"C2137\",\"battery_type\":\"liion\",\"battery_capacity_mah\":9000,\"frame_mm\":1150,\"reason\":\"选择C2137（T-MOTOR U8 PRO KV100，配T-MOTOR 29X9.5CF，6S，T-MOTOR FLAME 25A，truCoef=0.96）。按5.5kg四旋翼、100m海拔、开放机架估算，悬停每桨有效推力约1.432kg，由该行tKgiAp曲线得单桨电流约3.56A，总电流约14.84A，悬停功率约321W；配6S 9Ah Li-ion（可用0.85）估算悬停约30.9min，满足28min并留约10%容量余量。9000mAh电池约0.845kg，动力装机约1.382kg，机架按16%总重约0.88kg，剩余约2.39kg给任务设备，未突破5.5kg总重。最大有效推力约9.9kg，推重比约1.80；悬停单桨电流约3.56A，仅为MaxCurrent 15A的约24%，电流利用率满足<=80%。29in桨需配约1150mm轴距机架并留桨尖间隙。\",\"uncertainties\":\"性能为基于数据库曲线和Li-ion profile的估算，未经实测或外部验证；悬停功率对truCoef、海拔密度、实际电压/内阻和线损敏感，若实测悬停功率明显高于约345W则28min余量会不足，需约10Ah或减重。任务设备质量未给定，当前按总重预算剩余约2.39kg；机架0.88kg和1150mm结构刚度/重量、BMS与电池包实际能量密度、29in桨的运输与工地安全风险均需复核。\"}"
+    }
+  ]
+}

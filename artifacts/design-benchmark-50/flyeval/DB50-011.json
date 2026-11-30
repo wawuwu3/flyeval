@@ -1,0 +1,77 @@
+{
+  "case_id": "DB50-011",
+  "prompt": "请为“小地块农田观察”设计一架四旋翼无人机，用途为植保作业。包含电池和任务设备的整机起飞总重为4.5kg，目标悬停时间为25分钟，起飞地海拔100米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "selector_key": "4:1,0,4.5,25,100,5,2,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "candidate": {
+    "uid": "3ae4b7e4d3ff35e317ce69391be48824",
+    "full_match": true,
+    "endurance_ratio": 1.0024984916078,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 PRO KV100",
+      "kv": 100,
+      "voltage_s": 6,
+      "max_current_a": 15,
+      "single_max_thrust_kg": 2.16,
+      "max_thrust_efficiency_g_w": 20.4,
+      "powertrain_unit_mass_kg": 0.34,
+      "unit_price_cny": 1999,
+      "set_price_cny": 7996,
+      "price_known": true,
+      "sale_status": "available",
+      "price_source_name": "T-MOTOR Official Store",
+      "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+      "price_kind": "observed",
+      "display_unit_price_cny": 1999,
+      "display_set_price_cny": 7996,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR FLAME 25A"
+    },
+    "propeller": {
+      "model": "T-MOTOR 27X8.8CF",
+      "diameter_inch": 27
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 6S-21.6V-10.7C-7400mAh",
+      "cells": 6,
+      "nominal_voltage_v": 21.6,
+      "capacity_mah": 7400,
+      "selected_c": 10.7,
+      "required_c": 3.9,
+      "energy_wh": 159.8,
+      "estimated_mass_kg": 0.69
+    },
+    "aircraft": {
+      "frame_mm": 1200,
+      "total_weight_kg": 4.5,
+      "hover_time_min": 25.1,
+      "payload_margin_kg": 1.7,
+      "max_forward_speed_m_s": 5.4
+    },
+    "performance": {
+      "hover_total_current_a": 15.06,
+      "hover_current_per_motor_a": 3.61,
+      "thrust_weight_ratio": 1.84,
+      "hover_efficiency_g_w": 13.84
+    },
+    "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 27X8.8CF|7400|liion"
+  },
+  "engine_sha256": "1e034bfda4bc53cf9a97451dff93e38a0316fa942c7d716fba8f534e1110d444",
+  "forward": {
+    "success": true,
+    "hover_time_min": 25,
+    "thrust_ratio": 1.84,
+    "safety_warnings": [
+      "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+    ],
+    "curve_points": 0,
+    "battery_capacity_mah": 7400
+  },
+  "elapsed_sec": 3.44
+}

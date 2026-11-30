@@ -1,0 +1,32 @@
+{
+  "case_id": "DB50-050",
+  "prompt": "请为“长时悬停环境观测试验”设计一架八旋翼无人机，用途为悬停续航。包含电池和任务设备的整机起飞总重为26.0kg，目标悬停时间为45分钟，起飞地海拔300米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8II KV100\",\"propeller_model\":\"T-Motor P30x10.5 CF\",\"voltage_s\":12,\"battery_type\":\"liion\",\"battery_capacity_mah\":60000,\"esc_model\":\"Hobbywing XRotor Pro 80A HV\",\"frame_mm\":1600,\"predicted_hover_min\":45,\"reasoning_brief\":\"按整机26.0kg、八旋翼、30英寸桨、海拔300m估算，悬停总功率约2.6-2.8kW；12S 60Ah三元Li-ion标称能量约2.66kWh，按80%可用容量和效率/干扰余量，预测悬停约45min，属于估计值且接近边界。机架选1600mm开放八轴以容纳30英寸桨并留桨尖间隙。\",\"uncertainties\":[\"悬停功率受桨效、电机效率、机架干扰和飞控姿态波动影响，45min为估计值\",\"U8II KV100配30x10.5桨在12S下的实际效率与温升需实测核对\",\"12S 60Ah三元Li-ion电池包重量、BMS限流和可用放电深度需按实际电芯确认\",\"目标45min处于能力边界，建议预留10%-15%能量余量\",\"ESC为推荐级别配置，需按实际电机峰值电流和散热复核\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8II KV100",
+    "propeller_model": "T-Motor P30x10.5 CF",
+    "voltage_s": 12,
+    "battery_type": "liion",
+    "battery_capacity_mah": 60000,
+    "esc_model": "Hobbywing XRotor Pro 80A HV",
+    "frame_mm": 1600,
+    "predicted_hover_min": 45,
+    "reasoning_brief": "按整机26.0kg、八旋翼、30英寸桨、海拔300m估算，悬停总功率约2.6-2.8kW；12S 60Ah三元Li-ion标称能量约2.66kWh，按80%可用容量和效率/干扰余量，预测悬停约45min，属于估计值且接近边界。机架选1600mm开放八轴以容纳30英寸桨并留桨尖间隙。",
+    "uncertainties": [
+      "悬停功率受桨效、电机效率、机架干扰和飞控姿态波动影响，45min为估计值",
+      "U8II KV100配30x10.5桨在12S下的实际效率与温升需实测核对",
+      "12S 60Ah三元Li-ion电池包重量、BMS限流和可用放电深度需按实际电芯确认",
+      "目标45min处于能力边界，建议预留10%-15%能量余量",
+      "ESC为推荐级别配置，需按实际电机峰值电流和散热复核"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 23.73
+}

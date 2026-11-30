@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-041",
+  "prompt": "请为“桥梁底部结构检查”设计一架六旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为11.0kg，目标悬停时间为25分钟，起飞地海拔300米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN5212 KV340\",\"propeller_model\":\"T-Motor P18x6.0 碳纤维桨（18英寸，6.0英寸螺距）\",\"voltage_s\":6,\"battery_type\":\"lipo\",\"battery_capacity_mah\":25000,\"esc_model\":\"Hobbywing XRotor Pro 40A\",\"frame_mm\":1000,\"predicted_hover_min\":24.5,\"reasoning_brief\":\"针对11.0kg六旋翼行业巡检机，选用6S LiPo、T-Motor MN5212 KV340电机配18x6.0桨，单电机悬停拉力约1.83kg，六电机总拉力余量可覆盖一般机动。1000mm轴距可容纳18英寸桨并留出普通开放机架间隙。25Ah 6S LiPo约555Wh，按85%-90%可用容量和约1.15-1.25kW悬停功率估算，悬停时间约23-25分钟，取估计值24.5分钟。\",\"uncertainties\":\"悬停功率、桨效、电池可用容量、整机气动干扰和300m海拔下的散热/拉力均为估算；MN5212 KV340与18x6.0桨的实际拉力电流需地面测试确认；25分钟目标在11kg起飞重量下接近该配置边界，若实际悬停功率高于1.25kW则可能低于24分钟。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN5212 KV340",
+    "propeller_model": "T-Motor P18x6.0 碳纤维桨（18英寸，6.0英寸螺距）",
+    "voltage_s": 6,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 25000,
+    "esc_model": "Hobbywing XRotor Pro 40A",
+    "frame_mm": 1000,
+    "predicted_hover_min": 24.5,
+    "reasoning_brief": "针对11.0kg六旋翼行业巡检机，选用6S LiPo、T-Motor MN5212 KV340电机配18x6.0桨，单电机悬停拉力约1.83kg，六电机总拉力余量可覆盖一般机动。1000mm轴距可容纳18英寸桨并留出普通开放机架间隙。25Ah 6S LiPo约555Wh，按85%-90%可用容量和约1.15-1.25kW悬停功率估算，悬停时间约23-25分钟，取估计值24.5分钟。",
+    "uncertainties": "悬停功率、桨效、电池可用容量、整机气动干扰和300m海拔下的散热/拉力均为估算；MN5212 KV340与18x6.0桨的实际拉力电流需地面测试确认；25分钟目标在11kg起飞重量下接近该配置边界，若实际悬停功率高于1.25kW则可能低于24分钟。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 16.78
+}

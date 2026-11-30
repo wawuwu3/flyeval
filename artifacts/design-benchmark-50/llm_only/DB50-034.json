@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-034",
+  "prompt": "请为“海岸湿地植被监测”设计一架六旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为11.0kg，目标悬停时间为34分钟，起飞地海拔20米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV100\",\"propeller_model\":\"T-Motor P28x9.2 CF\",\"voltage_s\":12,\"battery_type\":\"liion\",\"battery_capacity_mah\":12000,\"esc_model\":\"Hobbywing XRotor Pro 80A HV（12S）\",\"frame_mm\":1200,\"predicted_hover_min\":34,\"reasoning_brief\":\"按11kg六旋翼、普通开放机架和一般气动外形估算，单桨悬停拉力约1.83kg；选用12S Li-ion三元电池、KV100低转速电机和28英寸桨，以降低悬停功率。12S 12Ah约533Wh，若悬停功率约0.9kW，理论悬停约35分钟，扣除效率与电压降后预测约34分钟，属于估计值。80A HV电调覆盖该级别电流余量，1200mm轴距容纳28英寸桨。\",\"uncertainties\":\"predicted_hover_min为基于经验功率估算的估计值，未用该电机-桨-机架组合实测；实际悬停时间受电池持续放电能力、电压降、桨效、电机效率、整机阻力和任务设备功耗影响。T-Motor U8 Lite KV100与P28x9.2的适配、电调具体HV型号版本需以厂家参数和试飞电流/温度复核；12S 12Ah Li-ion包的重量与持续放电倍率也需确认。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV100",
+    "propeller_model": "T-Motor P28x9.2 CF",
+    "voltage_s": 12,
+    "battery_type": "liion",
+    "battery_capacity_mah": 12000,
+    "esc_model": "Hobbywing XRotor Pro 80A HV（12S）",
+    "frame_mm": 1200,
+    "predicted_hover_min": 34,
+    "reasoning_brief": "按11kg六旋翼、普通开放机架和一般气动外形估算，单桨悬停拉力约1.83kg；选用12S Li-ion三元电池、KV100低转速电机和28英寸桨，以降低悬停功率。12S 12Ah约533Wh，若悬停功率约0.9kW，理论悬停约35分钟，扣除效率与电压降后预测约34分钟，属于估计值。80A HV电调覆盖该级别电流余量，1200mm轴距容纳28英寸桨。",
+    "uncertainties": "predicted_hover_min为基于经验功率估算的估计值，未用该电机-桨-机架组合实测；实际悬停时间受电池持续放电能力、电压降、桨效、电机效率、整机阻力和任务设备功耗影响。T-Motor U8 Lite KV100与P28x9.2的适配、电调具体HV型号版本需以厂家参数和试飞电流/温度复核；12S 12Ah Li-ion包的重量与持续放电倍率也需确认。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 22.06
+}

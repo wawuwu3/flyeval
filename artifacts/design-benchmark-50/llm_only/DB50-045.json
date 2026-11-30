@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-045",
+  "prompt": "请为“近海平台设备巡检”设计一架八旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为28.0kg，目标悬停时间为25分钟，起飞地海拔10米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8II Lite KV150\",\"propeller_model\":\"T-Motor G28×9.2\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":35000,\"esc_model\":\"T-Motor Alpha 60A HV 12S\",\"frame_mm\":1600,\"predicted_hover_min\":25.5,\"reasoning_brief\":\"按整机28.0kg、八旋翼计算，单桨悬停推力约3.5kgf；选用U8II Lite KV150配28×9.2碳桨，12S LiPo，35000mAh标称能量约1554Wh。按悬停总功率约2.9-3.1kW、可用电量约85%估算，悬停时间约25-26min，接近25min目标。1600mm开放机架可容纳28英寸桨并留出巡检设备安装空间。\",\"uncertainties\":\"预测悬停时间为估计值，受实际桨型匹配、电机电调效率、电池可用容量与老化、悬停油门、海风与盐雾环境、任务设备功耗和整机重心影响，误差可达±15%；T-Motor G28×9.2与U8II Lite KV150的官方匹配和12S下效率需以实际台架数据核对；近海使用需额外评估防腐和防水，未计入配置。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8II Lite KV150",
+    "propeller_model": "T-Motor G28×9.2",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 35000,
+    "esc_model": "T-Motor Alpha 60A HV 12S",
+    "frame_mm": 1600,
+    "predicted_hover_min": 25.5,
+    "reasoning_brief": "按整机28.0kg、八旋翼计算，单桨悬停推力约3.5kgf；选用U8II Lite KV150配28×9.2碳桨，12S LiPo，35000mAh标称能量约1554Wh。按悬停总功率约2.9-3.1kW、可用电量约85%估算，悬停时间约25-26min，接近25min目标。1600mm开放机架可容纳28英寸桨并留出巡检设备安装空间。",
+    "uncertainties": "预测悬停时间为估计值，受实际桨型匹配、电机电调效率、电池可用容量与老化、悬停油门、海风与盐雾环境、任务设备功耗和整机重心影响，误差可达±15%；T-Motor G28×9.2与U8II Lite KV150的官方匹配和12S下效率需以实际台架数据核对；近海使用需额外评估防腐和防水，未计入配置。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 16.86
+}

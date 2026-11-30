@@ -1,0 +1,169 @@
+{
+  "case_id": "T17_ambiguous",
+  "rule": {
+    "airframe": "hexa",
+    "mass_kg": 11.0,
+    "mass_basis": "all_up",
+    "endurance_min": 25.0,
+    "endurance_basis": "hover",
+    "altitude_m": 300.0,
+    "battery": "lipo"
+  },
+  "rule_confirm": {
+    "airframe": "hexa",
+    "mass_kg": 11.0,
+    "mass_basis": "all_up",
+    "endurance_min": 25.0,
+    "endurance_basis": "hover",
+    "altitude_m": 300.0,
+    "battery": "lipo"
+  },
+  "rule_trace": [
+    {
+      "requested_fields": [
+        "endurance_basis",
+        "mass_basis"
+      ],
+      "reply": "补充确认：要求悬停至少25分钟；整机起飞总重11kg，含电池和设备。其他不变。",
+      "parsed": {
+        "airframe": "hexa",
+        "mass_kg": 11.0,
+        "mass_basis": "all_up",
+        "endurance_min": 25.0,
+        "endurance_basis": "hover",
+        "altitude_m": 300.0,
+        "battery": "lipo"
+      },
+      "remaining": []
+    }
+  ],
+  "rule_unresolved": [],
+  "llm": {
+    "airframe": "hexa",
+    "mass_kg": 11,
+    "mass_basis": "all_up",
+    "endurance_min": 25,
+    "endurance_basis": "hover",
+    "altitude_m": 300,
+    "battery": "lipo"
+  },
+  "llm_confirm": {
+    "airframe": "hexa",
+    "mass_kg": 11,
+    "mass_basis": "all_up",
+    "endurance_min": 25,
+    "endurance_basis": "hover",
+    "altitude_m": 300,
+    "battery": "lipo"
+  },
+  "llm_initial": {
+    "fields": {
+      "airframe": "hexa",
+      "mass_kg": 11,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "altitude_m": 300,
+      "battery": "lipo"
+    },
+    "questions": [
+      "endurance_basis"
+    ],
+    "raw": {
+      "fields": {
+        "airframe": "hexa",
+        "mass_kg": 11,
+        "mass_basis": "all_up",
+        "endurance_min": 25,
+        "endurance_basis": null,
+        "altitude_m": 300,
+        "battery": "lipo"
+      },
+      "evidence": {
+        "airframe": "采用六旋翼构型",
+        "mass_kg": "整机起飞总重11kg，含电池和设备",
+        "mass_basis": "整机起飞总重11kg，含电池和设备",
+        "endurance_min": "希望飞行25分钟",
+        "altitude_m": "起飞处海拔300米",
+        "battery": "使用lipo电池"
+      },
+      "clarify_fields": [
+        "endurance_basis"
+      ]
+    }
+  },
+  "llm_final": {
+    "fields": {
+      "airframe": "hexa",
+      "mass_kg": 11,
+      "mass_basis": "all_up",
+      "endurance_min": 25,
+      "endurance_basis": "hover",
+      "altitude_m": 300,
+      "battery": "lipo"
+    },
+    "questions": [],
+    "raw": {
+      "fields": {
+        "airframe": "hexa",
+        "mass_kg": 11,
+        "mass_basis": "all_up",
+        "endurance_min": 25,
+        "endurance_basis": "hover",
+        "altitude_m": 300,
+        "battery": "lipo"
+      },
+      "evidence": {
+        "airframe": "采用六旋翼构型",
+        "mass_kg": "整机起飞总重11kg，含电池和设备",
+        "mass_basis": "整机起飞总重11kg，含电池和设备",
+        "endurance_min": "要求悬停至少25分钟",
+        "endurance_basis": "要求悬停至少25分钟",
+        "altitude_m": "起飞处海拔300米",
+        "battery": "使用lipo电池"
+      },
+      "clarify_fields": []
+    }
+  },
+  "llm_trace": [
+    {
+      "requested_fields": [
+        "endurance_basis"
+      ],
+      "reply": "补充确认：要求悬停至少25分钟。其他不变。",
+      "prediction": {
+        "fields": {
+          "airframe": "hexa",
+          "mass_kg": 11,
+          "mass_basis": "all_up",
+          "endurance_min": 25,
+          "endurance_basis": "hover",
+          "altitude_m": 300,
+          "battery": "lipo"
+        },
+        "questions": [],
+        "raw": {
+          "fields": {
+            "airframe": "hexa",
+            "mass_kg": 11,
+            "mass_basis": "all_up",
+            "endurance_min": 25,
+            "endurance_basis": "hover",
+            "altitude_m": 300,
+            "battery": "lipo"
+          },
+          "evidence": {
+            "airframe": "采用六旋翼构型",
+            "mass_kg": "整机起飞总重11kg，含电池和设备",
+            "mass_basis": "整机起飞总重11kg，含电池和设备",
+            "endurance_min": "要求悬停至少25分钟",
+            "endurance_basis": "要求悬停至少25分钟",
+            "altitude_m": "起飞处海拔300米",
+            "battery": "使用lipo电池"
+          },
+          "clarify_fields": []
+        }
+      }
+    }
+  ],
+  "llm_unresolved": []
+}

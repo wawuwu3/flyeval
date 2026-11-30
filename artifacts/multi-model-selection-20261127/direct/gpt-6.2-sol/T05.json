@@ -1,0 +1,122 @@
+{
+  "group": "T05",
+  "model": "gpt-6.2-sol",
+  "response": {
+    "success": true,
+    "model_requested": "gpt-6.2-sol",
+    "model_returned": "gpt-6.2-sol",
+    "response_id": "resp_0822079fbf77715c016b092781f83087d1a33f8251b0d1f0c9",
+    "usage": {
+      "input_tokens": 144190,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 499,
+      "output_tokens_details": {
+        "reasoning_tokens": 152
+      },
+      "total_tokens": 144689,
+      "attribution": {
+        "items": {
+          "msg_0822079fbf77715c016b092781f87087d1acd96885e81a816c": {
+            "input_tokens": 463,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 463,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_0822079fbf77715c016b092781f87487d18f4fd2c71b68a2fc": {
+            "input_tokens": 137852,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 137852,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_0822079fbf77715c016b0927885f6487d1a08066c6f1b6ef13": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 347,
+            "content": [
+              {
+                "input_tokens": 0,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 347
+              }
+            ]
+          },
+          "rs_0822079fbf77715c016b092787ffbc87d1bd4d045d20f99dba": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 152
+          }
+        },
+        "request_fields": {
+          "instructions": {
+            "input_tokens": 5873,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      }
+    },
+    "content": "{\n  \"candidate_id\": 1603,\n  \"battery_capacity_mah\": 10000,\n  \"frame_mm\": 850,\n  \"battery_type\": \"liion\",\n  \"reason\": \"选用 T-MOTOR MN6007 II KV320、P22X6.6 桨及 7S Li-ion 电池。按含电池的 4.5 kg 整机重量和 100 m 海拔估算，单桨悬停需约 1.125 kgf。按电压平方和空气密度修正最大推力后，推重比约 4.0，按推力与转速平方关系估算悬停油门约 50%。按电流拟合并近似折算至 25.2 V，悬停单电机电流约 4.2 A，占表列上限的约 9%，整机含辅助设备约 17.3 A。按 85% 可用容量估算可悬停约 29.5 分钟，满足四项约束。四套动力约 0.93 kg，电池约 1.10 kg，机架按 0.72 kg 初估，整机预算内还余约 1.75 kg 分配给其他部件和载荷。850 mm 为对角电机轴距，正方形布局下相邻桨尖静态间距约 42 mm。续航和油门为估算值，受电池压降和实装气动影响。\"\n}",
+    "finish_reason": "completed",
+    "elapsed_sec": 16.249
+  },
+  "choice": {
+    "candidate_id": 1603,
+    "battery_capacity_mah": 10000.0,
+    "frame_mm": 850.0,
+    "battery_type": "liion",
+    "reason": "选用 T-MOTOR MN6007 II KV320、P22X6.6 桨及 7S Li-ion 电池。按含电池的 4.5 kg 整机重量和 100 m 海拔估算，单桨悬停需约 1.125 kgf。按电压平方和空气密度修正最大推力后，推重比约 4.0，按推力与转速平方关系估算悬停油门约 50%。按电流拟合并近似折算至 25.2 V，悬停单电机电流约 4.2 A，占表列上限的约 9%，整机含辅助设备约 17.3 A。按 85% 可用容量估算可悬停约 29.5 分钟，满足四项约束。四套动力约 0.93 kg，电池约 1.10 kg，机架按 0.72 kg 初估，整机预算内还余约 1.75 kg 分配给其他部件和载荷。850 mm 为对角电机轴距，正方形布局下相邻桨尖静态间距约 42 mm。续航和油门为估算值，受电池压降和实装气动影响。"
+  },
+  "validation": {
+    "hover": 26.26,
+    "throttle": 47.2,
+    "current_usage": 10.6,
+    "thrust_ratio": 5.09,
+    "all_up": 4.5,
+    "budget_ok": true,
+    "warnings": [],
+    "pass_strict": true,
+    "input": {
+      "action": "calculate",
+      "frame": "QUAD",
+      "brand": "T-MOTOR",
+      "model": "MN6007 II KV320",
+      "voltage": "7",
+      "prop": "P22X6.6",
+      "battery_type": "liion",
+      "battery_capacity": 10000.0,
+      "frame_size_mm": 850.0,
+      "weight_mode": 0,
+      "weight": 4.5,
+      "altitude": 100.0,
+      "temperature": 24.4,
+      "aux_current": 0.6
+    }
+  }
+}

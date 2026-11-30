@@ -1,0 +1,33 @@
+{
+  "case_id": "DB50-003",
+  "prompt": "请为“山地风光航拍”设计一架四旋翼无人机，用途为航拍摄影。包含电池和任务设备的整机起飞总重为4.0kg，目标悬停时间为25分钟，起飞地海拔2200米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN4010 KV370\",\"propeller_model\":\"T-Motor 18x6.5 CF（具体子型号需核对）\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":10000,\"esc_model\":\"Hobbywing XRotor 40A\",\"frame_mm\":700,\"predicted_hover_min\":25.5,\"reasoning_brief\":\"按4.0kg起飞重量、2200m海拔空气密度约0.99kg/m3估算，四旋翼悬停推力约39.2N。选用700mm开放机架、18英寸桨和6S低KV电机以增大桨盘面积、降低诱导功率；6S 10Ah三元Li-ion约222Wh，按可用80%和悬停电功率约380-420W估算，悬停时间约25-28min，取25.5min为估计值。40A电调对6S下该级别电机留有余量。\",\"uncertainties\":[\"MN4010 KV370与18x6.5桨的组合效率及最大拉力未按厂家实测表核对，需查电机拉力电流表验证。\",\"18x6.5 CF桨的具体子型号和是否适合6S长期悬停需核对。\",\"实际起飞重量、任务设备迎风面积、机架刚度和振动会影响悬停功率。\",\"2200m海拔下空气密度、温度对拉力与功率有约5-10%影响。\",\"Li-ion pack的可用容量、放电截止电压、BMS压降和内阻未实测，25.5min为估计值。\",\"Hobbywing XRotor 40A为常见可核对型号，但具体固件/版本和散热条件需确认。\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN4010 KV370",
+    "propeller_model": "T-Motor 18x6.5 CF（具体子型号需核对）",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 10000,
+    "esc_model": "Hobbywing XRotor 40A",
+    "frame_mm": 700,
+    "predicted_hover_min": 25.5,
+    "reasoning_brief": "按4.0kg起飞重量、2200m海拔空气密度约0.99kg/m3估算，四旋翼悬停推力约39.2N。选用700mm开放机架、18英寸桨和6S低KV电机以增大桨盘面积、降低诱导功率；6S 10Ah三元Li-ion约222Wh，按可用80%和悬停电功率约380-420W估算，悬停时间约25-28min，取25.5min为估计值。40A电调对6S下该级别电机留有余量。",
+    "uncertainties": [
+      "MN4010 KV370与18x6.5桨的组合效率及最大拉力未按厂家实测表核对，需查电机拉力电流表验证。",
+      "18x6.5 CF桨的具体子型号和是否适合6S长期悬停需核对。",
+      "实际起飞重量、任务设备迎风面积、机架刚度和振动会影响悬停功率。",
+      "2200m海拔下空气密度、温度对拉力与功率有约5-10%影响。",
+      "Li-ion pack的可用容量、放电截止电压、BMS压降和内阻未实测，25.5min为估计值。",
+      "Hobbywing XRotor 40A为常见可核对型号，但具体固件/版本和散热条件需确认。"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 22.97
+}

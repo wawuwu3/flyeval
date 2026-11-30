@@ -1,0 +1,31 @@
+{
+  "case_id": "DB50-021",
+  "prompt": "请为“洪水灾区空中搜索”设计一架四旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为5.0kg，目标悬停时间为28分钟，起飞地海拔120米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN4010 KV370\",\"propeller_model\":\"T-Motor P18x6.0\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":18000,\"esc_model\":\"T-Motor Alpha 40A\",\"frame_mm\":650,\"predicted_hover_min\":28.0,\"reasoning_brief\":\"5.0kg四旋翼单轴悬停升力约1.25kg；选6S MN4010 KV370配18x6.0桨，悬停约50%-60%油门；650mm开放机架可容纳18寸桨；6S 18Ah Li-ion约400Wh，按80%可用和约650-700W悬停功率估算约27-30min。\",\"uncertainties\":[\"悬停功率、Li-ion可用容量和整机效率未通过实测，28分钟为基于经验效率的估计\",\"MN4010 KV370与18x6.0桨在6S下的匹配需台架验证\",\"电池组具体电芯和PACK工艺会影响重量、内阻与放电能力\",\"任务设备功耗未单独建模，仅按整机5.0kg含任务设备处理\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN4010 KV370",
+    "propeller_model": "T-Motor P18x6.0",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 18000,
+    "esc_model": "T-Motor Alpha 40A",
+    "frame_mm": 650,
+    "predicted_hover_min": 28.0,
+    "reasoning_brief": "5.0kg四旋翼单轴悬停升力约1.25kg；选6S MN4010 KV370配18x6.0桨，悬停约50%-60%油门；650mm开放机架可容纳18寸桨；6S 18Ah Li-ion约400Wh，按80%可用和约650-700W悬停功率估算约27-30min。",
+    "uncertainties": [
+      "悬停功率、Li-ion可用容量和整机效率未通过实测，28分钟为基于经验效率的估计",
+      "MN4010 KV370与18x6.0桨在6S下的匹配需台架验证",
+      "电池组具体电芯和PACK工艺会影响重量、内阻与放电能力",
+      "任务设备功耗未单独建模，仅按整机5.0kg含任务设备处理"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 21.69
+}

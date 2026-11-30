@@ -1,0 +1,171 @@
+{
+  "case_id": "T20_ambiguous",
+  "rule": {
+    "airframe": "hexa",
+    "mass_kg": 3.5,
+    "mass_basis": "payload",
+    "endurance_min": 32.0,
+    "endurance_basis": "hover",
+    "altitude_m": 1000.0,
+    "battery": "liion"
+  },
+  "rule_confirm": {
+    "airframe": "hexa",
+    "mass_kg": 3.5,
+    "mass_basis": "payload",
+    "endurance_min": 32.0,
+    "endurance_basis": "hover",
+    "altitude_m": 1000.0,
+    "battery": "liion"
+  },
+  "rule_trace": [
+    {
+      "requested_fields": [
+        "endurance_basis",
+        "mass_basis"
+      ],
+      "reply": "补充确认：要求悬停至少32分钟；任务载荷质量3.5kg，仅指任务设备。其他不变。",
+      "parsed": {
+        "airframe": "hexa",
+        "mass_kg": 3.5,
+        "mass_basis": "payload",
+        "endurance_min": 32.0,
+        "endurance_basis": "hover",
+        "altitude_m": 1000.0,
+        "battery": "liion"
+      },
+      "remaining": []
+    }
+  ],
+  "rule_unresolved": [],
+  "llm": {
+    "airframe": "hexa",
+    "mass_kg": 3.5,
+    "mass_basis": "payload",
+    "endurance_min": 32,
+    "endurance_basis": "unspecified",
+    "altitude_m": 1000,
+    "battery": "liion"
+  },
+  "llm_confirm": {
+    "airframe": "hexa",
+    "mass_kg": 3.5,
+    "mass_basis": "payload",
+    "endurance_min": 32,
+    "endurance_basis": "hover",
+    "altitude_m": 1000,
+    "battery": "liion"
+  },
+  "llm_initial": {
+    "fields": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 32,
+      "endurance_basis": "unspecified",
+      "altitude_m": 1000,
+      "battery": "liion"
+    },
+    "questions": [
+      "endurance_basis"
+    ],
+    "raw": {
+      "fields": {
+        "airframe": "hexa",
+        "mass_kg": 3.5,
+        "mass_basis": "payload",
+        "endurance_min": 32,
+        "endurance_basis": "unspecified",
+        "altitude_m": 1000,
+        "battery": "liion"
+      },
+      "evidence": {
+        "airframe": "六旋翼构型",
+        "mass_kg": "任务载荷质量3.5kg，仅指任务设备",
+        "mass_basis": "仅指任务设备",
+        "endurance_min": "希望飞行32分钟",
+        "endurance_basis": "尚未说明是否指悬停",
+        "altitude_m": "起飞处海拔1000米",
+        "battery": "使用liion电池"
+      },
+      "clarify_fields": [
+        "endurance_basis"
+      ]
+    }
+  },
+  "llm_final": {
+    "fields": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 32,
+      "endurance_basis": "hover",
+      "altitude_m": 1000,
+      "battery": "liion"
+    },
+    "questions": [],
+    "raw": {
+      "fields": {
+        "airframe": "hexa",
+        "mass_kg": 3.5,
+        "mass_basis": "payload",
+        "endurance_min": 32,
+        "endurance_basis": "hover",
+        "altitude_m": 1000,
+        "battery": "liion"
+      },
+      "evidence": {
+        "airframe": "六旋翼构型",
+        "mass_kg": "任务载荷质量3.5kg，仅指任务设备",
+        "mass_basis": "仅指任务设备",
+        "endurance_min": "要求悬停至少32分钟",
+        "endurance_basis": "要求悬停至少32分钟",
+        "altitude_m": "起飞处海拔1000米",
+        "battery": "使用liion电池"
+      },
+      "clarify_fields": []
+    }
+  },
+  "llm_trace": [
+    {
+      "requested_fields": [
+        "endurance_basis"
+      ],
+      "reply": "补充确认：要求悬停至少32分钟。其他不变。",
+      "prediction": {
+        "fields": {
+          "airframe": "hexa",
+          "mass_kg": 3.5,
+          "mass_basis": "payload",
+          "endurance_min": 32,
+          "endurance_basis": "hover",
+          "altitude_m": 1000,
+          "battery": "liion"
+        },
+        "questions": [],
+        "raw": {
+          "fields": {
+            "airframe": "hexa",
+            "mass_kg": 3.5,
+            "mass_basis": "payload",
+            "endurance_min": 32,
+            "endurance_basis": "hover",
+            "altitude_m": 1000,
+            "battery": "liion"
+          },
+          "evidence": {
+            "airframe": "六旋翼构型",
+            "mass_kg": "任务载荷质量3.5kg，仅指任务设备",
+            "mass_basis": "仅指任务设备",
+            "endurance_min": "要求悬停至少32分钟",
+            "endurance_basis": "要求悬停至少32分钟",
+            "altitude_m": "起飞处海拔1000米",
+            "battery": "使用liion电池"
+          },
+          "clarify_fields": []
+        }
+      }
+    }
+  ],
+  "llm_unresolved": []
+}

@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-007",
+  "prompt": "请为“输电走廊热成像巡检”设计一架六旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为12.0kg，目标悬停时间为30分钟，起飞地海拔700米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV85\",\"propeller_model\":\"T-Motor P28×9.2\",\"voltage_s\":12,\"battery_type\":\"liion\",\"battery_capacity_mah\":15000,\"esc_model\":\"T-Motor Alpha 80A HV\",\"frame_mm\":1000,\"predicted_hover_min\":30.0,\"reasoning_brief\":\"按整机12.0kg、六旋翼、28英寸桨和700m海拔做估算：悬停电功率约0.95-1.1kW；12S 15Ah三元Li-ion约666Wh，按80%可用约533Wh，对应约29-33min。选用低KV大桨电机和80A HV电调以提升悬停效率并留取电流余量，机架取1000mm级开放机架。\",\"uncertainties\":\"上述为设计估算而非实测：电机/桨拉力效率、电调效率、机架与任务设备实际重量、热成像云台功耗、电池实际可用DOD及12S Li-ion BMS压降均未通过外部数据库核验；实际悬停时间可能低于30min，需地面拉力测试和飞行验证。700m海拔已做粗略密度修正，风况与飞控调参也会影响结果。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV85",
+    "propeller_model": "T-Motor P28×9.2",
+    "voltage_s": 12,
+    "battery_type": "liion",
+    "battery_capacity_mah": 15000,
+    "esc_model": "T-Motor Alpha 80A HV",
+    "frame_mm": 1000,
+    "predicted_hover_min": 30.0,
+    "reasoning_brief": "按整机12.0kg、六旋翼、28英寸桨和700m海拔做估算：悬停电功率约0.95-1.1kW；12S 15Ah三元Li-ion约666Wh，按80%可用约533Wh，对应约29-33min。选用低KV大桨电机和80A HV电调以提升悬停效率并留取电流余量，机架取1000mm级开放机架。",
+    "uncertainties": "上述为设计估算而非实测：电机/桨拉力效率、电调效率、机架与任务设备实际重量、热成像云台功耗、电池实际可用DOD及12S Li-ion BMS压降均未通过外部数据库核验；实际悬停时间可能低于30min，需地面拉力测试和飞行验证。700m海拔已做粗略密度修正，风况与飞控调参也会影响结果。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 15.84
+}

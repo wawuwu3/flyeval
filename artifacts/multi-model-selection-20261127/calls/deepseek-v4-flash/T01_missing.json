@@ -1,0 +1,90 @@
+{
+  "initial": {
+    "fields": {
+      "airframe": null,
+      "mass_kg": 2.2,
+      "mass_basis": "all_up",
+      "endurance_min": 22,
+      "endurance_basis": "hover",
+      "altitude_m": 50,
+      "battery": null
+    },
+    "clarify_fields": [
+      "airframe",
+      "battery"
+    ],
+    "priorities": [
+      "endurance",
+      "size"
+    ]
+  },
+  "final": {
+    "fields": {
+      "airframe": "quad",
+      "mass_kg": 2.2,
+      "mass_basis": "all_up",
+      "endurance_min": 22,
+      "endurance_basis": "hover",
+      "altitude_m": 50,
+      "battery": "lipo"
+    },
+    "clarify_fields": [],
+    "priorities": [
+      "endurance",
+      "size"
+    ]
+  },
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "031f8161-2919-44f6-aaf8-583eebe535a7",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 306,
+      "total_tokens": 667,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 235
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 361
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 3.385,
+    "content": "{\"fields\":{\"airframe\":null,\"mass_kg\":2.2,\"mass_basis\":\"all_up\",\"endurance_min\":22,\"endurance_basis\":\"hover\",\"altitude_m\":50,\"battery\":null},\"clarify_fields\":[\"airframe\",\"battery\"],\"priorities\":[\"endurance\",\"size\"]}"
+  },
+  "clarification_reply": "补充确认。采用四旋翼构型。使用lipo电池。",
+  "followup": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "f2474d74-6b02-41b9-88e1-c3c7101c1b52",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 450,
+      "completion_tokens": 124,
+      "total_tokens": 574,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 58
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 194
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 2.896,
+    "content": "{\"fields\":{\"airframe\":\"quad\",\"mass_kg\":2.2,\"mass_basis\":\"all_up\",\"endurance_min\":22,\"endurance_basis\":\"hover\",\"altitude_m\":50,\"battery\":\"lipo\"},\"clarify_fields\":[],\"priorities\":[\"endurance\",\"size\"]}"
+  }
+}

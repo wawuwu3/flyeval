@@ -1,0 +1,12 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "你负责把无人机任务文本转成可计算约束。只返回JSON对象，结构为\n{\"fields\":{\"airframe\":null,\"mass_kg\":null,\"mass_basis\":null,\"endurance_min\":null,\"endurance_basis\":null,\"altitude_m\":null,\"battery\":null},\"evidence\":{},\"clarify_fields\":[]}。\nairframe只能quad/hexa/octo；mass_basis只能all_up/payload/frame_payload；endurance_basis只能hover/mission/unspecified；battery只能lipo/lihv/liion/lfp。\n数值统一kg、分钟、海拔米。总重含机体电池载荷；payload仅载荷；重量口径不明确不能猜。悬停和任务飞行时间不能等同。离地高度不能当海拔。\n没有明示或有歧义的字段设null并列入clarify_fields，不按场景或常识补全。evidence给每个非空字段对应的用户原文片段，不得编造。多轮只更新本轮确认的内容，保留此前明确要求。只提问这七项必要约束。"
+    },
+    {
+      "role": "user",
+      "content": "为“校园小件配送”选型。采用四旋翼构型；整机起飞总重6kg，含电池和设备；要求悬停至少22分钟；起飞处海拔50米；使用lipo电池。"
+    }
+  ]
+}

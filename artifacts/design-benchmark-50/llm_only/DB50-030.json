@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-030",
+  "prompt": "请为“山谷地质样本勘查”设计一架八旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为27.0kg，目标悬停时间为25分钟，起飞地海拔2500米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN701-S KV135\",\"propeller_model\":\"T-Motor P24x7.9 (CF)\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":40000,\"esc_model\":\"Hobbywing XRotor Pro 80A HV\",\"frame_mm\":1600,\"predicted_hover_min\":24,\"reasoning_brief\":\"按整机27kg、起飞海拔2500m（空气密度约0.96kg/m³）、8×24英寸桨估算，悬停电功率约3.5-3.9kW；12S 40Ah LiPo按80-85%可用容量估算，悬停时间约23-25min。1600mm开放八轴机架可容纳24英寸桨并留有限间隙；MN701-S KV135配24x7.9为12S重载常用组合，80A HV电调留有余量。悬停时间为估计值。\",\"uncertainties\":\"悬停时间对实际起飞重量、桨效率、电机效率、电池可用容量与内阻、2500m海拔密度及任务设备功耗敏感；未做台架与试飞验证；12S 40Ah LiPo的重量和C数需按实际选型复核；1600mm机架与24英寸桨的间隙需按具体机臂布局复核。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN701-S KV135",
+    "propeller_model": "T-Motor P24x7.9 (CF)",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 40000,
+    "esc_model": "Hobbywing XRotor Pro 80A HV",
+    "frame_mm": 1600,
+    "predicted_hover_min": 24,
+    "reasoning_brief": "按整机27kg、起飞海拔2500m（空气密度约0.96kg/m³）、8×24英寸桨估算，悬停电功率约3.5-3.9kW；12S 40Ah LiPo按80-85%可用容量估算，悬停时间约23-25min。1600mm开放八轴机架可容纳24英寸桨并留有限间隙；MN701-S KV135配24x7.9为12S重载常用组合，80A HV电调留有余量。悬停时间为估计值。",
+    "uncertainties": "悬停时间对实际起飞重量、桨效率、电机效率、电池可用容量与内阻、2500m海拔密度及任务设备功耗敏感；未做台架与试飞验证；12S 40Ah LiPo的重量和C数需按实际选型复核；1600mm机架与24英寸桨的间隙需按具体机臂布局复核。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 35.44
+}

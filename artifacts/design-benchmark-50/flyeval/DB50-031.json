@@ -1,0 +1,75 @@
+{
+  "case_id": "DB50-031",
+  "prompt": "请为“城市空气质量采样”设计一架四旋翼无人机，用途为悬停续航。包含电池和任务设备的整机起飞总重为3.0kg，目标悬停时间为35分钟，起飞地海拔100米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "selector_key": "4:1,0,3.0,35,100,0,2,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "candidate": {
+    "uid": "e395bb6615e3c2bc993097a10e44a4f0",
+    "full_match": true,
+    "endurance_ratio": 1.0048731817587,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "MN4006 KV380",
+      "kv": 380,
+      "voltage_s": 6,
+      "max_current_a": 16,
+      "single_max_thrust_kg": 2.23,
+      "max_thrust_efficiency_g_w": 10.82,
+      "powertrain_unit_mass_kg": 0.109,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR FLAME 25A"
+    },
+    "propeller": {
+      "model": "T-MOTOR 15X5CF",
+      "diameter_inch": 15
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 6S-21.6V-10.7C-11000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 21.6,
+      "capacity_mah": 11000,
+      "selected_c": 10.7,
+      "required_c": 6.2,
+      "energy_wh": 237.6,
+      "estimated_mass_kg": 1.03
+    },
+    "aircraft": {
+      "frame_mm": 670,
+      "total_weight_kg": 3,
+      "hover_time_min": 35.2,
+      "payload_margin_kg": 1,
+      "max_forward_speed_m_s": 13.8
+    },
+    "performance": {
+      "hover_total_current_a": 15.95,
+      "hover_current_per_motor_a": 3.84,
+      "thrust_weight_ratio": 2.86,
+      "hover_efficiency_g_w": 8.71
+    },
+    "combo": "T-MOTOR|MN4006 KV380|6|T-MOTOR 15X5CF|11000|liion"
+  },
+  "engine_sha256": "1e034bfda4bc53cf9a97451dff93e38a0316fa942c7d716fba8f534e1110d444",
+  "forward": {
+    "success": true,
+    "hover_time_min": 35.1,
+    "thrust_ratio": 2.86,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 11000
+  },
+  "elapsed_sec": 3.44
+}

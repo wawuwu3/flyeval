@@ -1,0 +1,257 @@
+{
+  "case_id": "DB50-042",
+  "domain": "工业维护",
+  "scenario": "高烟囱外壁检测",
+  "task": {
+    "airframe": "4:1",
+    "allup_weight_kg": 6.5,
+    "target_hover_min": 24.0,
+    "altitude_m": 500.0
+  },
+  "substitution": {
+    "propeller_model": "T-MOTOR 29X9.9CF(3PCS)",
+    "battery_type": "lipo",
+    "battery_cells": 6,
+    "battery_capacity_mah": 12000
+  },
+  "flyeval_design": {
+    "uid": "65384d50bff461857ae864dfe525ba6e",
+    "full_match": true,
+    "endurance_ratio": 1.0144805078541,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 PRO KV100",
+      "kv": 100,
+      "voltage_s": 6,
+      "max_current_a": 15,
+      "single_max_thrust_kg": 3.47,
+      "max_thrust_efficiency_g_w": 18.03,
+      "powertrain_unit_mass_kg": 0.329,
+      "unit_price_cny": 1999,
+      "set_price_cny": 7996,
+      "price_known": true,
+      "sale_status": "available",
+      "price_source_name": "T-MOTOR Official Store",
+      "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+      "price_kind": "observed",
+      "display_unit_price_cny": 1999,
+      "display_set_price_cny": 7996,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR FLAME 25A"
+    },
+    "propeller": {
+      "model": "T-MOTOR 29X9.9CF(3PCS)",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 6S-22.2V-20C-12000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 22.2,
+      "capacity_mah": 12000,
+      "selected_c": 20,
+      "required_c": 5.3,
+      "energy_wh": 266.4,
+      "estimated_mass_kg": 1.46
+    },
+    "aircraft": {
+      "frame_mm": 1300,
+      "total_weight_kg": 6.5,
+      "hover_time_min": 24.3,
+      "payload_margin_kg": 2.6,
+      "max_forward_speed_m_s": 8.1
+    },
+    "performance": {
+      "hover_total_current_a": 25.14,
+      "hover_current_per_motor_a": 6.13,
+      "thrust_weight_ratio": 2.05,
+      "hover_efficiency_g_w": 11.97
+    },
+    "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 29X9.9CF(3PCS)|12000|lipo"
+  },
+  "flyeval_forward": {
+    "request": {
+      "action": "calculate",
+      "frame": "QUAD",
+      "weight_mode": 0,
+      "weight": 6.5,
+      "frame_size_mm": 1300,
+      "aero_shape": "2",
+      "aero_custom": 2.4,
+      "altitude": 500.0,
+      "temperature": 25,
+      "aux_current": 0.6,
+      "battery_capacity": 12000,
+      "battery_type": "lipo",
+      "battery_weight": "",
+      "brand": "T-MOTOR",
+      "model": "U8 PRO KV100",
+      "voltage": 6,
+      "prop": "T-MOTOR 29X9.9CF(3PCS)"
+    },
+    "response": {
+      "success": true,
+      "result": {
+        "hover_time_min": 24,
+        "motor_brand": "T-MOTOR",
+        "motor_model": "U8 PRO KV100",
+        "prop_model": "T-MOTOR 29X9.9CF(3PCS)",
+        "esc": "T-MOTOR FLAME 25A",
+        "weight_mode_label": "整机重量（含全部部件）",
+        "implicit_frame_mass_kg": null,
+        "total_weight_kg": 6.5,
+        "hover_current_total_a": 25.49,
+        "hover_current_single_a": 6.22,
+        "battery_voltage_v": 22.2,
+        "battery_calc_voltage_v": 21.6,
+        "voltage_ratio": 0.9,
+        "battery_type": "lipo",
+        "battery_type_label": "普通 LiPo",
+        "battery_capacity_mah": 12000,
+        "battery_cells": 6,
+        "usable_ratio_pct": 85,
+        "thrust_ratio": 2.03,
+        "current_usage_pct": 41.5,
+        "hover_throttle_pct": 81.2,
+        "hover_eff_gw": 11.8,
+        "estimated_battery_mass_kg": 1.46,
+        "battery_mass_kg": 1.46,
+        "battery_mass_source": "按能量密度估算",
+        "battery_energy_density_whkg": 182,
+        "power_combo_mass_kg": 1.38,
+        "power_combo_factor": 1.05,
+        "power_mass_kg": 2.84,
+        "basic_info": {
+          "hover_time_min": 24.01,
+          "hover_time_bar_pct": 53.3,
+          "remaining_load_kg": 0,
+          "remaining_load_bar_pct": 0,
+          "max_altitude_km": 2.19,
+          "max_altitude_bar_pct": 42.2,
+          "range_km": 9.05,
+          "range_bar_pct": 64.4,
+          "max_speed_ms": 8,
+          "max_speed_bar_pct": 44.6
+        },
+        "hover_perf": {
+          "time_min": 24.01,
+          "throttle_pct": 81.2,
+          "motor_current_a": 6.22,
+          "motor_rpm": 1772.5,
+          "motor_power_w": 96.8,
+          "battery_voltage_v": 21.4,
+          "battery_current_a": 25.5,
+          "efficiency_pct": 71.1
+        },
+        "max_perf": {
+          "time_min": 9.7,
+          "lift_n": 129.6,
+          "motor_current_a": 15.7,
+          "motor_rpm": 2526.9,
+          "motor_power_w": 296.2,
+          "battery_voltage_v": 24.6,
+          "battery_current_a": 63.3,
+          "efficiency_pct": 76.1
+        },
+        "overall_perf": {
+          "normal_time_min": 22.2,
+          "total_weight_kg": 6.5,
+          "remaining_load_kg": 0,
+          "max_altitude_km": 2.19,
+          "max_tilt_deg": 32.8,
+          "max_speed_ms": 8,
+          "forward_throttle_pct": 90,
+          "forward_available_thrust_kg": 7.73,
+          "forward_motor_current_a": 8.12,
+          "forward_battery_voltage_v": 21.28,
+          "forward_curve_source": "formula",
+          "range_km": 9.05,
+          "wind_level": 3
+        },
+        "math_model": {
+          "mass_kg": 6.5,
+          "g": 9.81,
+          "jxx": "4.263e-1",
+          "jyy": "4.263e-1",
+          "jzz": "7.412e-1",
+          "d_m": 0.65,
+          "ct": "4.626e-4",
+          "cm": "1.514e-5",
+          "cr": 220.51,
+          "wb": 6.63,
+          "jm": "6.03e-3",
+          "tm": 0.003,
+          "cd": "5.295e-1",
+          "cmd": "7.254e-2"
+        },
+        "model_detail": {
+          "frame_mm": 1300,
+          "frame_mm_est": 1150,
+          "frame_mm_source": "input",
+          "aero_coef": 2.4,
+          "aero_shape_label": "一般",
+          "aero_shape_source": "preset",
+          "prop_weight_kg_est": 0.1579,
+          "motor_weight_kg_est": 0.1448,
+          "esc_weight_kg_est": 0.0263,
+          "motor_radius_m_est": 0.0271,
+          "motor_resistance_ohm_est": 0.09189,
+          "battery_pack_resistance_ohm_est": 0.00956,
+          "uavprop_points_matched": 0
+        },
+        "safety_warnings": [
+          "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+        ],
+        "notices": [
+          "未填写电池重量，系统按普通 LiPo 约 182Wh/kg 估算电池重量。",
+          "partial_curve_estimated"
+        ],
+        "warnings": [
+          "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。",
+          "未填写电池重量，系统按普通 LiPo 约 182Wh/kg 估算电池重量。",
+          "partial_curve_estimated"
+        ]
+      }
+    },
+    "elapsed_sec": 0.16
+  },
+  "flyeval_metrics": {
+    "evaluated": true,
+    "hover_time_min": 24,
+    "normal_time_min": 22.2,
+    "hover_current_a": 25.49,
+    "hover_throttle_pct": 81.2,
+    "thrust_ratio": 2.03,
+    "remaining_load_kg": 0,
+    "curve_points": 0,
+    "warnings": [
+      "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+    ],
+    "hover_target_met": true,
+    "strict_predicted_pass": false
+  },
+  "llm_original_design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN5212 KV340",
+    "propeller_model": "T-Motor P20x6.0",
+    "voltage_s": 6,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 20000,
+    "esc_model": "Hobbywing XRotor Pro 40A",
+    "frame_mm": 1000,
+    "predicted_hover_min": 24.0,
+    "reasoning_brief": "针对6.5kg四旋翼行业巡检，采用约1000mm开放机架、20英寸低KV动力组合以降低悬停功率；6S 20000mAh LiPo提供约444Wh标称能量，按500m海拔轻微气动损失、80%可用电量和约750-850W悬停功率估算，悬停时间约24分钟。40A电调覆盖该电机在6S下的巡检悬停和适度机动电流。",
+    "uncertainties": "predicted_hover_min为估计值，受整机实际重量分配、桨效、电机效率、电调损耗、电池内阻/电压 sag、500m海拔和悬停策略影响；T-Motor P20x6.0桨型与MN5212 KV340的匹配需以厂家拉力电流表和实机悬停测试核对；6S 20000mAh LiPo重量较大，需确认其已计入6.5kg总重并复核重心与机架刚度。"
+  },
+  "llm_motor_kept": {
+    "brand": "T-Motor",
+    "model": "MN5212 KV340"
+  },
+  "llm_esc_kept": "Hobbywing XRotor Pro 40A",
+  "llm_frame_mm_kept": 1000,
+  "llm_match_status": "swapped_prop_not_tested_with_motor",
+  "llm_swapped_forward": null,
+  "llm_swapped_metrics": null
+}

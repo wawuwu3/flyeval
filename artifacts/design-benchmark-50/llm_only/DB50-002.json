@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-002",
+  "prompt": "请为“电影稳定镜头拍摄”设计一架六旋翼无人机，用途为航拍摄影。包含电池和任务设备的整机起飞总重为7.5kg，目标悬停时间为24分钟，起飞地海拔200米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN4014 KV340\",\"propeller_model\":\"T-Motor P16x5.4（碳纤维，CW/CCW成对）\",\"voltage_s\":6,\"battery_type\":\"lipo\",\"battery_capacity_mah\":20000,\"esc_model\":\"T-Motor AIR 40A（每电机1只）\",\"frame_mm\":900,\"predicted_hover_min\":24.0,\"reasoning_brief\":\"7.5kg六旋翼悬停时每轴约1.25kg；MN4014 KV340配16x5.4桨在6S下具备足够拉力余量。按一般开放机架气动效率估算，悬停电功率约800-850W；6S 20000mAh LiPo约444Wh，按80%可用容量约355Wh，理论悬停约25min，考虑效率与余量预测约24min。900mm轴距可为16英寸桨提供基本间隙，40A电调对悬停和常规爬升电流有充足余量。\",\"uncertainties\":\"预测为工程估计，未经过实物台架或飞行验证；实际悬停时间受电池真实可用容量/DOD、电池重量、电机KV批次、桨效、ESC效率、气温和海拔影响，可能有±2-3min偏差。需核对T-Motor MN4014 KV340与P16x5.4在6S下的官方推荐组合，并确认整机含电池与任务设备实际重量不超过7.5kg。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN4014 KV340",
+    "propeller_model": "T-Motor P16x5.4（碳纤维，CW/CCW成对）",
+    "voltage_s": 6,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 20000,
+    "esc_model": "T-Motor AIR 40A（每电机1只）",
+    "frame_mm": 900,
+    "predicted_hover_min": 24.0,
+    "reasoning_brief": "7.5kg六旋翼悬停时每轴约1.25kg；MN4014 KV340配16x5.4桨在6S下具备足够拉力余量。按一般开放机架气动效率估算，悬停电功率约800-850W；6S 20000mAh LiPo约444Wh，按80%可用容量约355Wh，理论悬停约25min，考虑效率与余量预测约24min。900mm轴距可为16英寸桨提供基本间隙，40A电调对悬停和常规爬升电流有充足余量。",
+    "uncertainties": "预测为工程估计，未经过实物台架或飞行验证；实际悬停时间受电池真实可用容量/DOD、电池重量、电机KV批次、桨效、ESC效率、气温和海拔影响，可能有±2-3min偏差。需核对T-Motor MN4014 KV340与P16x5.4在6S下的官方推荐组合，并确认整机含电池与任务设备实际重量不超过7.5kg。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 23.61
+}

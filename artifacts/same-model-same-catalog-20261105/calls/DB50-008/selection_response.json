@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "http_status": 200,
+  "transport_error_code": 0,
+  "error": null,
+  "model_requested": "deepseek-v4-flash",
+  "model_returned": "deepseek-flash",
+  "response_id": "2437c2e1-eaca-48a2-9873-5a415ff75af6",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "prompt_tokens": 176694,
+    "completion_tokens": 6855,
+    "total_tokens": 183549,
+    "prompt_tokens_details": {
+      "cached_tokens": 176000
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6355
+    },
+    "prompt_cache_hit_tokens": 176000,
+    "prompt_cache_miss_tokens": 694
+  },
+  "finish_reason": "stop",
+  "elapsed_sec": 42.72,
+  "content": "{\n  \"candidate_id\": \"C1516\",\n  \"battery_type\": \"lipo\",\n  \"battery_capacity_mah\": 32000,\n  \"frame_mm\": 1000,\n  \"reason\": \"选择C1516：T-MOTOR MN4014 KV330电机配17x5.8CF桨、6S电压和T-MOTOR AIR 40A电调。按3000m空气密度约0.742、truCoef约0.96估算，海平面单桨最大推力2.6kg，海拔3000m单桨可用最大推力约1.85kg，六桨总最大升力约11.1kg，对9.0kg总重推重比约1.23，满足>=1.2。悬停单桨实际推力1.5kg，按密度折算参考推力约2.11kg，由该行曲线估算单桨悬停电流约12.2A，占MaxCurrent 25A约49%，六桨约73A，满足电流利用率<=80%。按6S LiPo可用电压21.6V、可用容量比0.85估算，32Ah电池可提供约587Wh，对应约22分钟悬停目标；电池估算重量约3.8-3.9kg，动力装机约1.41kg，机架按总重16%预留约1.44kg，仍可为任务设备和航电留出约2.2kg余量。1000mm轴距可容纳17英寸桨并保留开放机架间隙。以上为工程估算。\",\n  \"uncertainties\": [\n    \"3000m海拔实际气压/温度与0.742密度比假设存在偏差，会直接影响推力和续航。\",\n    \"电机电流曲线基于参考条件，海拔、电压跌落和桨效率变化使悬停功率与22分钟目标存在估计误差。\",\n    \"32Ah 6S LiPo的实际重量、能量密度、内阻和可用容量可能偏离battery_profiles假设。\",\n    \"整机9.0kg中任务设备、线束、紧固件和减震件的实际重量分配需在详细设计后复核。\",\n    \"悬停时间未计风场、爬升、机动、温升降额和电池老化影响，实际可能需要试飞标定。\"\n  ]\n}",
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "2437c2e1-eaca-48a2-9873-5a415ff75af6",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 176694,
+        "completion_tokens": 6855,
+        "total_tokens": 183549,
+        "prompt_tokens_details": {
+          "cached_tokens": 176000
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6355
+        },
+        "prompt_cache_hit_tokens": 176000,
+        "prompt_cache_miss_tokens": 694
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 42.72,
+      "content": "{\n  \"candidate_id\": \"C1516\",\n  \"battery_type\": \"lipo\",\n  \"battery_capacity_mah\": 32000,\n  \"frame_mm\": 1000,\n  \"reason\": \"选择C1516：T-MOTOR MN4014 KV330电机配17x5.8CF桨、6S电压和T-MOTOR AIR 40A电调。按3000m空气密度约0.742、truCoef约0.96估算，海平面单桨最大推力2.6kg，海拔3000m单桨可用最大推力约1.85kg，六桨总最大升力约11.1kg，对9.0kg总重推重比约1.23，满足>=1.2。悬停单桨实际推力1.5kg，按密度折算参考推力约2.11kg，由该行曲线估算单桨悬停电流约12.2A，占MaxCurrent 25A约49%，六桨约73A，满足电流利用率<=80%。按6S LiPo可用电压21.6V、可用容量比0.85估算，32Ah电池可提供约587Wh，对应约22分钟悬停目标；电池估算重量约3.8-3.9kg，动力装机约1.41kg，机架按总重16%预留约1.44kg，仍可为任务设备和航电留出约2.2kg余量。1000mm轴距可容纳17英寸桨并保留开放机架间隙。以上为工程估算。\",\n  \"uncertainties\": [\n    \"3000m海拔实际气压/温度与0.742密度比假设存在偏差，会直接影响推力和续航。\",\n    \"电机电流曲线基于参考条件，海拔、电压跌落和桨效率变化使悬停功率与22分钟目标存在估计误差。\",\n    \"32Ah 6S LiPo的实际重量、能量密度、内阻和可用容量可能偏离battery_profiles假设。\",\n    \"整机9.0kg中任务设备、线束、紧固件和减震件的实际重量分配需在详细设计后复核。\",\n    \"悬停时间未计风场、爬升、机动、温升降额和电池老化影响，实际可能需要试飞标定。\"\n  ]\n}"
+    }
+  ]
+}

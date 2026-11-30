@@ -1,0 +1,138 @@
+{
+  "group": "T02",
+  "model": "gpt-5.6-luna",
+  "response": {
+    "success": true,
+    "model_requested": "gpt-5.6-luna",
+    "model_returned": "gpt-5.6-luna",
+    "response_id": "resp_06c3924fcb92dc61016b09276c0e6c87d29a641030f7618892",
+    "usage": {
+      "input_tokens": 143152,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 1698,
+      "output_tokens_details": {
+        "reasoning_tokens": 1498
+      },
+      "total_tokens": 144850,
+      "attribution": {
+        "items": {
+          "msg_06c3924fcb92dc61016b09276c0eb887d28d300ab3fa9d2c85": {
+            "input_tokens": 463,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 463,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_06c3924fcb92dc61016b09276c0eb887d2baf228ac8420de6c": {
+            "input_tokens": 137848,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 137848,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_06c3924fcb92dc61016b092787fd9487d2b3824e9e0fe246f1": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 200,
+            "content": [
+              {
+                "input_tokens": 0,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 200
+              }
+            ]
+          },
+          "rs_06c3924fcb92dc61016b092776227887d28edf8cd845f4ae11": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 516
+          },
+          "rs_06c3924fcb92dc61016b09277f757487d289edf55ed2219805": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 518
+          },
+          "rs_06c3924fcb92dc61016b092787d41087d28d85143d98a52147": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 464
+          }
+        },
+        "request_fields": {
+          "instructions": {
+            "input_tokens": 4839,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      }
+    },
+    "content": "{\"candidate_id\":1047,\"battery_capacity_mah\":19000,\"frame_mm\":600,\"battery_type\":\"lipo\",\"reason\":\"六旋翼、6S动力，按负载2.625kg并计入动力、电池及机架16%估算，整机约6.9kg；悬停单电机推力约1.15kg，最大总推力约11.16kg，推重比约1.62，悬停油门约78.6%，满足不超过80%；拟合悬停电流约6.9A，约占单电机最大电流8.6A的80%以内；24分钟悬停按0.6A辅助电流及85%可用容量折算，需约19Ah LiPo。该方案单位电机价格已收录为80元，按value偏好选择。\"}",
+    "finish_reason": "completed",
+    "elapsed_sec": 34.383
+  },
+  "choice": {
+    "candidate_id": 1047,
+    "battery_capacity_mah": 19000.0,
+    "frame_mm": 600.0,
+    "battery_type": "lipo",
+    "reason": "六旋翼、6S动力，按负载2.625kg并计入动力、电池及机架16%估算，整机约6.9kg；悬停单电机推力约1.15kg，最大总推力约11.16kg，推重比约1.62，悬停油门约78.6%，满足不超过80%；拟合悬停电流约6.9A，约占单电机最大电流8.6A的80%以内；24分钟悬停按0.6A辅助电流及85%可用容量折算，需约19Ah LiPo。该方案单位电机价格已收录为80元，按value偏好选择。"
+  },
+  "validation": {
+    "hover": 14.92,
+    "throttle": 100,
+    "current_usage": 124.7,
+    "thrust_ratio": 1.06,
+    "all_up": 6.95,
+    "budget_ok": true,
+    "warnings": [
+      "推力余量低于 1.2，建议减重或更换更大推力组合。",
+      "单电机悬停电流超过最大电流的 80%，电流余量偏低。",
+      "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+    ],
+    "pass_strict": false,
+    "input": {
+      "action": "calculate",
+      "frame": "HEXA",
+      "brand": "SunnySky",
+      "model": "X3508S-380KV",
+      "voltage": "6",
+      "prop": "APC 11x4.7",
+      "battery_type": "lipo",
+      "battery_capacity": 19000.0,
+      "frame_size_mm": 600.0,
+      "weight_mode": 1,
+      "weight": 2.625,
+      "altitude": 200.0,
+      "temperature": 23.8,
+      "aux_current": 0.6
+    }
+  }
+}

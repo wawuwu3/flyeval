@@ -1,0 +1,100 @@
+{
+  "case_id": "DB50-041",
+  "prompt": "请为“桥梁底部结构检查”设计一架六旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为11.0kg，目标悬停时间为25分钟，起飞地海拔300米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "6:1",
+    "weight_sign": 0,
+    "total_weight": 11,
+    "hover_time": 25,
+    "altitude": 300,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 7,
+    "battery_type": "lipo",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "high",
+      "payload": "medium",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "medium",
+      "cost_effectiveness": "off"
+    },
+    "reasoning_brief": "按用户明确给出的六旋翼、整机起飞总重11.0kg、悬停25min、起飞海拔300m、LiPo电池及普通开放机架/一般气动外形，并将桥梁底部结构检查归类为行业巡检以设定巡检偏好。"
+  },
+  "candidate": {
+    "uid": "b1a633d197738c4365d8a7944dbe4a00",
+    "full_match": true,
+    "endurance_ratio": 0.9984152253306,
+    "motor": {
+      "brand": "DJI",
+      "model": "E2000-6010 Pro KV130",
+      "kv": 130,
+      "voltage_s": 12,
+      "max_current_a": 18,
+      "single_max_thrust_kg": 5.26,
+      "max_thrust_efficiency_g_w": 6,
+      "powertrain_unit_mass_kg": 0.3,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "DJI E2000-25A"
+    },
+    "propeller": {
+      "model": "DJI 21x7",
+      "diameter_inch": 21
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 12S-44.4V-25C-11000mAh",
+      "cells": 12,
+      "nominal_voltage_v": 44.4,
+      "capacity_mah": 11000,
+      "selected_c": 25,
+      "required_c": 11.8,
+      "energy_wh": 488.4,
+      "estimated_mass_kg": 2.68
+    },
+    "aircraft": {
+      "frame_mm": 1300,
+      "total_weight_kg": 11,
+      "hover_time_min": 25,
+      "payload_margin_kg": 4.7,
+      "max_forward_speed_m_s": 15.3
+    },
+    "performance": {
+      "hover_total_current_a": 22.48,
+      "hover_current_per_motor_a": 3.65,
+      "thrust_weight_ratio": 2.87,
+      "hover_efficiency_g_w": 11.33
+    },
+    "combo": "DJI|E2000-6010 Pro KV130|12|DJI 21x7|11000|lipo"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "6:1,0,11,25,300,7,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 24.7,
+    "thrust_ratio": 2.86,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 11000
+  },
+  "elapsed_sec": 17.81
+}

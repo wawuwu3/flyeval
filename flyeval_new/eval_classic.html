@@ -1,0 +1,502 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<script type="text/javascript">
+  window.flyevalNewSite = true;
+</script>
+<script type="text/javascript">
+/* 界面风格偏好：ui=new/classic 显式切换并记忆；无 ui 参数时按记忆自动跳转（保留查询参数） */
+(function(){
+  var KEY="fe_ui_style", THIS_STYLE="classic", PEER="eval.html";
+  try{
+    var q=window.location.search||"";
+    if(q.indexOf("ui=new")>-1){localStorage.setItem(KEY,"new");}
+    else if(q.indexOf("ui=classic")>-1){localStorage.setItem(KEY,"classic");}
+    var pref=localStorage.getItem(KEY);
+    if(pref&&pref!==THIS_STYLE&&q.indexOf("ui=")===-1){window.location.replace(PEER+q);}
+  }catch(e){}
+})();
+</script>
+<title>flyeval - 多旋翼性能评估|动力系统评估|飞行在线评测|性能评测</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="keywords" content="flyeval,无人机,多旋翼,续航评估,悬停时间,电机,螺旋桨,电调,电池" />
+<meta name="description" id="descShare" content="多旋翼无人机指定动力组合性能评估页面。" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<link href="css/style.css" rel="stylesheet" type="text/css" />
+<link rel="icon" href="images/logo1.png" type="image/png" />
+<style type="text/css">
+.eval-heading { width:966px; margin:22px auto 12px auto; padding:0; font:700 22px Arial, "Microsoft YaHei", SimHei, sans-serif; line-height:1.3; color:#000; }
+.eval-heading-row { width:966px; margin:22px auto 12px auto; padding:0; display:flex; align-items:center; justify-content:space-between; }
+.eval-heading-row .eval-heading { width:auto; margin:0; }
+.eval-legacy-entry { display:inline-block; min-width:96px; height:28px; padding:0 12px; border:1px solid #8fb8c7; background:#f4fbfd; color:#11677f; font:700 14px/28px Arial, "Microsoft YaHei", SimHei, sans-serif; text-align:center; text-decoration:none; box-sizing:border-box; }
+.eval-legacy-entry:hover { background:#157a96; border-color:#157a96; color:#fff; text-decoration:none; }
+.eval-row { margin:0 auto; padding:0; width:966px; background:#fff; }
+.eval-row table { width:100%; border-collapse:collapse; }
+.eval-row td { padding:10px 8px; vertical-align:middle; font-size:14px; }
+.eval-input-table { table-layout:fixed; }
+.eval-icon { width:78px; text-align:center; }
+.eval-icon img { max-width:58px; max-height:44px; vertical-align:middle; }
+.eval-field { white-space:nowrap; }
+.eval-field label { display:block; margin-bottom:5px; font-size:14px; color:#000; }
+.eval-field input, .eval-field select { box-sizing:border-box; height:30px; line-height:30px; padding:0 6px; width:148px; font-size:14px; border:1px solid #aaa; background:#fff; vertical-align:middle; }
+.eval-field .eval-wide { width:326px; }
+.eval-field input[readonly] { background:#f7f7f7; color:#555; }
+.eval-field .unit { margin-left:4px; font-size:14px; }
+.eval-field .eval-input-warning { border-color:#f55843; color:#d9271b; background:#fff7f5; }
+.eval-weight-hint { display:inline-block; white-space:nowrap; margin-left:6px; color:#d9271b; font-size:12px; line-height:1; font-weight:400; }
+.eval-weight-hint.warn { color:#d9271b; }
+.eval-field #frameSelect { width:148px; }
+.eval-field #frameSize { width:108px; }
+.eval-field #altitude, .eval-field #temperature, .eval-field #auxCurrent { width:108px; }
+.eval-field #batteryCapacity { width:122px; }
+.eval-field #batteryWeight { width:128px; }
+.eval-field #aeroShape { width:148px; }
+.eval-field #aeroCustom { display:none; width:48px; margin-left:3px; }
+.eval-aero-field.custom-active #aeroShape { width:94px; }
+.eval-aero-field.custom-active #aeroCustom { display:inline-block; }
+.eval-config-row #frameSelect { width:180px; }
+.eval-config-row #frameSize { width:155px; }
+.eval-config-row #weightMode { width:225px; }
+.eval-config-row #weightValue { width:150px; }
+.eval-env-row #altitude, .eval-env-row #temperature, .eval-env-row #auxCurrent { width:148px; }
+.eval-env-row #aeroShape { width:164px; }
+.eval-env-row.custom-active #aeroShape { width:92px; }
+.eval-motor-row #motorBrand, .eval-motor-row #motorModel, .eval-motor-row #propModel { width:260px; }
+.eval-esc-row #voltageSelect { width:260px; }
+.eval-esc-row #escModel { width:260px; }
+.eval-esc-row #thrustRange { width:228px; }
+.eval-battery-row #batteryType { width:260px; }
+.eval-battery-row #batteryCapacity { width:218px; }
+.eval-battery-row #batteryWeight { width:228px; }
+.eval-empty { padding:0; }
+.eval-action { width:966px; margin:0 auto; padding:10px 0; text-align:right; }
+.eval-action button { width:136px; height:36px; background:#fff; border:1px solid #aaa; font-size:16px; cursor:pointer; }
+.eval-action button:hover { border-color:#5ddcba; color:#158a70; }
+.eval-status { float:left; width:650px; min-height:36px; text-align:left; }
+.eval-message { min-height:36px; line-height:36px; color:#f55843; font-size:14px; }
+.eval-safety-alert { clear:both; display:none; margin:0 0 6px 0; padding:7px 10px; border:2px solid #f55843; color:#d9271b; background:#fff7f5; line-height:1.6em; font-size:14px; font-weight:600; }
+.eval-result { margin:0 auto; padding:14px 20px; width:926px; background:#fff; }
+.eval-result-grid { width:100%; border-collapse:collapse; }
+.eval-result-grid td { padding:8px 10px; border-bottom:1px solid #eee; font-size:14px; }
+.eval-result-grid .name { color:#555; width:170px; }
+.eval-result-grid .value { color:#f55843; font-weight:600; }
+.eval-output-block { padding:14px 36px; box-sizing:border-box; }
+.eval-basic-block { padding:18px 52px 20px 52px; }
+.eval-basic-table { width:100%; border-collapse:collapse; }
+.eval-basic-table td { padding:13px 8px; font-size:14px; vertical-align:middle; }
+.eval-basic-name { width:150px; color:#000; }
+.eval-basic-bar { width:560px; }
+.eval-basic-value { width:170px; color:#f55843; white-space:nowrap; font-size:14px; }
+.eval-basic-track { width:500px; height:25px; background:#e5e9eb; }
+.eval-basic-track .progress { width:10px; max-width:500px; }
+.eval-detail-block { padding:22px 42px 20px 42px; }
+.eval-detail-grid { width:100%; border-collapse:collapse; table-layout:fixed; }
+.eval-detail-grid > tbody > tr > td { width:33%; padding:8px 24px; vertical-align:top; }
+.eval-detail-grid h3 { margin:2px 0 18px 0; font-size:18px; font-family:Arial, "Microsoft YaHei", SimHei, sans-serif; }
+.eval-detail-grid table { width:100%; border-collapse:collapse; table-layout:fixed; }
+.eval-detail-grid table td { padding:6px 0; font-size:14px; line-height:1.45; }
+.eval-detail-grid table td:first-child { width:145px; }
+.eval-detail-grid table td:last-child { width:105px; white-space:nowrap; }
+.eval-value { color:#f55843; font-weight:600; }
+.eval-warning { margin:16px 18px 0 18px; padding-top:6px; color:#a86200; line-height:1.7em; font-size:14px; }
+.eval-math-block { padding:14px 36px 16px 36px; }
+.eval-math-table { width:100%; border-collapse:collapse; font-family:Arial, "Microsoft YaHei", SimHei, sans-serif; }
+.eval-math-table table { font-family:Arial, "Microsoft YaHei", SimHei, sans-serif; }
+.eval-math-table td { padding:2px 6px; font-size:13px; line-height:1.25; vertical-align:middle; }
+.eval-math-inner { table-layout:fixed; }
+.eval-math-inner td:nth-child(1) { width:226px; }
+.eval-math-inner td:nth-child(2) { width:72px; }
+.eval-math-inner td:nth-child(3) { width:218px; }
+.eval-math-label { display:inline-block; max-width:226px; line-height:1.25; }
+.eval-math-figure { width:390px; text-align:center; }
+.eval-math-figure img { max-width:360px; width:100%; margin:10px 20px 10px 0; }
+.eval-output-block.eval-news { padding:16px 26px 18px 26px; }
+.eval-news { line-height:1.5em; font-size:13px; }
+.eval-news p { margin:8px 0 10px 0; }
+</style>
+</head>
+<body>
+
+<div class="main">
+  <div class="header">
+    <div class="block_header"><a href="eval.html">
+      <div class="logo"><img id="logo_head" src="images/logo1.png" height="60" border="0" alt="logo" /></div>
+      <div class="LabName"><span id="uiLabNameText"> </span></div></a>
+      <div class="clr"></div>
+      <div class="menu1">
+        <ul id="nav">
+          <li class="mainlevel"><a href="eval.html"><span id="uiHomeText"></span></a></li>
+          <li class="mainlevel"><a href="design.html"><span id="uiDesignText"></span></a></li>
+          <li class="mainlevel"><a href="https://rflysim.com"><span id="uiCourseText"></span></a></li>
+          <li class="mainlevel"><a href="download.html"><span id="uiDownloadText"></span></a></li>
+          <li class="mainlevel"><a href="contact.html"><span id="uiContactText"></span></a></li>
+          <li class="mainlevel"><a><span id="uiLangText">语言 ▼</span></a>
+            <ul>
+              <li><a href="javascript:applyItemLang('en');" onclick="javascript:rollUp(this);"><span id="uiLang0Text">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;English&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></a></li>
+              <li><a href="javascript:applyItemLang('zh');" onclick="javascript:rollUp(this);"><span id="uiLang1Text">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Chinese&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="clr"></div>
+  <div class="slider">
+    <div class="clr" style="width:950px;margin:10px 10px;"></div>
+    <div class="eval-heading-row">
+      <h2 class="eval-heading" data-i18n="heading">多旋翼性能评估</h2>
+      <a class="eval-legacy-entry" href="eval.html?ui=new" style="background:#157a96;border-color:#157a96;color:#fff;">✦ 体验新版界面</a>
+    </div>
+
+    <div class="eval-row eval-motor-row">
+      <table class="eval-input-table">
+        <colgroup>
+          <col style="width:78px;" />
+          <col style="width:296px;" />
+          <col style="width:296px;" />
+          <col style="width:296px;" />
+        </colgroup>
+        <tr>
+          <td class="eval-icon">
+            <img src="images/motor/Custom.png" alt="motor" />
+          </td>
+          <td class="eval-field">
+            <label data-i18n="motorBrand">电机品牌</label>
+            <select id="motorBrand">
+              <option value="" data-i18n="choose">请选择</option>
+            </select>
+          </td>
+          <td class="eval-field">
+            <label data-i18n="motorModel">电机型号</label>
+            <select id="motorModel" class="eval-wide" disabled="disabled">
+              <option value="" data-i18n="selectBrandFirst">请先选择电机品牌</option>
+            </select>
+          </td>
+          <td class="eval-field">
+            <label data-i18n="propModel">螺旋桨型号</label>
+            <select id="propModel" class="eval-wide" disabled="disabled">
+              <option value="" data-i18n="selectBrandFirst">请先选择电机品牌</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="clr" style="width:950px;margin:10px 10px;"></div>
+
+    <div class="eval-row eval-esc-row">
+      <table class="eval-input-table">
+        <colgroup>
+          <col style="width:78px;" />
+          <col style="width:296px;" />
+          <col style="width:296px;" />
+          <col style="width:296px;" />
+        </colgroup>
+        <tr>
+          <td class="eval-icon">
+            <img src="images/esc/Custom.png" alt="esc" />
+          </td>
+          <td class="eval-field">
+            <label data-i18n="batteryCells">电池串数</label>
+            <select id="voltageSelect" disabled="disabled">
+              <option value="" data-i18n="selectBrandFirst">请先选择电机品牌</option>
+            </select>
+          </td>
+          <td class="eval-field">
+            <label data-i18n="escModel">推荐电调</label>
+            <input id="escModel" class="eval-wide" value="" readonly="readonly" />
+          </td>
+          <td class="eval-field">
+            <label data-i18n="thrustRange">预计拉力范围</label>
+            <input id="thrustRange" value="" readonly="readonly" />
+            <span class="unit">kg</span>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="clr" style="width:950px;margin:10px 10px;"></div>
+
+    <div class="eval-row eval-battery-row">
+      <table class="eval-input-table">
+        <colgroup>
+          <col style="width:78px;" />
+          <col style="width:296px;" />
+          <col style="width:296px;" />
+          <col style="width:296px;" />
+        </colgroup>
+        <tr>
+          <td class="eval-icon">
+            <img src="images/battery/Custom.png" alt="battery" />
+          </td>
+          <td class="eval-field">
+            <label data-i18n="batteryType">电池类型</label>
+            <select id="batteryType">
+              <option value="lipo" selected="selected" data-i18n="batteryTypeLipoOption">普通 LiPo</option>
+              <option value="lihv" data-i18n="batteryTypeLihvOption">LiHV</option>
+              <option value="liion" data-i18n="batteryTypeLiionOption">三元锂</option>
+              <option value="lfp" data-i18n="batteryTypeLfpOption">LFP</option>
+            </select>
+          </td>
+          <td class="eval-field">
+            <label data-i18n="batteryCapacity">电池容量</label>
+            <input id="batteryCapacity" value="5000" />
+            <span class="unit">mAh</span>
+          </td>
+          <td class="eval-field">
+            <label data-i18n="batteryWeight">电池重量</label>
+            <input id="batteryWeight" value="" placeholder="不填则估算" />
+            <span class="unit">kg</span>
+          </td>
+        </tr>
+      </table>
+      <input type="hidden" id="usableRatio" value="85" />
+    </div>
+
+    <div class="clr" style="width:950px;margin:10px 10px;"></div>
+
+    <div class="eval-row eval-config-row">
+      <table class="eval-input-table">
+        <colgroup>
+          <col style="width:78px;" />
+          <col style="width:214px;" />
+          <col style="width:214px;" />
+          <col style="width:260px;" />
+          <col style="width:200px;" />
+        </colgroup>
+        <tr>
+          <td class="eval-icon">
+            <img id="framePic" src="images/frame/QUAD.png" alt="frame" />
+          </td>
+          <td class="eval-field">
+            <label data-i18n="frame">旋翼结构</label>
+            <select id="frameSelect">
+              <option value="TRI" data-i18n="frameTri">三旋翼</option>
+              <option value="Y6A" data-i18n="frameY6">Y6 共轴六旋翼</option>
+              <option value="QUAD" selected="selected" data-i18n="frameQuad">四旋翼</option>
+              <option value="HEXA" data-i18n="frameHexa">六旋翼</option>
+              <option value="OCTO_QUAD" data-i18n="frameX8">共轴八旋翼</option>
+              <option value="OCTO" data-i18n="frameOcto">八旋翼</option>
+            </select>
+          </td>
+          <td class="eval-field">
+            <label data-i18n="frameSize">机架轴距</label>
+            <input id="frameSize" value="450" />
+            <span class="unit">mm</span>
+          </td>
+          <td class="eval-field">
+            <label data-i18n="weightMode">重量类型</label>
+            <select id="weightMode">
+              <option value="0" selected="selected" data-i18n="weightMode0">整机重量（含全部部件）</option>
+              <option value="1" data-i18n="weightMode1">负载重量（不含动力系统和机架）</option>
+              <option value="2" data-i18n="weightMode2">机架+负载重量（不含动力系统）</option>
+            </select>
+          </td>
+          <td class="eval-field">
+            <label><span id="weightLabel" data-i18n="weightLabel0">整机重量</span><span class="eval-weight-hint" id="weightRangeHint"></span></label>
+            <input id="weightValue" value="1.5" />
+            <span class="unit">kg</span>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="clr" style="width:950px;margin:10px 10px;"></div>
+
+    <div class="eval-row eval-env-row">
+      <table class="eval-input-table">
+        <colgroup>
+          <col style="width:78px;" />
+          <col style="width:222px;" />
+          <col style="width:222px;" />
+          <col style="width:222px;" />
+          <col style="width:222px;" />
+        </colgroup>
+        <tr>
+          <td class="eval-icon">
+            <img src="images/FCU/Custom.png" alt="environment" />
+          </td>
+          <td class="eval-field eval-aero-field">
+            <label data-i18n="aeroShape">气动外形</label>
+            <select id="aeroShape">
+              <option value="0" data-i18n="aeroShape0">非常好</option>
+              <option value="1" data-i18n="aeroShape1">好</option>
+              <option value="2" selected="selected" data-i18n="aeroShape2">一般</option>
+              <option value="3" data-i18n="aeroShape3">差</option>
+              <option value="4" data-i18n="aeroShape4">很差</option>
+              <option value="custom" data-i18n="aeroShapeCustom">自定义</option>
+            </select>
+            <input id="aeroCustom" value="2.4" />
+          </td>
+          <td class="eval-field">
+            <label data-i18n="altitude">飞行海拔</label>
+            <input id="altitude" value="200" />
+            <span class="unit">m</span>
+          </td>
+          <td class="eval-field">
+            <label data-i18n="temperature">空气温度</label>
+            <input id="temperature" value="25" />
+            <span class="unit">°C</span>
+          </td>
+          <td class="eval-field">
+            <label data-i18n="auxCurrent">飞控&附件电流</label>
+            <input id="auxCurrent" value="0.6" />
+            <span class="unit">A</span>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="eval-action">
+      <div class="eval-status">
+        <div class="eval-message" id="evalMessage"></div>
+        <div class="eval-safety-alert" id="evalSafetyWarnings"></div>
+      </div>
+      <button type="button" id="calculateBtn" data-i18n="calculate">计算</button>
+    </div>
+
+    <div class="clr" style="width:950px;margin:10px 10px;"></div>
+
+    <h2 class="eval-heading"><span id="outBasInfoText">基本信息</span></h2>
+    <div class="flyEvrmt eval-output-block eval-basic-block">
+      <table class="eval-basic-table">
+        <tr>
+          <td class="eval-basic-name"><span id="outHoverTimeText">悬停时间</span>：</td>
+          <td class="eval-basic-bar"><div class="eval-basic-track"><div id="outHoverTimeBar" class="progress"><div class="progress-bar"><div class="progress-shadow"></div></div></div></div></td>
+          <td class="eval-basic-value"><span id="outHoverTime">-</span> min.</td>
+        </tr>
+        <tr>
+          <td class="eval-basic-name"><span id="outLoadWeightText">剩余负载</span>：</td>
+          <td class="eval-basic-bar"><div class="eval-basic-track"><div id="outLoadWeightBar" class="progress"><div class="progress-bar"><div class="progress-shadow"></div></div></div></div></td>
+          <td class="eval-basic-value"><span id="outLoadWeight">-</span> kg</td>
+        </tr>
+        <tr>
+          <td class="eval-basic-name"><span id="outFlyAltText">最大起飞海拔</span>：</td>
+          <td class="eval-basic-bar"><div class="eval-basic-track"><div id="outFlyAltBar" class="progress"><div class="progress-bar"><div class="progress-shadow"></div></div></div></div></td>
+          <td class="eval-basic-value"><span id="outFlyAlt">-</span> km</td>
+        </tr>
+        <tr>
+          <td class="eval-basic-name"><span id="outFlyRangeText">单程飞行距离</span>：</td>
+          <td class="eval-basic-bar"><div class="eval-basic-track"><div id="outFlyRangeBar" class="progress"><div class="progress-bar"><div class="progress-shadow"></div></div></div></div></td>
+          <td class="eval-basic-value"><span id="outFlyRange">-</span> km</td>
+        </tr>
+        <tr>
+          <td class="eval-basic-name"><span id="outForSpeedText">最大前飞速度</span>：</td>
+          <td class="eval-basic-bar"><div class="eval-basic-track"><div id="outForSpeedBar" class="progress"><div class="progress-bar"><div class="progress-shadow"></div></div></div></div></td>
+          <td class="eval-basic-value"><span id="outForSpeed">-</span> m/s</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="clr" style="width:950px;margin:10px 10px;"></div>
+
+    <h2 class="eval-heading"><span id="outDetInfoText">详细信息</span></h2>
+    <div class="flyEvrmt eval-output-block eval-detail-block">
+      <table class="eval-detail-grid">
+        <tr>
+          <td>
+            <h3><span id="outHoverPerfText">悬停性能</span>：</h3>
+            <table>
+              <tr><td><span id="outHovTimeText">悬停时间</span></td><td>：<span id="outHovTime" class="eval-value">-</span> min.</td></tr>
+              <tr><td><span id="outHovThrPercText">油门百分比</span></td><td>：<span id="outHovThrPerc" class="eval-value">-</span> %</td></tr>
+              <tr><td><span id="outHovMotCurText">电调电流</span></td><td>：<span id="outHovMotCur" class="eval-value">-</span> A</td></tr>
+              <tr><td><span id="outHovMotRPMText">电机转速</span></td><td>：<span id="outHovMotRPM" class="eval-value">-</span> rpm</td></tr>
+              <tr><td><span id="outHovMotPwrText">电机输出功率</span></td><td>：<span id="outHovMotPwr" class="eval-value">-</span> W</td></tr>
+              <tr><td><span id="outHovBattVolText">电池输出电压</span></td><td>：<span id="outHovBattVol" class="eval-value">-</span> V</td></tr>
+              <tr><td><span id="outHovBattCurText">电池输出电流</span></td><td>：<span id="outHovBattCur" class="eval-value">-</span> A</td></tr>
+              <tr><td><span id="outHovEffText">能量效率</span></td><td>：<span id="outHovEff" class="eval-value">-</span> %</td></tr>
+            </table>
+          </td>
+          <td>
+            <h3><span id="outMaxThrPerfText">最大油门性能</span>：</h3>
+            <table>
+              <tr><td><span id="outMaxTimeText">飞行时间</span></td><td>：<span id="outMaxTime" class="eval-value">-</span> min.</td></tr>
+              <tr><td><span id="outMaxLiftText">总升力</span></td><td>：<span id="outMaxLift" class="eval-value">-</span> N</td></tr>
+              <tr><td><span id="outMaxMotCurText">电调电流</span></td><td>：<span id="outMaxMotCur" class="eval-value">-</span> A</td></tr>
+              <tr><td><span id="outMaxMotRPMText">电机转速</span></td><td>：<span id="outMaxMotRPM" class="eval-value">-</span> rpm</td></tr>
+              <tr><td><span id="outMaxMotPwrText">电机输出功率</span></td><td>：<span id="outMaxMotPwr" class="eval-value">-</span> W</td></tr>
+              <tr><td><span id="outMaxBattVolText">电池输出电压</span></td><td>：<span id="outMaxBattVol" class="eval-value">-</span> V</td></tr>
+              <tr><td><span id="outMaxBattCurText">电池输出电流</span></td><td>：<span id="outMaxBattCur" class="eval-value">-</span> A</td></tr>
+              <tr><td><span id="outMaxEffText">能量效率</span></td><td>：<span id="outMaxEff" class="eval-value">-</span> %</td></tr>
+            </table>
+          </td>
+          <td>
+            <h3><span id="outIntPerfText">整体性能</span>：</h3>
+            <table>
+              <tr><td><span id="outTotGenFlyText">正常使用</span></td><td>：<span id="outTotGenFly" class="eval-value">-</span> min.</td></tr>
+              <tr><td><span id="outTotWeightText">整机重量</span></td><td>：<span id="outTotWeight" class="eval-value">-</span> kg</td></tr>
+              <tr><td><span id="outTotRemLoadText">剩余载重</span></td><td>：<span id="outTotRemLoad" class="eval-value">-</span> kg</td></tr>
+              <tr><td><span id="outTotMaxAltText">最大起飞海拔</span></td><td>：<span id="outTotMaxAlt" class="eval-value">-</span> km</td></tr>
+              <tr><td><span id="outTotMaxTiltText">最大倾斜角度</span></td><td>：<span id="outTotMaxTilt" class="eval-value">-</span> &deg;</td></tr>
+              <tr><td><span id="outTotMaxSpeedText">最大平飞速度</span></td><td>：<span id="outTotMaxSpeed" class="eval-value">-</span> m/s</td></tr>
+              <tr><td><span id="outTotMaxRangText">单程飞行距离</span></td><td>：<span id="outTotMaxRang" class="eval-value">-</span> km</td></tr>
+              <tr><td><span id="outTotWindResiText">抗风等级</span></td><td>：<span id="outTotWindResi" class="eval-value">-</span> <span id="outWindDegText">级</span></td></tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+      <div class="eval-warning" id="evalWarnings"></div>
+    </div>
+
+    <div class="clr" style="width:950px;margin:10px 10px;"></div>
+
+    <h2 class="eval-heading"><span id="outMathModelText">控制模型</span></h2>
+    <div class="flyEvrmt eval-output-block eval-math-block">
+      <table class="eval-math-table">
+        <tr>
+          <td class="eval-math-figure"><img src="images/MathematicalModel.gif" alt="mathematical model" /></td>
+          <td>
+            <table class="eval-math-inner">
+              <tr><td width="220"><span id="outTotMassText">多旋翼总质量</span></td><td>：m</td><td>= <span id="outTotMass" class="eval-value">-</span> kg</td></tr>
+              <tr><td><span id="outGText">重力加速度</span></td><td>：g</td><td>= <span id="outG" class="eval-value">-</span> m/s²</td></tr>
+              <tr><td><span id="outInMatText">转动惯量矩阵</span></td><td>：J<sub>xx</sub></td><td>= <span id="outInMatJxx" class="eval-value">-</span> kg.m²</td></tr>
+              <tr><td><span id="outInMat1Text">J=diag(Jxx,Jyy,Jzz)</span></td><td>J<sub>yy</sub></td><td>= <span id="outInMatJyy" class="eval-value">-</span> kg.m²</td></tr>
+              <tr><td></td><td>J<sub>zz</sub></td><td>= <span id="outInMatJzz" class="eval-value">-</span> kg.m²</td></tr>
+              <tr><td><span id="outdMcText">多旋翼机身半径</span></td><td>：d</td><td>= <span id="outdMc" class="eval-value">-</span> m</td></tr>
+              <tr><td><span id="outCtText">单桨综合拉力系数</span></td><td>：C<sub>t</sub></td><td>= <span id="outCt" class="eval-value">-</span> N/(rad/s)²</td></tr>
+              <tr><td><span id="outCmText">单桨综合力矩系数</span></td><td>：C<sub>m</sub></td><td>= <span id="outCm" class="eval-value">-</span> N.m/(rad/s)²</td></tr>
+              <tr><td><span id="outCRText">电机曲线斜率</span></td><td>：C<sub>R</sub></td><td>= <span id="outCR" class="eval-value">-</span> rad/s</td></tr>
+              <tr><td><span id="outWbText">电机曲线偏置</span></td><td>：ω<sub>b</sub></td><td>= <span id="outWb" class="eval-value">-</span> rad/s</td></tr>
+              <tr><td><span id="outJmText">电机螺旋桨转动惯量</span></td><td>：J<sub>m</sub></td><td>= <span id="outJm" class="eval-value">-</span> kg.m²</td></tr>
+              <tr><td><span id="outTmText">电机响应时间常数</span></td><td>：T<sub>m</sub></td><td>= <span id="outTm" class="eval-value">-</span> s</td></tr>
+              <tr><td><span id="outCdText">机身阻力系数</span></td><td>：C<sub>d</sub></td><td>= <span id="outCd" class="eval-value">-</span> N/(m/s)²</td></tr>
+              <tr><td><span id="outCMdText">机身阻尼力矩系数</span></td><td>：C<sub>dm</sub></td><td>= <span id="outCMd" class="eval-value">-</span> N.m/(rad/s)²</td></tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="clr" style="width:950px;margin:10px 10px;"></div>
+
+    <h2 class="eval-heading"><span id="NewsTitleText">新闻与文档</span></h2>
+    <div class="flyEvrmt eval-output-block eval-news">
+      <p><span id="News1Text"></span></p><div class="bg"></div>
+      <p><span id="News2Text"></span></p><div class="bg"></div>
+      <p><span id="News3Text"></span></p><div class="bg"></div>
+      <p><span id="News4Text"></span></p><div class="bg"></div>
+      <p><span id="News5Text"></span></p><div class="bg"></div>
+      <p><span id="News6Text"></span></p>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="resize">
+    <div>
+      <p class="footer_logo"><a href="eval.html"><img id="logo_foot" src="images/logo3.png" width="auto" height="50" border="0" /></a></p>
+      <p>Copyright © flyeval.com All Rights Reserved.<br />
+        <a href="eval.html">Home</a> | <a target="_blank" href="contact.html">Contact</a> | ICP证：<a target="_blank" href="http://beian.miit.gov.cn">京ICP备16006161号-1/-3</a></p>
+    </div>
+  </div>
+</div>
+
+<script language="javascript" type="text/javascript" src="js/jquery-1.11.3.min.js"></script>
+<script language="javascript" type="text/javascript" src="js/jquery.cookie.js"></script>
+<script language="javascript" type="text/javascript" src="js/preLoad.js"></script>
+<script language="javascript" type="text/javascript" src="js/langData.js?v=20260715_course"></script>
+<script language="javascript" type="text/javascript" src="js/langs.js?v=20260717_langattr"></script>
+<script language="javascript" type="text/javascript" src="js/endurance-eval.js?v=20260722_resultrow1"></script>
+</body>
+</html>

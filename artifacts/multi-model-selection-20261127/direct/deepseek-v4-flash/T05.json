@@ -1,0 +1,63 @@
+{
+  "group": "T05",
+  "model": "deepseek-v4-flash",
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "12ebcf00-12a7-49d3-8ab9-d07ac7fd60d5",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 141076,
+      "completion_tokens": 19657,
+      "total_tokens": 160733,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 19415
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 140820
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 95.264,
+    "content": "{\"candidate_id\":214,\"battery_capacity_mah\":12000,\"frame_mm\":550,\"battery_type\":\"liion\",\"reason\":\"选择 HLY Q4XL KV390（6S，Carbon 14x4.7）。4.5kg 四旋翼悬停单桨推力1.125kg；该动力最大单桨推力2.738kg，推重比约2.43，悬停推力约41%最大推力，安全裕度较好。由 I=2.006T^2+2.958T-0.1493 得悬停单电机电流约5.72A，为23A最大电流的24.9%。含0.6A辅助电流的悬停总功耗约507W；25min需Li-ion 6S标称约248Wh，取12Ah/6S（可用85%）后约可悬停26min。机架按16%总重约0.72kg，动力约0.94kg，电池约1.13kg，仍保留约1.7kg载荷余量。14寸桨建议550mm轴距。\"}"
+  },
+  "choice": {
+    "candidate_id": 214,
+    "battery_capacity_mah": 12000.0,
+    "frame_mm": 550.0,
+    "battery_type": "liion",
+    "reason": "选择 HLY Q4XL KV390（6S，Carbon 14x4.7）。4.5kg 四旋翼悬停单桨推力1.125kg；该动力最大单桨推力2.738kg，推重比约2.43，悬停推力约41%最大推力，安全裕度较好。由 I=2.006T^2+2.958T-0.1493 得悬停单电机电流约5.72A，为23A最大电流的24.9%。含0.6A辅助电流的悬停总功耗约507W；25min需Li-ion 6S标称约248Wh，取12Ah/6S（可用85%）后约可悬停26min。机架按16%总重约0.72kg，动力约0.94kg，电池约1.13kg，仍保留约1.7kg载荷余量。14寸桨建议550mm轴距。"
+  },
+  "validation": {
+    "hover": 20.44,
+    "throttle": 71.1,
+    "current_usage": 31.9,
+    "thrust_ratio": 2.46,
+    "all_up": 4.5,
+    "budget_ok": true,
+    "warnings": [],
+    "pass_strict": false,
+    "input": {
+      "action": "calculate",
+      "frame": "QUAD",
+      "brand": "HLY",
+      "model": "Q4XL KV390",
+      "voltage": "6",
+      "prop": "Carbon 14x4.7",
+      "battery_type": "liion",
+      "battery_capacity": 12000.0,
+      "frame_size_mm": 550.0,
+      "weight_mode": 0,
+      "weight": 4.5,
+      "altitude": 100.0,
+      "temperature": 24.4,
+      "aux_current": 0.6
+    }
+  }
+}

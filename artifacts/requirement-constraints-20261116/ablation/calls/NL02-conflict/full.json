@@ -1,0 +1,57 @@
+{
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "f078aa08-b5f8-48af-9411-5b7ca6d6608a",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 801,
+      "completion_tokens": 2011,
+      "total_tokens": 2812,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1781
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 161
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 12.309,
+    "content": "{\"fields\":{\"airframe\":\"hexa\",\"mass_kg\":1.78,\"mass_basis\":\"payload\",\"endurance_basis\":\"hover\",\"altitude_m\":150,\"battery\":\"liion\",\"budget_cny\":4170,\"budget_scope\":\"aircraft\",\"priority\":\"cost\"},\"evidence\":{\"airframe\":\"采用六旋翼构型\",\"mass_kg\":\"携带的任务设备质量为1.78 kg，此数值仅指载荷\",\"mass_basis\":\"携带的任务设备质量为1.78 kg，此数值仅指载荷\",\"endurance_basis\":\"目标悬停时间至少18分钟\",\"altitude_m\":\"起飞地点海拔150米\",\"battery\":\"使用Li-ion锂离子电池\",\"budget_cny\":\"整机购置预算上限为4170元\",\"budget_scope\":\"整机购置预算上限为4170元\",\"priority\":\"优先降低成本\",\"endurance_min\":\"目标悬停时间至少18分钟；同时要求悬停时间不得超过14分钟，两项均为硬要求\"},\"clarify_fields\":[],\"conflict_fields\":[\"endurance_min\"],\"decision\":\"conflict\"}"
+  },
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "f078aa08-b5f8-48af-9411-5b7ca6d6608a",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 801,
+        "completion_tokens": 2011,
+        "total_tokens": 2812,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1781
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 161
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 12.309,
+      "content": "{\"fields\":{\"airframe\":\"hexa\",\"mass_kg\":1.78,\"mass_basis\":\"payload\",\"endurance_basis\":\"hover\",\"altitude_m\":150,\"battery\":\"liion\",\"budget_cny\":4170,\"budget_scope\":\"aircraft\",\"priority\":\"cost\"},\"evidence\":{\"airframe\":\"采用六旋翼构型\",\"mass_kg\":\"携带的任务设备质量为1.78 kg，此数值仅指载荷\",\"mass_basis\":\"携带的任务设备质量为1.78 kg，此数值仅指载荷\",\"endurance_basis\":\"目标悬停时间至少18分钟\",\"altitude_m\":\"起飞地点海拔150米\",\"battery\":\"使用Li-ion锂离子电池\",\"budget_cny\":\"整机购置预算上限为4170元\",\"budget_scope\":\"整机购置预算上限为4170元\",\"priority\":\"优先降低成本\",\"endurance_min\":\"目标悬停时间至少18分钟；同时要求悬停时间不得超过14分钟，两项均为硬要求\"},\"clarify_fields\":[],\"conflict_fields\":[\"endurance_min\"],\"decision\":\"conflict\"}"
+    }
+  ],
+  "recorded_utc": "2026-11-16T08:56:44.637259+00:00"
+}

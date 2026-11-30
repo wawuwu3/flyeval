@@ -1,0 +1,1250 @@
+{
+  "mission": "quad",
+  "factor": "agility",
+  "request": {
+    "key": "4:1,0,1.2,17,50,0,0,9",
+    "preference": {
+      "version": "1.0",
+      "source": "user",
+      "weights": {
+        "cost_effectiveness": 0,
+        "lightweight": 0,
+        "agility": 1,
+        "endurance": 0,
+        "payload": 0,
+        "safety": 0
+      },
+      "ranking": "weighted"
+    }
+  },
+  "result": {
+    "success": true,
+    "warning": "",
+    "mission": {
+      "axes": 4,
+      "props_per_axis": 1,
+      "weight_mode": 0,
+      "total_weight": 1.2,
+      "hover_time": 17,
+      "altitude": 50,
+      "design_purpose": 0,
+      "battery_type": 0,
+      "data_select": 9,
+      "aero_shape": "2",
+      "aero_coef": 2.4,
+      "battery_type_key": "lipo"
+    },
+    "preference": {
+      "profile": "hover",
+      "source": "user",
+      "ranking": "weighted",
+      "weights": {
+        "endurance": 0,
+        "payload": 0,
+        "efficiency": 0,
+        "current_margin": 0,
+        "thrust_margin": 0,
+        "lightweight": 0,
+        "agility": 1,
+        "voltage_conservative": 0,
+        "speed": 0,
+        "cost_effectiveness": 0
+      }
+    },
+    "search": {
+      "exhaustive": false,
+      "fetched_count": 40,
+      "evaluated_count": 40
+    },
+    "candidates": [
+      {
+        "uid": "85c9a41fa53d4a3925844db229da3086",
+        "full_match": true,
+        "endurance_ratio": 1.0005883399431,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "F40 KV2500",
+          "kv": 2500,
+          "voltage_s": 4,
+          "max_current_a": 24.6,
+          "single_max_thrust_kg": 0.98,
+          "max_thrust_efficiency_g_w": 2.41,
+          "powertrain_unit_mass_kg": 0.031,
+          "unit_price_cny": 129,
+          "set_price_cny": 516,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝-T-MOTOR老虎电机破风F40 Pro4代 2600KV",
+          "price_source_url": "https://new.m.taobao.com/detail.htm?id=585387040465",
+          "price_kind": "observed",
+          "display_unit_price_cny": 129,
+          "display_set_price_cny": 516,
+          "prediction": null
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "4*4.5 3-Blade",
+          "diameter_inch": 4
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-8500mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 8500,
+          "selected_c": 25,
+          "required_c": 13.3,
+          "energy_wh": 125.8,
+          "estimated_mass_kg": 0.69
+        },
+        "aircraft": {
+          "frame_mm": 180,
+          "estimated_price_cny": 3033.84,
+          "price_breakdown": {
+            "motor_set_cny": 516,
+            "esc_set_cny": 1070.68,
+            "propeller_set_cny": 78,
+            "battery_cny": 582.61,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17,
+          "hover_throttle_pct": 56.6,
+          "payload_margin_kg": 0.2,
+          "max_forward_speed_m_s": 40.3
+        },
+        "performance": {
+          "hover_total_current_a": 25.49,
+          "hover_current_per_motor_a": 6.22,
+          "thrust_weight_ratio": 3.13,
+          "hover_efficiency_g_w": 3.27
+        },
+        "combo": "T-MOTOR|F40 KV2500|4|4*4.5 3-Blade|8500|lipo"
+      },
+      {
+        "uid": "e3fe84f77b39135c0673318b095c40b8",
+        "full_match": true,
+        "endurance_ratio": 1.0057433664909,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "F60 KV2200",
+          "kv": 2200,
+          "voltage_s": 4,
+          "max_current_a": 33.6,
+          "single_max_thrust_kg": 1.29,
+          "max_thrust_efficiency_g_w": 2.33,
+          "powertrain_unit_mass_kg": 0.041,
+          "unit_price_cny": 95.49,
+          "set_price_cny": 381.96,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝-T-MOTOR破风 F60 PRO IV电机4代",
+          "price_source_url": "https://new.m.taobao.com/detail.htm?id=834282092751",
+          "price_kind": "observed",
+          "display_unit_price_cny": 95.49,
+          "display_set_price_cny": 381.96,
+          "prediction": null
+        },
+        "esc": {
+          "model": "T-MOTOR T60A"
+        },
+        "propeller": {
+          "model": "6045 GF",
+          "diameter_inch": 6
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-8200mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 8200,
+          "selected_c": 25,
+          "required_c": 19.3,
+          "energy_wh": 121.4,
+          "estimated_mass_kg": 0.67
+        },
+        "aircraft": {
+          "frame_mm": 270,
+          "estimated_price_cny": 3708.3,
+          "price_breakdown": {
+            "motor_set_cny": 381.96,
+            "esc_set_cny": 1607.72,
+            "propeller_set_cny": 189.88,
+            "battery_cny": 567.33,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17.1,
+          "hover_throttle_pct": 46.6,
+          "payload_margin_kg": 0.2,
+          "max_forward_speed_m_s": 33.2
+        },
+        "performance": {
+          "hover_total_current_a": 24.46,
+          "hover_current_per_motor_a": 5.96,
+          "thrust_weight_ratio": 4.12,
+          "hover_efficiency_g_w": 3.41
+        },
+        "combo": "T-MOTOR|F60 KV2200|4|6045 GF|8200|lipo"
+      },
+      {
+        "uid": "7f7385daddfc6a389b229d66e3d0a934",
+        "full_match": true,
+        "endurance_ratio": 1.0037122991611,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "F60 KV2200",
+          "kv": 2200,
+          "voltage_s": 4,
+          "max_current_a": 28.2,
+          "single_max_thrust_kg": 1.04,
+          "max_thrust_efficiency_g_w": 2.24,
+          "powertrain_unit_mass_kg": 0.04,
+          "unit_price_cny": 95.49,
+          "set_price_cny": 381.96,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝-T-MOTOR破风 F60 PRO IV电机4代",
+          "price_source_url": "https://new.m.taobao.com/detail.htm?id=834282092751",
+          "price_kind": "observed",
+          "display_unit_price_cny": 95.49,
+          "display_set_price_cny": 381.96,
+          "prediction": null
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "5045 3-Blade",
+          "diameter_inch": 5
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-9300mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 9300,
+          "selected_c": 25,
+          "required_c": 14.1,
+          "energy_wh": 137.6,
+          "estimated_mass_kg": 0.76
+        },
+        "aircraft": {
+          "frame_mm": 230,
+          "estimated_price_cny": 2868.4,
+          "price_breakdown": {
+            "motor_set_cny": 381.96,
+            "esc_set_cny": 1070.68,
+            "propeller_set_cny": 49.4,
+            "battery_cny": 622.7,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17.1,
+          "hover_throttle_pct": 55.3,
+          "payload_margin_kg": 0.1,
+          "max_forward_speed_m_s": 32.8
+        },
+        "performance": {
+          "hover_total_current_a": 27.8,
+          "hover_current_per_motor_a": 6.8,
+          "thrust_weight_ratio": 3.32,
+          "hover_efficiency_g_w": 3
+        },
+        "combo": "T-MOTOR|F60 KV2200|4|5045 3-Blade|9300|lipo"
+      },
+      {
+        "uid": "e594cc0461d6b0e73eb020205cc01ed4",
+        "full_match": true,
+        "endurance_ratio": 0.99699435507537,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "X2216-1400KV",
+          "kv": 1400,
+          "voltage_s": 3,
+          "max_current_a": 28.2,
+          "single_max_thrust_kg": 1.27,
+          "max_thrust_efficiency_g_w": 3.93,
+          "powertrain_unit_mass_kg": 0.094,
+          "unit_price_cny": 95,
+          "set_price_cny": 380,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝 SUNNYSKY朗宇电机店",
+          "price_source_url": "https://item.taobao.com/item.htm?id=554470464393&skuId=3514495369222",
+          "price_kind": "observed",
+          "display_unit_price_cny": 95,
+          "display_set_price_cny": 380,
+          "prediction": null
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "APC 9x6",
+          "diameter_inch": 9
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 3S-11.1V-25C-7200mAh",
+          "cells": 3,
+          "nominal_voltage_v": 11.1,
+          "capacity_mah": 7200,
+          "selected_c": 25,
+          "required_c": 18.2,
+          "energy_wh": 79.9,
+          "estimated_mass_kg": 0.44
+        },
+        "aircraft": {
+          "frame_mm": 400,
+          "estimated_price_cny": 1826.48,
+          "price_breakdown": {
+            "motor_set_cny": 380,
+            "esc_set_cny": 480,
+            "propeller_set_cny": 76.44,
+            "battery_cny": 416.51,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 16.9,
+          "hover_throttle_pct": 43.2,
+          "payload_margin_kg": 0.2,
+          "max_forward_speed_m_s": 23.2
+        },
+        "performance": {
+          "hover_total_current_a": 21.67,
+          "hover_current_per_motor_a": 5.27,
+          "thrust_weight_ratio": 4.24,
+          "hover_efficiency_g_w": 5.13
+        },
+        "combo": "SunnySky|X2216-1400KV|3|APC 9x6|7200|lipo"
+      },
+      {
+        "uid": "92c756492c457cad093fe2f23655f3dd",
+        "full_match": true,
+        "endurance_ratio": 1.0029752242891,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "X2216-1400KV",
+          "kv": 1400,
+          "voltage_s": 3,
+          "max_current_a": 24.6,
+          "single_max_thrust_kg": 1.26,
+          "max_thrust_efficiency_g_w": 4.47,
+          "powertrain_unit_mass_kg": 0.094,
+          "unit_price_cny": 95,
+          "set_price_cny": 380,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝 SUNNYSKY朗宇电机店",
+          "price_source_url": "https://item.taobao.com/item.htm?id=554470464393&skuId=3514495369222",
+          "price_kind": "observed",
+          "display_unit_price_cny": 95,
+          "display_set_price_cny": 380,
+          "prediction": null
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "APC 9x4.7",
+          "diameter_inch": 9
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 3S-11.1V-25C-6600mAh",
+          "cells": 3,
+          "nominal_voltage_v": 11.1,
+          "capacity_mah": 6600,
+          "selected_c": 25,
+          "required_c": 17.2,
+          "energy_wh": 73.3,
+          "estimated_mass_kg": 0.4
+        },
+        "aircraft": {
+          "frame_mm": 400,
+          "estimated_price_cny": 1787.55,
+          "price_breakdown": {
+            "motor_set_cny": 380,
+            "esc_set_cny": 480,
+            "propeller_set_cny": 73.56,
+            "battery_cny": 390.55,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17.1,
+          "hover_throttle_pct": 44.9,
+          "payload_margin_kg": 0.2,
+          "max_forward_speed_m_s": 22.9
+        },
+        "performance": {
+          "hover_total_current_a": 19.74,
+          "hover_current_per_motor_a": 4.79,
+          "thrust_weight_ratio": 4.19,
+          "hover_efficiency_g_w": 5.63
+        },
+        "combo": "SunnySky|X2216-1400KV|3|APC 9x4.7|6600|lipo"
+      },
+      {
+        "uid": "23e3376d98448c853e2ddca2c47967c5",
+        "full_match": true,
+        "endurance_ratio": 0.99182493970934,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "X2814-1100KV",
+          "kv": 1100,
+          "voltage_s": 3,
+          "max_current_a": 25.8,
+          "single_max_thrust_kg": 1.45,
+          "max_thrust_efficiency_g_w": 4.92,
+          "powertrain_unit_mass_kg": 0.137,
+          "unit_price_cny": 201.33,
+          "set_price_cny": 805.32,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "SunnySky USA",
+          "price_source_url": "https://sunnyskyusa.com/products/sunnysky-x2814-brushless-motors",
+          "price_kind": "observed",
+          "display_unit_price_cny": 201.33,
+          "display_set_price_cny": 805.32,
+          "prediction": null
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "APC 10x5",
+          "diameter_inch": 10
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 3S-11.1V-25C-5400mAh",
+          "cells": 3,
+          "nominal_voltage_v": 11.1,
+          "capacity_mah": 5400,
+          "selected_c": 25,
+          "required_c": 21.6,
+          "energy_wh": 59.9,
+          "estimated_mass_kg": 0.33
+        },
+        "aircraft": {
+          "frame_mm": 450,
+          "estimated_price_cny": 2306.87,
+          "price_breakdown": {
+            "motor_set_cny": 805.32,
+            "esc_set_cny": 480,
+            "propeller_set_cny": 86.8,
+            "battery_cny": 336.67,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 16.9,
+          "hover_throttle_pct": 44.8,
+          "payload_margin_kg": 0.1,
+          "max_forward_speed_m_s": 21.7
+        },
+        "performance": {
+          "hover_total_current_a": 16.33,
+          "hover_current_per_motor_a": 3.93,
+          "thrust_weight_ratio": 4.82,
+          "hover_efficiency_g_w": 6.8
+        },
+        "combo": "SunnySky|X2814-1100KV|3|APC 10x5|5400|lipo"
+      },
+      {
+        "uid": "147ed6082c8226242e58b1b871be502f",
+        "full_match": true,
+        "endurance_ratio": 1.0059694411177,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "F40 KV2300",
+          "kv": 2300,
+          "voltage_s": 4,
+          "max_current_a": 24,
+          "single_max_thrust_kg": 1.03,
+          "max_thrust_efficiency_g_w": 2.49,
+          "powertrain_unit_mass_kg": 0.032,
+          "unit_price_cny": 129,
+          "set_price_cny": 516,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝-T-MOTOR老虎电机破风F40 Pro4代 2400KV",
+          "price_source_url": "https://new.m.taobao.com/detail.htm?id=585387040465",
+          "price_kind": "observed",
+          "display_unit_price_cny": 129,
+          "display_set_price_cny": 516,
+          "prediction": null
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "5045",
+          "diameter_inch": 5
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-8000mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 8000,
+          "selected_c": 25,
+          "required_c": 13.7,
+          "energy_wh": 118.4,
+          "estimated_mass_kg": 0.65
+        },
+        "aircraft": {
+          "frame_mm": 230,
+          "estimated_price_cny": 3145.85,
+          "price_breakdown": {
+            "motor_set_cny": 516,
+            "esc_set_cny": 1070.68,
+            "propeller_set_cny": 186.52,
+            "battery_cny": 557.06,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17.1,
+          "hover_throttle_pct": 56.7,
+          "payload_margin_kg": 0.2,
+          "max_forward_speed_m_s": 32.3
+        },
+        "performance": {
+          "hover_total_current_a": 23.86,
+          "hover_current_per_motor_a": 5.81,
+          "thrust_weight_ratio": 3.29,
+          "hover_efficiency_g_w": 3.49
+        },
+        "combo": "T-MOTOR|F40 KV2300|4|5045|8000|lipo"
+      },
+      {
+        "uid": "e28a52e856e419931647a33a0909eb1e",
+        "full_match": true,
+        "endurance_ratio": 1.0009877296562,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "F40 KV2500",
+          "kv": 2500,
+          "voltage_s": 4,
+          "max_current_a": 26.2,
+          "single_max_thrust_kg": 1,
+          "max_thrust_efficiency_g_w": 2.32,
+          "powertrain_unit_mass_kg": 0.032,
+          "unit_price_cny": 129,
+          "set_price_cny": 516,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝-T-MOTOR老虎电机破风F40 Pro4代 2600KV",
+          "price_source_url": "https://new.m.taobao.com/detail.htm?id=585387040465",
+          "price_kind": "observed",
+          "display_unit_price_cny": 129,
+          "display_set_price_cny": 516,
+          "prediction": null
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "5045 DAL",
+          "diameter_inch": 5
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-8500mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 8500,
+          "selected_c": 25,
+          "required_c": 15.1,
+          "energy_wh": 125.8,
+          "estimated_mass_kg": 0.69
+        },
+        "aircraft": {
+          "frame_mm": 230,
+          "estimated_price_cny": 3180.34,
+          "price_breakdown": {
+            "motor_set_cny": 516,
+            "esc_set_cny": 1070.68,
+            "propeller_set_cny": 186.52,
+            "battery_cny": 582.61,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17,
+          "hover_throttle_pct": 55.3,
+          "payload_margin_kg": 0.2,
+          "max_forward_speed_m_s": 32.3
+        },
+        "performance": {
+          "hover_total_current_a": 25.47,
+          "hover_current_per_motor_a": 6.22,
+          "thrust_weight_ratio": 3.2,
+          "hover_efficiency_g_w": 3.27
+        },
+        "combo": "T-MOTOR|F40 KV2500|4|5045 DAL|8500|lipo"
+      },
+      {
+        "uid": "c5f2cb8d02a751b23bb3d657d90ff0ee",
+        "full_match": true,
+        "endurance_ratio": 0.99793467517849,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "F60 KV2200",
+          "kv": 2200,
+          "voltage_s": 4,
+          "max_current_a": 22.6,
+          "single_max_thrust_kg": 0.98,
+          "max_thrust_efficiency_g_w": 2.66,
+          "powertrain_unit_mass_kg": 0.038,
+          "unit_price_cny": 95.49,
+          "set_price_cny": 381.96,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝-T-MOTOR破风 F60 PRO IV电机4代",
+          "price_source_url": "https://new.m.taobao.com/detail.htm?id=834282092751",
+          "price_kind": "observed",
+          "display_unit_price_cny": 95.49,
+          "display_set_price_cny": 381.96,
+          "prediction": null
+        },
+        "esc": {
+          "model": "T-MOTOR AIR 40A"
+        },
+        "propeller": {
+          "model": "5045 DAL",
+          "diameter_inch": 5
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-8700mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 8700,
+          "selected_c": 25,
+          "required_c": 11.9,
+          "energy_wh": 128.8,
+          "estimated_mass_kg": 0.71
+        },
+        "aircraft": {
+          "frame_mm": 230,
+          "estimated_price_cny": 3013.04,
+          "price_breakdown": {
+            "motor_set_cny": 381.96,
+            "esc_set_cny": 1070.68,
+            "propeller_set_cny": 186.52,
+            "battery_cny": 592.72,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17,
+          "hover_throttle_pct": 58.9,
+          "payload_margin_kg": 0.1,
+          "max_forward_speed_m_s": 31
+        },
+        "performance": {
+          "hover_total_current_a": 26.15,
+          "hover_current_per_motor_a": 6.39,
+          "thrust_weight_ratio": 3.14,
+          "hover_efficiency_g_w": 3.19
+        },
+        "combo": "T-MOTOR|F60 KV2200|4|5045 DAL|8700|lipo"
+      },
+      {
+        "uid": "af8ac16a8470a3325649960705c4ca45",
+        "full_match": true,
+        "endurance_ratio": 0.99810394372144,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "X2216-1400KV",
+          "kv": 1400,
+          "voltage_s": 4,
+          "max_current_a": 36.5,
+          "single_max_thrust_kg": 1.43,
+          "max_thrust_efficiency_g_w": 2.56,
+          "powertrain_unit_mass_kg": 0.088,
+          "unit_price_cny": 95,
+          "set_price_cny": 380,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝 SUNNYSKY朗宇电机店",
+          "price_source_url": "https://item.taobao.com/item.htm?id=554470464393&skuId=3514495369222",
+          "price_kind": "observed",
+          "display_unit_price_cny": 95,
+          "display_set_price_cny": 380,
+          "prediction": null
+        },
+        "esc": {
+          "model": "Hobbywing Platinum 60A PRO"
+        },
+        "propeller": {
+          "model": "APC 8x6",
+          "diameter_inch": 8
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-7100mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 7100,
+          "selected_c": 25,
+          "required_c": 24.5,
+          "energy_wh": 105.1,
+          "estimated_mass_kg": 0.58
+        },
+        "aircraft": {
+          "frame_mm": 360,
+          "estimated_price_cny": 3281.35,
+          "price_breakdown": {
+            "motor_set_cny": 380,
+            "esc_set_cny": 1472,
+            "propeller_set_cny": 68.64,
+            "battery_cny": 509.99,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17,
+          "hover_throttle_pct": 40.5,
+          "payload_margin_kg": 0.1,
+          "max_forward_speed_m_s": 27.8
+        },
+        "performance": {
+          "hover_total_current_a": 21.34,
+          "hover_current_per_motor_a": 5.19,
+          "thrust_weight_ratio": 4.75,
+          "hover_efficiency_g_w": 3.9
+        },
+        "combo": "SunnySky|X2216-1400KV|4|APC 8x6|7100|lipo"
+      },
+      {
+        "uid": "1b87d7c5390d05ce0ea936de6349f9c0",
+        "full_match": true,
+        "endurance_ratio": 1.0035114150901,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "X2216-1250KV",
+          "kv": 1250,
+          "voltage_s": 4,
+          "max_current_a": 26.5,
+          "single_max_thrust_kg": 1.25,
+          "max_thrust_efficiency_g_w": 3.09,
+          "powertrain_unit_mass_kg": 0.088,
+          "unit_price_cny": 95,
+          "set_price_cny": 380,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝 SUNNYSKY朗宇电机店",
+          "price_source_url": "https://item.taobao.com/item.htm?id=554470464393&skuId=3514495369222",
+          "price_kind": "observed",
+          "display_unit_price_cny": 95,
+          "display_set_price_cny": 380,
+          "prediction": null
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "APC 8x6",
+          "diameter_inch": 8
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-6700mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 6700,
+          "selected_c": 25,
+          "required_c": 18.3,
+          "energy_wh": 99.2,
+          "estimated_mass_kg": 0.54
+        },
+        "aircraft": {
+          "frame_mm": 360,
+          "estimated_price_cny": 1913.23,
+          "price_breakdown": {
+            "motor_set_cny": 380,
+            "esc_set_cny": 480,
+            "propeller_set_cny": 68.64,
+            "battery_cny": 488.57,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17.1,
+          "hover_throttle_pct": 45.9,
+          "payload_margin_kg": 0.1,
+          "max_forward_speed_m_s": 25.1
+        },
+        "performance": {
+          "hover_total_current_a": 20.03,
+          "hover_current_per_motor_a": 4.86,
+          "thrust_weight_ratio": 4.16,
+          "hover_efficiency_g_w": 4.16
+        },
+        "combo": "SunnySky|X2216-1250KV|4|APC 8x6|6700|lipo"
+      },
+      {
+        "uid": "d459c1adb5274129b71143ad58e1c047",
+        "full_match": true,
+        "endurance_ratio": 0.9938906212282,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "X2216-1100KV",
+          "kv": 1100,
+          "voltage_s": 4,
+          "max_current_a": 24.6,
+          "single_max_thrust_kg": 1.4,
+          "max_thrust_efficiency_g_w": 3.74,
+          "powertrain_unit_mass_kg": 0.022,
+          "unit_price_cny": 95,
+          "set_price_cny": 380,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝 SUNNYSKY朗宇电机店",
+          "price_source_url": "https://item.taobao.com/item.htm?id=554470464393&skuId=3514495369222",
+          "price_kind": "observed",
+          "display_unit_price_cny": 95,
+          "display_set_price_cny": 380,
+          "prediction": null
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "APC 9x6",
+          "diameter_inch": 9
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-5300mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 5300,
+          "selected_c": 25,
+          "required_c": 21.8,
+          "energy_wh": 78.4,
+          "estimated_mass_kg": 0.43
+        },
+        "aircraft": {
+          "frame_mm": 400,
+          "estimated_price_cny": 1818.76,
+          "price_breakdown": {
+            "motor_set_cny": 380,
+            "esc_set_cny": 480,
+            "propeller_set_cny": 76.44,
+            "battery_cny": 410.79,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 16.9,
+          "hover_throttle_pct": 42,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 24.6
+        },
+        "performance": {
+          "hover_total_current_a": 16,
+          "hover_current_per_motor_a": 3.85,
+          "thrust_weight_ratio": 4.68,
+          "hover_efficiency_g_w": 5.21
+        },
+        "combo": "SunnySky|X2216-1100KV|4|APC 9x6|5300|lipo"
+      }
+    ]
+  },
+  "diagnostic": {
+    "candidate_limit": 40,
+    "fetched_count": 40,
+    "evaluated_count": 40,
+    "full_count": 33,
+    "partial_count": 7,
+    "sql_ms": 5013.03,
+    "calculation_ms": 1116.33,
+    "before_log_ms": 6184.89,
+    "selected": [
+      {
+        "uid": "85c9a41fa53d4a3925844db229da3086",
+        "motor": "T-MOTOR F40 KV2500",
+        "prop": "4*4.5 3-Blade",
+        "coarse_rank": 5,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 0.956,
+        "true_max_thrust": 0.9769,
+        "score": 0.63354,
+        "motor_total_price_cny": 516,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 1.0006,
+        "max_speed_score": 0.8013,
+        "scores": {
+          "endurance": 0.45461590898043,
+          "payload": 0.43734718518716,
+          "efficiency": 0.27249137798014,
+          "current_margin": 1,
+          "thrust_margin": 0.91987271944028,
+          "lightweight": 0.787841191067,
+          "agility": 0.63353930137279,
+          "voltage_conservative": 1,
+          "speed": 0.80125355152301,
+          "cost_effectiveness": 0.57291927528236
+        }
+      },
+      {
+        "uid": "e3fe84f77b39135c0673318b095c40b8",
+        "motor": "T-MOTOR F60 KV2200",
+        "prop": "6045 GF",
+        "coarse_rank": 1,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.2566,
+        "true_max_thrust": 1.287,
+        "score": 0.6218,
+        "motor_total_price_cny": 381.96,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 1.0057,
+        "max_speed_score": 0.7685,
+        "scores": {
+          "endurance": 0.45792854618256,
+          "payload": 0.41406964225798,
+          "efficiency": 0.28391581032377,
+          "current_margin": 1,
+          "thrust_margin": 0.77967705445083,
+          "lightweight": 0.74805339265851,
+          "agility": 0.62179566552594,
+          "voltage_conservative": 1,
+          "speed": 0.76848135238799,
+          "cost_effectiveness": 0.59766238924373
+        }
+      },
+      {
+        "uid": "7f7385daddfc6a389b229d66e3d0a934",
+        "motor": "T-MOTOR F60 KV2200",
+        "prop": "5045 3-Blade",
+        "coarse_rank": 7,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.0154,
+        "true_max_thrust": 1.0363,
+        "score": 0.60894,
+        "motor_total_price_cny": 381.96,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 1.0037,
+        "max_speed_score": 0.7664,
+        "scores": {
+          "endurance": 0.45070684985844,
+          "payload": 0.25797116378554,
+          "efficiency": 0.24982882794732,
+          "current_margin": 1,
+          "thrust_margin": 0.89118284126052,
+          "lightweight": 0.76467158958414,
+          "agility": 0.60893836841558,
+          "voltage_conservative": 1,
+          "speed": 0.76644920455581,
+          "cost_effectiveness": 0.60301636654313
+        }
+      },
+      {
+        "uid": "e594cc0461d6b0e73eb020205cc01ed4",
+        "motor": "SunnySky X2216-1400KV",
+        "prop": "APC 9x6",
+        "coarse_rank": 23,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.2365,
+        "true_max_thrust": 1.2712,
+        "score": 0.55356,
+        "motor_total_price_cny": 380,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 0.997,
+        "max_speed_score": 0.6992,
+        "scores": {
+          "endurance": 0.48487416268804,
+          "payload": 0.42150032176066,
+          "efficiency": 0.42738098211393,
+          "current_margin": 1,
+          "thrust_margin": 0.76436408436019,
+          "lightweight": 0.70322580645161,
+          "agility": 0.55355742479759,
+          "voltage_conservative": 1,
+          "speed": 0.69919323867025,
+          "cost_effectiveness": 0.62212052624133
+        }
+      },
+      {
+        "uid": "92c756492c457cad093fe2f23655f3dd",
+        "motor": "SunnySky X2216-1400KV",
+        "prop": "APC 9x4.7",
+        "coarse_rank": 26,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.2265,
+        "true_max_thrust": 1.2583,
+        "score": 0.55144,
+        "motor_total_price_cny": 380,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 1.003,
+        "max_speed_score": 0.6958,
+        "scores": {
+          "endurance": 0.4944002986768,
+          "payload": 0.46836738887614,
+          "efficiency": 0.46903068850033,
+          "current_margin": 1,
+          "thrust_margin": 0.76986895521973,
+          "lightweight": 0.70322580645161,
+          "agility": 0.5514351275791,
+          "voltage_conservative": 1,
+          "speed": 0.69575299274957,
+          "cost_effectiveness": 0.63393721096814
+        }
+      },
+      {
+        "uid": "23e3376d98448c853e2ddca2c47967c5",
+        "motor": "SunnySky X2814-1100KV",
+        "prop": "APC 10x5",
+        "coarse_rank": 12,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.4175,
+        "true_max_thrust": 1.4455,
+        "score": 0.54492,
+        "motor_total_price_cny": 805.32,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 0.9918,
+        "max_speed_score": 0.6845,
+        "scores": {
+          "endurance": 0.51173561385189,
+          "payload": 0.30543536873,
+          "efficiency": 0.5668866825042,
+          "current_margin": 1,
+          "thrust_margin": 0.69379216420399,
+          "lightweight": 0.6889400921659,
+          "agility": 0.54491813413646,
+          "voltage_conservative": 1,
+          "speed": 0.68445647504936,
+          "cost_effectiveness": 0.52103180566403
+        }
+      },
+      {
+        "uid": "147ed6082c8226242e58b1b871be502f",
+        "motor": "T-MOTOR F40 KV2300",
+        "prop": "5045",
+        "coarse_rank": 8,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.0093,
+        "true_max_thrust": 1.0281,
+        "score": 0.60675,
+        "motor_total_price_cny": 516,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 1.006,
+        "max_speed_score": 0.7636,
+        "scores": {
+          "endurance": 0.45940615954375,
+          "payload": 0.48195676782245,
+          "efficiency": 0.29107912069379,
+          "current_margin": 1,
+          "thrust_margin": 0.89509302730224,
+          "lightweight": 0.76467158958414,
+          "agility": 0.60675470512566,
+          "voltage_conservative": 1,
+          "speed": 0.76355519043689,
+          "cost_effectiveness": 0.57447441580763
+        }
+      },
+      {
+        "uid": "e28a52e856e419931647a33a0909eb1e",
+        "motor": "T-MOTOR F40 KV2500",
+        "prop": "5045 DAL",
+        "coarse_rank": 14,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 0.9772,
+        "true_max_thrust": 0.9995,
+        "score": 0.60234,
+        "motor_total_price_cny": 516,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 1.001,
+        "max_speed_score": 0.7635,
+        "scores": {
+          "endurance": 0.4547174772668,
+          "payload": 0.43214725850834,
+          "efficiency": 0.27260014424189,
+          "current_margin": 1,
+          "thrust_margin": 0.90887223174104,
+          "lightweight": 0.76467158958414,
+          "agility": 0.60233661524123,
+          "voltage_conservative": 1,
+          "speed": 0.76345965879613,
+          "cost_effectiveness": 0.57046376237234
+        }
+      },
+      {
+        "uid": "c5f2cb8d02a751b23bb3d657d90ff0ee",
+        "motor": "T-MOTOR F60 KV2200",
+        "prop": "5045 DAL",
+        "coarse_rank": 15,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 0.9661,
+        "true_max_thrust": 0.9827,
+        "score": 0.59711,
+        "motor_total_price_cny": 381.96,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 0.9979,
+        "max_speed_score": 0.7559,
+        "scores": {
+          "endurance": 0.45269073724086,
+          "payload": 0.3703926848896,
+          "efficiency": 0.26552114601386,
+          "current_margin": 1,
+          "thrust_margin": 0.91702293192609,
+          "lightweight": 0.76467158958414,
+          "agility": 0.59711456227469,
+          "voltage_conservative": 1,
+          "speed": 0.75589125466355,
+          "cost_effectiveness": 0.61810601380028
+        }
+      },
+      {
+        "uid": "af8ac16a8470a3325649960705c4ca45",
+        "motor": "SunnySky X2216-1400KV",
+        "prop": "APC 8x6",
+        "coarse_rank": 2,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.3873,
+        "true_max_thrust": 1.4255,
+        "score": 0.59065,
+        "motor_total_price_cny": 380,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 0.9981,
+        "max_speed_score": 0.7353,
+        "scores": {
+          "endurance": 0.46470284567912,
+          "payload": 0.20036362304235,
+          "efficiency": 0.32541208389458,
+          "current_margin": 1,
+          "thrust_margin": 0.70154402775074,
+          "lightweight": 0.71572580645161,
+          "agility": 0.59064917835667,
+          "voltage_conservative": 1,
+          "speed": 0.73527770710156,
+          "cost_effectiveness": 0.57696008041678
+        }
+      },
+      {
+        "uid": "1b87d7c5390d05ce0ea936de6349f9c0",
+        "motor": "SunnySky X2216-1250KV",
+        "prop": "APC 8x6",
+        "coarse_rank": 9,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.2164,
+        "true_max_thrust": 1.2466,
+        "score": 0.57056,
+        "motor_total_price_cny": 380,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 1.0035,
+        "max_speed_score": 0.7153,
+        "scores": {
+          "endurance": 0.47004263696607,
+          "payload": 0.27851235904664,
+          "efficiency": 0.34670792395319,
+          "current_margin": 1,
+          "thrust_margin": 0.77487440894269,
+          "lightweight": 0.71572580645161,
+          "agility": 0.57055663787012,
+          "voltage_conservative": 1,
+          "speed": 0.71529158999949,
+          "cost_effectiveness": 0.60032037624949
+        }
+      },
+      {
+        "uid": "d459c1adb5274129b71143ad58e1c047",
+        "motor": "SunnySky X2216-1100KV",
+        "prop": "APC 9x6",
+        "coarse_rank": 6,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.3672,
+        "true_max_thrust": 1.4026,
+        "score": 0.56695,
+        "motor_total_price_cny": 380,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 0.9939,
+        "max_speed_score": 0.7107,
+        "scores": {
+          "endurance": 0.48559221938944,
+          "payload": 0.66914516736197,
+          "efficiency": 0.43408919515557,
+          "current_margin": 1,
+          "thrust_margin": 0.71054028362327,
+          "lightweight": 0.70322580645161,
+          "agility": 0.56694956023062,
+          "voltage_conservative": 1,
+          "speed": 0.71066155436741,
+          "cost_effectiveness": 0.62888189520937
+        }
+      }
+    ]
+  }
+}

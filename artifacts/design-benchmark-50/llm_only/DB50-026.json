@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-026",
+  "prompt": "请为“建筑工地地形测绘”设计一架四旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为5.5kg，目标悬停时间为28分钟，起飞地海拔100米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN4114 KV340\",\"propeller_model\":\"P18x6.1\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":15000,\"esc_model\":\"Hobbywing XRotor 40A\",\"frame_mm\":800,\"predicted_hover_min\":27,\"reasoning_brief\":\"按5.5kg四旋翼、普通开放机架和一般气动外形估算，选用6S Li-ion NMC、15Ah约333Wh电池；T-Motor MN4114 KV340配18x6.1桨属于低KV大桨高效组合，悬停总功率估计约550-600W，可用电量按80%-85%估算，对应悬停约26-29分钟，取估计值27分钟。800mm轴距可容纳18英寸桨并保留基本桨尖间隙。\",\"uncertainties\":\"预测悬停时间为估计值，未经过实测拉力-电流表验证；电机KV、桨型与电调匹配需实测确认；Li-ion三元电池在高倍率放电下的可用容量、电压跌落和温升会影响续航；整机5.5kg、任务设备功耗、机架阻力、飞控调参和海拔100m环境修正均可能使结果偏差；28分钟目标处于边界，建议做悬停台架和整机试飞标定。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN4114 KV340",
+    "propeller_model": "P18x6.1",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 15000,
+    "esc_model": "Hobbywing XRotor 40A",
+    "frame_mm": 800,
+    "predicted_hover_min": 27,
+    "reasoning_brief": "按5.5kg四旋翼、普通开放机架和一般气动外形估算，选用6S Li-ion NMC、15Ah约333Wh电池；T-Motor MN4114 KV340配18x6.1桨属于低KV大桨高效组合，悬停总功率估计约550-600W，可用电量按80%-85%估算，对应悬停约26-29分钟，取估计值27分钟。800mm轴距可容纳18英寸桨并保留基本桨尖间隙。",
+    "uncertainties": "预测悬停时间为估计值，未经过实测拉力-电流表验证；电机KV、桨型与电调匹配需实测确认；Li-ion三元电池在高倍率放电下的可用容量、电压跌落和温升会影响续航；整机5.5kg、任务设备功耗、机架阻力、飞控调参和海拔100m环境修正均可能使结果偏差；28分钟目标处于边界，建议做悬停台架和整机试飞标定。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 21.98
+}

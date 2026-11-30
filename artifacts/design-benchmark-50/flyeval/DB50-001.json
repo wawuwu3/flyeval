@@ -1,0 +1,75 @@
+{
+  "case_id": "DB50-001",
+  "prompt": "请为“轻型城市短片航拍”设计一架四旋翼无人机，用途为航拍摄影。包含电池和任务设备的整机起飞总重为2.2kg，目标悬停时间为22分钟，起飞地海拔50米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "selector_key": "4:1,0,2.2,22,50,3,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "candidate": {
+    "uid": "b2cf3230ffdc56e75c2c3274f49d43bf",
+    "full_match": true,
+    "endurance_ratio": 1.0057186746888,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "MN4004 KV300",
+      "kv": 300,
+      "voltage_s": 6,
+      "max_current_a": 9,
+      "single_max_thrust_kg": 1.32,
+      "max_thrust_efficiency_g_w": 14.11,
+      "powertrain_unit_mass_kg": 0.089,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR FLAME 15A"
+    },
+    "propeller": {
+      "model": "T-MOTOR 15X5CF",
+      "diameter_inch": 15
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 6S-22.2V-25C-4500mAh",
+      "cells": 6,
+      "nominal_voltage_v": 22.2,
+      "capacity_mah": 4500,
+      "selected_c": 25,
+      "required_c": 7.7,
+      "energy_wh": 99.9,
+      "estimated_mass_kg": 0.55
+    },
+    "aircraft": {
+      "frame_mm": 670,
+      "total_weight_kg": 2.2,
+      "hover_time_min": 22.1,
+      "payload_margin_kg": 0.9,
+      "max_forward_speed_m_s": 10.2
+    },
+    "performance": {
+      "hover_total_current_a": 10.37,
+      "hover_current_per_motor_a": 2.44,
+      "thrust_weight_ratio": 2.31,
+      "hover_efficiency_g_w": 9.82
+    },
+    "combo": "T-MOTOR|MN4004 KV300|6|T-MOTOR 15X5CF|4500|lipo"
+  },
+  "engine_sha256": "1e034bfda4bc53cf9a97451dff93e38a0316fa942c7d716fba8f534e1110d444",
+  "forward": {
+    "success": true,
+    "hover_time_min": 22.1,
+    "thrust_ratio": 2.3,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 4500
+  },
+  "elapsed_sec": 3.72
+}

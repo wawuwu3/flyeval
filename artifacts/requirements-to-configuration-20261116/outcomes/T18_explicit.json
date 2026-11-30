@@ -1,0 +1,506 @@
+[
+  {
+    "case_id": "T18_explicit",
+    "group_id": "T18",
+    "variant": "explicit",
+    "arm": "rule",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 2.275,
+      "mass_basis": "payload",
+      "endurance_min": 24.0,
+      "endurance_basis": "hover",
+      "altitude_m": 500.0,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "65384d50bff461857ae864dfe525ba6e",
+      "full_match": true,
+      "endurance_ratio": 1.3050115902564,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 PRO KV100",
+        "kv": 100,
+        "voltage_s": 6,
+        "max_current_a": 15,
+        "single_max_thrust_kg": 3.47,
+        "max_thrust_efficiency_g_w": 18.03,
+        "powertrain_unit_mass_kg": 0.329,
+        "unit_price_cny": 1999,
+        "set_price_cny": 7996,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "T-MOTOR Official Store",
+        "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1999,
+        "display_set_price_cny": 7996,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR FLAME 25A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 29X9.9CF(3PCS)",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-15C-16000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 16000,
+        "selected_c": 15,
+        "required_c": 3.9,
+        "energy_wh": 355.2,
+        "estimated_mass_kg": 1.95
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 51430.99,
+        "price_breakdown": {
+          "motor_set_cny": 7996,
+          "esc_set_cny": 440,
+          "propeller_set_cny": 19113.44,
+          "battery_cny": 1023.33,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 6.67,
+        "hover_time_min": 31.3,
+        "payload_margin_kg": 2.3,
+        "max_forward_speed_m_s": 8
+      },
+      "performance": {
+        "hover_total_current_a": 26.05,
+        "hover_current_per_motor_a": 6.36,
+        "thrust_weight_ratio": 2,
+        "hover_efficiency_g_w": 11.85
+      },
+      "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 29X9.9CF(3PCS)|16000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 30.84,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "daac8ca08584af31ced713ced9963fbb277120b769cfa2378ca4f81e73ca5410",
+      "elapsed_sec": 0.14139689999865368,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 43.1
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 30.84,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "daac8ca08584af31ced713ced9963fbb277120b769cfa2378ca4f81e73ca5410",
+      "elapsed_sec": 0.14139689999865368,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 43.1
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "05115fc764edab56e04a873236bc12d0348fca4dc9669da7630cf33787cab4fb",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.776531599985901
+  },
+  {
+    "case_id": "T18_explicit",
+    "group_id": "T18",
+    "variant": "explicit",
+    "arm": "llm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 2.275,
+      "mass_basis": "payload",
+      "endurance_min": 24,
+      "endurance_basis": "hover",
+      "altitude_m": 500,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "65384d50bff461857ae864dfe525ba6e",
+      "full_match": true,
+      "endurance_ratio": 1.3050115902564,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 PRO KV100",
+        "kv": 100,
+        "voltage_s": 6,
+        "max_current_a": 15,
+        "single_max_thrust_kg": 3.47,
+        "max_thrust_efficiency_g_w": 18.03,
+        "powertrain_unit_mass_kg": 0.329,
+        "unit_price_cny": 1999,
+        "set_price_cny": 7996,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "T-MOTOR Official Store",
+        "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1999,
+        "display_set_price_cny": 7996,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR FLAME 25A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 29X9.9CF(3PCS)",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-15C-16000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 16000,
+        "selected_c": 15,
+        "required_c": 3.9,
+        "energy_wh": 355.2,
+        "estimated_mass_kg": 1.95
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 51430.99,
+        "price_breakdown": {
+          "motor_set_cny": 7996,
+          "esc_set_cny": 440,
+          "propeller_set_cny": 19113.44,
+          "battery_cny": 1023.33,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 6.67,
+        "hover_time_min": 31.3,
+        "payload_margin_kg": 2.3,
+        "max_forward_speed_m_s": 8
+      },
+      "performance": {
+        "hover_total_current_a": 26.05,
+        "hover_current_per_motor_a": 6.36,
+        "thrust_weight_ratio": 2,
+        "hover_efficiency_g_w": 11.85
+      },
+      "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 29X9.9CF(3PCS)|16000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 30.84,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "daac8ca08584af31ced713ced9963fbb277120b769cfa2378ca4f81e73ca5410",
+      "elapsed_sec": 0.14139689999865368,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 43.1
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 30.84,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "b6840e3655515e5e2a622293408b083a4b37e143f156049423d61707cdbc22f8",
+      "elapsed_sec": 0.15070439997361973,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 43.1
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "05115fc764edab56e04a873236bc12d0348fca4dc9669da7630cf33787cab4fb",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.776531599985901
+  },
+  {
+    "case_id": "T18_explicit",
+    "group_id": "T18",
+    "variant": "explicit",
+    "arm": "rule_confirm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 2.275,
+      "mass_basis": "payload",
+      "endurance_min": 24.0,
+      "endurance_basis": "hover",
+      "altitude_m": 500.0,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "65384d50bff461857ae864dfe525ba6e",
+      "full_match": true,
+      "endurance_ratio": 1.3050115902564,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 PRO KV100",
+        "kv": 100,
+        "voltage_s": 6,
+        "max_current_a": 15,
+        "single_max_thrust_kg": 3.47,
+        "max_thrust_efficiency_g_w": 18.03,
+        "powertrain_unit_mass_kg": 0.329,
+        "unit_price_cny": 1999,
+        "set_price_cny": 7996,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "T-MOTOR Official Store",
+        "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1999,
+        "display_set_price_cny": 7996,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR FLAME 25A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 29X9.9CF(3PCS)",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-15C-16000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 16000,
+        "selected_c": 15,
+        "required_c": 3.9,
+        "energy_wh": 355.2,
+        "estimated_mass_kg": 1.95
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 51430.99,
+        "price_breakdown": {
+          "motor_set_cny": 7996,
+          "esc_set_cny": 440,
+          "propeller_set_cny": 19113.44,
+          "battery_cny": 1023.33,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 6.67,
+        "hover_time_min": 31.3,
+        "payload_margin_kg": 2.3,
+        "max_forward_speed_m_s": 8
+      },
+      "performance": {
+        "hover_total_current_a": 26.05,
+        "hover_current_per_motor_a": 6.36,
+        "thrust_weight_ratio": 2,
+        "hover_efficiency_g_w": 11.85
+      },
+      "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 29X9.9CF(3PCS)|16000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 30.84,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "daac8ca08584af31ced713ced9963fbb277120b769cfa2378ca4f81e73ca5410",
+      "elapsed_sec": 0.14139689999865368,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 43.1
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 30.84,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "daac8ca08584af31ced713ced9963fbb277120b769cfa2378ca4f81e73ca5410",
+      "elapsed_sec": 0.14139689999865368,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 43.1
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "05115fc764edab56e04a873236bc12d0348fca4dc9669da7630cf33787cab4fb",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.776531599985901
+  },
+  {
+    "case_id": "T18_explicit",
+    "group_id": "T18",
+    "variant": "explicit",
+    "arm": "llm_confirm",
+    "input": {
+      "airframe": "quad",
+      "mass_kg": 2.275,
+      "mass_basis": "payload",
+      "endurance_min": 24,
+      "endurance_basis": "hover",
+      "altitude_m": 500,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "65384d50bff461857ae864dfe525ba6e",
+      "full_match": true,
+      "endurance_ratio": 1.3050115902564,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "U8 PRO KV100",
+        "kv": 100,
+        "voltage_s": 6,
+        "max_current_a": 15,
+        "single_max_thrust_kg": 3.47,
+        "max_thrust_efficiency_g_w": 18.03,
+        "powertrain_unit_mass_kg": 0.329,
+        "unit_price_cny": 1999,
+        "set_price_cny": 7996,
+        "price_known": true,
+        "sale_status": "available",
+        "price_source_name": "T-MOTOR Official Store",
+        "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+        "price_kind": "observed",
+        "display_unit_price_cny": 1999,
+        "display_set_price_cny": 7996,
+        "prediction": null
+      },
+      "esc": {
+        "model": "T-MOTOR FLAME 25A"
+      },
+      "propeller": {
+        "model": "T-MOTOR 29X9.9CF(3PCS)",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-15C-16000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 16000,
+        "selected_c": 15,
+        "required_c": 3.9,
+        "energy_wh": 355.2,
+        "estimated_mass_kg": 1.95
+      },
+      "aircraft": {
+        "frame_mm": 1300,
+        "estimated_price_cny": 51430.99,
+        "price_breakdown": {
+          "motor_set_cny": 7996,
+          "esc_set_cny": 440,
+          "propeller_set_cny": 19113.44,
+          "battery_cny": 1023.33,
+          "size_factor": 1.8,
+          "motor_price_kind": "observed",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 6.67,
+        "hover_time_min": 31.3,
+        "payload_margin_kg": 2.3,
+        "max_forward_speed_m_s": 8
+      },
+      "performance": {
+        "hover_total_current_a": 26.05,
+        "hover_current_per_motor_a": 6.36,
+        "thrust_weight_ratio": 2,
+        "hover_efficiency_g_w": 11.85
+      },
+      "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 29X9.9CF(3PCS)|16000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 30.84,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "daac8ca08584af31ced713ced9963fbb277120b769cfa2378ca4f81e73ca5410",
+      "elapsed_sec": 0.14139689999865368,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 43.1
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 30.84,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "b6840e3655515e5e2a622293408b083a4b37e143f156049423d61707cdbc22f8",
+      "elapsed_sec": 0.15070439997361973,
+      "message": null,
+      "thrust_ratio": 1.98,
+      "current_usage_pct": 43.1
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "05115fc764edab56e04a873236bc12d0348fca4dc9669da7630cf33787cab4fb",
+    "engine_error": null,
+    "engine_elapsed_sec": 12.776531599985901
+  }
+]

@@ -1,0 +1,494 @@
+[
+  {
+    "group": "T01",
+    "model": "FlyEval",
+    "choice": {
+      "battery_type": "lipo",
+      "battery_capacity_mah": 3800,
+      "frame_mm": 580
+    },
+    "validation": {
+      "hover": 21.74,
+      "throttle": 58.9,
+      "current_usage": 13,
+      "thrust_ratio": 3.85,
+      "all_up": 2.2,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "QUAD",
+        "brand": "DJI",
+        "model": "E800-3510 KV350",
+        "voltage": 6,
+        "prop": "DJI 13x4.5",
+        "battery_type": "lipo",
+        "battery_capacity": 3800,
+        "frame_size_mm": 580,
+        "weight_mode": 0,
+        "weight": 2.2,
+        "altitude": 50.0,
+        "temperature": 24.7,
+        "aux_current": 0.6
+      }
+    },
+    "candidate": {
+      "uid": "b36658f831859891a8a9095c4e346deb",
+      "full_match": true,
+      "endurance_ratio": 0.98830859225629,
+      "motor": {
+        "brand": "DJI",
+        "model": "E800-3510 KV350",
+        "kv": 350,
+        "voltage_s": 6,
+        "max_current_a": 16,
+        "single_max_thrust_kg": 2.11,
+        "max_thrust_efficiency_g_w": 6,
+        "powertrain_unit_mass_kg": 0.18,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 393.7,
+        "display_set_price_cny": 1574.8,
+        "prediction": {
+          "unit_price_cny": 393.7,
+          "set_price_cny": 1574.8,
+          "reference_lower_cny": 264.13,
+          "reference_upper_cny": 586.58,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "DJI E800-20A"
+      },
+      "propeller": {
+        "model": "DJI 13x4.5",
+        "diameter_inch": 13
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-3800mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 3800,
+        "selected_c": 25,
+        "required_c": 19.6,
+        "energy_wh": 84.4,
+        "estimated_mass_kg": 0.46
+      },
+      "aircraft": {
+        "frame_mm": 580,
+        "estimated_price_cny": 4055.09,
+        "price_breakdown": {
+          "motor_set_cny": 1574.8,
+          "esc_set_cny": 438.52,
+          "propeller_set_cny": 256.56,
+          "battery_cny": 433.51,
+          "size_factor": 1.5,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "predicted",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 2.2,
+        "hover_time_min": 21.7,
+        "hover_throttle_pct": 58.9,
+        "payload_margin_kg": 0.6,
+        "max_forward_speed_m_s": 18.1
+      },
+      "performance": {
+        "hover_total_current_a": 8.91,
+        "hover_current_per_motor_a": 2.08,
+        "thrust_weight_ratio": 3.85,
+        "hover_efficiency_g_w": 11.43
+      },
+      "combo": "DJI|E800-3510 KV350|6|DJI 13x4.5|3800|lipo"
+    }
+  },
+  {
+    "group": "T02",
+    "model": "FlyEval",
+    "choice": {
+      "battery_type": "lipo",
+      "battery_capacity_mah": 369000,
+      "frame_mm": 3600
+    },
+    "validation": {
+      "hover": 39.63,
+      "throttle": 80,
+      "current_usage": 32.8,
+      "thrust_ratio": 2,
+      "all_up": 261.89,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": true,
+      "input": {
+        "action": "calculate",
+        "frame": "HEXA",
+        "brand": "HobbyWing",
+        "model": "M13842 HighProt KV34",
+        "voltage": 25,
+        "prop": "58X24",
+        "battery_type": "lipo",
+        "battery_capacity": 369000,
+        "frame_size_mm": 3600,
+        "weight_mode": 1,
+        "weight": 2.625,
+        "altitude": 200.0,
+        "temperature": 23.8,
+        "aux_current": 0.6
+      }
+    },
+    "candidate": {
+      "uid": "98f1efb7a8202d82c42e16d335cd7633",
+      "full_match": true,
+      "endurance_ratio": 1.6512703928313,
+      "motor": {
+        "brand": "HobbyWing",
+        "model": "M13842 HighProt KV34",
+        "kv": 34,
+        "voltage_s": 25,
+        "max_current_a": 241,
+        "single_max_thrust_kg": 87.33,
+        "max_thrust_efficiency_g_w": 13.5,
+        "powertrain_unit_mass_kg": 4.75,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 455.62,
+        "display_set_price_cny": 2733.72,
+        "prediction": {
+          "unit_price_cny": 455.62,
+          "set_price_cny": 2733.72,
+          "reference_lower_cny": 305.73,
+          "reference_upper_cny": 678.76,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "Hobbywing Xrotor Pro HV 100A"
+      },
+      "propeller": {
+        "model": "58X24",
+        "diameter_inch": 58
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 25S-92.5V-15C-369000mAh",
+        "cells": 25,
+        "nominal_voltage_v": 92.5,
+        "capacity_mah": 369000,
+        "selected_c": 15,
+        "required_c": 3.4,
+        "energy_wh": 34132.5,
+        "estimated_mass_kg": 187.44
+      },
+      "aircraft": {
+        "frame_mm": 3600,
+        "estimated_price_cny": 36389.16,
+        "price_breakdown": {
+          "motor_set_cny": 2733.72,
+          "esc_set_cny": 2928,
+          "propeller_set_cny": 4554.48,
+          "battery_cny": 10000,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 261.9,
+        "hover_time_min": 39.6,
+        "hover_throttle_pct": 80,
+        "payload_margin_kg": 2.6,
+        "max_forward_speed_m_s": 18.8
+      },
+      "performance": {
+        "hover_total_current_a": 474.86,
+        "hover_current_per_motor_a": 79.04,
+        "thrust_weight_ratio": 2,
+        "hover_efficiency_g_w": 6.13
+      },
+      "combo": "HobbyWing|M13842 HighProt KV34|25|58X24|369000|lipo"
+    }
+  },
+  {
+    "group": "T05",
+    "model": "FlyEval",
+    "choice": {
+      "battery_type": "liion",
+      "battery_capacity_mah": 13000,
+      "frame_mm": 750
+    },
+    "validation": {
+      "hover": 25.9,
+      "throttle": 79.1,
+      "current_usage": 39.6,
+      "thrust_ratio": 2.09,
+      "all_up": 4.5,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": true,
+      "input": {
+        "action": "calculate",
+        "frame": "QUAD",
+        "brand": "HobbyWing",
+        "model": "M4006 HighProt KV330",
+        "voltage": 6,
+        "prop": "MP 17X5.8",
+        "battery_type": "liion",
+        "battery_capacity": 13000,
+        "frame_size_mm": 750,
+        "weight_mode": 0,
+        "weight": 4.5,
+        "altitude": 100.0,
+        "temperature": 24.4,
+        "aux_current": 0.6
+      }
+    },
+    "candidate": {
+      "uid": "8372d9c2fd97c56878ad6893bfcf7d97",
+      "full_match": true,
+      "endurance_ratio": 1.035977062964,
+      "motor": {
+        "brand": "HobbyWing",
+        "model": "M4006 HighProt KV330",
+        "kv": 330,
+        "voltage_s": 6,
+        "max_current_a": 15.8,
+        "single_max_thrust_kg": 2.35,
+        "max_thrust_efficiency_g_w": 16,
+        "powertrain_unit_mass_kg": 0.13,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 394.73,
+        "display_set_price_cny": 1578.92,
+        "prediction": {
+          "unit_price_cny": 394.73,
+          "set_price_cny": 1578.92,
+          "reference_lower_cny": 264.83,
+          "reference_upper_cny": 588.12,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "Hobbywing XRotor 40A"
+      },
+      "propeller": {
+        "model": "MP 17X5.8",
+        "diameter_inch": 17
+      },
+      "battery": {
+        "type": "liion",
+        "label": "Li-ion 6S-21.6V-10.7C-13000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 21.6,
+        "capacity_mah": 13000,
+        "selected_c": 10.7,
+        "required_c": 5.5,
+        "energy_wh": 280.8,
+        "estimated_mass_kg": 1.22
+      },
+      "aircraft": {
+        "frame_mm": 750,
+        "estimated_price_cny": 5158.66,
+        "price_breakdown": {
+          "motor_set_cny": 1578.92,
+          "esc_set_cny": 260,
+          "propeller_set_cny": 447.44,
+          "battery_cny": 840.1,
+          "size_factor": 1.65,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile:LiPo-proxy"
+        },
+        "total_weight_kg": 4.5,
+        "hover_time_min": 25.9,
+        "hover_throttle_pct": 79.1,
+        "payload_margin_kg": 2,
+        "max_forward_speed_m_s": 10.9
+      },
+      "performance": {
+        "hover_total_current_a": 25.6,
+        "hover_current_per_motor_a": 6.25,
+        "thrust_weight_ratio": 2.09,
+        "hover_efficiency_g_w": 8.14
+      },
+      "combo": "HobbyWing|M4006 HighProt KV330|6|MP 17X5.8|13000|liion"
+    }
+  },
+  {
+    "group": "T06",
+    "model": "FlyEval",
+    "choice": {
+      "battery_type": "lipo",
+      "battery_capacity_mah": 41000,
+      "frame_mm": 1100
+    },
+    "validation": {
+      "hover": 17.93,
+      "throttle": 79.8,
+      "current_usage": 43,
+      "thrust_ratio": 2.05,
+      "all_up": 15.3,
+      "budget_ok": true,
+      "warnings": [],
+      "pass_strict": false,
+      "input": {
+        "action": "calculate",
+        "frame": "HEXA",
+        "brand": "HobbyWing",
+        "model": "M5208 Light KV380",
+        "voltage": 6,
+        "prop": "MP 18X6.1",
+        "battery_type": "lipo",
+        "battery_capacity": 41000,
+        "frame_size_mm": 1100,
+        "weight_mode": 1,
+        "weight": 6.3,
+        "altitude": 400.0,
+        "temperature": 22.6,
+        "aux_current": 0.6
+      }
+    },
+    "candidate": {
+      "uid": "080d2ac7ddd9eedbed66dbef35c9cbdd",
+      "full_match": true,
+      "endurance_ratio": 0.99096940769121,
+      "motor": {
+        "brand": "HobbyWing",
+        "model": "M5208 Light KV380",
+        "kv": 380,
+        "voltage_s": 6,
+        "max_current_a": 45,
+        "single_max_thrust_kg": 5.23,
+        "max_thrust_efficiency_g_w": 11.4,
+        "powertrain_unit_mass_kg": 0.246,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 394.24,
+        "display_set_price_cny": 2365.44,
+        "prediction": {
+          "unit_price_cny": 394.24,
+          "set_price_cny": 2365.44,
+          "reference_lower_cny": 264.5,
+          "reference_upper_cny": 587.39,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 0,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "Hobbywing Platinum 60A PRO"
+      },
+      "propeller": {
+        "model": "MP 18X6.1",
+        "diameter_inch": 18
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 6S-22.2V-25C-41000mAh",
+        "cells": 6,
+        "nominal_voltage_v": 22.2,
+        "capacity_mah": 41000,
+        "selected_c": 25,
+        "required_c": 7.5,
+        "energy_wh": 910.2,
+        "estimated_mass_kg": 5
+      },
+      "aircraft": {
+        "frame_mm": 1100,
+        "estimated_price_cny": 13585.61,
+        "price_breakdown": {
+          "motor_set_cny": 2365.44,
+          "esc_set_cny": 2208,
+          "propeller_set_cny": 455.46,
+          "battery_cny": 2518.66,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 15.35,
+        "hover_time_min": 17.8,
+        "hover_throttle_pct": 80,
+        "payload_margin_kg": 6.3,
+        "max_forward_speed_m_s": 14.7
+      },
+      "performance": {
+        "hover_total_current_a": 117.23,
+        "hover_current_per_motor_a": 19.44,
+        "thrust_weight_ratio": 2.04,
+        "hover_efficiency_g_w": 6.06
+      },
+      "combo": "HobbyWing|M5208 Light KV380|6|MP 18X6.1|41000|lipo"
+    }
+  }
+]

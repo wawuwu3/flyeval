@@ -1,0 +1,100 @@
+{
+  "case_id": "DB50-024",
+  "prompt": "请为“应急通信设备投送”设计一架八旋翼无人机，用途为货运运输。包含电池和任务设备的整机起飞总重为25.0kg，目标悬停时间为20分钟，起飞地海拔600米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "8:1",
+    "weight_sign": 0,
+    "total_weight": 25,
+    "hover_time": 20,
+    "altitude": 600,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 6,
+    "battery_type": "lipo",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "medium",
+      "payload": "high",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "low",
+      "cost_effectiveness": "off"
+    },
+    "reasoning_brief": "按应急通信设备货运投送任务，采用八旋翼、整机起飞总重25kg、悬停20min、起飞海拔600m、普通开放机架与一般气动外形及LiPo电池；未提供任务距离和离地飞行高度，故置空。"
+  },
+  "candidate": {
+    "uid": "a874b97b3fcfc9e0b709084362b66522",
+    "full_match": true,
+    "endurance_ratio": 1.0068764000269,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 lite KV190",
+      "kv": 190,
+      "voltage_s": 6,
+      "max_current_a": 43.7,
+      "single_max_thrust_kg": 7.02,
+      "max_thrust_efficiency_g_w": 13.98,
+      "powertrain_unit_mass_kg": 0.377,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "T-MOTOR G29X9.5CF",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 6S-22.2V-25C-55000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 22.2,
+      "capacity_mah": 55000,
+      "selected_c": 25,
+      "required_c": 7.2,
+      "energy_wh": 1221,
+      "estimated_mass_kg": 6.71
+    },
+    "aircraft": {
+      "frame_mm": 2300,
+      "total_weight_kg": 25,
+      "hover_time_min": 20.1,
+      "payload_margin_kg": 11.1,
+      "max_forward_speed_m_s": 9.5
+    },
+    "performance": {
+      "hover_total_current_a": 139.29,
+      "hover_current_per_motor_a": 17.34,
+      "thrust_weight_ratio": 2.16,
+      "hover_efficiency_g_w": 8.31
+    },
+    "combo": "T-MOTOR|U8 lite KV190|6|T-MOTOR G29X9.5CF|55000|lipo"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "8:1,0,25,20,600,6,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 19.8,
+    "thrust_ratio": 2.13,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 55000
+  },
+  "elapsed_sec": 16.47
+}

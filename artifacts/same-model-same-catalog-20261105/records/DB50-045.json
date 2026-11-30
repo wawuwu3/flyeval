@@ -1,0 +1,1158 @@
+{
+  "case_id": "DB50-045",
+  "domain": "工业维护",
+  "gold_task": {
+    "case_id": "DB50-045",
+    "domain": "工业维护",
+    "scenario": "近海平台设备巡检",
+    "airframe": "8:1",
+    "allup_weight_kg": "28.0",
+    "hover_min": "25",
+    "altitude_m": "10",
+    "battery_type": "lipo",
+    "purpose_index": "7"
+  },
+  "shared_requirements": {
+    "copter_type": "8:1",
+    "weight_sign": 0,
+    "total_weight": 28.0,
+    "total_weight_min": 26.0,
+    "total_weight_max": 32.0,
+    "hover_time": 25,
+    "altitude": 10,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 7,
+    "battery_type": "lipo",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "high",
+      "payload": "medium",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "medium",
+      "cost_effectiveness": "off"
+    },
+    "flight_distance_km": null,
+    "flight_distance_kind": "unspecified",
+    "flight_height_m": null,
+    "reasoning_brief": "按用户明确的八旋翼、含电池与任务设备的整机起飞总重28kg、悬停25min、起飞海拔10m、普通开放机架和LiPo电池建模；未给任务航距与离地高度，保持null。",
+    "configuration": {
+      "motor": "8× 8318 100KV 无刷电机（估计，按28kg八旋翼约2:1推重比选型）",
+      "propeller": "8× 28×9.2 碳纤维折叠桨（估计）",
+      "esc": "8× 80A 12S 无刷电调（估计）",
+      "battery": "12S 36Ah LiPo（约44.4V、1.60kWh；可双6S 18000mAh串联），悬停25min为估计，需实测修正",
+      "frame": "碳纤维折叠开放八轴机架，轴距约1800mm，最大起飞重量≥32kg（估计）",
+      "performance_note": "悬停25min、推重比约2:1、配置匹配均为估计值，需按实机效率与任务设备功耗复核"
+    }
+  },
+  "parser_valid": true,
+  "parser_model": "deepseek-flash",
+  "parser_elapsed_sec": 26.729,
+  "flyeval": {
+    "selector_key": "8:1,0,28.0,25,10,7,0,9",
+    "engine": {
+      "success": true,
+      "warning": "",
+      "mission": {
+        "axes": 8,
+        "props_per_axis": 1,
+        "weight_mode": 0,
+        "total_weight": 28,
+        "hover_time": 25,
+        "altitude": 10,
+        "design_purpose": 7,
+        "battery_type": 0,
+        "data_select": 9,
+        "aero_shape": "2",
+        "aero_coef": 2.4,
+        "battery_type_key": "lipo"
+      },
+      "preference": {
+        "profile": "inspection",
+        "source": "profile",
+        "ranking": "weighted",
+        "weights": {
+          "endurance": 0.28,
+          "payload": 0.1,
+          "efficiency": 0.15,
+          "current_margin": 0.2,
+          "thrust_margin": 0.15,
+          "lightweight": 0.1,
+          "voltage_conservative": 0,
+          "speed": 0.02,
+          "cost_effectiveness": 0
+        }
+      },
+      "search": {
+        "exhaustive": false,
+        "fetched_count": 100,
+        "evaluated_count": 100
+      },
+      "candidates": [
+        {
+          "uid": "d4863dd6d1726947c4fb83b910919555",
+          "full_match": true,
+          "endurance_ratio": 1.0125613532525,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 lite L KV95",
+            "kv": 95,
+            "voltage_s": 13,
+            "max_current_a": 38,
+            "single_max_thrust_kg": 8.67,
+            "max_thrust_efficiency_g_w": 13.89,
+            "powertrain_unit_mass_kg": 0.28,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR AIR 40A"
+          },
+          "propeller": {
+            "model": "G29X9.5",
+            "diameter_inch": 29
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 13S-48.1V-20C-38000mAh",
+            "cells": 13,
+            "nominal_voltage_v": 48.1,
+            "capacity_mah": 38000,
+            "selected_c": 20,
+            "required_c": 6.4,
+            "energy_wh": 1827.8,
+            "estimated_mass_kg": 10.04
+          },
+          "aircraft": {
+            "frame_mm": 2300,
+            "total_weight_kg": 28,
+            "hover_time_min": 25.3,
+            "payload_margin_kg": 11.1,
+            "max_forward_speed_m_s": 11.3
+          },
+          "performance": {
+            "hover_total_current_a": 76.56,
+            "hover_current_per_motor_a": 9.49,
+            "thrust_weight_ratio": 2.38,
+            "hover_efficiency_g_w": 7.81
+          },
+          "combo": "T-MOTOR|U8 lite L KV95|13|G29X9.5|38000|lipo"
+        },
+        {
+          "uid": "a874b97b3fcfc9e0b709084362b66522",
+          "full_match": true,
+          "endurance_ratio": 0.99789179840341,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 lite KV190",
+            "kv": 190,
+            "voltage_s": 6,
+            "max_current_a": 43.7,
+            "single_max_thrust_kg": 7.42,
+            "max_thrust_efficiency_g_w": 13.98,
+            "powertrain_unit_mass_kg": 0.377,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR AIR 40A"
+          },
+          "propeller": {
+            "model": "T-MOTOR G29X9.5CF",
+            "diameter_inch": 29
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 6S-22.2V-20C-74000mAh",
+            "cells": 6,
+            "nominal_voltage_v": 22.2,
+            "capacity_mah": 74000,
+            "selected_c": 20,
+            "required_c": 5.3,
+            "energy_wh": 1642.8,
+            "estimated_mass_kg": 9.02
+          },
+          "aircraft": {
+            "frame_mm": 2300,
+            "total_weight_kg": 28,
+            "hover_time_min": 24.9,
+            "payload_margin_kg": 11.3,
+            "max_forward_speed_m_s": 9.2
+          },
+          "performance": {
+            "hover_total_current_a": 151.28,
+            "hover_current_per_motor_a": 18.83,
+            "thrust_weight_ratio": 2.03,
+            "hover_efficiency_g_w": 8.57
+          },
+          "combo": "T-MOTOR|U8 lite KV190|6|T-MOTOR G29X9.5CF|74000|lipo"
+        },
+        {
+          "uid": "367af8eba634324cc9eb09ba7f980219",
+          "full_match": true,
+          "endurance_ratio": 1.0023022533614,
+          "motor": {
+            "brand": "Xoar",
+            "model": "TA6015 KV250",
+            "kv": 250,
+            "voltage_s": 6,
+            "max_current_a": 49,
+            "single_max_thrust_kg": 7.31,
+            "max_thrust_efficiency_g_w": 18.1,
+            "powertrain_unit_mass_kg": 0.381,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR AIR 40A"
+          },
+          "propeller": {
+            "model": "Xoar PJP-T-L 26X9.2",
+            "diameter_inch": 26
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 6S-22.2V-20C-76000mAh",
+            "cells": 6,
+            "nominal_voltage_v": 22.2,
+            "capacity_mah": 76000,
+            "selected_c": 20,
+            "required_c": 5.9,
+            "energy_wh": 1687.2,
+            "estimated_mass_kg": 9.27
+          },
+          "aircraft": {
+            "frame_mm": 2100,
+            "total_weight_kg": 28,
+            "hover_time_min": 25.1,
+            "payload_margin_kg": 11.1,
+            "max_forward_speed_m_s": 9.9
+          },
+          "performance": {
+            "hover_total_current_a": 154.68,
+            "hover_current_per_motor_a": 19.26,
+            "thrust_weight_ratio": 2.01,
+            "hover_efficiency_g_w": 8.38
+          },
+          "combo": "Xoar|TA6015 KV250|6|Xoar PJP-T-L 26X9.2|76000|lipo"
+        },
+        {
+          "uid": "28389dcbfd33c706daf3503fb94444d8",
+          "full_match": true,
+          "endurance_ratio": 1.0010517787634,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 lite KV100",
+            "kv": 100,
+            "voltage_s": 13,
+            "max_current_a": 29.3,
+            "single_max_thrust_kg": 8.3,
+            "max_thrust_efficiency_g_w": 13.28,
+            "powertrain_unit_mass_kg": 0.329,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR AIR 40A"
+          },
+          "propeller": {
+            "model": "T-MOTOR G27X8.8CF",
+            "diameter_inch": 27
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 13S-48.1V-20C-38000mAh",
+            "cells": 13,
+            "nominal_voltage_v": 48.1,
+            "capacity_mah": 38000,
+            "selected_c": 20,
+            "required_c": 6.2,
+            "energy_wh": 1827.8,
+            "estimated_mass_kg": 10.04
+          },
+          "aircraft": {
+            "frame_mm": 2200,
+            "total_weight_kg": 28,
+            "hover_time_min": 25,
+            "payload_margin_kg": 10.7,
+            "max_forward_speed_m_s": 11.3
+          },
+          "performance": {
+            "hover_total_current_a": 77.44,
+            "hover_current_per_motor_a": 9.6,
+            "thrust_weight_ratio": 2.28,
+            "hover_efficiency_g_w": 7.73
+          },
+          "combo": "T-MOTOR|U8 lite KV100|13|T-MOTOR G27X8.8CF|38000|lipo"
+        },
+        {
+          "uid": "e152844ef669e99642f38caf30028fdb",
+          "full_match": true,
+          "endurance_ratio": 0.98569861963889,
+          "motor": {
+            "brand": "HobbyWing",
+            "model": "M8108 UL Light KV85",
+            "kv": 85,
+            "voltage_s": 12,
+            "max_current_a": 20.8,
+            "single_max_thrust_kg": 7.36,
+            "max_thrust_efficiency_g_w": 17.1,
+            "powertrain_unit_mass_kg": 0.424,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "Hobbywing Xrotor Pro HV 80A"
+          },
+          "propeller": {
+            "model": "ML 30X9.8",
+            "diameter_inch": 30
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 12S-44.4V-20C-34000mAh",
+            "cells": 12,
+            "nominal_voltage_v": 44.4,
+            "capacity_mah": 34000,
+            "selected_c": 20,
+            "required_c": 5.5,
+            "energy_wh": 1509.6,
+            "estimated_mass_kg": 8.29
+          },
+          "aircraft": {
+            "frame_mm": 2400,
+            "total_weight_kg": 28,
+            "hover_time_min": 24.6,
+            "payload_margin_kg": 11.7,
+            "max_forward_speed_m_s": 9.4
+          },
+          "performance": {
+            "hover_total_current_a": 70.37,
+            "hover_current_per_motor_a": 8.72,
+            "thrust_weight_ratio": 2.1,
+            "hover_efficiency_g_w": 9.21
+          },
+          "combo": "HobbyWing|M8108 UL Light KV85|12|ML 30X9.8|34000|lipo"
+        },
+        {
+          "uid": "1be0b32adc39aebc939c7e0674efa52b",
+          "full_match": true,
+          "endurance_ratio": 1.0134791848728,
+          "motor": {
+            "brand": "HobbyWing",
+            "model": "M8108 UL Light KV100",
+            "kv": 100,
+            "voltage_s": 12,
+            "max_current_a": 33.8,
+            "single_max_thrust_kg": 9.32,
+            "max_thrust_efficiency_g_w": 14.5,
+            "powertrain_unit_mass_kg": 0.449,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "Hobbywing Xrotor Pro HV 80A"
+          },
+          "propeller": {
+            "model": "GP 29X9.5",
+            "diameter_inch": 29
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 12S-44.4V-25C-36000mAh",
+            "cells": 12,
+            "nominal_voltage_v": 44.4,
+            "capacity_mah": 36000,
+            "selected_c": 25,
+            "required_c": 8.5,
+            "energy_wh": 1598.4,
+            "estimated_mass_kg": 8.78
+          },
+          "aircraft": {
+            "frame_mm": 2300,
+            "total_weight_kg": 28,
+            "hover_time_min": 25.3,
+            "payload_margin_kg": 11,
+            "max_forward_speed_m_s": 12.3
+          },
+          "performance": {
+            "hover_total_current_a": 72.46,
+            "hover_current_per_motor_a": 8.98,
+            "thrust_weight_ratio": 2.66,
+            "hover_efficiency_g_w": 8.94
+          },
+          "combo": "HobbyWing|M8108 UL Light KV100|12|GP 29X9.5|36000|lipo"
+        },
+        {
+          "uid": "8bea695caa193f4ef8dfe6a92b2eaecf",
+          "full_match": true,
+          "endurance_ratio": 0.99855656155592,
+          "motor": {
+            "brand": "HobbyWing",
+            "model": "M8108 HP KV85",
+            "kv": 85,
+            "voltage_s": 12,
+            "max_current_a": 27.2,
+            "single_max_thrust_kg": 7.19,
+            "max_thrust_efficiency_g_w": 15.1,
+            "powertrain_unit_mass_kg": 0.481,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "Hobbywing Xrotor Pro HV 80A"
+          },
+          "propeller": {
+            "model": "GP 29X9.5",
+            "diameter_inch": 29
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 12S-44.4V-20C-37000mAh",
+            "cells": 12,
+            "nominal_voltage_v": 44.4,
+            "capacity_mah": 37000,
+            "selected_c": 20,
+            "required_c": 5,
+            "energy_wh": 1642.8,
+            "estimated_mass_kg": 9.02
+          },
+          "aircraft": {
+            "frame_mm": 2300,
+            "total_weight_kg": 28,
+            "hover_time_min": 25,
+            "payload_margin_kg": 10.5,
+            "max_forward_speed_m_s": 9.5
+          },
+          "performance": {
+            "hover_total_current_a": 75.59,
+            "hover_current_per_motor_a": 9.37,
+            "thrust_weight_ratio": 2.05,
+            "hover_efficiency_g_w": 8.57
+          },
+          "combo": "HobbyWing|M8108 HP KV85|12|GP 29X9.5|37000|lipo"
+        },
+        {
+          "uid": "7231e916b75c8d005c8632b7b748d8bf",
+          "full_match": true,
+          "endurance_ratio": 0.99206534395126,
+          "motor": {
+            "brand": "Xoar",
+            "model": "TA8015 KV100",
+            "kv": 100,
+            "voltage_s": 13,
+            "max_current_a": 48,
+            "single_max_thrust_kg": 12.75,
+            "max_thrust_efficiency_g_w": 18.97,
+            "powertrain_unit_mass_kg": 0.543,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR AIR 40A"
+          },
+          "propeller": {
+            "model": "Xoar PJP-T-L 29X9.5",
+            "diameter_inch": 29
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 13S-48.1V-25C-27000mAh",
+            "cells": 13,
+            "nominal_voltage_v": 48.1,
+            "capacity_mah": 27000,
+            "selected_c": 25,
+            "required_c": 17,
+            "energy_wh": 1298.7,
+            "estimated_mass_kg": 7.13
+          },
+          "aircraft": {
+            "frame_mm": 2300,
+            "total_weight_kg": 28,
+            "hover_time_min": 24.8,
+            "payload_margin_kg": 11.8,
+            "max_forward_speed_m_s": 15.5
+          },
+          "performance": {
+            "hover_total_current_a": 55.52,
+            "hover_current_per_motor_a": 6.87,
+            "thrust_weight_ratio": 3.5,
+            "hover_efficiency_g_w": 10.78
+          },
+          "combo": "Xoar|TA8015 KV100|13|Xoar PJP-T-L 29X9.5|27000|lipo"
+        },
+        {
+          "uid": "8dd7449144c8cb96704a02c7f066d466",
+          "full_match": true,
+          "endurance_ratio": 1.0035879757111,
+          "motor": {
+            "brand": "SunnySky",
+            "model": "M8 KV100",
+            "kv": 100,
+            "voltage_s": 14,
+            "max_current_a": 25,
+            "single_max_thrust_kg": 8.45,
+            "max_thrust_efficiency_g_w": 20,
+            "powertrain_unit_mass_kg": 0.431,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "Hobbywing Xrotor Pro HV 80A"
+          },
+          "propeller": {
+            "model": "28X9.2",
+            "diameter_inch": 28
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 14S-51.8V-25C-38000mAh",
+            "cells": 14,
+            "nominal_voltage_v": 51.8,
+            "capacity_mah": 38000,
+            "selected_c": 25,
+            "required_c": 7.1,
+            "energy_wh": 1968.4,
+            "estimated_mass_kg": 10.81
+          },
+          "aircraft": {
+            "frame_mm": 2300,
+            "total_weight_kg": 28,
+            "hover_time_min": 25.1,
+            "payload_margin_kg": 9.1,
+            "max_forward_speed_m_s": 11.6
+          },
+          "performance": {
+            "hover_total_current_a": 77.24,
+            "hover_current_per_motor_a": 9.58,
+            "thrust_weight_ratio": 2.42,
+            "hover_efficiency_g_w": 7.19
+          },
+          "combo": "SunnySky|M8 KV100|14|28X9.2|38000|lipo"
+        },
+        {
+          "uid": "67fdbaa2b9944641f66d0aba4a7d4e62",
+          "full_match": true,
+          "endurance_ratio": 1.0059958380433,
+          "motor": {
+            "brand": "SunnySky",
+            "model": "M8 KV100",
+            "kv": 100,
+            "voltage_s": 14,
+            "max_current_a": 25,
+            "single_max_thrust_kg": 7.23,
+            "max_thrust_efficiency_g_w": 16.67,
+            "powertrain_unit_mass_kg": 0.394,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "Hobbywing Xrotor Pro HV 80A"
+          },
+          "propeller": {
+            "model": "26X8.5",
+            "diameter_inch": 26
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 14S-51.8V-20C-40000mAh",
+            "cells": 14,
+            "nominal_voltage_v": 51.8,
+            "capacity_mah": 40000,
+            "selected_c": 20,
+            "required_c": 5,
+            "energy_wh": 2072,
+            "estimated_mass_kg": 11.38
+          },
+          "aircraft": {
+            "frame_mm": 2100,
+            "total_weight_kg": 28,
+            "hover_time_min": 25.1,
+            "payload_margin_kg": 8.8,
+            "max_forward_speed_m_s": 10.9
+          },
+          "performance": {
+            "hover_total_current_a": 81.11,
+            "hover_current_per_motor_a": 10.06,
+            "thrust_weight_ratio": 2.07,
+            "hover_efficiency_g_w": 6.85
+          },
+          "combo": "SunnySky|M8 KV100|14|26X8.5|40000|lipo"
+        },
+        {
+          "uid": "16bb7ddc64a6761cf950352a700047a8",
+          "full_match": true,
+          "endurance_ratio": 1.0035879757111,
+          "motor": {
+            "brand": "SunnySky",
+            "model": "M8 Pro KV100",
+            "kv": 100,
+            "voltage_s": 14,
+            "max_current_a": 25,
+            "single_max_thrust_kg": 8.45,
+            "max_thrust_efficiency_g_w": 20,
+            "powertrain_unit_mass_kg": 0.448,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "Hobbywing Xrotor Pro HV 80A"
+          },
+          "propeller": {
+            "model": "28X9.2",
+            "diameter_inch": 28
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 14S-51.8V-25C-38000mAh",
+            "cells": 14,
+            "nominal_voltage_v": 51.8,
+            "capacity_mah": 38000,
+            "selected_c": 25,
+            "required_c": 7.1,
+            "energy_wh": 1968.4,
+            "estimated_mass_kg": 10.81
+          },
+          "aircraft": {
+            "frame_mm": 2300,
+            "total_weight_kg": 28,
+            "hover_time_min": 25.1,
+            "payload_margin_kg": 8.9,
+            "max_forward_speed_m_s": 11.6
+          },
+          "performance": {
+            "hover_total_current_a": 77.24,
+            "hover_current_per_motor_a": 9.58,
+            "thrust_weight_ratio": 2.42,
+            "hover_efficiency_g_w": 7.19
+          },
+          "combo": "SunnySky|M8 Pro KV100|14|28X9.2|38000|lipo"
+        },
+        {
+          "uid": "f59826e84881c67f18b17ab1859c8c43",
+          "full_match": true,
+          "endurance_ratio": 1.0092625330204,
+          "motor": {
+            "brand": "T-MOTOR",
+            "model": "U8 II lite- KV100",
+            "kv": 100,
+            "voltage_s": 13,
+            "max_current_a": 31,
+            "single_max_thrust_kg": 8.59,
+            "max_thrust_efficiency_g_w": 12.33,
+            "powertrain_unit_mass_kg": 0.324,
+            "unit_price_cny": null,
+            "set_price_cny": null,
+            "price_known": false,
+            "sale_status": "no_price",
+            "price_source_name": "",
+            "price_source_url": "",
+            "price_kind": "unavailable",
+            "display_unit_price_cny": null,
+            "display_set_price_cny": null,
+            "prediction": null
+          },
+          "esc": {
+            "model": "T-MOTOR AIR 40A"
+          },
+          "propeller": {
+            "model": "G27X8.8",
+            "diameter_inch": 27
+          },
+          "battery": {
+            "type": "lipo",
+            "label": "LiPo 13S-48.1V-20C-39000mAh",
+            "cells": 13,
+            "nominal_voltage_v": 48.1,
+            "capacity_mah": 39000,
+            "selected_c": 20,
+            "required_c": 6.4,
+            "energy_wh": 1875.9,
+            "estimated_mass_kg": 10.3
+          },
+          "aircraft": {
+            "frame_mm": 2200,
+            "total_weight_kg": 28,
+            "hover_time_min": 25.2,
+            "payload_margin_kg": 10.5,
+            "max_forward_speed_m_s": 11.8
+          },
+          "performance": {
+            "hover_total_current_a": 78.83,
+            "hover_current_per_motor_a": 9.78,
+            "thrust_weight_ratio": 2.36,
+            "hover_efficiency_g_w": 7.59
+          },
+          "combo": "T-MOTOR|U8 II lite- KV100|13|G27X8.8|39000|lipo"
+        }
+      ]
+    },
+    "config": {
+      "brand": "T-MOTOR",
+      "model": "U8 lite L KV95",
+      "prop": "G29X9.5",
+      "cells": 13,
+      "esc": "T-MOTOR AIR 40A",
+      "battery_type": "lipo",
+      "capacity_mah": 38000,
+      "frame_mm": 2300,
+      "unit_price_cny": null
+    },
+    "selection_elapsed_sec": 2.7249446000205353,
+    "evaluation": {
+      "request": {
+        "action": "calculate",
+        "frame": "OCTO",
+        "weight_mode": 0,
+        "weight": 28.0,
+        "frame_size_mm": 2300.0,
+        "aero_shape": "2",
+        "aero_custom": 2.4,
+        "altitude": 10.0,
+        "temperature": 25,
+        "aux_current": 0.6,
+        "battery_capacity": 38000.0,
+        "battery_type": "lipo",
+        "battery_weight": "",
+        "brand": "T-MOTOR",
+        "model": "U8 lite L KV95",
+        "voltage": 13,
+        "prop": "G29X9.5"
+      },
+      "raw": {
+        "success": true,
+        "result": {
+          "hover_time_min": 25.3,
+          "motor_brand": "T-MOTOR",
+          "motor_model": "U8 lite L KV95",
+          "prop_model": "G29X9.5",
+          "esc": "T-MOTOR AIR 40A",
+          "weight_mode_label": "整机重量（含全部部件）",
+          "implicit_frame_mass_kg": null,
+          "total_weight_kg": 28,
+          "hover_current_total_a": 76.58,
+          "hover_current_single_a": 9.5,
+          "battery_voltage_v": 48.1,
+          "battery_calc_voltage_v": 46.8,
+          "voltage_ratio": 0.9,
+          "battery_type": "lipo",
+          "battery_type_label": "普通 LiPo",
+          "battery_capacity_mah": 38000,
+          "battery_cells": 13,
+          "usable_ratio_pct": 85,
+          "thrust_ratio": 2.38,
+          "current_usage_pct": 25,
+          "hover_throttle_pct": 72.9,
+          "hover_eff_gw": 7.81,
+          "estimated_battery_mass_kg": 10.04,
+          "battery_mass_kg": 10.04,
+          "battery_mass_source": "按能量密度估算",
+          "battery_energy_density_whkg": 182,
+          "power_combo_mass_kg": 2.35,
+          "power_combo_factor": 1.05,
+          "power_mass_kg": 12.39,
+          "basic_info": {
+            "hover_time_min": 25.31,
+            "hover_time_bar_pct": 54.7,
+            "remaining_load_kg": 5.29,
+            "remaining_load_bar_pct": 84.1,
+            "max_altitude_km": 3.54,
+            "max_altitude_bar_pct": 54.1,
+            "range_km": 10.81,
+            "range_bar_pct": 68.4,
+            "max_speed_ms": 11.3,
+            "max_speed_bar_pct": 53.1
+          },
+          "hover_perf": {
+            "time_min": 25.31,
+            "throttle_pct": 72.9,
+            "motor_current_a": 9.5,
+            "motor_rpm": 3106,
+            "motor_power_w": 320,
+            "battery_voltage_v": 46.3,
+            "battery_current_a": 76.6,
+            "efficiency_pct": 72.2
+          },
+          "max_perf": {
+            "time_min": 8,
+            "lift_n": 652.5,
+            "motor_current_a": 30.4,
+            "motor_rpm": 4788.1,
+            "motor_power_w": 1243.9,
+            "battery_voltage_v": 53,
+            "battery_current_a": 243.6,
+            "efficiency_pct": 77.1
+          },
+          "overall_perf": {
+            "normal_time_min": 21.7,
+            "total_weight_kg": 28,
+            "remaining_load_kg": 5.29,
+            "max_altitude_km": 3.54,
+            "max_tilt_deg": 45.6,
+            "max_speed_ms": 11.3,
+            "forward_throttle_pct": 90,
+            "forward_available_thrust_kg": 40,
+            "forward_motor_current_a": 16.38,
+            "forward_battery_voltage_v": 45.93,
+            "forward_curve_source": "formula",
+            "range_km": 10.81,
+            "wind_level": 4
+          },
+          "math_model": {
+            "mass_kg": 28,
+            "g": 9.81,
+            "jxx": "3.470e+0",
+            "jyy": "3.470e+0",
+            "jzz": "4.434e+0",
+            "d_m": 1.15,
+            "ct": "3.244e-4",
+            "cm": "9.301e-6",
+            "cr": 417.84,
+            "wb": 20.65,
+            "jm": "5.13e-3",
+            "tm": 0.0025,
+            "cd": "1.757e+0",
+            "cmd": "2.407e-1"
+          },
+          "model_detail": {
+            "frame_mm": 2300,
+            "frame_mm_est": 2120,
+            "frame_mm_source": "input",
+            "aero_coef": 2.4,
+            "aero_shape_label": "一般",
+            "aero_shape_source": "preset",
+            "prop_weight_kg_est": 0.1344,
+            "motor_weight_kg_est": 0.0803,
+            "esc_weight_kg_est": 0.0653,
+            "motor_radius_m_est": 0.0227,
+            "motor_resistance_ohm_est": 0.10271,
+            "battery_pack_resistance_ohm_est": 0.00659,
+            "uavprop_points_matched": 0
+          },
+          "safety_warnings": [],
+          "notices": [
+            "未填写电池重量，系统按普通 LiPo 约 182Wh/kg 估算电池重量。",
+            "partial_curve_estimated"
+          ],
+          "warnings": [
+            "未填写电池重量，系统按普通 LiPo 约 182Wh/kg 估算电池重量。",
+            "partial_curve_estimated"
+          ]
+        }
+      },
+      "calculated": true,
+      "battery_type_match": true,
+      "hover_time_min": 25.3,
+      "precise_hover_time_min": 25.31,
+      "hover_target_met": true,
+      "safety_warnings": [],
+      "strict_pass": true,
+      "remaining_after_power_and_battery_kg": 15.61,
+      "mass_nonnegative": true,
+      "frame_mass_reserve_pass": true,
+      "strict_with_frame_reserve": true,
+      "initial_mass_metrics": {
+        "remaining_after_power_and_battery_kg": 5.57,
+        "mass_nonnegative": true,
+        "frame_mass_reserve_pass": true,
+        "strict_with_frame_reserve": true
+      }
+    }
+  },
+  "llm_catalog": {
+    "choice": {
+      "candidate_id": "C0586",
+      "battery_type": "lipo",
+      "battery_capacity_mah": 44000,
+      "frame_mm": 2100,
+      "reason": "选择 C0586：SunnySky M8 KV135 + 28X9.2 桨，9S，绑定 Hobbywing Xrotor Pro HV 80A 电调；单组电机+桨+电调 0.431kg，8 组动力质量约 3.62kg。按 28kg 总重、每桨悬停推力 3.5kg，用该行曲线 I=0.425737T^2+1.75298T-0.209026 估算单桨约 11.14A，总约 89.1A，加 0.6A 辅助电流后悬停功率约 2.91kW；25min 需约 44Ah（9S LiPo、85% 可用容量）。电池约 8.05kg，机架按总重 16% 约 4.48kg，动力+电池+机架约 16.15kg，为任务设备留约 11.85kg。最大总推力约 8×5.8=46.4kg，推重比约 1.66；悬停单桨电流约为 MaxCurrent 30A 的 37%，电流利用率满足 <=80%。28in 桨八轴取 2100mm 轴距以留桨尖间距。",
+      "uncertainties": "任务设备质量未给，需控制在约 11.8kg 内才能保持 28kg 总重；电池质量按 182.1Wh/kg 和 85% 可用容量估算，实际电芯内阻、压降、C-rate 与温度会影响续航；悬停 25min、9S 44Ah 容量、2100mm 轴距和 2.91kW 功率均为按库内曲线估算，未做实机或外部验证；近海风况、腐蚀与散热会降低安全余量；该行曲线在悬停点按二次式外推，存在误差。"
+    },
+    "catalog_match": true,
+    "config": {
+      "candidate_id": "C0586",
+      "brand": "SunnySky",
+      "model": "M8 KV135",
+      "prop": "28X9.2",
+      "cells": 9,
+      "esc": "Hobbywing Xrotor Pro HV 80A",
+      "battery_type": "lipo",
+      "capacity_mah": 44000,
+      "frame_mm": 2100,
+      "unit_price_cny": null
+    },
+    "model": "deepseek-flash",
+    "response_id": "87482a42-3700-44d1-b1d9-445953f80a0e",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "selection_elapsed_sec": 68.043,
+    "usage": {
+      "prompt_tokens": 176753,
+      "completion_tokens": 11034,
+      "total_tokens": 187787,
+      "prompt_tokens_details": {
+        "cached_tokens": 176000
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10575
+      },
+      "prompt_cache_hit_tokens": 176000,
+      "prompt_cache_miss_tokens": 753
+    },
+    "system_prompt_sha256": "e822ae212301d98a59ef7f5557068a8d1f609549224c1de69504e0c60c894923",
+    "evaluation": {
+      "request": {
+        "action": "calculate",
+        "frame": "OCTO",
+        "weight_mode": 0,
+        "weight": 28.0,
+        "frame_size_mm": 2100.0,
+        "aero_shape": "2",
+        "aero_custom": 2.4,
+        "altitude": 10.0,
+        "temperature": 25,
+        "aux_current": 0.6,
+        "battery_capacity": 44000.0,
+        "battery_type": "lipo",
+        "battery_weight": "",
+        "brand": "SunnySky",
+        "model": "M8 KV135",
+        "voltage": 9,
+        "prop": "28X9.2"
+      },
+      "raw": {
+        "success": true,
+        "result": {
+          "hover_time_min": 19.7,
+          "motor_brand": "SunnySky",
+          "motor_model": "M8 KV135",
+          "prop_model": "28X9.2",
+          "esc": "Hobbywing Xrotor Pro HV 80A",
+          "weight_mode_label": "整机重量（含全部部件）",
+          "implicit_frame_mass_kg": null,
+          "total_weight_kg": 28,
+          "hover_current_total_a": 113.67,
+          "hover_current_single_a": 14.13,
+          "battery_voltage_v": 33.3,
+          "battery_calc_voltage_v": 32.4,
+          "voltage_ratio": 0.9,
+          "battery_type": "lipo",
+          "battery_type_label": "普通 LiPo",
+          "battery_capacity_mah": 44000,
+          "battery_cells": 9,
+          "usable_ratio_pct": 85,
+          "thrust_ratio": 1.69,
+          "current_usage_pct": 47.1,
+          "hover_throttle_pct": 87.7,
+          "hover_eff_gw": 7.6,
+          "estimated_battery_mass_kg": 8.05,
+          "battery_mass_kg": 8.05,
+          "battery_mass_source": "按能量密度估算",
+          "battery_energy_density_whkg": 182,
+          "power_combo_mass_kg": 3.62,
+          "power_combo_factor": 1.05,
+          "power_mass_kg": 11.67,
+          "basic_info": {
+            "hover_time_min": 19.74,
+            "hover_time_bar_pct": 48.5,
+            "remaining_load_kg": 0,
+            "remaining_load_bar_pct": 0,
+            "max_altitude_km": 0.33,
+            "max_altitude_bar_pct": 9.8,
+            "range_km": 7.05,
+            "range_bar_pct": 58.5,
+            "max_speed_ms": 6.2,
+            "max_speed_bar_pct": 38.4
+          },
+          "hover_perf": {
+            "time_min": 19.74,
+            "throttle_pct": 87.7,
+            "motor_current_a": 14.13,
+            "motor_rpm": 3617.4,
+            "motor_power_w": 329.7,
+            "battery_voltage_v": 32,
+            "battery_current_a": 113.7,
+            "efficiency_pct": 72.6
+          },
+          "max_perf": {
+            "time_min": 10.2,
+            "lift_n": 462.8,
+            "motor_current_a": 27.4,
+            "motor_rpm": 4696.1,
+            "motor_power_w": 776.8,
+            "battery_voltage_v": 36.9,
+            "battery_current_a": 219.8,
+            "efficiency_pct": 76.6
+          },
+          "overall_perf": {
+            "normal_time_min": 19.5,
+            "total_weight_kg": 28,
+            "remaining_load_kg": 0,
+            "max_altitude_km": 0.33,
+            "max_tilt_deg": 11.9,
+            "max_speed_ms": 6.2,
+            "forward_throttle_pct": 90,
+            "forward_available_thrust_kg": 28.62,
+            "forward_motor_current_a": 14.82,
+            "forward_battery_voltage_v": 31.93,
+            "forward_curve_source": "formula",
+            "range_km": 7.05,
+            "wind_level": 2
+          },
+          "math_model": {
+            "mass_kg": 28,
+            "g": 9.81,
+            "jxx": "3.725e+0",
+            "jyy": "3.725e+0",
+            "jzz": "5.317e+0",
+            "d_m": 1.05,
+            "ct": "2.392e-4",
+            "cm": "6.065e-6",
+            "cr": 409.81,
+            "wb": 19.6,
+            "jm": "7.37e-3",
+            "tm": 0.0056,
+            "cd": "1.465e+0",
+            "cmd": "2.007e-1"
+          },
+          "model_detail": {
+            "frame_mm": 2100,
+            "frame_mm_est": 2050,
+            "frame_mm_source": "input",
+            "aero_coef": 2.4,
+            "aero_shape_label": "一般",
+            "aero_shape_source": "preset",
+            "prop_weight_kg_est": 0.2069,
+            "motor_weight_kg_est": 0.1811,
+            "esc_weight_kg_est": 0.043,
+            "motor_radius_m_est": 0.0292,
+            "motor_resistance_ohm_est": 0.07883,
+            "battery_pack_resistance_ohm_est": 0.00394,
+            "uavprop_points_matched": 0
+          },
+          "safety_warnings": [
+            "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+          ],
+          "notices": [
+            "未填写电池重量，系统按普通 LiPo 约 182Wh/kg 估算电池重量。",
+            "partial_curve_estimated"
+          ],
+          "warnings": [
+            "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。",
+            "未填写电池重量，系统按普通 LiPo 约 182Wh/kg 估算电池重量。",
+            "partial_curve_estimated"
+          ]
+        }
+      },
+      "calculated": true,
+      "battery_type_match": true,
+      "hover_time_min": 19.7,
+      "precise_hover_time_min": 19.74,
+      "hover_target_met": false,
+      "safety_warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "strict_pass": false,
+      "remaining_after_power_and_battery_kg": 16.33,
+      "mass_nonnegative": true,
+      "frame_mass_reserve_pass": true,
+      "strict_with_frame_reserve": false,
+      "initial_mass_metrics": {
+        "remaining_after_power_and_battery_kg": 8.279999999999998,
+        "mass_nonnegative": true,
+        "frame_mass_reserve_pass": true,
+        "strict_with_frame_reserve": false
+      }
+    }
+  },
+  "parser_all_fields_match": true,
+  "elapsed_sec": 98.271
+}

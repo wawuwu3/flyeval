@@ -1,0 +1,32 @@
+{
+  "case_id": "DB50-022",
+  "prompt": "请为“山地热成像搜救”设计一架六旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为10.0kg，目标悬停时间为30分钟，起飞地海拔2800米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN601-S KV170\",\"propeller_model\":\"T-Motor NS24x7.2\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":20000,\"esc_model\":\"Hobbywing XRotor Pro 60A HV\",\"frame_mm\":1400,\"predicted_hover_min\":30,\"reasoning_brief\":\"按10kg起飞重量和2800m海拔设计，空气密度约0.93kg/m³，六轴单轴悬停拉力约1.67kg。选24英寸低盘载荷桨和12S KV170电机，悬停总功率估计1.4–1.6kW。12S 20Ah LiPo约888Wh，按85%可用容量和1.5kW估算约30min；1400mm轴距用于保证24寸桨间距。以上为工程估算，需实测确认。\",\"uncertainties\":[\"MN601-S KV170与NS24x7.2在2800m海拔的拉力/功率曲线未实测，悬停功率估计为1.4–1.6kW。\",\"12S 20Ah LiPo的实际重量、可用容量和放电平台受品牌与电芯影响，整机10kg配重需复核。\",\"30min为理想悬停估算，未计入风、爬升、热成像任务设备和控制裕量，实际可能低于或接近30min。\",\"60A HV电调在12S和高温下的电流裕量需按实测悬停/最大电流确认。\",\"1400mm轴距机架刚度、重量和桨间距为设计假设，需结构校核。\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN601-S KV170",
+    "propeller_model": "T-Motor NS24x7.2",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 20000,
+    "esc_model": "Hobbywing XRotor Pro 60A HV",
+    "frame_mm": 1400,
+    "predicted_hover_min": 30,
+    "reasoning_brief": "按10kg起飞重量和2800m海拔设计，空气密度约0.93kg/m³，六轴单轴悬停拉力约1.67kg。选24英寸低盘载荷桨和12S KV170电机，悬停总功率估计1.4–1.6kW。12S 20Ah LiPo约888Wh，按85%可用容量和1.5kW估算约30min；1400mm轴距用于保证24寸桨间距。以上为工程估算，需实测确认。",
+    "uncertainties": [
+      "MN601-S KV170与NS24x7.2在2800m海拔的拉力/功率曲线未实测，悬停功率估计为1.4–1.6kW。",
+      "12S 20Ah LiPo的实际重量、可用容量和放电平台受品牌与电芯影响，整机10kg配重需复核。",
+      "30min为理想悬停估算，未计入风、爬升、热成像任务设备和控制裕量，实际可能低于或接近30min。",
+      "60A HV电调在12S和高温下的电流裕量需按实测悬停/最大电流确认。",
+      "1400mm轴距机架刚度、重量和桨间距为设计假设，需结构校核。"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 33.5
+}

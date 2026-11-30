@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "http_status": 200,
+  "transport_error_code": 0,
+  "error": null,
+  "model_requested": "deepseek-v4-flash",
+  "model_returned": "deepseek-flash",
+  "response_id": "527c2190-9713-4ace-b494-36fc0d67664a",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "prompt_tokens": 1358,
+    "completion_tokens": 6347,
+    "total_tokens": 7705,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5559
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 334
+  },
+  "finish_reason": "stop",
+  "elapsed_sec": 38.411,
+  "content": "{\"requirements\":{\"copter_type\":\"6:1\",\"weight_sign\":0,\"total_weight\":10.0,\"hover_time\":32,\"altitude\":1000,\"aero_shape\":2,\"aero_coef\":2.4,\"design_purpose\":0,\"battery_type\":\"liion\",\"data_source\":0,\"preference_levels\":{\"endurance\":\"priority\",\"payload\":\"low\",\"efficiency\":\"medium\",\"safety\":\"medium\",\"lightweight\":\"high\",\"cost_effectiveness\":\"off\"},\"reasoning_brief\":\"按用户明确给出的10.0kg整机起飞重量（含电池与任务设备）、32min悬停、1000m起飞海拔、Li-ion三元锂电池以及普通开放机架/一般气动外形，确定六旋翼低空悬停测量参数；未给出任务距离与离地高度，故距离和离地高度置空。\",\"flight_distance_km\":null,\"flight_distance_kind\":\"unspecified\",\"flight_height_m\":null},\"recommended_config\":{\"configuration_basis\":\"面向10.0kg六旋翼、32min悬停和1000m起飞海拔的估计配置，需通过地面拉力测试与悬停放电试验校核。\",\"frame\":{\"layout\":\"六旋翼开放机架\",\"wheelbase_mm\":1000,\"material\":\"碳纤维机架\",\"estimated_mass_kg\":\"2.4-2.8\",\"notes\":\"普通气动外形，无大型整流罩；需保证24英寸桨叶间隙与任务传感器安装空间。\"},\"motor\":{\"quantity\":6,\"suggested_model\":\"6215级无刷电机\",\"kv\":\"330KV（6S）\",\"estimated_max_thrust_per_motor_kg\":\"3.5-4.2\",\"hover_throttle_est\":\"40-50%\",\"notes\":\"按1000m海拔空气密度下降和10kg起飞重量预留推力余量；也可评估5008/5010 340KV方案。\"},\"propeller\":{\"quantity\":6,\"size_inch\":\"24x7.2-24x7.8\",\"type\":\"碳纤维高效桨或折叠桨\",\"notes\":\"高海拔优先选用24英寸桨；若结构限制可评估22x7.4，但悬停效率会下降。\"},\"esc\":{\"quantity\":6,\"continuous_current_a\":\"50\",\"voltage\":\"6S\",\"protocol\":\"BLHeli_32/FOC或同等工业级\",\"notes\":\"单路建议≥50A并加强散热，实际按电机最大电流和堵转余量复核。\"},\"battery\":{\"chemistry\":\"Li-ion三元锂\",\"configuration\":\"6S6P 21700\",\"capacity_ah\":\"24\",\"nominal_voltage_v\":22.2,\"energy_wh_est\":532.8,\"continuous_discharge_a_min\":60,\"estimated_mass_kg\":\"2.8-3.3\",\"usable_soc\":\"80%\",\"notes\":\"按32min悬停和1000m海拔估算；若实测悬停功率偏高，可评估6S 30Ah但会挤占重量与载荷余量。\"},\"avionics_payload\":{\"flight_controller\":\"工业级多旋翼飞控\",\"gnss\":\"GNSS，可选RTK\",\"telemetry\":\"数传/图传链路\",\"mission_sensor\":\"大气传感器、采样泵及存储模块，估计1.0-1.5kg\",\"notes\":\"任务设备重量已计入10.0kg整机起飞总重。\"},\"estimated_hover_performance\":{\"hover_power_est_w\":\"650-780\",\"hover_current_est_a\":\"29-35\",\"hover_time_est_min\":\"32-39\",\"max_takeoff_weight_est_kg\":\"12-14\",\"confidence\":\"估计，需实测验证\"}}}",
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "527c2190-9713-4ace-b494-36fc0d67664a",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 1358,
+        "completion_tokens": 6347,
+        "total_tokens": 7705,
+        "prompt_tokens_details": {
+          "cached_tokens": 1024
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5559
+        },
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 334
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 38.411,
+      "content": "{\"requirements\":{\"copter_type\":\"6:1\",\"weight_sign\":0,\"total_weight\":10.0,\"hover_time\":32,\"altitude\":1000,\"aero_shape\":2,\"aero_coef\":2.4,\"design_purpose\":0,\"battery_type\":\"liion\",\"data_source\":0,\"preference_levels\":{\"endurance\":\"priority\",\"payload\":\"low\",\"efficiency\":\"medium\",\"safety\":\"medium\",\"lightweight\":\"high\",\"cost_effectiveness\":\"off\"},\"reasoning_brief\":\"按用户明确给出的10.0kg整机起飞重量（含电池与任务设备）、32min悬停、1000m起飞海拔、Li-ion三元锂电池以及普通开放机架/一般气动外形，确定六旋翼低空悬停测量参数；未给出任务距离与离地高度，故距离和离地高度置空。\",\"flight_distance_km\":null,\"flight_distance_kind\":\"unspecified\",\"flight_height_m\":null},\"recommended_config\":{\"configuration_basis\":\"面向10.0kg六旋翼、32min悬停和1000m起飞海拔的估计配置，需通过地面拉力测试与悬停放电试验校核。\",\"frame\":{\"layout\":\"六旋翼开放机架\",\"wheelbase_mm\":1000,\"material\":\"碳纤维机架\",\"estimated_mass_kg\":\"2.4-2.8\",\"notes\":\"普通气动外形，无大型整流罩；需保证24英寸桨叶间隙与任务传感器安装空间。\"},\"motor\":{\"quantity\":6,\"suggested_model\":\"6215级无刷电机\",\"kv\":\"330KV（6S）\",\"estimated_max_thrust_per_motor_kg\":\"3.5-4.2\",\"hover_throttle_est\":\"40-50%\",\"notes\":\"按1000m海拔空气密度下降和10kg起飞重量预留推力余量；也可评估5008/5010 340KV方案。\"},\"propeller\":{\"quantity\":6,\"size_inch\":\"24x7.2-24x7.8\",\"type\":\"碳纤维高效桨或折叠桨\",\"notes\":\"高海拔优先选用24英寸桨；若结构限制可评估22x7.4，但悬停效率会下降。\"},\"esc\":{\"quantity\":6,\"continuous_current_a\":\"50\",\"voltage\":\"6S\",\"protocol\":\"BLHeli_32/FOC或同等工业级\",\"notes\":\"单路建议≥50A并加强散热，实际按电机最大电流和堵转余量复核。\"},\"battery\":{\"chemistry\":\"Li-ion三元锂\",\"configuration\":\"6S6P 21700\",\"capacity_ah\":\"24\",\"nominal_voltage_v\":22.2,\"energy_wh_est\":532.8,\"continuous_discharge_a_min\":60,\"estimated_mass_kg\":\"2.8-3.3\",\"usable_soc\":\"80%\",\"notes\":\"按32min悬停和1000m海拔估算；若实测悬停功率偏高，可评估6S 30Ah但会挤占重量与载荷余量。\"},\"avionics_payload\":{\"flight_controller\":\"工业级多旋翼飞控\",\"gnss\":\"GNSS，可选RTK\",\"telemetry\":\"数传/图传链路\",\"mission_sensor\":\"大气传感器、采样泵及存储模块，估计1.0-1.5kg\",\"notes\":\"任务设备重量已计入10.0kg整机起飞总重。\"},\"estimated_hover_performance\":{\"hover_power_est_w\":\"650-780\",\"hover_current_est_a\":\"29-35\",\"hover_time_est_min\":\"32-39\",\"max_takeoff_weight_est_kg\":\"12-14\",\"confidence\":\"估计，需实测验证\"}}}"
+    }
+  ]
+}

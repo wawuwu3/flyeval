@@ -1,0 +1,122 @@
+{
+  "group": "T02",
+  "model": "gpt-6.2-sol",
+  "response": {
+    "success": true,
+    "model_requested": "gpt-6.2-sol",
+    "model_returned": "gpt-6.2-sol",
+    "response_id": "resp_04c5a418be324e04016b09276c422487d29a9d2913653f0578",
+    "usage": {
+      "input_tokens": 144186,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 697,
+      "output_tokens_details": {
+        "reasoning_tokens": 408
+      },
+      "total_tokens": 144883,
+      "attribution": {
+        "items": {
+          "msg_04c5a418be324e04016b09276c426c87d281af956cd82520a6": {
+            "input_tokens": 137848,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 137848,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_04c5a418be324e04016b09276c426c87d288547d1323d9f927": {
+            "input_tokens": 463,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 463,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_04c5a418be324e04016b092779e87c87d2a0103f7204f9aab2": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 289,
+            "content": [
+              {
+                "input_tokens": 0,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 289
+              }
+            ]
+          },
+          "rs_04c5a418be324e04016b092779724087d2af040fbadfa02f17": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 408
+          }
+        },
+        "request_fields": {
+          "instructions": {
+            "input_tokens": 5873,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      }
+    },
+    "content": "{\n  \"candidate_id\": 333,\n  \"battery_capacity_mah\": 15000,\n  \"frame_mm\": 920,\n  \"battery_type\": \"lipo\",\n  \"reason\": \"选用 HobbyWing M4006 HighProt KV330，搭配 MP 17×5.8 桨和 6S LiPo。按 2.625 kg 净载荷、0.78 kg 动力、1.83 kg 电池和约 1.00 kg 机架配平，估算起飞重量为 6.23 kg。在海拔 200 m、悬停电压 3.6 V/节下，按拟合电流及电压折算，含辅助设备的总电流约 30.1 A。按 85% 可用容量估算，悬停约 25.4 分钟，悬停油门约 75%，单电机电流利用率约 31%，最大推重比约 1.78，均满足约束。正六边形布局下，920 mm 对角轴距可为相邻桨尖留约 28 mm 间隙。单电机价格未收录，性价比以满足任务的同时控制动力重量和电池容量估评。\"\n}",
+    "finish_reason": "completed",
+    "elapsed_sec": 22.241
+  },
+  "choice": {
+    "candidate_id": 333,
+    "battery_capacity_mah": 15000.0,
+    "frame_mm": 920.0,
+    "battery_type": "lipo",
+    "reason": "选用 HobbyWing M4006 HighProt KV330，搭配 MP 17×5.8 桨和 6S LiPo。按 2.625 kg 净载荷、0.78 kg 动力、1.83 kg 电池和约 1.00 kg 机架配平，估算起飞重量为 6.23 kg。在海拔 200 m、悬停电压 3.6 V/节下，按拟合电流及电压折算，含辅助设备的总电流约 30.1 A。按 85% 可用容量估算，悬停约 25.4 分钟，悬停油门约 75%，单电机电流利用率约 31%，最大推重比约 1.78，均满足约束。正六边形布局下，920 mm 对角轴距可为相邻桨尖留约 28 mm 间隙。单电机价格未收录，性价比以满足任务的同时控制动力重量和电池容量估评。"
+  },
+  "validation": {
+    "hover": 22.08,
+    "throttle": 76.5,
+    "current_usage": 35.9,
+    "thrust_ratio": 2.22,
+    "all_up": 6.28,
+    "budget_ok": true,
+    "warnings": [],
+    "pass_strict": false,
+    "input": {
+      "action": "calculate",
+      "frame": "HEXA",
+      "brand": "HobbyWing",
+      "model": "M4006 HighProt KV330",
+      "voltage": "6",
+      "prop": "MP 17X5.8",
+      "battery_type": "lipo",
+      "battery_capacity": 15000.0,
+      "frame_size_mm": 920.0,
+      "weight_mode": 1,
+      "weight": 2.625,
+      "altitude": 200.0,
+      "temperature": 23.8,
+      "aux_current": 0.6
+    }
+  }
+}

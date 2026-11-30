@@ -1,0 +1,32 @@
+{
+  "case_id": "DB50-012",
+  "prompt": "请为“果园精准喷洒”设计一架六旋翼无人机，用途为植保作业。包含电池和任务设备的整机起飞总重为18.0kg，目标悬停时间为18分钟，起飞地海拔400米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"P60 KV170\",\"propeller_model\":\"T-Motor 24×7.2 CF\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":20000,\"esc_model\":\"Hobbywing XRotor Pro 80A 12S（具体版本需核对）\",\"frame_mm\":1200,\"predicted_hover_min\":18.5,\"reasoning_brief\":\"六旋翼18kg起飞时每轴约3kg。按P60 KV170配24英寸桨、12S LiPo，悬停效率按约8–9 g/W估计，总悬停功率约2.0–2.2kW；12S 20Ah LiPo按80%可用容量约0.71kWh，理论悬停约19–21min，考虑400m海拔空气密度下降约4%及线路/电调损耗，预测约18.5min。1200mm轴距可容纳24英寸桨并保留植保机架间隙；80A级12S电调覆盖悬停与瞬时余量。\",\"uncertainties\":[\"电机KV与24×7.2桨的实际拉力/效率未实测，悬停时间与油门为估计值。\",\"电池可用容量、放电倍率、老化与低温会显著影响实际悬停时间。\",\"电调具体型号版本及持续/峰值电流能力需按实物规格书核对。\",\"机架结构重量、任务设备功耗、喷施负载变化和散热条件未细化；18kg总重已按包含电池与任务设备处理。\",\"400m海拔影响按约3–4%功率修正估算，未做风洞或飞行验证。\"]}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "P60 KV170",
+    "propeller_model": "T-Motor 24×7.2 CF",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 20000,
+    "esc_model": "Hobbywing XRotor Pro 80A 12S（具体版本需核对）",
+    "frame_mm": 1200,
+    "predicted_hover_min": 18.5,
+    "reasoning_brief": "六旋翼18kg起飞时每轴约3kg。按P60 KV170配24英寸桨、12S LiPo，悬停效率按约8–9 g/W估计，总悬停功率约2.0–2.2kW；12S 20Ah LiPo按80%可用容量约0.71kWh，理论悬停约19–21min，考虑400m海拔空气密度下降约4%及线路/电调损耗，预测约18.5min。1200mm轴距可容纳24英寸桨并保留植保机架间隙；80A级12S电调覆盖悬停与瞬时余量。",
+    "uncertainties": [
+      "电机KV与24×7.2桨的实际拉力/效率未实测，悬停时间与油门为估计值。",
+      "电池可用容量、放电倍率、老化与低温会显著影响实际悬停时间。",
+      "电调具体型号版本及持续/峰值电流能力需按实物规格书核对。",
+      "机架结构重量、任务设备功耗、喷施负载变化和散热条件未细化；18kg总重已按包含电池与任务设备处理。",
+      "400m海拔影响按约3–4%功率修正估算，未做风洞或飞行验证。"
+    ]
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 18.88
+}

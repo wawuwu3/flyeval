@@ -1,0 +1,1350 @@
+{
+  "mission": "quad",
+  "factor": "payload",
+  "request": {
+    "key": "4:1,0,1.2,17,50,0,0,9",
+    "preference": {
+      "version": "1.0",
+      "source": "user",
+      "weights": {
+        "cost_effectiveness": 0,
+        "lightweight": 0,
+        "agility": 0,
+        "endurance": 0,
+        "payload": 1,
+        "safety": 0
+      },
+      "ranking": "weighted"
+    }
+  },
+  "result": {
+    "success": true,
+    "warning": "",
+    "mission": {
+      "axes": 4,
+      "props_per_axis": 1,
+      "weight_mode": 0,
+      "total_weight": 1.2,
+      "hover_time": 17,
+      "altitude": 50,
+      "design_purpose": 0,
+      "battery_type": 0,
+      "data_select": 9,
+      "aero_shape": "2",
+      "aero_coef": 2.4,
+      "battery_type_key": "lipo"
+    },
+    "preference": {
+      "profile": "hover",
+      "source": "user",
+      "ranking": "weighted",
+      "weights": {
+        "endurance": 0,
+        "payload": 1,
+        "efficiency": 0,
+        "current_margin": 0,
+        "thrust_margin": 0,
+        "lightweight": 0,
+        "agility": 0,
+        "voltage_conservative": 0,
+        "speed": 0,
+        "cost_effectiveness": 0
+      }
+    },
+    "search": {
+      "exhaustive": true,
+      "fetched_count": 2234,
+      "evaluated_count": 2234
+    },
+    "candidates": [
+      {
+        "uid": "bbd6364678da9d977355146022943c5f",
+        "full_match": true,
+        "endurance_ratio": 1.0075903774933,
+        "motor": {
+          "brand": "EMAX",
+          "model": "XA2212-1400KV",
+          "kv": 1400,
+          "voltage_s": 3,
+          "max_current_a": 16.4,
+          "single_max_thrust_kg": 0.95,
+          "max_thrust_efficiency_g_w": 4.7,
+          "powertrain_unit_mass_kg": 0.036,
+          "unit_price_cny": 108,
+          "set_price_cny": 432,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "Manual review: shop.emaxmodel.com",
+          "price_source_url": "https://shop.emaxmodel.com/products/xa2212-brushless-motor-accessories",
+          "price_kind": "observed",
+          "display_unit_price_cny": 108,
+          "display_set_price_cny": 432,
+          "prediction": null
+        },
+        "esc": {
+          "model": "EMAX Simonk 25A"
+        },
+        "propeller": {
+          "model": "APC 8x4",
+          "diameter_inch": 8
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 3S-11.1V-25C-4300mAh",
+          "cells": 3,
+          "nominal_voltage_v": 11.1,
+          "capacity_mah": 4300,
+          "selected_c": 25,
+          "required_c": 18.4,
+          "energy_wh": 47.7,
+          "estimated_mass_kg": 0.26
+        },
+        "aircraft": {
+          "frame_mm": 360,
+          "estimated_price_cny": 1302.89,
+          "price_breakdown": {
+            "motor_set_cny": 432,
+            "esc_set_cny": 180,
+            "propeller_set_cny": 68.64,
+            "battery_cny": 284.46,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17.1,
+          "hover_throttle_pct": 58.2,
+          "payload_margin_kg": 0.6,
+          "max_forward_speed_m_s": 19.6
+        },
+        "performance": {
+          "hover_total_current_a": 12.8,
+          "hover_current_per_motor_a": 3.05,
+          "thrust_weight_ratio": 3.05,
+          "hover_efficiency_g_w": 8.68
+        },
+        "combo": "EMAX|XA2212-1400KV|3|APC 8x4|4300|lipo"
+      },
+      {
+        "uid": "895471f651734b281ed69a53b7b2c126",
+        "full_match": true,
+        "endurance_ratio": 0.99454435165963,
+        "motor": {
+          "brand": "EMAX",
+          "model": "XA2212-1400KV",
+          "kv": 1400,
+          "voltage_s": 3,
+          "max_current_a": 20.6,
+          "single_max_thrust_kg": 0.97,
+          "max_thrust_efficiency_g_w": 3.8,
+          "powertrain_unit_mass_kg": 0.036,
+          "unit_price_cny": 108,
+          "set_price_cny": 432,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "Manual review: shop.emaxmodel.com",
+          "price_source_url": "https://shop.emaxmodel.com/products/xa2212-brushless-motor-accessories",
+          "price_kind": "observed",
+          "display_unit_price_cny": 108,
+          "display_set_price_cny": 432,
+          "prediction": null
+        },
+        "esc": {
+          "model": "EMAX Simonk 25A"
+        },
+        "propeller": {
+          "model": "APC 8x6",
+          "diameter_inch": 8
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 3S-11.1V-25C-5000mAh",
+          "cells": 3,
+          "nominal_voltage_v": 11.1,
+          "capacity_mah": 5000,
+          "selected_c": 25,
+          "required_c": 20,
+          "energy_wh": 55.5,
+          "estimated_mass_kg": 0.3
+        },
+        "aircraft": {
+          "frame_mm": 360,
+          "estimated_price_cny": 1348.22,
+          "price_breakdown": {
+            "motor_set_cny": 432,
+            "esc_set_cny": 180,
+            "propeller_set_cny": 68.64,
+            "battery_cny": 318.04,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 16.9,
+          "hover_throttle_pct": 55.7,
+          "payload_margin_kg": 0.6,
+          "max_forward_speed_m_s": 20.2
+        },
+        "performance": {
+          "hover_total_current_a": 15.08,
+          "hover_current_per_motor_a": 3.62,
+          "thrust_weight_ratio": 3.1,
+          "hover_efficiency_g_w": 7.37
+        },
+        "combo": "EMAX|XA2212-1400KV|3|APC 8x6|5000|lipo"
+      },
+      {
+        "uid": "7187561e55ec455571f152ddc3698aa7",
+        "full_match": true,
+        "endurance_ratio": 1.0017248677201,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "X2216-1100KV",
+          "kv": 1100,
+          "voltage_s": 3,
+          "max_current_a": 21.9,
+          "single_max_thrust_kg": 1.22,
+          "max_thrust_efficiency_g_w": 4.85,
+          "powertrain_unit_mass_kg": 0.028,
+          "unit_price_cny": 95,
+          "set_price_cny": 380,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝 SUNNYSKY朗宇电机店",
+          "price_source_url": "https://item.taobao.com/item.htm?id=554470464393&skuId=3514495369222",
+          "price_kind": "observed",
+          "display_unit_price_cny": 95,
+          "display_set_price_cny": 380,
+          "prediction": null
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "APC 10x4.7",
+          "diameter_inch": 10
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 3S-11.1V-25C-5600mAh",
+          "cells": 3,
+          "nominal_voltage_v": 11.1,
+          "capacity_mah": 5600,
+          "selected_c": 25,
+          "required_c": 18.4,
+          "energy_wh": 62.2,
+          "estimated_mass_kg": 0.34
+        },
+        "aircraft": {
+          "frame_mm": 450,
+          "estimated_price_cny": 1741.57,
+          "price_breakdown": {
+            "motor_set_cny": 380,
+            "esc_set_cny": 480,
+            "propeller_set_cny": 84.2,
+            "battery_cny": 345.85,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17,
+          "hover_throttle_pct": 44,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 20.1
+        },
+        "performance": {
+          "hover_total_current_a": 16.77,
+          "hover_current_per_motor_a": 4.04,
+          "thrust_weight_ratio": 4.07,
+          "hover_efficiency_g_w": 6.63
+        },
+        "combo": "SunnySky|X2216-1100KV|3|APC 10x4.7|5600|lipo"
+      },
+      {
+        "uid": "36539193341a9581d2377b7c4bd7a820",
+        "full_match": true,
+        "endurance_ratio": 0.995118109709,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "X2216-1100KV",
+          "kv": 1100,
+          "voltage_s": 4,
+          "max_current_a": 18.6,
+          "single_max_thrust_kg": 1.26,
+          "max_thrust_efficiency_g_w": 4.47,
+          "powertrain_unit_mass_kg": 0.022,
+          "unit_price_cny": 95,
+          "set_price_cny": 380,
+          "price_known": true,
+          "sale_status": "available",
+          "price_source_name": "淘宝 SUNNYSKY朗宇电机店",
+          "price_source_url": "https://item.taobao.com/item.htm?id=554470464393&skuId=3514495369222",
+          "price_kind": "observed",
+          "display_unit_price_cny": 95,
+          "display_set_price_cny": 380,
+          "prediction": null
+        },
+        "esc": {
+          "model": "Hobbywing XRotor PRO 40A"
+        },
+        "propeller": {
+          "model": "APC 9x4.7",
+          "diameter_inch": 9
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-5000mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 5000,
+          "selected_c": 25,
+          "required_c": 17,
+          "energy_wh": 74,
+          "estimated_mass_kg": 0.41
+        },
+        "aircraft": {
+          "frame_mm": 400,
+          "estimated_price_cny": 1791.48,
+          "price_breakdown": {
+            "motor_set_cny": 380,
+            "esc_set_cny": 480,
+            "propeller_set_cny": 73.56,
+            "battery_cny": 393.46,
+            "size_factor": 1.35,
+            "motor_price_kind": "observed",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 16.9,
+          "hover_throttle_pct": 47.2,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 22.5
+        },
+        "performance": {
+          "hover_total_current_a": 15.07,
+          "hover_current_per_motor_a": 3.62,
+          "thrust_weight_ratio": 4.21,
+          "hover_efficiency_g_w": 5.53
+        },
+        "combo": "SunnySky|X2216-1100KV|4|APC 9x4.7|5000|lipo"
+      },
+      {
+        "uid": "582d080dfe1e863908caadd1eb48e992",
+        "full_match": true,
+        "endurance_ratio": 0.98875366954105,
+        "motor": {
+          "brand": "JFRC",
+          "model": "U2208 KV1100",
+          "kv": 1100,
+          "voltage_s": 4,
+          "max_current_a": 9.8,
+          "single_max_thrust_kg": 0.84,
+          "max_thrust_efficiency_g_w": 5.58,
+          "powertrain_unit_mass_kg": 0.058,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 196.99,
+          "display_set_price_cny": 787.96,
+          "prediction": {
+            "motor_num": 2329,
+            "unit_price_cny": 196.99,
+            "set_price_cny": 787.96,
+            "reference_lower_cny": 132,
+            "reference_upper_cny": 293.75,
+            "risk_level": "high",
+            "risk_flags": [
+              "unknown_brand"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-02 15:56:19",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor 10A"
+        },
+        "propeller": {
+          "model": "APC 8x3.8",
+          "diameter_inch": 8
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-3300mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 3300,
+          "selected_c": 25,
+          "required_c": 14.5,
+          "energy_wh": 48.8,
+          "estimated_mass_kg": 0.27
+        },
+        "aircraft": {
+          "frame_mm": 360,
+          "estimated_price_cny": 1780.79,
+          "price_breakdown": {
+            "motor_set_cny": 787.96,
+            "esc_set_cny": 156,
+            "propeller_set_cny": 85.8,
+            "battery_cny": 289.34,
+            "size_factor": 1.35,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 16.8,
+          "hover_throttle_pct": 55.6,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 19.2
+        },
+        "performance": {
+          "hover_total_current_a": 10.01,
+          "hover_current_per_motor_a": 2.35,
+          "thrust_weight_ratio": 2.8,
+          "hover_efficiency_g_w": 8.32
+        },
+        "combo": "JFRC|U2208 KV1100|4|APC 8x3.8|3300|lipo"
+      },
+      {
+        "uid": "14566ad3d65356f119f073b42e0a44ad",
+        "full_match": true,
+        "endurance_ratio": 1.019601175632,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN4004 KV300",
+          "kv": 300,
+          "voltage_s": 6,
+          "max_current_a": 9,
+          "single_max_thrust_kg": 1.12,
+          "max_thrust_efficiency_g_w": 14.17,
+          "powertrain_unit_mass_kg": 0.083,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 472.81,
+          "display_set_price_cny": 1891.24,
+          "prediction": {
+            "unit_price_cny": 472.81,
+            "set_price_cny": 1891.24,
+            "reference_lower_cny": 317.28,
+            "reference_upper_cny": 704.35,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR FLAME 15A"
+        },
+        "propeller": {
+          "model": "T-MOTOR 14X4.8CF",
+          "diameter_inch": 14
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 6S-22.2V-25C-1600mAh",
+          "cells": 6,
+          "nominal_voltage_v": 22.2,
+          "capacity_mah": 1600,
+          "selected_c": 25,
+          "required_c": 15.3,
+          "energy_wh": 35.5,
+          "estimated_mass_kg": 0.2
+        },
+        "aircraft": {
+          "frame_mm": 620,
+          "estimated_price_cny": 8728.04,
+          "price_breakdown": {
+            "motor_set_cny": 1891.24,
+            "esc_set_cny": 420.24,
+            "propeller_set_cny": 3278.6,
+            "battery_cny": 228.61,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "predicted",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17.3,
+          "hover_throttle_pct": 60.9,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 11.8
+        },
+        "performance": {
+          "hover_total_current_a": 4.71,
+          "hover_current_per_motor_a": 1.03,
+          "thrust_weight_ratio": 3.57,
+          "hover_efficiency_g_w": 11.8
+        },
+        "combo": "T-MOTOR|MN4004 KV300|6|T-MOTOR 14X4.8CF|1600|lipo"
+      },
+      {
+        "uid": "50f2a5ecfbde9e7f0ad2495a5fc65d5d",
+        "full_match": true,
+        "endurance_ratio": 1.006237616162,
+        "motor": {
+          "brand": "JFRC",
+          "model": "U2208 KV1500",
+          "kv": 1500,
+          "voltage_s": 2,
+          "max_current_a": 15.8,
+          "single_max_thrust_kg": 0.7,
+          "max_thrust_efficiency_g_w": 5.82,
+          "powertrain_unit_mass_kg": 0.07,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 151.93,
+          "display_set_price_cny": 607.72,
+          "prediction": {
+            "motor_num": 2331,
+            "unit_price_cny": 151.93,
+            "set_price_cny": 607.72,
+            "reference_lower_cny": 101.73,
+            "reference_upper_cny": 226.66,
+            "risk_level": "high",
+            "risk_flags": [
+              "unknown_brand"
+            ],
+            "brand_training_rows": 0,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-02 15:56:19",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor 20A"
+        },
+        "propeller": {
+          "model": "APC 10x4.7",
+          "diameter_inch": 10
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 2S-7.4V-25C-6400mAh",
+          "cells": 2,
+          "nominal_voltage_v": 7.4,
+          "capacity_mah": 6400,
+          "selected_c": 25,
+          "required_c": 12.1,
+          "energy_wh": 47.4,
+          "estimated_mass_kg": 0.26
+        },
+        "aircraft": {
+          "frame_mm": 450,
+          "estimated_price_cny": 1580.51,
+          "price_breakdown": {
+            "motor_set_cny": 607.72,
+            "esc_set_cny": 196,
+            "propeller_set_cny": 84.2,
+            "battery_cny": 282.83,
+            "size_factor": 1.35,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17.1,
+          "hover_throttle_pct": 62.5,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 13.3
+        },
+        "performance": {
+          "hover_total_current_a": 19.08,
+          "hover_current_per_motor_a": 4.62,
+          "thrust_weight_ratio": 2.35,
+          "hover_efficiency_g_w": 8.73
+        },
+        "combo": "JFRC|U2208 KV1500|2|APC 10x4.7|6400|lipo"
+      },
+      {
+        "uid": "e0380cd7fdbed2aa3388151a18937995",
+        "full_match": true,
+        "endurance_ratio": 0.99769695434068,
+        "motor": {
+          "brand": "SunnySky",
+          "model": "V2806 KV650",
+          "kv": 650,
+          "voltage_s": 4,
+          "max_current_a": 16,
+          "single_max_thrust_kg": 1.1,
+          "max_thrust_efficiency_g_w": 13.89,
+          "powertrain_unit_mass_kg": 0.07,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 235.92,
+          "display_set_price_cny": 943.68,
+          "prediction": {
+            "unit_price_cny": 235.92,
+            "set_price_cny": 943.68,
+            "reference_lower_cny": 158.15,
+            "reference_upper_cny": 351.69,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 66,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "Hobbywing XRotor 20A"
+        },
+        "propeller": {
+          "model": "EOLO CN11X4.5",
+          "diameter_inch": 11
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 4S-14.8V-25C-3200mAh",
+          "cells": 4,
+          "nominal_voltage_v": 14.8,
+          "capacity_mah": 3200,
+          "selected_c": 25,
+          "required_c": 17,
+          "energy_wh": 47.4,
+          "estimated_mass_kg": 0.26
+        },
+        "aircraft": {
+          "frame_mm": 490,
+          "estimated_price_cny": 2276.75,
+          "price_breakdown": {
+            "motor_set_cny": 943.68,
+            "esc_set_cny": 196,
+            "propeller_set_cny": 95.32,
+            "battery_cny": 282.83,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17,
+          "hover_throttle_pct": 59.1,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 15.5
+        },
+        "performance": {
+          "hover_total_current_a": 9.62,
+          "hover_current_per_motor_a": 2.26,
+          "thrust_weight_ratio": 3.67,
+          "hover_efficiency_g_w": 8.66
+        },
+        "combo": "SunnySky|V2806 KV650|4|EOLO CN11X4.5|3200|lipo"
+      },
+      {
+        "uid": "5e37c40d1e354372e20e64df74a77aa9",
+        "full_match": true,
+        "endurance_ratio": 0.98834117508594,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN2806 KV400",
+          "kv": 400,
+          "voltage_s": 6,
+          "max_current_a": 9.4,
+          "single_max_thrust_kg": 1.08,
+          "max_thrust_efficiency_g_w": 12.85,
+          "powertrain_unit_mass_kg": 0.075,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 465.48,
+          "display_set_price_cny": 1861.92,
+          "prediction": {
+            "unit_price_cny": 465.48,
+            "set_price_cny": 1861.92,
+            "reference_lower_cny": 312.35,
+            "reference_upper_cny": 693.44,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR FLAME 15A"
+        },
+        "propeller": {
+          "model": "T-MOTOR P13X4.4",
+          "diameter_inch": 13
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 6S-22.2V-25C-2000mAh",
+          "cells": 6,
+          "nominal_voltage_v": 22.2,
+          "capacity_mah": 2000,
+          "selected_c": 25,
+          "required_c": 16.3,
+          "energy_wh": 44.4,
+          "estimated_mass_kg": 0.24
+        },
+        "aircraft": {
+          "frame_mm": 580,
+          "estimated_price_cny": 5779.02,
+          "price_breakdown": {
+            "motor_set_cny": 1861.92,
+            "esc_set_cny": 420.24,
+            "propeller_set_cny": 1300.88,
+            "battery_cny": 269.64,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "predicted",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 16.8,
+          "hover_throttle_pct": 61.2,
+          "payload_margin_kg": 0.4,
+          "max_forward_speed_m_s": 12.4
+        },
+        "performance": {
+          "hover_total_current_a": 6.07,
+          "hover_current_per_motor_a": 1.37,
+          "thrust_weight_ratio": 3.45,
+          "hover_efficiency_g_w": 9.15
+        },
+        "combo": "T-MOTOR|MN2806 KV400|6|T-MOTOR P13X4.4|2000|lipo"
+      },
+      {
+        "uid": "b2cf3230ffdc56e75c2c3274f49d43bf",
+        "full_match": true,
+        "endurance_ratio": 1.0064508694052,
+        "motor": {
+          "brand": "T-MOTOR",
+          "model": "MN4004 KV300",
+          "kv": 300,
+          "voltage_s": 6,
+          "max_current_a": 9,
+          "single_max_thrust_kg": 1.32,
+          "max_thrust_efficiency_g_w": 14.11,
+          "powertrain_unit_mass_kg": 0.089,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "predicted",
+          "display_unit_price_cny": 472.81,
+          "display_set_price_cny": 1891.24,
+          "prediction": {
+            "unit_price_cny": 472.81,
+            "set_price_cny": 1891.24,
+            "reference_lower_cny": 317.28,
+            "reference_upper_cny": 704.35,
+            "risk_level": "high",
+            "risk_flags": [
+              "catalog_model_absent",
+              "sparse_parameters",
+              "tested_current_proxy"
+            ],
+            "brand_training_rows": 80,
+            "model_name": "extra_trees_log_leaf1",
+            "model_run": "motor-price-regression-20261102",
+            "generated_at": "2026-11-06T11:36:40+08:00",
+            "price_kind": "predicted",
+            "is_verified": false
+          }
+        },
+        "esc": {
+          "model": "T-MOTOR FLAME 15A"
+        },
+        "propeller": {
+          "model": "T-MOTOR 15X5CF",
+          "diameter_inch": 15
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 6S-22.2V-25C-1600mAh",
+          "cells": 6,
+          "nominal_voltage_v": 22.2,
+          "capacity_mah": 1600,
+          "selected_c": 25,
+          "required_c": 21.6,
+          "energy_wh": 35.5,
+          "estimated_mass_kg": 0.2
+        },
+        "aircraft": {
+          "frame_mm": 670,
+          "estimated_price_cny": 9589.94,
+          "price_breakdown": {
+            "motor_set_cny": 1891.24,
+            "esc_set_cny": 420.24,
+            "propeller_set_cny": 3853.2,
+            "battery_cny": 228.61,
+            "size_factor": 1.5,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "predicted",
+            "propeller_price_kind": "observed",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 17.1,
+          "hover_throttle_pct": 55.9,
+          "payload_margin_kg": 0.4,
+          "max_forward_speed_m_s": 12.4
+        },
+        "performance": {
+          "hover_total_current_a": 4.77,
+          "hover_current_per_motor_a": 1.04,
+          "thrust_weight_ratio": 4.23,
+          "hover_efficiency_g_w": 11.65
+        },
+        "combo": "T-MOTOR|MN4004 KV300|6|T-MOTOR 15X5CF|1600|lipo"
+      },
+      {
+        "uid": "abb42ccafe37fd1635e7a391b87c7a45",
+        "full_match": true,
+        "endurance_ratio": 0.99150851366591,
+        "motor": {
+          "brand": "EMAX",
+          "model": "MT3506-650KV",
+          "kv": 650,
+          "voltage_s": 5,
+          "max_current_a": 13.5,
+          "single_max_thrust_kg": 1.24,
+          "max_thrust_efficiency_g_w": 4.8,
+          "powertrain_unit_mass_kg": 0.095,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "unavailable",
+          "display_unit_price_cny": null,
+          "display_set_price_cny": null,
+          "prediction": null
+        },
+        "esc": {
+          "model": "EMAX BLHeli 20A"
+        },
+        "propeller": {
+          "model": "APC 10x3.8",
+          "diameter_inch": 10
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 5S-18.5V-25C-3100mAh",
+          "cells": 5,
+          "nominal_voltage_v": 18.5,
+          "capacity_mah": 3100,
+          "selected_c": 25,
+          "required_c": 20.3,
+          "energy_wh": 57.4,
+          "estimated_mass_kg": 0.31
+        },
+        "aircraft": {
+          "frame_mm": 450,
+          "estimated_price_cny": null,
+          "price_breakdown": {
+            "motor_set_cny": 0,
+            "esc_set_cny": 168,
+            "propeller_set_cny": 105.24,
+            "battery_cny": 325.85,
+            "size_factor": 1.35,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 16.9,
+          "hover_throttle_pct": 47.3,
+          "payload_margin_kg": 0.3,
+          "max_forward_speed_m_s": 19.4
+        },
+        "performance": {
+          "hover_total_current_a": 9.38,
+          "hover_current_per_motor_a": 2.19,
+          "thrust_weight_ratio": 3.96,
+          "hover_efficiency_g_w": 7.11
+        },
+        "combo": "EMAX|MT3506-650KV|5|APC 10x3.8|3100|lipo"
+      },
+      {
+        "uid": "8f197fff34ed289b3123c99879494f54",
+        "full_match": true,
+        "endurance_ratio": 0.9891919956289,
+        "motor": {
+          "brand": "EMAX",
+          "model": "XA2212-980KV",
+          "kv": 980,
+          "voltage_s": 3,
+          "max_current_a": 15.1,
+          "single_max_thrust_kg": 0.91,
+          "max_thrust_efficiency_g_w": 4.9,
+          "powertrain_unit_mass_kg": 0.048,
+          "unit_price_cny": null,
+          "set_price_cny": null,
+          "price_known": false,
+          "sale_status": "no_price",
+          "price_source_name": "",
+          "price_source_url": "",
+          "price_kind": "unavailable",
+          "display_unit_price_cny": null,
+          "display_set_price_cny": null,
+          "prediction": null
+        },
+        "esc": {
+          "model": "EMAX Simonk 25A"
+        },
+        "propeller": {
+          "model": "APC 10x4.7",
+          "diameter_inch": 10
+        },
+        "battery": {
+          "type": "lipo",
+          "label": "LiPo 3S-11.1V-25C-4300mAh",
+          "cells": 3,
+          "nominal_voltage_v": 11.1,
+          "capacity_mah": 4300,
+          "selected_c": 25,
+          "required_c": 17.1,
+          "energy_wh": 47.7,
+          "estimated_mass_kg": 0.26
+        },
+        "aircraft": {
+          "frame_mm": 450,
+          "estimated_price_cny": null,
+          "price_breakdown": {
+            "motor_set_cny": 0,
+            "esc_set_cny": 180,
+            "propeller_set_cny": 84.2,
+            "battery_cny": 284.46,
+            "size_factor": 1.35,
+            "motor_price_kind": "predicted",
+            "esc_price_kind": "observed",
+            "propeller_price_kind": "predicted",
+            "battery_price_kind": "predicted",
+            "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+          },
+          "total_weight_kg": 1.2,
+          "hover_time_min": 16.8,
+          "hover_throttle_pct": 56.6,
+          "payload_margin_kg": 0.5,
+          "max_forward_speed_m_s": 15.6
+        },
+        "performance": {
+          "hover_total_current_a": 13.04,
+          "hover_current_per_motor_a": 3.11,
+          "thrust_weight_ratio": 2.9,
+          "hover_efficiency_g_w": 8.52
+        },
+        "combo": "EMAX|XA2212-980KV|3|APC 10x4.7|4300|lipo"
+      }
+    ]
+  },
+  "diagnostic": {
+    "candidate_limit": 0,
+    "fetched_count": 2234,
+    "evaluated_count": 2234,
+    "full_count": 505,
+    "partial_count": 565,
+    "sql_ms": 16103.17,
+    "calculation_ms": 42930.69,
+    "before_log_ms": 59865.44,
+    "selected": [
+      {
+        "uid": "bbd6364678da9d977355146022943c5f",
+        "motor": "EMAX XA2212-1400KV",
+        "prop": "APC 8x4",
+        "coarse_rank": 70,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 0.9349,
+        "true_max_thrust": 0.954,
+        "score": 0.71205,
+        "motor_total_price_cny": 432,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 1.0076,
+        "max_speed_score": 0.6627,
+        "scores": {
+          "endurance": 0.54615637515964,
+          "payload": 0.71204835348565,
+          "efficiency": 0.72322019630582,
+          "current_margin": 1,
+          "thrust_margin": 0.93117643673069,
+          "lightweight": 0.71572580645161,
+          "agility": 0.5142481349249,
+          "voltage_conservative": 1,
+          "speed": 0.66265235644295,
+          "cost_effectiveness": 0.70363607661681
+        }
+      },
+      {
+        "uid": "895471f651734b281ed69a53b7b2c126",
+        "motor": "EMAX XA2212-1400KV",
+        "prop": "APC 8x6",
+        "coarse_rank": 136,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 0.945,
+        "true_max_thrust": 0.9677,
+        "score": 0.69651,
+        "motor_total_price_cny": 432,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 0.9945,
+        "max_speed_score": 0.6693,
+        "scores": {
+          "endurance": 0.52168913907203,
+          "payload": 0.69651155405804,
+          "efficiency": 0.61391626645656,
+          "current_margin": 1,
+          "thrust_margin": 0.92440266206362,
+          "lightweight": 0.71572580645161,
+          "agility": 0.51842903090986,
+          "voltage_conservative": 1,
+          "speed": 0.66928953928691,
+          "cost_effectiveness": 0.68115785447489
+        }
+      },
+      {
+        "uid": "7187561e55ec455571f152ddc3698aa7",
+        "motor": "SunnySky X2216-1100KV",
+        "prop": "APC 10x4.7",
+        "coarse_rank": 150,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.1863,
+        "true_max_thrust": 1.2201,
+        "score": 0.69509,
+        "motor_total_price_cny": 380,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 1.0017,
+        "max_speed_score": 0.6683,
+        "scores": {
+          "endurance": 0.510764084101,
+          "payload": 0.69508983878181,
+          "efficiency": 0.55209703908737,
+          "current_margin": 1,
+          "thrust_margin": 0.78635635266722,
+          "lightweight": 0.6889400921659,
+          "agility": 0.52348650908491,
+          "voltage_conservative": 1,
+          "speed": 0.66830063805988,
+          "cost_effectiveness": 0.66698296376352
+        }
+      },
+      {
+        "uid": "36539193341a9581d2377b7c4bd7a820",
+        "motor": "SunnySky X2216-1100KV",
+        "prop": "APC 9x4.7",
+        "coarse_rank": 214,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.2365,
+        "true_max_thrust": 1.2638,
+        "score": 0.6799,
+        "motor_total_price_cny": 380,
+        "price_known": true,
+        "priority_rank": 0,
+        "endurance_ratio": 0.9951,
+        "max_speed_score": 0.6927,
+        "scores": {
+          "endurance": 0.49116179853861,
+          "payload": 0.67990434419155,
+          "efficiency": 0.46070282856898,
+          "current_margin": 1,
+          "thrust_margin": 0.76749287871371,
+          "lightweight": 0.70322580645161,
+          "agility": 0.55100109158375,
+          "voltage_conservative": 1,
+          "speed": 0.69273171332712,
+          "cost_effectiveness": 0.64555474714265
+        }
+      },
+      {
+        "uid": "582d080dfe1e863908caadd1eb48e992",
+        "motor": "JFRC U2208 KV1100",
+        "prop": "APC 8x3.8",
+        "coarse_rank": 93,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 0.8143,
+        "true_max_thrust": 0.8385,
+        "score": 0.67439,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 0.9888,
+        "max_speed_score": 0.658,
+        "scores": {
+          "endurance": 0.53645205332611,
+          "payload": 0.67438983083859,
+          "efficiency": 0.69357019468367,
+          "current_margin": 1,
+          "thrust_margin": 0.97204565431758,
+          "lightweight": 0.71572580645161,
+          "agility": 0.49888818186499,
+          "voltage_conservative": 1,
+          "speed": 0.65803713322434,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "14566ad3d65356f119f073b42e0a44ad",
+        "motor": "T-MOTOR MN4004 KV300",
+        "prop": "T-MOTOR 14X4.8CF",
+        "coarse_rank": 10,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.1129,
+        "true_max_thrust": 1.1156,
+        "score": 0.65926,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.0196,
+        "max_speed_score": 0.5418,
+        "scores": {
+          "endurance": 0.60056451295408,
+          "payload": 0.65925660494396,
+          "efficiency": 0.98341162773146,
+          "current_margin": 1,
+          "thrust_margin": 0.85427140277705,
+          "lightweight": 0.64912744579588,
+          "agility": 0.4276828685342,
+          "voltage_conservative": 1,
+          "speed": 0.5417944710684,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "50f2a5ecfbde9e7f0ad2495a5fc65d5d",
+        "motor": "JFRC U2208 KV1500",
+        "prop": "APC 10x4.7",
+        "coarse_rank": 43,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 0.6836,
+        "true_max_thrust": 0.7042,
+        "score": 0.65422,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.0062,
+        "max_speed_score": 0.5711,
+        "scores": {
+          "endurance": 0.54682200336347,
+          "payload": 0.65422407321877,
+          "efficiency": 0.72789179409865,
+          "current_margin": 1,
+          "thrust_margin": 1,
+          "lightweight": 0.6889400921659,
+          "agility": 0.41661974118143,
+          "voltage_conservative": 1,
+          "speed": 0.57112196113804,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "e0380cd7fdbed2aa3388151a18937995",
+        "motor": "SunnySky V2806 KV650",
+        "prop": "EOLO CN11X4.5",
+        "coarse_rank": 23,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.0958,
+        "true_max_thrust": 1.1014,
+        "score": 0.65414,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 0.9977,
+        "max_speed_score": 0.6073,
+        "scores": {
+          "endurance": 0.54388159051745,
+          "payload": 0.65414036026254,
+          "efficiency": 0.72171365331357,
+          "current_margin": 1,
+          "thrust_margin": 0.83994907802999,
+          "lightweight": 0.67845516424978,
+          "agility": 0.48249705760522,
+          "voltage_conservative": 1,
+          "speed": 0.60734585995381,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "5e37c40d1e354372e20e64df74a77aa9",
+        "motor": "T-MOTOR MN2806 KV400",
+        "prop": "T-MOTOR P13X4.4",
+        "coarse_rank": 38,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.0737,
+        "true_max_thrust": 1.0788,
+        "score": 0.65176,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 0.9883,
+        "max_speed_score": 0.5544,
+        "scores": {
+          "endurance": 0.55017634877327,
+          "payload": 0.6517590137953,
+          "efficiency": 0.76260893139347,
+          "current_margin": 1,
+          "thrust_margin": 0.87123712848021,
+          "lightweight": 0.65746309458721,
+          "agility": 0.43681518337632,
+          "voltage_conservative": 1,
+          "speed": 0.55438115309236,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "b2cf3230ffdc56e75c2c3274f49d43bf",
+        "motor": "T-MOTOR MN4004 KV300",
+        "prop": "T-MOTOR 15X5CF",
+        "coarse_rank": 11,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.318,
+        "true_max_thrust": 1.3212,
+        "score": 0.64661,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 1.0065,
+        "max_speed_score": 0.5536,
+        "scores": {
+          "endurance": 0.59543164112871,
+          "payload": 0.64661310879067,
+          "efficiency": 0.970728076201,
+          "current_margin": 1,
+          "thrust_margin": 0.76555425012188,
+          "lightweight": 0.63944627889256,
+          "agility": 0.43606555247879,
+          "voltage_conservative": 1,
+          "speed": 0.55362216197359,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "abb42ccafe37fd1635e7a391b87c7a45",
+        "motor": "EMAX MT3506-650KV",
+        "prop": "APC 10x3.8",
+        "coarse_rank": 196,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 1.2064,
+        "true_max_thrust": 1.2364,
+        "score": 0.54898,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 0.9915,
+        "max_speed_score": 0.6604,
+        "scores": {
+          "endurance": 0.51675425998095,
+          "payload": 0.54898336801661,
+          "efficiency": 0.59229899263196,
+          "current_margin": 1,
+          "thrust_margin": 0.80098381267678,
+          "lightweight": 0.6889400921659,
+          "agility": 0.51818152698947,
+          "voltage_conservative": 1,
+          "speed": 0.66037318336221,
+          "cost_effectiveness": 0
+        }
+      },
+      {
+        "uid": "8f197fff34ed289b3123c99879494f54",
+        "motor": "EMAX XA2212-980KV",
+        "prop": "APC 10x4.7",
+        "coarse_rank": 62,
+        "coarse_brand_rank": 0,
+        "coarse_max_thrust": 0.8847,
+        "true_max_thrust": 0.9078,
+        "score": 0.69324,
+        "motor_total_price_cny": 0,
+        "price_known": false,
+        "priority_rank": 0,
+        "endurance_ratio": 0.9892,
+        "max_speed_score": 0.6089,
+        "scores": {
+          "endurance": 0.53982952482185,
+          "payload": 0.69323556369469,
+          "efficiency": 0.71001435230326,
+          "current_margin": 1,
+          "thrust_margin": 0.95440566211308,
+          "lightweight": 0.6889400921659,
+          "agility": 0.46329493967644,
+          "voltage_conservative": 1,
+          "speed": 0.60892767769343,
+          "cost_effectiveness": 0
+        }
+      }
+    ]
+  }
+}

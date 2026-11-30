@@ -1,0 +1,79 @@
+{
+  "n": 50,
+  "parser_valid": 49,
+  "parser_all_fields_match": 49,
+  "arms": {
+    "flyeval": {
+      "calculated": 49,
+      "hover_target_met": 20,
+      "strict_pass": 15,
+      "mass_nonnegative": 49,
+      "frame_mass_reserve_pass": 49,
+      "strict_with_frame_reserve": 15,
+      "configurations": 49,
+      "safety_warning_cases": 10,
+      "median_selection_sec": 2.667075700010173
+    },
+    "llm_catalog": {
+      "calculated": 49,
+      "hover_target_met": 1,
+      "strict_pass": 0,
+      "mass_nonnegative": 49,
+      "frame_mass_reserve_pass": 49,
+      "strict_with_frame_reserve": 0,
+      "configurations": 49,
+      "safety_warning_cases": 19,
+      "median_selection_sec": 66.032
+    }
+  },
+  "paired": {
+    "flyeval_only": 15,
+    "both_fail": 35
+  },
+  "mcnemar_exact_two_sided_p": 6.103515625e-05,
+  "manifest": {
+    "created_at_utc": "2026-11-05T10:23:20.114138+00:00",
+    "model": {
+      "success": true,
+      "model": "deepseek-v4-flash",
+      "endpoint_host": "api.deepseek.com"
+    },
+    "temperature": 0.1,
+    "catalog_snapshot_sha256": "d57f1230246f36a991ceb1a05f5c7caf15711b98df34c0173f201f82c8d51322",
+    "catalog_digest": "a51b8700b49bfd3dc71de18ce5e4f518a9f17c3a85ede3d22b2ad7ab00383c6d",
+    "catalog_prompt_sha256": "2de639e728f086e670af43d79a81fd30e4c7a04de392ace5200987150a0fcef2",
+    "cases_sha256": "743efec4fc065872382b2c7b99a6d5a57e12a8cc42e5999aa571f3f15d72165a",
+    "code_sha256": {
+      "tools\\design_benchmark_50\\same_catalog_bridge.php": "edf904cb4965b4deaac63543b9565e6b8712ec7e5ad0eb90d7c083f66f9a838b",
+      "tools\\design_benchmark_50\\run_same_catalog.py": "255fcb6e0d0518f7af5e30fccb97b4d104ac15cab299689f1578d02f4ade4211",
+      "tools\\external_motor_benchmark\\run_forward.php": "5665762ddd338ba6efbd4b2e5f4fb36127d2bf1268caacd0b292e1b31b9ea0cd",
+      "php\\selection_v2_engine.php": "1e034bfda4bc53cf9a97451dff93e38a0316fa942c7d716fba8f534e1110d444",
+      "php\\EnduranceEval.php": "96d635fa15bc77057ba6aedf53d510dc86017a987d46d4f10ff846e9795863e0",
+      "php\\SelectionV2AiParse.php": "f30c379e5893155d9c90dfa8d9ec5d9aa8945006d6b670e9f3b82d6e18fefb31",
+      "php\\config\\selection_v2_defaults.json": "63e8869a031c154a4ef49e3fe31dd1f100d864443ed42f11637b5972e7f42028",
+      "php\\battery_profiles.php": "6f7db01a5df72d29f29dffa48e974245422e30666aec6883a6a716da6137f1ed",
+      "php\\selection_v2_preferences.php": "2135e243edce1c22dbdf25da02358491b6a0a923514388db309030d61a611050"
+    },
+    "catalog_rows": 2235,
+    "unique_combinations": 2231,
+    "curve_table_counts": {
+      "uavprop_curve_lookup": null,
+      "uavprop_curve_point": null
+    },
+    "curve_keys_available": 0,
+    "protocol": {
+      "tasks": "50 existing synthetic briefs, ten domains; Top-1 only",
+      "shared_parser": "production parser system prompt via the same logged model adapter; no local fallback",
+      "A": "shared parsed requirements -> current production V2 defaults -> first candidate",
+      "B": "same shared parsed requirements -> same LLM + full frozen catalog -> one candidate ID",
+      "catalog_scope": "remodel_uavprop10k_test; data_select=9; all 2235 rows; price joins and available current/thrust curves",
+      "battery": "shared battery profiles; capacity/frame are designed numeric parameters, not database battery SKUs",
+      "evaluator": "unchanged EnduranceEval on original gold task operating conditions, after selection only",
+      "llm_tools": "no evaluator feedback, no executable calculator, no external retrieval",
+      "retry": "one retry on API/transport failure only; no retry for invalid JSON, bad choice or failed performance",
+      "primary": "matching requested battery type AND successful forward calculation AND UI-rounded hover_time_min >= target AND no safety_warnings",
+      "supplementary": "mass feasibility, also reserving 16% all-up mass for frame; paired outcomes; no real flight claim",
+      "repeats_per_task": 1
+    }
+  }
+}

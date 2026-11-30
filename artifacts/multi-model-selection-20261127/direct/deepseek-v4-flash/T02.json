@@ -1,0 +1,66 @@
+{
+  "group": "T02",
+  "model": "deepseek-v4-flash",
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "4b0bd39f-18ff-4d18-9d10-b0d0accbd34c",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 141072,
+      "completion_tokens": 26091,
+      "total_tokens": 167163,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 25858
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 141072
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 172.13,
+    "content": "{\"candidate_id\":197,\"battery_capacity_mah\":19000,\"frame_mm\":800,\"battery_type\":\"lipo\",\"reason\":\"选HLY Q4 KV320（6S，DJI 15x5.5）。按负载2.625kg、六轴、动力质量6×0.1904kg，机架按总重16%配平，总重约7.2kg；悬停单桨推力约1.21kg，由I=2.256T²+2.613T+0.06743得单电机约6.5A，总电流约39.6A。24min悬停需容量约39.6×0.4/0.85≈18.6Ah，取19Ah。悬停油门约1.21/1.596≈76%<80%，单电机电流利用率约65%<80%，最大推重比约6×1.596/7.2≈1.32>1.2。15寸六轴建议轴距约800mm；该行单价未收录。\"}"
+  },
+  "choice": {
+    "candidate_id": 197,
+    "battery_capacity_mah": 19000.0,
+    "frame_mm": 800.0,
+    "battery_type": "lipo",
+    "reason": "选HLY Q4 KV320（6S，DJI 15x5.5）。按负载2.625kg、六轴、动力质量6×0.1904kg，机架按总重16%配平，总重约7.2kg；悬停单桨推力约1.21kg，由I=2.256T²+2.613T+0.06743得单电机约6.5A，总电流约39.6A。24min悬停需容量约39.6×0.4/0.85≈18.6Ah，取19Ah。悬停油门约1.21/1.596≈76%<80%，单电机电流利用率约65%<80%，最大推重比约6×1.596/7.2≈1.32>1.2。15寸六轴建议轴距约800mm；该行单价未收录。"
+  },
+  "validation": {
+    "hover": 18.52,
+    "throttle": 87.4,
+    "current_usage": 86.2,
+    "thrust_ratio": 1.31,
+    "all_up": 7.31,
+    "budget_ok": true,
+    "warnings": [
+      "单电机悬停电流超过最大电流的 80%，电流余量偏低。",
+      "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+    ],
+    "pass_strict": false,
+    "input": {
+      "action": "calculate",
+      "frame": "HEXA",
+      "brand": "HLY",
+      "model": "Q4 KV320",
+      "voltage": "6",
+      "prop": "DJI 15x5.5",
+      "battery_type": "lipo",
+      "battery_capacity": 19000.0,
+      "frame_size_mm": 800.0,
+      "weight_mode": 1,
+      "weight": 2.625,
+      "altitude": 200.0,
+      "temperature": 23.8,
+      "aux_current": 0.6
+    }
+  }
+}

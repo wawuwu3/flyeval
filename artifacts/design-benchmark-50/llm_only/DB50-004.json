@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-004",
+  "prompt": "请为“大型活动高位摄影”设计一架六旋翼无人机，用途为航拍摄影。包含电池和任务设备的整机起飞总重为11.0kg，目标悬停时间为28分钟，起飞地海拔80米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV100\",\"propeller_model\":\"T-Motor P28x9.2\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":12000,\"esc_model\":\"T-Motor Alpha 60A HV\",\"frame_mm\":1600,\"predicted_hover_min\":29,\"reasoning_brief\":\"按11.0kg六旋翼估算，单电机悬停拉力约1.83kg；选用T-Motor U8 Lite KV100配28x9.2桨在12S下留有推力余量并偏向高效率。12S 12000mAh LiPo约533Wh，按可用85%、悬停电功率约850-950W估算，悬停约28-32分钟，取29分钟为估计值。1600mm开放机架用于保证28英寸桨的相邻桨尖间隙；60A HV电调覆盖该电机常用工况。\",\"uncertainties\":\"预测悬停时间未经过实测，受电机/桨实际效率、电池可用容量与内阻、整机重量分配、机架与任务设备迎风面积、飞控悬停策略及海拔80m气温影响；实际可能明显低于估计。电机与桨型号需按厂商最新规格核对电压、电流和桨适配性。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV100",
+    "propeller_model": "T-Motor P28x9.2",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 12000,
+    "esc_model": "T-Motor Alpha 60A HV",
+    "frame_mm": 1600,
+    "predicted_hover_min": 29,
+    "reasoning_brief": "按11.0kg六旋翼估算，单电机悬停拉力约1.83kg；选用T-Motor U8 Lite KV100配28x9.2桨在12S下留有推力余量并偏向高效率。12S 12000mAh LiPo约533Wh，按可用85%、悬停电功率约850-950W估算，悬停约28-32分钟，取29分钟为估计值。1600mm开放机架用于保证28英寸桨的相邻桨尖间隙；60A HV电调覆盖该电机常用工况。",
+    "uncertainties": "预测悬停时间未经过实测，受电机/桨实际效率、电池可用容量与内阻、整机重量分配、机架与任务设备迎风面积、飞控悬停策略及海拔80m气温影响；实际可能明显低于估计。电机与桨型号需按厂商最新规格核对电压、电流和桨适配性。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 22.92
+}

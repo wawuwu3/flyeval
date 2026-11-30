@@ -1,0 +1,90 @@
+{
+  "initial": {
+    "fields": {
+      "airframe": "hexa",
+      "mass_kg": null,
+      "mass_basis": null,
+      "endurance_min": null,
+      "endurance_basis": null,
+      "altitude_m": 400,
+      "battery": "lipo"
+    },
+    "clarify_fields": [
+      "mass_kg",
+      "mass_basis",
+      "endurance_min",
+      "endurance_basis"
+    ],
+    "priorities": [
+      "agility"
+    ]
+  },
+  "final": {
+    "fields": {
+      "airframe": "hexa",
+      "mass_kg": 6.3,
+      "mass_basis": "payload",
+      "endurance_min": 18,
+      "endurance_basis": "hover",
+      "altitude_m": 400,
+      "battery": "lipo"
+    },
+    "clarify_fields": [],
+    "priorities": [
+      "agility"
+    ]
+  },
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "b4c71faf-7d80-4759-ae22-0abac883f307",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 348,
+      "completion_tokens": 650,
+      "total_tokens": 998,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 571
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 220
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 5.718,
+    "content": "{\"fields\":{\"airframe\":\"hexa\",\"mass_kg\":null,\"mass_basis\":null,\"endurance_min\":null,\"endurance_basis\":null,\"altitude_m\":400,\"battery\":\"lipo\"},\"clarify_fields\":[\"mass_kg\",\"mass_basis\",\"endurance_min\",\"endurance_basis\"],\"priorities\":[\"agility\"]}"
+  },
+  "clarification_reply": "补充确认。任务载荷质量6.3kg，仅指任务设备。要求悬停至少18分钟。",
+  "followup": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "d922a494-ed73-47db-be4b-a99ed56e953b",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 453,
+      "completion_tokens": 212,
+      "total_tokens": 665,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 148
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 197
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 2.435,
+    "content": "{\"fields\":{\"airframe\":\"hexa\",\"mass_kg\":6.3,\"mass_basis\":\"payload\",\"endurance_min\":18,\"endurance_basis\":\"hover\",\"altitude_m\":400,\"battery\":\"lipo\"},\"clarify_fields\":[],\"priorities\":[\"agility\"]}"
+  }
+}

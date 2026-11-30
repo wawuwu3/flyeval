@@ -1,0 +1,100 @@
+{
+  "case_id": "DB50-027",
+  "prompt": "请为“矿区三维建模”设计一架六旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为16.0kg，目标悬停时间为32分钟，起飞地海拔1700米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "6:1",
+    "weight_sign": 0,
+    "total_weight": 16,
+    "hover_time": 32,
+    "altitude": 1700,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 8,
+    "battery_type": "liion",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "high",
+      "payload": "low",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "medium",
+      "cost_effectiveness": "off"
+    },
+    "reasoning_brief": "按矿区三维建模/勘探侦查六旋翼任务，保留用户明确的16kg起飞总重、32min悬停、1700m起飞海拔、Li-ion电池、普通开放机架和一般气动外形；未给出离地高度与航程，暂不估计。"
+  },
+  "candidate": {
+    "uid": "d4863dd6d1726947c4fb83b910919555",
+    "full_match": true,
+    "endurance_ratio": 0.9928072061964,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 lite L KV95",
+      "kv": 95,
+      "voltage_s": 13,
+      "max_current_a": 38,
+      "single_max_thrust_kg": 7.54,
+      "max_thrust_efficiency_g_w": 13.89,
+      "powertrain_unit_mass_kg": 0.28,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "G29X9.5",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 13S-46.8V-10.7C-31000mAh",
+      "cells": 13,
+      "nominal_voltage_v": 46.8,
+      "capacity_mah": 31000,
+      "selected_c": 10.7,
+      "required_c": 6.2,
+      "energy_wh": 1450.8,
+      "estimated_mass_kg": 6.31
+    },
+    "aircraft": {
+      "frame_mm": 1800,
+      "total_weight_kg": 16,
+      "hover_time_min": 31.8,
+      "payload_margin_kg": 5.4,
+      "max_forward_speed_m_s": 12.5
+    },
+    "performance": {
+      "hover_total_current_a": 49.76,
+      "hover_current_per_motor_a": 8.19,
+      "thrust_weight_ratio": 2.71,
+      "hover_efficiency_g_w": 6.87
+    },
+    "combo": "T-MOTOR|U8 lite L KV95|13|G29X9.5|31000|liion"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "6:1,0,16,32,1700,8,2,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 30.2,
+    "thrust_ratio": 2.64,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 31000
+  },
+  "elapsed_sec": 53.45
+}

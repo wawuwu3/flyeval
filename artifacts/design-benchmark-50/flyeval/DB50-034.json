@@ -1,0 +1,75 @@
+{
+  "case_id": "DB50-034",
+  "prompt": "请为“海岸湿地植被监测”设计一架六旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为11.0kg，目标悬停时间为34分钟，起飞地海拔20米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "selector_key": "6:1,0,11.0,34,20,7,2,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "candidate": {
+    "uid": "65152f43b69395c2868929067f251d6d",
+    "full_match": true,
+    "endurance_ratio": 1.0029385176313,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 KV170",
+      "kv": 170,
+      "voltage_s": 6,
+      "max_current_a": 35,
+      "single_max_thrust_kg": 5,
+      "max_thrust_efficiency_g_w": 14.49,
+      "powertrain_unit_mass_kg": 0.32,
+      "unit_price_cny": 1650,
+      "set_price_cny": 9900,
+      "price_known": true,
+      "sale_status": "available",
+      "price_source_name": "淘宝-拉普达模型",
+      "price_source_url": "https://item.taobao.com/item.htm?id=540631114072&sku_properties=31309%3A24107323",
+      "price_kind": "observed",
+      "display_unit_price_cny": 1650,
+      "display_set_price_cny": 9900,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "T-MOTOR 29X9.5CF",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 6S-21.6V-10.7C-30000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 21.6,
+      "capacity_mah": 30000,
+      "selected_c": 10.7,
+      "required_c": 5.4,
+      "energy_wh": 648,
+      "estimated_mass_kg": 2.82
+    },
+    "aircraft": {
+      "frame_mm": 1800,
+      "total_weight_kg": 11,
+      "hover_time_min": 34.1,
+      "payload_margin_kg": 4.4,
+      "max_forward_speed_m_s": 9.4
+    },
+    "performance": {
+      "hover_total_current_a": 44.87,
+      "hover_current_per_motor_a": 7.38,
+      "thrust_weight_ratio": 2.62,
+      "hover_efficiency_g_w": 11.35
+    },
+    "combo": "T-MOTOR|U8 KV170|6|T-MOTOR 29X9.5CF|30000|liion"
+  },
+  "engine_sha256": "1e034bfda4bc53cf9a97451dff93e38a0316fa942c7d716fba8f534e1110d444",
+  "forward": {
+    "success": true,
+    "hover_time_min": 34.1,
+    "thrust_ratio": 2.62,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 30000
+  },
+  "elapsed_sec": 2.91
+}

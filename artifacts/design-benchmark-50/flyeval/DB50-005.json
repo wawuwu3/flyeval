@@ -1,0 +1,75 @@
+{
+  "case_id": "DB50-005",
+  "prompt": "请为“建筑立面精细摄影”设计一架四旋翼无人机，用途为航拍摄影。包含电池和任务设备的整机起飞总重为3.5kg，目标悬停时间为30分钟，起飞地海拔350米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "selector_key": "4:1,0,3.5,30,350,3,2,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "candidate": {
+    "uid": "b10890497fba8cd7d8a3b5837de9b1d9",
+    "full_match": true,
+    "endurance_ratio": 0.99567561326866,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 PRO KV100",
+      "kv": 100,
+      "voltage_s": 6,
+      "max_current_a": 15,
+      "single_max_thrust_kg": 1.96,
+      "max_thrust_efficiency_g_w": 19.99,
+      "powertrain_unit_mass_kg": 0.318,
+      "unit_price_cny": 1999,
+      "set_price_cny": 7996,
+      "price_known": true,
+      "sale_status": "available",
+      "price_source_name": "T-MOTOR Official Store",
+      "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+      "price_kind": "observed",
+      "display_unit_price_cny": 1999,
+      "display_set_price_cny": 7996,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR FLAME 25A"
+    },
+    "propeller": {
+      "model": "T-MOTOR 26X8.5CF",
+      "diameter_inch": 26
+    },
+    "battery": {
+      "type": "liion",
+      "label": "Li-ion 6S-21.6V-10.7C-6900mAh",
+      "cells": 6,
+      "nominal_voltage_v": 21.6,
+      "capacity_mah": 6900,
+      "selected_c": 10.7,
+      "required_c": 3.9,
+      "energy_wh": 149,
+      "estimated_mass_kg": 0.65
+    },
+    "aircraft": {
+      "frame_mm": 1200,
+      "total_weight_kg": 3.5,
+      "hover_time_min": 29.9,
+      "payload_margin_kg": 1,
+      "max_forward_speed_m_s": 6.6
+    },
+    "performance": {
+      "hover_total_current_a": 11.78,
+      "hover_current_per_motor_a": 2.8,
+      "thrust_weight_ratio": 2.15,
+      "hover_efficiency_g_w": 13.75
+    },
+    "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 26X8.5CF|6900|liion"
+  },
+  "engine_sha256": "1e034bfda4bc53cf9a97451dff93e38a0316fa942c7d716fba8f534e1110d444",
+  "forward": {
+    "success": true,
+    "hover_time_min": 29.6,
+    "thrust_ratio": 2.14,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 6900
+  },
+  "elapsed_sec": 3.38
+}

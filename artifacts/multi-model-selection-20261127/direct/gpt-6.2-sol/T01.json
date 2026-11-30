@@ -1,0 +1,122 @@
+{
+  "group": "T01",
+  "model": "gpt-6.2-sol",
+  "response": {
+    "success": true,
+    "model_requested": "gpt-6.2-sol",
+    "model_returned": "gpt-6.2-sol",
+    "response_id": "resp_0a69279d76366b87016b09276c36d087d28c6521db5b534998",
+    "usage": {
+      "input_tokens": 144190,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 503,
+      "output_tokens_details": {
+        "reasoning_tokens": 177
+      },
+      "total_tokens": 144693,
+      "attribution": {
+        "items": {
+          "msg_0a69279d76366b87016b09276c371887d28b186d5986f326a0": {
+            "input_tokens": 137852,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 137852,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_0a69279d76366b87016b09276c371887d2a59c98a49553aa7a": {
+            "input_tokens": 463,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 463,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_0a69279d76366b87016b092773493087d289170cc22a9e4d96": {
+            "input_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 326,
+            "content": [
+              {
+                "input_tokens": 0,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 326
+              }
+            ]
+          },
+          "rs_0a69279d76366b87016b092772f22887d2b3a37db791f7a1f4": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 177
+          }
+        },
+        "request_fields": {
+          "instructions": {
+            "input_tokens": 5873,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      }
+    },
+    "content": "{\n  \"candidate_id\": 1446,\n  \"battery_capacity_mah\": 10000,\n  \"frame_mm\": 600,\n  \"battery_type\": \"lipo\",\n  \"reason\": \"选用 T-MOTOR MN4004 KV300、15×5 碳桨和 6S LiPo。按 2.2 kg 整机重量和 50 m 海拔估算，单桨悬停需 550 g 推力。最大推力按表中修正系数、空气密度及电压平方折算，整机推重比约 1.84，悬停油门约 74%。按电流拟合并以等功率折算到悬停电压 21.6 V，单电机约 2.1 A，约占表列最大电流的 24%。计入 0.6 A 辅助电流和 85% 可用容量，预计悬停约 56 分钟，超过 22 分钟目标。电池估重约 1.22 kg，四套动力共 0.356 kg，机架按 0.352 kg 估算，其余部件约有 0.27 kg 预算。600 mm 为对角电机轴距，相邻桨尖静态净距约 43 mm。续航取决于实装重量和悬停电流，需以实测复核。\"\n}",
+    "finish_reason": "completed",
+    "elapsed_sec": 15.467
+  },
+  "choice": {
+    "candidate_id": 1446,
+    "battery_capacity_mah": 10000.0,
+    "frame_mm": 600.0,
+    "battery_type": "lipo",
+    "reason": "选用 T-MOTOR MN4004 KV300、15×5 碳桨和 6S LiPo。按 2.2 kg 整机重量和 50 m 海拔估算，单桨悬停需 550 g 推力。最大推力按表中修正系数、空气密度及电压平方折算，整机推重比约 1.84，悬停油门约 74%。按电流拟合并以等功率折算到悬停电压 21.6 V，单电机约 2.1 A，约占表列最大电流的 24%。计入 0.6 A 辅助电流和 85% 可用容量，预计悬停约 56 分钟，超过 22 分钟目标。电池估重约 1.22 kg，四套动力共 0.356 kg，机架按 0.352 kg 估算，其余部件约有 0.27 kg 预算。600 mm 为对角电机轴距，相邻桨尖静态净距约 43 mm。续航取决于实装重量和悬停电流，需以实测复核。"
+  },
+  "validation": {
+    "hover": 49.17,
+    "throttle": 76.1,
+    "current_usage": 27.1,
+    "thrust_ratio": 2.31,
+    "all_up": 2.2,
+    "budget_ok": true,
+    "warnings": [],
+    "pass_strict": true,
+    "input": {
+      "action": "calculate",
+      "frame": "QUAD",
+      "brand": "T-MOTOR",
+      "model": "MN4004 KV300",
+      "voltage": "6",
+      "prop": "T-MOTOR 15X5CF",
+      "battery_type": "lipo",
+      "battery_capacity": 10000.0,
+      "frame_size_mm": 600.0,
+      "weight_mode": 0,
+      "weight": 2.2,
+      "altitude": 50.0,
+      "temperature": 24.7,
+      "aux_current": 0.6
+    }
+  }
+}

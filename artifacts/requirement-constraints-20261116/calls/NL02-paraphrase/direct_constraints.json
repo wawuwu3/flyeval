@@ -1,0 +1,59 @@
+{
+  "status": "clarify",
+  "constraints": [
+    {
+      "source_field": "airframe",
+      "target": "aircraft.airframe",
+      "relation": "eq",
+      "value": "hexa",
+      "capability": "supported_or_symbolic"
+    },
+    {
+      "source_field": "battery",
+      "target": "battery.chemistry",
+      "relation": "eq",
+      "value": "liion",
+      "capability": "supported_or_symbolic"
+    },
+    {
+      "source_field": "altitude_m",
+      "target": "operating.altitude_asl_m",
+      "relation": "eq",
+      "value": 150,
+      "capability": "supported_or_symbolic"
+    },
+    {
+      "source_field": "mass_kg",
+      "target": "mass.payload_kg",
+      "relation": "eq",
+      "value": 1.78,
+      "capability": "supported_or_symbolic"
+    },
+    {
+      "source_field": "mass_kg",
+      "target": "total_thrust_N",
+      "relation": "ge",
+      "expression": "lambda_min * total_mass_kg * 9.80665",
+      "lambda_min": "engineering_policy_parameter",
+      "capability": "supported_or_symbolic"
+    },
+    {
+      "source_field": "endurance_min",
+      "target": "hover_time_min",
+      "relation": "ge",
+      "value": 18,
+      "capability": "supported_or_symbolic"
+    },
+    {
+      "source_field": "budget_cny",
+      "target": "cost.aircraft_cny",
+      "relation": "le",
+      "value": 4170,
+      "capability": "requires_complete_cost_module"
+    }
+  ],
+  "preferences": {
+    "priority": "cost"
+  },
+  "dispatch_allowed": false
+}

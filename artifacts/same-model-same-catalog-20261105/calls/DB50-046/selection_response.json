@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "http_status": 200,
+  "transport_error_code": 0,
+  "error": null,
+  "model_requested": "deepseek-v4-flash",
+  "model_returned": "deepseek-flash",
+  "response_id": "0e954ff6-652f-45b6-86af-cbe2619a946c",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "prompt_tokens": 176718,
+    "completion_tokens": 11134,
+    "total_tokens": 187852,
+    "prompt_tokens_details": {
+      "cached_tokens": 176000
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 10684
+    },
+    "prompt_cache_hit_tokens": 176000,
+    "prompt_cache_miss_tokens": 718
+  },
+  "finish_reason": "stop",
+  "elapsed_sec": 64.241,
+  "content": "{\"candidate_id\":\"C1512\",\"battery_type\":\"lipo\",\"battery_capacity_mah\":4500,\"frame_mm\":650,\"reason\":\"选择 C1512：T-MOTOR MN4014 KV330 + T-MOTOR 15X5CF + 6S + T-MOTOR AIR 40A。2.5kg 四旋翼悬停时单桨约 0.625kg，按该行曲线估算 I≈0.905025*0.625^2+5.142961*0.625-1.279152≈2.29A/桨；含 0.6A 辅助电流后总电流约 9.76A，按 LiPo 6S 计算电压 21.6V 估算悬停功率约 211W。目标 20min 需约 70Wh 可用能量，选 6S 4500mAh LiPo（标称约 99.9Wh，85% 可用约 84.9Wh）估算续航约 24min。最大推力 4×1.92=7.68kg，推重比约 3.07；最大电流 25A 小于 80%×40A=32A。650mm 开放机架适配 15 英寸桨；按总重 16% 预留机架约 0.4kg，动力组约 0.916kg，电池约 0.549kg，剩余设备/航电约 0.636kg。\",\"uncertainties\":\"悬停电流由给定二次曲线估算，未完全计入实际电压跌落、电调效率、桨差异、海拔/温度影响；电池质量按 LiPo 182.1Wh/kg 估算，实际包体可能偏差；任务设备、线材和紧固件质量未给出，剩余质量分配需复核；650mm 机架与 15 英寸桨的间隙需实物确认；最大电流连续裕度仅按行内 MaxCurrent 25A 与 40A 电调估算，实际峰值受电池 C 率和散热影响。\"}",
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "0e954ff6-652f-45b6-86af-cbe2619a946c",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 176718,
+        "completion_tokens": 11134,
+        "total_tokens": 187852,
+        "prompt_tokens_details": {
+          "cached_tokens": 176000
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 10684
+        },
+        "prompt_cache_hit_tokens": 176000,
+        "prompt_cache_miss_tokens": 718
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 64.241,
+      "content": "{\"candidate_id\":\"C1512\",\"battery_type\":\"lipo\",\"battery_capacity_mah\":4500,\"frame_mm\":650,\"reason\":\"选择 C1512：T-MOTOR MN4014 KV330 + T-MOTOR 15X5CF + 6S + T-MOTOR AIR 40A。2.5kg 四旋翼悬停时单桨约 0.625kg，按该行曲线估算 I≈0.905025*0.625^2+5.142961*0.625-1.279152≈2.29A/桨；含 0.6A 辅助电流后总电流约 9.76A，按 LiPo 6S 计算电压 21.6V 估算悬停功率约 211W。目标 20min 需约 70Wh 可用能量，选 6S 4500mAh LiPo（标称约 99.9Wh，85% 可用约 84.9Wh）估算续航约 24min。最大推力 4×1.92=7.68kg，推重比约 3.07；最大电流 25A 小于 80%×40A=32A。650mm 开放机架适配 15 英寸桨；按总重 16% 预留机架约 0.4kg，动力组约 0.916kg，电池约 0.549kg，剩余设备/航电约 0.636kg。\",\"uncertainties\":\"悬停电流由给定二次曲线估算，未完全计入实际电压跌落、电调效率、桨差异、海拔/温度影响；电池质量按 LiPo 182.1Wh/kg 估算，实际包体可能偏差；任务设备、线材和紧固件质量未给出，剩余质量分配需复核；650mm 机架与 15 英寸桨的间隙需实物确认；最大电流连续裕度仅按行内 MaxCurrent 25A 与 40A 电调估算，实际峰值受电池 C 率和散热影响。\"}"
+    }
+  ]
+}

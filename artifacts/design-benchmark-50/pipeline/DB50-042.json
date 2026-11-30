@@ -1,0 +1,102 @@
+{
+  "case_id": "DB50-042",
+  "prompt": "请为“高烟囱外壁检测”设计一架四旋翼无人机，用途为行业巡检。包含电池和任务设备的整机起飞总重为6.5kg，目标悬停时间为24分钟，起飞地海拔500米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "4:1",
+    "weight_sign": 0,
+    "total_weight": 6.5,
+    "hover_time": 24,
+    "altitude": 500,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 7,
+    "battery_type": "lipo",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "high",
+      "payload": "medium",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "medium",
+      "cost_effectiveness": "off"
+    },
+    "reasoning_brief": "按用户明确给出的四旋翼、整机起飞总重6.5 kg、悬停24 min、起飞海拔500 m、普通开放机架和一般气动外形，并按行业巡检设置设计目的与偏好。"
+  },
+  "candidate": {
+    "uid": "65384d50bff461857ae864dfe525ba6e",
+    "full_match": true,
+    "endurance_ratio": 1.0144805078541,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 PRO KV100",
+      "kv": 100,
+      "voltage_s": 6,
+      "max_current_a": 15,
+      "single_max_thrust_kg": 3.47,
+      "max_thrust_efficiency_g_w": 18.03,
+      "powertrain_unit_mass_kg": 0.329,
+      "unit_price_cny": 1999,
+      "set_price_cny": 7996,
+      "price_known": true,
+      "sale_status": "available",
+      "price_source_name": "T-MOTOR Official Store",
+      "price_source_url": "https://store.tmotor.com/cn/product/u8-2-pro-u-efficiency.html",
+      "price_kind": "observed",
+      "display_unit_price_cny": 1999,
+      "display_set_price_cny": 7996,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR FLAME 25A"
+    },
+    "propeller": {
+      "model": "T-MOTOR 29X9.9CF(3PCS)",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 6S-22.2V-20C-12000mAh",
+      "cells": 6,
+      "nominal_voltage_v": 22.2,
+      "capacity_mah": 12000,
+      "selected_c": 20,
+      "required_c": 5.3,
+      "energy_wh": 266.4,
+      "estimated_mass_kg": 1.46
+    },
+    "aircraft": {
+      "frame_mm": 1300,
+      "total_weight_kg": 6.5,
+      "hover_time_min": 24.3,
+      "payload_margin_kg": 2.6,
+      "max_forward_speed_m_s": 8.1
+    },
+    "performance": {
+      "hover_total_current_a": 25.14,
+      "hover_current_per_motor_a": 6.13,
+      "thrust_weight_ratio": 2.05,
+      "hover_efficiency_g_w": 11.97
+    },
+    "combo": "T-MOTOR|U8 PRO KV100|6|T-MOTOR 29X9.9CF(3PCS)|12000|lipo"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "4:1,0,6.5,24,500,7,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 24,
+    "thrust_ratio": 2.03,
+    "safety_warnings": [
+      "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+    ],
+    "curve_points": 0,
+    "battery_capacity_mah": 12000
+  },
+  "elapsed_sec": 15.89
+}

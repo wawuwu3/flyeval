@@ -1,0 +1,170 @@
+{
+  "case_id": "T12_missing",
+  "rule": {
+    "airframe": "quad",
+    "mass_kg": 5.6,
+    "mass_basis": "payload",
+    "endurance_min": 32.0,
+    "endurance_basis": "hover",
+    "altitude_m": 50.0,
+    "battery": "liion"
+  },
+  "rule_confirm": {
+    "airframe": "hexa",
+    "mass_kg": 5.6,
+    "mass_basis": "payload",
+    "endurance_min": 32.0,
+    "endurance_basis": "hover",
+    "altitude_m": 1700.0,
+    "battery": "liion"
+  },
+  "rule_trace": [
+    {
+      "requested_fields": [
+        "airframe",
+        "altitude_m"
+      ],
+      "reply": "补充确认：采用六旋翼构型；起飞处海拔1700米。其他不变。",
+      "parsed": {
+        "airframe": "hexa",
+        "mass_kg": 5.6,
+        "mass_basis": "payload",
+        "endurance_min": 32.0,
+        "endurance_basis": "hover",
+        "altitude_m": 1700.0,
+        "battery": "liion"
+      },
+      "remaining": []
+    }
+  ],
+  "rule_unresolved": [],
+  "llm": {
+    "airframe": "quad",
+    "mass_kg": 5.6,
+    "mass_basis": "payload",
+    "endurance_min": 32,
+    "endurance_basis": "hover",
+    "altitude_m": 50,
+    "battery": "liion"
+  },
+  "llm_confirm": {
+    "airframe": "hexa",
+    "mass_kg": 5.6,
+    "mass_basis": "payload",
+    "endurance_min": 32,
+    "endurance_basis": "hover",
+    "altitude_m": 1700,
+    "battery": "liion"
+  },
+  "llm_initial": {
+    "fields": {
+      "mass_kg": 5.6,
+      "mass_basis": "payload",
+      "endurance_min": 32,
+      "endurance_basis": "hover",
+      "battery": "liion"
+    },
+    "questions": [
+      "airframe",
+      "altitude_m"
+    ],
+    "raw": {
+      "fields": {
+        "airframe": null,
+        "mass_kg": 5.6,
+        "mass_basis": "payload",
+        "endurance_min": 32,
+        "endurance_basis": "hover",
+        "altitude_m": null,
+        "battery": "liion"
+      },
+      "evidence": {
+        "mass_kg": "任务载荷质量5.6kg，仅指任务设备",
+        "mass_basis": "任务载荷质量5.6kg，仅指任务设备",
+        "endurance_min": "要求悬停至少32分钟",
+        "endurance_basis": "要求悬停至少32分钟",
+        "battery": "使用liion电池"
+      },
+      "clarify_fields": [
+        "airframe",
+        "altitude_m"
+      ]
+    }
+  },
+  "llm_final": {
+    "fields": {
+      "airframe": "hexa",
+      "mass_kg": 5.6,
+      "mass_basis": "payload",
+      "endurance_min": 32,
+      "endurance_basis": "hover",
+      "altitude_m": 1700,
+      "battery": "liion"
+    },
+    "questions": [],
+    "raw": {
+      "fields": {
+        "airframe": "hexa",
+        "mass_kg": 5.6,
+        "mass_basis": "payload",
+        "endurance_min": 32,
+        "endurance_basis": "hover",
+        "altitude_m": 1700,
+        "battery": "liion"
+      },
+      "evidence": {
+        "airframe": "采用六旋翼构型",
+        "mass_kg": "任务载荷质量5.6kg，仅指任务设备",
+        "mass_basis": "任务载荷质量5.6kg，仅指任务设备",
+        "endurance_min": "要求悬停至少32分钟",
+        "endurance_basis": "要求悬停至少32分钟",
+        "altitude_m": "起飞处海拔1700米",
+        "battery": "使用liion电池"
+      },
+      "clarify_fields": []
+    }
+  },
+  "llm_trace": [
+    {
+      "requested_fields": [
+        "airframe",
+        "altitude_m"
+      ],
+      "reply": "补充确认：采用六旋翼构型；起飞处海拔1700米。其他不变。",
+      "prediction": {
+        "fields": {
+          "airframe": "hexa",
+          "mass_kg": 5.6,
+          "mass_basis": "payload",
+          "endurance_min": 32,
+          "endurance_basis": "hover",
+          "altitude_m": 1700,
+          "battery": "liion"
+        },
+        "questions": [],
+        "raw": {
+          "fields": {
+            "airframe": "hexa",
+            "mass_kg": 5.6,
+            "mass_basis": "payload",
+            "endurance_min": 32,
+            "endurance_basis": "hover",
+            "altitude_m": 1700,
+            "battery": "liion"
+          },
+          "evidence": {
+            "airframe": "采用六旋翼构型",
+            "mass_kg": "任务载荷质量5.6kg，仅指任务设备",
+            "mass_basis": "任务载荷质量5.6kg，仅指任务设备",
+            "endurance_min": "要求悬停至少32分钟",
+            "endurance_basis": "要求悬停至少32分钟",
+            "altitude_m": "起飞处海拔1700米",
+            "battery": "使用liion电池"
+          },
+          "clarify_fields": []
+        }
+      }
+    }
+  ],
+  "llm_unresolved": []
+}

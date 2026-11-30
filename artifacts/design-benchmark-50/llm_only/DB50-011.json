@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-011",
+  "prompt": "请为“小地块农田观察”设计一架四旋翼无人机，用途为植保作业。包含电池和任务设备的整机起飞总重为4.5kg，目标悬停时间为25分钟，起飞地海拔100米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN3110 KV470\",\"propeller_model\":\"APC 15x5.5MR\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":12000,\"esc_model\":\"Hobbywing XRotor 40A\",\"frame_mm\":550,\"predicted_hover_min\":26,\"reasoning_brief\":\"按整机4.5 kg、四旋翼、6S Li-ion、15英寸级桨估算。6S 12Ah Li-ion标称能量约266 Wh，按可用80%并考虑悬停电功率约450-500 W，悬停时间约25-28 min，取估计值26 min。MN3110 KV470配15x5.5MR桨、40A电调、550 mm开放机架是面向该重量级的常见组合；海拔100 m对拉力影响较小，未做专门高原修正。\",\"uncertainties\":\"悬停时间为估算，未实测；受电池实际可用容量、电芯持续放电能力、电机效率、桨型、悬停油门、任务设备功耗和整机气动影响。APC 15x5.5MR与MN3110 KV470的具体拉力/电流匹配需台架验证；550 mm机架需确认15英寸桨间距、结构强度和振动；Li-ion三元电池需核对持续放电倍率与低温性能。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN3110 KV470",
+    "propeller_model": "APC 15x5.5MR",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 12000,
+    "esc_model": "Hobbywing XRotor 40A",
+    "frame_mm": 550,
+    "predicted_hover_min": 26,
+    "reasoning_brief": "按整机4.5 kg、四旋翼、6S Li-ion、15英寸级桨估算。6S 12Ah Li-ion标称能量约266 Wh，按可用80%并考虑悬停电功率约450-500 W，悬停时间约25-28 min，取估计值26 min。MN3110 KV470配15x5.5MR桨、40A电调、550 mm开放机架是面向该重量级的常见组合；海拔100 m对拉力影响较小，未做专门高原修正。",
+    "uncertainties": "悬停时间为估算，未实测；受电池实际可用容量、电芯持续放电能力、电机效率、桨型、悬停油门、任务设备功耗和整机气动影响。APC 15x5.5MR与MN3110 KV470的具体拉力/电流匹配需台架验证；550 mm机架需确认15英寸桨间距、结构强度和振动；Li-ion三元电池需核对持续放电倍率与低温性能。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 22.3
+}

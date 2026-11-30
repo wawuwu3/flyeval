@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-023",
+  "prompt": "请为“林火火场边缘侦察”设计一架六旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为13.0kg，目标悬停时间为24分钟，起飞地海拔1100米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV85\",\"propeller_model\":\"T-Motor P28x9.2（28x9.2 CF）\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":16000,\"esc_model\":\"Hobbywing XRotor Pro 80A HV V2\",\"frame_mm\":1200,\"predicted_hover_min\":26,\"reasoning_brief\":\"按13kg六旋翼、海拔1100m、开放机架估算，每轴约2.17kg拉力；选用28英寸大桨与低KV高效电机以降低悬停功率。12S 16000mAh LiPo约710Wh，按可用80%和悬停功率约1.25-1.35kW估算，悬停约26min，接近24min目标并留少量余量。\",\"uncertainties\":\"电机-桨具体效率、电调匹配和整机悬停功率需实测；预测悬停时间受电池实际容量、放电深度、海拔1100m空气密度、机架阻力和任务设备功耗影响，约为估计值；U8 Lite KV85与P28x9.2的搭配及80A HV电调适配性需以厂商数据和试飞确认。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV85",
+    "propeller_model": "T-Motor P28x9.2（28x9.2 CF）",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 16000,
+    "esc_model": "Hobbywing XRotor Pro 80A HV V2",
+    "frame_mm": 1200,
+    "predicted_hover_min": 26,
+    "reasoning_brief": "按13kg六旋翼、海拔1100m、开放机架估算，每轴约2.17kg拉力；选用28英寸大桨与低KV高效电机以降低悬停功率。12S 16000mAh LiPo约710Wh，按可用80%和悬停功率约1.25-1.35kW估算，悬停约26min，接近24min目标并留少量余量。",
+    "uncertainties": "电机-桨具体效率、电调匹配和整机悬停功率需实测；预测悬停时间受电池实际容量、放电深度、海拔1100m空气密度、机架阻力和任务设备功耗影响，约为估计值；U8 Lite KV85与P28x9.2的搭配及80A HV电调适配性需以厂商数据和试飞确认。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 16.22
+}

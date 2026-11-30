@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-11-16T08:25:52.457714+00:00",
+  "model": {
+    "success": true,
+    "model": "deepseek-v4-flash",
+    "endpoint_host": "api.deepseek.com"
+  },
+  "temperature": 0.1,
+  "repeats": 1,
+  "cases": 80,
+  "semantic_groups": 16,
+  "benchmark_sha256": "95ece6af9d727afd2b27677b7ae7a451773db16e9e9aa2602ebb7c0ac2f36c90",
+  "protocol_version": "1.0",
+  "annotation": "synthetic_author_annotation_not_expert_reviewed",
+  "arms": [
+    "current",
+    "direct",
+    "structured"
+  ],
+  "grouped_analysis": "16 mission groups; 5 variants per group",
+  "retry_policy": "one retry only for transport/API failure; malformed JSON is a failure",
+  "clarification": "at most two rounds; scripted respondent answers only requested fields",
+  "scope": "semantic constraints and symbolic compilation; no candidate solver or physical validation",
+  "source_sha256": "343c01d943b4545e1f880242654b5af4f950369c99838a574d4e5bf625cffe22",
+  "production_parser_sha256": "0efa5301dec5c638c15b17eb1ddb9ee563278d0757b8ec2f8cb681b7c7a9922a"
+}

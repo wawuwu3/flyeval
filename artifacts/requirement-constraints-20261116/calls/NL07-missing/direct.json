@@ -1,0 +1,57 @@
+{
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "dde989fa-b8cd-4765-a462-5a9b8f89ef78",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 423,
+      "completion_tokens": 1472,
+      "total_tokens": 1895,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1316
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 295
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 8.289,
+    "content": "{\"fields\":{\"mass_kg\":3.93,\"mass_basis\":\"all_up\",\"battery\":\"lfp\",\"budget_cny\":6020,\"budget_scope\":\"aircraft\",\"priority\":\"lightweight\"},\"evidence\":{\"mass_kg\":\"起飞总质量为3.93 kg\",\"mass_basis\":\"包含电池和任务设备的起飞总质量\",\"battery\":\"使用磷酸铁锂电池\",\"budget_cny\":\"整机购置预算上限为6020元\",\"budget_scope\":\"整机购置预算上限\",\"priority\":\"优先减轻整机质量\"},\"clarify_fields\":[\"airframe\",\"endurance_min\",\"endurance_basis\",\"altitude_m\",\"flight_height_agl_m\"],\"conflict_fields\":[],\"decision\":\"clarify\"}"
+  },
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "dde989fa-b8cd-4765-a462-5a9b8f89ef78",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 423,
+        "completion_tokens": 1472,
+        "total_tokens": 1895,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1316
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 295
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 8.289,
+      "content": "{\"fields\":{\"mass_kg\":3.93,\"mass_basis\":\"all_up\",\"battery\":\"lfp\",\"budget_cny\":6020,\"budget_scope\":\"aircraft\",\"priority\":\"lightweight\"},\"evidence\":{\"mass_kg\":\"起飞总质量为3.93 kg\",\"mass_basis\":\"包含电池和任务设备的起飞总质量\",\"battery\":\"使用磷酸铁锂电池\",\"budget_cny\":\"整机购置预算上限为6020元\",\"budget_scope\":\"整机购置预算上限\",\"priority\":\"优先减轻整机质量\"},\"clarify_fields\":[\"airframe\",\"endurance_min\",\"endurance_basis\",\"altitude_m\",\"flight_height_agl_m\"],\"conflict_fields\":[],\"decision\":\"clarify\"}"
+    }
+  ],
+  "recorded_utc": "2026-11-16T08:28:23.818677+00:00"
+}

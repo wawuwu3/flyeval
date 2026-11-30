@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-031",
+  "prompt": "请为“城市空气质量采样”设计一架四旋翼无人机，用途为悬停续航。包含电池和任务设备的整机起飞总重为3.0kg，目标悬停时间为35分钟，起飞地海拔100米，采用Li-ion三元锂电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"MN4014 KV330\",\"propeller_model\":\"T-Motor P18x5.5\",\"voltage_s\":6,\"battery_type\":\"liion\",\"battery_capacity_mah\":10000,\"esc_model\":\"T-Motor Alpha 40A\",\"frame_mm\":800,\"predicted_hover_min\":35,\"reasoning_brief\":\"按3.0kg起飞总重、每轴约0.75kg悬停拉力，选用MN4014 KV330配18x5.5桨，6S三元Li-ion 10Ah。按系统悬停效率约10g/W估算，悬停功率约300W；10Ah 6S标称能量约222Wh，按80%可用容量约178Wh，对应悬停约35min。100m海拔对拉力影响很小，开放机架悬停时气动影响也按一般情况处理。\",\"uncertainties\":\"35min为估算值，未经过实测；T-Motor P18x5.5桨的精确型号、实际推力/效率数据需核对；三元Li-ion pack实际可用容量、电压跌落、温度与循环衰减会影响续航；电调效率、任务设备阻力、机架重量分布和悬停控制裕度也会带来偏差。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "MN4014 KV330",
+    "propeller_model": "T-Motor P18x5.5",
+    "voltage_s": 6,
+    "battery_type": "liion",
+    "battery_capacity_mah": 10000,
+    "esc_model": "T-Motor Alpha 40A",
+    "frame_mm": 800,
+    "predicted_hover_min": 35,
+    "reasoning_brief": "按3.0kg起飞总重、每轴约0.75kg悬停拉力，选用MN4014 KV330配18x5.5桨，6S三元Li-ion 10Ah。按系统悬停效率约10g/W估算，悬停功率约300W；10Ah 6S标称能量约222Wh，按80%可用容量约178Wh，对应悬停约35min。100m海拔对拉力影响很小，开放机架悬停时气动影响也按一般情况处理。",
+    "uncertainties": "35min为估算值，未经过实测；T-Motor P18x5.5桨的精确型号、实际推力/效率数据需核对；三元Li-ion pack实际可用容量、电压跌落、温度与循环衰减会影响续航；电调效率、任务设备阻力、机架重量分布和悬停控制裕度也会带来偏差。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 25.97
+}

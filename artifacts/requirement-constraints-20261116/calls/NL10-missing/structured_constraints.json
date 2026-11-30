@@ -1,0 +1,30 @@
+{
+  "status": "clarify",
+  "constraints": [
+    {
+      "source_field": "airframe",
+      "target": "aircraft.airframe",
+      "relation": "eq",
+      "value": "quad",
+      "capability": "supported_or_symbolic"
+    },
+    {
+      "source_field": "altitude_m",
+      "target": "operating.altitude_asl_m",
+      "relation": "eq",
+      "value": 150,
+      "capability": "supported_or_symbolic"
+    },
+    {
+      "source_field": "budget_cny",
+      "target": "cost.aircraft_cny",
+      "relation": "le",
+      "value": 7130,
+      "capability": "requires_complete_cost_module"
+    }
+  ],
+  "preferences": {
+    "priority": "cost"
+  },
+  "dispatch_allowed": false
+}

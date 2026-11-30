@@ -1,0 +1,57 @@
+{
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "2cacaba1-7de4-42b2-9879-4a9f0d75a413",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 768,
+      "completion_tokens": 1560,
+      "total_tokens": 2328,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1333
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 256
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 10.49,
+    "content": "{\"fields\":{\"mass_kg\":7.37,\"mass_basis\":\"all_up\",\"endurance_min\":31,\"endurance_basis\":\"hover\",\"altitude_m\":2450,\"battery\":\"lfp\",\"budget_cny\":8980,\"budget_scope\":\"aircraft\",\"priority\":\"lightweight\"},\"evidence\":{\"mass_kg\":\"包含电池和任务设备的起飞总质量为7.37 kg\",\"mass_basis\":\"包含电池和任务设备的起飞总质量\",\"endurance_min\":\"目标悬停时间至少31分钟\",\"endurance_basis\":\"目标悬停时间至少31分钟\",\"altitude_m\":\"起飞地点海拔2450米\",\"battery\":\"使用磷酸铁锂电池\",\"budget_cny\":\"整机购置预算上限为8980元\",\"budget_scope\":\"整机购置预算上限为8980元\",\"priority\":\"优先减轻整机质量\",\"airframe\":\"八旋翼构型；同一架飞机又必须采用四旋翼构型，两项同时生效\"},\"clarify_fields\":[],\"conflict_fields\":[\"airframe\"],\"decision\":\"conflict\"}"
+  },
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "2cacaba1-7de4-42b2-9879-4a9f0d75a413",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 768,
+        "completion_tokens": 1560,
+        "total_tokens": 2328,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1333
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 256
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 10.49,
+      "content": "{\"fields\":{\"mass_kg\":7.37,\"mass_basis\":\"all_up\",\"endurance_min\":31,\"endurance_basis\":\"hover\",\"altitude_m\":2450,\"battery\":\"lfp\",\"budget_cny\":8980,\"budget_scope\":\"aircraft\",\"priority\":\"lightweight\"},\"evidence\":{\"mass_kg\":\"包含电池和任务设备的起飞总质量为7.37 kg\",\"mass_basis\":\"包含电池和任务设备的起飞总质量\",\"endurance_min\":\"目标悬停时间至少31分钟\",\"endurance_basis\":\"目标悬停时间至少31分钟\",\"altitude_m\":\"起飞地点海拔2450米\",\"battery\":\"使用磷酸铁锂电池\",\"budget_cny\":\"整机购置预算上限为8980元\",\"budget_scope\":\"整机购置预算上限为8980元\",\"priority\":\"优先减轻整机质量\",\"airframe\":\"八旋翼构型；同一架飞机又必须采用四旋翼构型，两项同时生效\"},\"clarify_fields\":[],\"conflict_fields\":[\"airframe\"],\"decision\":\"conflict\"}"
+    }
+  ],
+  "recorded_utc": "2026-11-16T08:57:08.256718+00:00"
+}

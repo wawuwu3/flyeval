@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "default_profile": "general",
+  "weight_keys": [
+    "endurance",
+    "payload",
+    "efficiency",
+    "current_margin",
+    "thrust_margin",
+    "lightweight",
+    "agility",
+    "voltage_conservative",
+    "speed",
+    "cost_effectiveness"
+  ],
+  "weight_limits": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "design_purpose_map": {
+    "0": "hover",
+    "1": "payload",
+    "2": "stunt",
+    "3": "aerial_photo",
+    "4": "high_speed",
+    "5": "plant_protection",
+    "6": "cargo",
+    "7": "inspection",
+    "8": "reconnaissance"
+  },
+  "ui_slider_map": {
+    "endurance": {
+      "label": "Endurance",
+      "targets": {
+        "endurance": 1.0
+      }
+    },
+    "payload": {
+      "label": "Payload",
+      "targets": {
+        "payload": 1.0
+      }
+    },
+    "agility": {
+      "label": "Agility",
+      "targets": {
+        "agility": 1.0
+      }
+    },
+    "safety": {
+      "label": "Safety",
+      "targets": {
+        "current_margin": 0.6,
+        "thrust_margin": 0.4
+      }
+    },
+    "lightweight": {
+      "label": "Aircraft weight and size",
+      "targets": {
+        "lightweight": 1.0
+      }
+    },
+    "cost_effectiveness": {
+      "label": "Value",
+      "targets": {
+        "cost_effectiveness": 1.0
+      }
+    }
+  },
+  "preference_sources": [
+    "profile",
+    "user",
+    "ai",
+    "smart_suggest",
+    "rule_ai_stub"
+  ],
+  "hard_constraints": {
+    "current_usage_max": 0.8,
+    "hover_throttle_max": 0.8,
+    "thrust_ratio_min": 1.2,
+    "thrust_ratio_max_soft": 2.5,
+    "battery_usage": 0.8
+  },
+  "mission_priority": {
+    "mode": "endurance_first",
+    "endurance_full_ratio": 0.98,
+    "endurance_near_ratio": 0.9,
+    "max_speed_score_scale_mps": 10.0
+  },
+  "candidate_limits": {
+    "sql_candidate_target_min": 40,
+    "sql_candidate_target_max": 40,
+    "sql_candidate_expand_max": 80,
+    "sql_candidate_scan_max": 320,
+    "same_brand_candidate_min": 0,
+    "visible_top_k": 12
+  },
+  "diversity_limits": {
+    "same_brand_max": 3,
+    "same_motor_family_max": 2,
+    "same_voltage_band_max": 3
+  }
+}

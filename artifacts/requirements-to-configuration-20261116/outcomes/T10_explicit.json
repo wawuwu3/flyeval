@@ -1,0 +1,574 @@
+[
+  {
+    "case_id": "T10_explicit",
+    "group_id": "T10",
+    "variant": "explicit",
+    "arm": "rule",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 2800.0,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "68f9fc0c572558afd05ac111ef2fdfe8",
+      "full_match": true,
+      "endurance_ratio": 1.038313461785,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "MN801S KV120",
+        "kv": 120,
+        "voltage_s": 13,
+        "max_current_a": 45,
+        "single_max_thrust_kg": 9.38,
+        "max_thrust_efficiency_g_w": 12.44,
+        "powertrain_unit_mass_kg": 0.604,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 502.13,
+        "display_set_price_cny": 3012.78,
+        "prediction": {
+          "unit_price_cny": 502.13,
+          "set_price_cny": 3012.78,
+          "reference_lower_cny": 336.97,
+          "reference_upper_cny": 747.99,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 80,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR G29X9.5",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 13S-48.1V-25C-54000mAh",
+        "cells": 13,
+        "nominal_voltage_v": 48.1,
+        "capacity_mah": 54000,
+        "selected_c": 25,
+        "required_c": 7.1,
+        "energy_wh": 2597.4,
+        "estimated_mass_kg": 14.26
+      },
+      "aircraft": {
+        "frame_mm": 1800,
+        "estimated_price_cny": 30342.87,
+        "price_breakdown": {
+          "motor_set_cny": 3012.78,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 6767.46,
+          "battery_cny": 5470.89,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 25.72,
+        "hover_time_min": 31.1,
+        "payload_margin_kg": 3.5,
+        "max_forward_speed_m_s": 14
+      },
+      "performance": {
+        "hover_total_current_a": 88.41,
+        "hover_current_per_motor_a": 14.64,
+        "thrust_weight_ratio": 2.1,
+        "hover_efficiency_g_w": 6.22
+      },
+      "combo": "T-MOTOR|MN801S KV120|13|T-MOTOR G29X9.5|54000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 28.13,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "9c176c491cd91b6f0be87be632e7a93273ae64eaf0111809bc3204bf370a4626",
+      "elapsed_sec": 0.1426744000054896,
+      "message": null,
+      "thrust_ratio": 2,
+      "current_usage_pct": 36
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 28.13,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "9c176c491cd91b6f0be87be632e7a93273ae64eaf0111809bc3204bf370a4626",
+      "elapsed_sec": 0.1426744000054896,
+      "message": null,
+      "thrust_ratio": 2,
+      "current_usage_pct": 36
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "11f679a76eebee55db31e54734a7fad43cdf9ae78dc49fb9b496c0a02f022000",
+    "engine_error": null,
+    "engine_elapsed_sec": 71.32682439999189
+  },
+  {
+    "case_id": "T10_explicit",
+    "group_id": "T10",
+    "variant": "explicit",
+    "arm": "llm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 30,
+      "endurance_basis": "hover",
+      "altitude_m": 2800,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "68f9fc0c572558afd05ac111ef2fdfe8",
+      "full_match": true,
+      "endurance_ratio": 1.038313461785,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "MN801S KV120",
+        "kv": 120,
+        "voltage_s": 13,
+        "max_current_a": 45,
+        "single_max_thrust_kg": 9.38,
+        "max_thrust_efficiency_g_w": 12.44,
+        "powertrain_unit_mass_kg": 0.604,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 502.13,
+        "display_set_price_cny": 3012.78,
+        "prediction": {
+          "unit_price_cny": 502.13,
+          "set_price_cny": 3012.78,
+          "reference_lower_cny": 336.97,
+          "reference_upper_cny": 747.99,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 80,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR G29X9.5",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 13S-48.1V-25C-54000mAh",
+        "cells": 13,
+        "nominal_voltage_v": 48.1,
+        "capacity_mah": 54000,
+        "selected_c": 25,
+        "required_c": 7.1,
+        "energy_wh": 2597.4,
+        "estimated_mass_kg": 14.26
+      },
+      "aircraft": {
+        "frame_mm": 1800,
+        "estimated_price_cny": 30342.87,
+        "price_breakdown": {
+          "motor_set_cny": 3012.78,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 6767.46,
+          "battery_cny": 5470.89,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 25.72,
+        "hover_time_min": 31.1,
+        "payload_margin_kg": 3.5,
+        "max_forward_speed_m_s": 14
+      },
+      "performance": {
+        "hover_total_current_a": 88.41,
+        "hover_current_per_motor_a": 14.64,
+        "thrust_weight_ratio": 2.1,
+        "hover_efficiency_g_w": 6.22
+      },
+      "combo": "T-MOTOR|MN801S KV120|13|T-MOTOR G29X9.5|54000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 28.13,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "9c176c491cd91b6f0be87be632e7a93273ae64eaf0111809bc3204bf370a4626",
+      "elapsed_sec": 0.1426744000054896,
+      "message": null,
+      "thrust_ratio": 2,
+      "current_usage_pct": 36
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 28.13,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "de302419cf8922adb42c3efcf7b0e7f8d128cf707084e072796c5cf1372cc7f9",
+      "elapsed_sec": 0.15093100001104176,
+      "message": null,
+      "thrust_ratio": 2,
+      "current_usage_pct": 36
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "11f679a76eebee55db31e54734a7fad43cdf9ae78dc49fb9b496c0a02f022000",
+    "engine_error": null,
+    "engine_elapsed_sec": 71.32682439999189
+  },
+  {
+    "case_id": "T10_explicit",
+    "group_id": "T10",
+    "variant": "explicit",
+    "arm": "rule_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 30.0,
+      "endurance_basis": "hover",
+      "altitude_m": 2800.0,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "68f9fc0c572558afd05ac111ef2fdfe8",
+      "full_match": true,
+      "endurance_ratio": 1.038313461785,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "MN801S KV120",
+        "kv": 120,
+        "voltage_s": 13,
+        "max_current_a": 45,
+        "single_max_thrust_kg": 9.38,
+        "max_thrust_efficiency_g_w": 12.44,
+        "powertrain_unit_mass_kg": 0.604,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 502.13,
+        "display_set_price_cny": 3012.78,
+        "prediction": {
+          "unit_price_cny": 502.13,
+          "set_price_cny": 3012.78,
+          "reference_lower_cny": 336.97,
+          "reference_upper_cny": 747.99,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 80,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR G29X9.5",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 13S-48.1V-25C-54000mAh",
+        "cells": 13,
+        "nominal_voltage_v": 48.1,
+        "capacity_mah": 54000,
+        "selected_c": 25,
+        "required_c": 7.1,
+        "energy_wh": 2597.4,
+        "estimated_mass_kg": 14.26
+      },
+      "aircraft": {
+        "frame_mm": 1800,
+        "estimated_price_cny": 30342.87,
+        "price_breakdown": {
+          "motor_set_cny": 3012.78,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 6767.46,
+          "battery_cny": 5470.89,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 25.72,
+        "hover_time_min": 31.1,
+        "payload_margin_kg": 3.5,
+        "max_forward_speed_m_s": 14
+      },
+      "performance": {
+        "hover_total_current_a": 88.41,
+        "hover_current_per_motor_a": 14.64,
+        "thrust_weight_ratio": 2.1,
+        "hover_efficiency_g_w": 6.22
+      },
+      "combo": "T-MOTOR|MN801S KV120|13|T-MOTOR G29X9.5|54000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 28.13,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "9c176c491cd91b6f0be87be632e7a93273ae64eaf0111809bc3204bf370a4626",
+      "elapsed_sec": 0.1426744000054896,
+      "message": null,
+      "thrust_ratio": 2,
+      "current_usage_pct": 36
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 28.13,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "9c176c491cd91b6f0be87be632e7a93273ae64eaf0111809bc3204bf370a4626",
+      "elapsed_sec": 0.1426744000054896,
+      "message": null,
+      "thrust_ratio": 2,
+      "current_usage_pct": 36
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "11f679a76eebee55db31e54734a7fad43cdf9ae78dc49fb9b496c0a02f022000",
+    "engine_error": null,
+    "engine_elapsed_sec": 71.32682439999189
+  },
+  {
+    "case_id": "T10_explicit",
+    "group_id": "T10",
+    "variant": "explicit",
+    "arm": "llm_confirm",
+    "input": {
+      "airframe": "hexa",
+      "mass_kg": 3.5,
+      "mass_basis": "payload",
+      "endurance_min": 30,
+      "endurance_basis": "hover",
+      "altitude_m": 2800,
+      "battery": "lipo"
+    },
+    "input_correct": true,
+    "dispatched": true,
+    "returned": true,
+    "candidate": {
+      "uid": "68f9fc0c572558afd05ac111ef2fdfe8",
+      "full_match": true,
+      "endurance_ratio": 1.038313461785,
+      "motor": {
+        "brand": "T-MOTOR",
+        "model": "MN801S KV120",
+        "kv": 120,
+        "voltage_s": 13,
+        "max_current_a": 45,
+        "single_max_thrust_kg": 9.38,
+        "max_thrust_efficiency_g_w": 12.44,
+        "powertrain_unit_mass_kg": 0.604,
+        "unit_price_cny": null,
+        "set_price_cny": null,
+        "price_known": false,
+        "sale_status": "no_price",
+        "price_source_name": "",
+        "price_source_url": "",
+        "price_kind": "predicted",
+        "display_unit_price_cny": 502.13,
+        "display_set_price_cny": 3012.78,
+        "prediction": {
+          "unit_price_cny": 502.13,
+          "set_price_cny": 3012.78,
+          "reference_lower_cny": 336.97,
+          "reference_upper_cny": 747.99,
+          "risk_level": "high",
+          "risk_flags": [
+            "catalog_model_absent",
+            "sparse_parameters",
+            "tested_current_proxy"
+          ],
+          "brand_training_rows": 80,
+          "model_name": "extra_trees_log_leaf1",
+          "model_run": "motor-price-regression-20261102",
+          "generated_at": "2026-11-06T11:36:40+08:00",
+          "price_kind": "predicted",
+          "is_verified": false
+        }
+      },
+      "esc": {
+        "model": "T-MOTOR AIR 40A"
+      },
+      "propeller": {
+        "model": "T-MOTOR G29X9.5",
+        "diameter_inch": 29
+      },
+      "battery": {
+        "type": "lipo",
+        "label": "LiPo 13S-48.1V-25C-54000mAh",
+        "cells": 13,
+        "nominal_voltage_v": 48.1,
+        "capacity_mah": 54000,
+        "selected_c": 25,
+        "required_c": 7.1,
+        "energy_wh": 2597.4,
+        "estimated_mass_kg": 14.26
+      },
+      "aircraft": {
+        "frame_mm": 1800,
+        "estimated_price_cny": 30342.87,
+        "price_breakdown": {
+          "motor_set_cny": 3012.78,
+          "esc_set_cny": 1606.02,
+          "propeller_set_cny": 6767.46,
+          "battery_cny": 5470.89,
+          "size_factor": 1.8,
+          "motor_price_kind": "predicted",
+          "esc_price_kind": "observed",
+          "propeller_price_kind": "predicted",
+          "battery_price_kind": "predicted",
+          "battery_price_method": "battery-log-ridge-v1-20261106:synthetic-profile"
+        },
+        "total_weight_kg": 25.72,
+        "hover_time_min": 31.1,
+        "payload_margin_kg": 3.5,
+        "max_forward_speed_m_s": 14
+      },
+      "performance": {
+        "hover_total_current_a": 88.41,
+        "hover_current_per_motor_a": 14.64,
+        "thrust_weight_ratio": 2.1,
+        "hover_efficiency_g_w": 6.22
+      },
+      "combo": "T-MOTOR|MN801S KV120|13|T-MOTOR G29X9.5|54000|lipo"
+    },
+    "true_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 28.13,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "9c176c491cd91b6f0be87be632e7a93273ae64eaf0111809bc3204bf370a4626",
+      "elapsed_sec": 0.1426744000054896,
+      "message": null,
+      "thrust_ratio": 2,
+      "current_usage_pct": 36
+    },
+    "own_forward": {
+      "pass_true": false,
+      "success": true,
+      "hover_min": 28.13,
+      "warnings": [
+        "估算悬停油门超过 80%，油门余量偏低，建议减重或更换更大推力组合。"
+      ],
+      "frame_ok": true,
+      "battery_ok": true,
+      "request_digest": "de302419cf8922adb42c3efcf7b0e7f8d128cf707084e072796c5cf1372cc7f9",
+      "elapsed_sec": 0.15093100001104176,
+      "message": null,
+      "thrust_ratio": 2,
+      "current_usage_pct": 36
+    },
+    "pass_true": false,
+    "self_only": false,
+    "questions": 0,
+    "rounds": 0,
+    "unresolved": [],
+    "selection_digest": "11f679a76eebee55db31e54734a7fad43cdf9ae78dc49fb9b496c0a02f022000",
+    "engine_error": null,
+    "engine_elapsed_sec": 71.32682439999189
+  }
+]

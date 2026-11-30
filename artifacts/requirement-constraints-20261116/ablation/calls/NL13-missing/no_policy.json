@@ -1,0 +1,57 @@
+{
+  "response": {
+    "success": true,
+    "http_status": 200,
+    "transport_error_code": 0,
+    "error": null,
+    "model_requested": "deepseek-v4-flash",
+    "model_returned": "deepseek-flash",
+    "response_id": "230e7a7a-fd16-4c7c-8f41-0cba12bb6128",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "prompt_tokens": 605,
+      "completion_tokens": 1253,
+      "total_tokens": 1858,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1100
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 477
+    },
+    "finish_reason": "stop",
+    "elapsed_sec": 8.172,
+    "content": "{\"fields\":{\"mass_kg\":6.51,\"mass_basis\":\"all_up\",\"endurance_min\":29,\"endurance_basis\":\"hover\",\"budget_cny\":8240,\"budget_scope\":\"aircraft\",\"priority\":\"endurance\"},\"evidence\":{\"mass_kg\":\"6.51 kg\",\"mass_basis\":\"包含电池和任务设备的起飞总质量\",\"endurance_min\":\"29分钟\",\"endurance_basis\":\"悬停时间\",\"budget_cny\":\"8240元\",\"budget_scope\":\"整机购置预算\",\"priority\":\"优先考虑续航\"},\"clarify_fields\":[\"airframe\",\"altitude_m\",\"battery\",\"flight_height_agl_m\"],\"conflict_fields\":[],\"decision\":\"clarify\"}"
+  },
+  "attempts": [
+    {
+      "success": true,
+      "http_status": 200,
+      "transport_error_code": 0,
+      "error": null,
+      "model_requested": "deepseek-v4-flash",
+      "model_returned": "deepseek-flash",
+      "response_id": "230e7a7a-fd16-4c7c-8f41-0cba12bb6128",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "prompt_tokens": 605,
+        "completion_tokens": 1253,
+        "total_tokens": 1858,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1100
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 477
+      },
+      "finish_reason": "stop",
+      "elapsed_sec": 8.172,
+      "content": "{\"fields\":{\"mass_kg\":6.51,\"mass_basis\":\"all_up\",\"endurance_min\":29,\"endurance_basis\":\"hover\",\"budget_cny\":8240,\"budget_scope\":\"aircraft\",\"priority\":\"endurance\"},\"evidence\":{\"mass_kg\":\"6.51 kg\",\"mass_basis\":\"包含电池和任务设备的起飞总质量\",\"endurance_min\":\"29分钟\",\"endurance_basis\":\"悬停时间\",\"budget_cny\":\"8240元\",\"budget_scope\":\"整机购置预算\",\"priority\":\"优先考虑续航\"},\"clarify_fields\":[\"airframe\",\"altitude_m\",\"battery\",\"flight_height_agl_m\"],\"conflict_fields\":[],\"decision\":\"clarify\"}"
+    }
+  ],
+  "recorded_utc": "2026-11-16T08:51:29.075855+00:00"
+}

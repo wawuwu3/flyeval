@@ -1,0 +1,102 @@
+{
+  "case_id": "DB50-030",
+  "prompt": "请为“山谷地质样本勘查”设计一架八旋翼无人机，用途为勘探侦查。包含电池和任务设备的整机起飞总重为27.0kg，目标悬停时间为25分钟，起飞地海拔2500米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "parser_source": "model",
+  "parser_warning": null,
+  "parser_requirements": {
+    "copter_type": "8:1",
+    "weight_sign": 0,
+    "total_weight": 27,
+    "hover_time": 25,
+    "altitude": 2500,
+    "aero_shape": "2",
+    "aero_coef": 2.4,
+    "design_purpose": 8,
+    "battery_type": "lipo",
+    "data_source": 0,
+    "preference_levels": {
+      "endurance": "high",
+      "payload": "low",
+      "efficiency": "medium",
+      "safety": "high",
+      "lightweight": "medium",
+      "cost_effectiveness": "off"
+    },
+    "total_weight_min": 27,
+    "total_weight_max": 27,
+    "reasoning_brief": "按八旋翼、整机27.0kg、25min悬停、2500m起飞海拔、普通开放机架和LiPo电池，面向山地地质样本勘探侦查；未给出任务距离和离地飞行高度，故距离与离地高度暂置空。"
+  },
+  "candidate": {
+    "uid": "fb0ed7b28ccfa98ee367e7bcca274e08",
+    "full_match": true,
+    "endurance_ratio": 1.0037299299197,
+    "motor": {
+      "brand": "T-MOTOR",
+      "model": "U8 lite L KV110",
+      "kv": 110,
+      "voltage_s": 13,
+      "max_current_a": 45.8,
+      "single_max_thrust_kg": 9.05,
+      "max_thrust_efficiency_g_w": 11.58,
+      "powertrain_unit_mass_kg": 0.282,
+      "unit_price_cny": null,
+      "set_price_cny": null,
+      "price_known": false,
+      "sale_status": "no_price",
+      "price_source_name": "",
+      "price_source_url": "",
+      "price_kind": "unavailable",
+      "display_unit_price_cny": null,
+      "display_set_price_cny": null,
+      "prediction": null
+    },
+    "esc": {
+      "model": "T-MOTOR AIR 40A"
+    },
+    "propeller": {
+      "model": "G29X9.5",
+      "diameter_inch": 29
+    },
+    "battery": {
+      "type": "lipo",
+      "label": "LiPo 13S-48.1V-25C-53000mAh",
+      "cells": 13,
+      "nominal_voltage_v": 48.1,
+      "capacity_mah": 53000,
+      "selected_c": 25,
+      "required_c": 7.7,
+      "energy_wh": 2549.3,
+      "estimated_mass_kg": 14
+    },
+    "aircraft": {
+      "frame_mm": 2300,
+      "total_weight_kg": 27,
+      "hover_time_min": 25.1,
+      "payload_margin_kg": 6.3,
+      "max_forward_speed_m_s": 13.5
+    },
+    "performance": {
+      "hover_total_current_a": 107.72,
+      "hover_current_per_motor_a": 13.39,
+      "thrust_weight_ratio": 2.57,
+      "hover_efficiency_g_w": 5.36
+    },
+    "combo": "T-MOTOR|U8 lite L KV110|13|G29X9.5|53000|lipo"
+  },
+  "airframe_match": true,
+  "parser_field_match": true,
+  "selector_key": "8:1,0,27,25,2500,8,0,9",
+  "engine_success": true,
+  "engine_error": null,
+  "candidate_count": 12,
+  "battery_type_match": true,
+  "forward": {
+    "success": true,
+    "hover_time_min": 23.3,
+    "thrust_ratio": 2.47,
+    "safety_warnings": [],
+    "curve_points": 0,
+    "battery_capacity_mah": 53000
+  },
+  "elapsed_sec": 22.48
+}

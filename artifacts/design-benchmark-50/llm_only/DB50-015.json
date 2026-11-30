@@ -1,0 +1,26 @@
+{
+  "case_id": "DB50-015",
+  "prompt": "请为“农田变量施肥”设计一架八旋翼无人机，用途为植保作业。包含电池和任务设备的整机起飞总重为40.0kg，目标悬停时间为15分钟，起飞地海拔250米，采用普通LiPo电池。按普通开放机架和一般气动外形设计。请给出电机、螺旋桨、电调、电池和机架尺寸的具体配置；没有把握的性能请标为估计。",
+  "model": "deepseek-v4-flash",
+  "http_status": 200,
+  "model_success": true,
+  "model_error": null,
+  "raw_content": "{\"motor_brand\":\"T-Motor\",\"motor_model\":\"U8 Lite KV100\",\"propeller_model\":\"T-Motor 30x10.5 CF\",\"voltage_s\":12,\"battery_type\":\"lipo\",\"battery_capacity_mah\":40000,\"esc_model\":\"Hobbywing XRotor Pro 80A HV\",\"frame_mm\":1800,\"predicted_hover_min\":16,\"reasoning_brief\":\"按40kg八旋翼、30英寸桨估算，总桨盘面积约3.65m²，250m海拔悬停电功率约5.0-5.5kW；12S 40Ah LiPo标称能量约1776Wh，按80%可用约1420Wh，对应悬停约15.5-17min，取估计16min。1800mm轴距为30英寸桨提供基本间隙，80A HV电调对单电机悬停约15A、峰值电流留有余量。\",\"uncertainties\":\"预测悬停时间为基于一般气动效率和普通开放机架的经验估计，未用厂商实测拉力/效率表核对；实际受桨效、电机效率、电池可用容量与C数、施肥任务设备阻力、机架重量和飞控限幅影响，可能偏离。电机/桨/电调型号需按实际采购版本复核12S兼容性与最大拉力。\"}",
+  "design": {
+    "motor_brand": "T-Motor",
+    "motor_model": "U8 Lite KV100",
+    "propeller_model": "T-Motor 30x10.5 CF",
+    "voltage_s": 12,
+    "battery_type": "lipo",
+    "battery_capacity_mah": 40000,
+    "esc_model": "Hobbywing XRotor Pro 80A HV",
+    "frame_mm": 1800,
+    "predicted_hover_min": 16,
+    "reasoning_brief": "按40kg八旋翼、30英寸桨估算，总桨盘面积约3.65m²，250m海拔悬停电功率约5.0-5.5kW；12S 40Ah LiPo标称能量约1776Wh，按80%可用约1420Wh，对应悬停约15.5-17min，取估计16min。1800mm轴距为30英寸桨提供基本间隙，80A HV电调对单电机悬停约15A、峰值电流留有余量。",
+    "uncertainties": "预测悬停时间为基于一般气动效率和普通开放机架的经验估计，未用厂商实测拉力/效率表核对；实际受桨效、电机效率、电池可用容量与C数、施肥任务设备阻力、机架重量和飞控限幅影响，可能偏离。电机/桨/电调型号需按实际采购版本复核12S兼容性与最大拉力。"
+  },
+  "catalog_match": false,
+  "catalog_match_count": 0,
+  "battery_type_match": true,
+  "elapsed_sec": 17.2
+}
